@@ -54,6 +54,16 @@ export function containsSecret(text: string): boolean {
   return VALUE_PATTERNS.some((pattern) => pattern.regex.test(text));
 }
 
+export const REDACTED = "[REDACTED]";
+
+/** Troca por "[REDACTED]" cada trecho do texto que parece uma credencial. Usado nos logs e nas mensagens de erro. */
+export function redactSecrets(text: string): string {
+  return VALUE_PATTERNS.reduce(
+    (result, { regex }) => result.replace(new RegExp(regex.source, `${regex.flags}g`), REDACTED),
+    text,
+  );
+}
+
 const HIDDEN_KEY = "«chave oculta»";
 
 /** Nome de campo como aparece no caminho. Se o próprio nome parecer uma credencial, ele é escondido. */

@@ -131,13 +131,13 @@ Sem o Supabase, sete critérios da seção 15 da especificação da Fase 1 não 
 
 | ID | Critério original | Critério aprovado | Evidência |
 | :--- | :--- | :--- | :--- |
-| F1-04 | Supabase conecta corretamente | O armazenamento funciona: grava, lê e apaga um registro de teste | `npm run storage:smoke`, no computador e no GitHub Actions (PR 3) |
+| F1-04 | Supabase conecta corretamente | O armazenamento funciona: grava, lê e apaga um registro de teste | `npm run storage:smoke` e as verificações `runs`, `sources` e `settings` do Health Check, no computador e no GitHub Actions |
 | F1-05 | Migração é versionada | O formato dos dados é versionado | `SCHEMA_VERSION`, `settings/schema_version.json`, [`data-model.md`](data-model.md) e `npm run storage:init` |
 | F1-06 | Três tabelas essenciais existem | Três coleções existem, com os campos da especificação | Esquemas, testes e o `storage:smoke`, que usa as três |
-| F1-07 | RLS está habilitado | Não se aplica, porque não há banco. Equivalente: só quem tem permissão grava nos dados | `main` protegida (D-014), permissões mínimas nos workflows e escrita isolada num job próprio (PR 3) |
+| F1-07 | RLS está habilitado | Não se aplica, porque não há banco. Equivalente: só quem tem permissão grava nos dados | `main` protegida (D-014), permissões mínimas nos workflows e escrita isolada num job próprio (D-020) |
 | F1-08 | Não há acesso público indevido | Os dados são públicos por natureza e nenhum segredo vai para eles | Proteção contra segredos (D-017), testes e varredura do histórico |
 | F1-09 | Execução é registrada no banco | Execução é registrada como arquivo na branch `data` | Arquivo criado por uma execução real no GitHub Actions |
-| F1-13 | Testes de integração passam | Testes de integração contra o sistema de arquivos real, mais uma execução real no GitHub Actions | `npm run test:integration` e CI (PR 3) |
+| F1-13 | Testes de integração passam | Testes de integração contra o sistema de arquivos real, mais uma execução real no GitHub Actions | `npm run test:integration`, o CI e uma execução real do Health Check no GitHub Actions |
 
 ## D-013 — Os dados ficam na branch `data` (única exceção à regra "tudo por pull request")
 
@@ -149,7 +149,7 @@ Os dados ficam numa branch separada chamada `data`, sem nenhum código. A `main`
 
 **A exceção.** A regra de trabalho diz "nenhum push direto na ramificação principal". Ela continua valendo para a `main`. A `data` não é a ramificação principal e recebe dados gerados automaticamente, uma gravação por execução. Exigir um pull request para cada execução diária seria inviável. Por isso os workflows gravam direto na `data`. É a **única** exceção.
 
-**Como a gravação é protegida.** O workflow usa um job só para gravar, com permissão de escrita e sem rodar o código do projeto. O job que roda o código só tem permissão de leitura (PR 3).
+**Como a gravação é protegida.** O workflow usa um job só para gravar, com permissão de escrita e sem rodar o código do projeto. O job que roda o código só tem permissão de leitura. Os detalhes estão na D-020.
 
 **Sugestão opcional** (o dono do projeto decide): em *Settings → Rules*, bloquear a exclusão e o force push na `data`, deixando os envios normais liberados para os workflows.
 
@@ -187,12 +187,12 @@ O formato completo está em [`data-model.md`](data-model.md).
 
 - **Data:** 28/11/2026
 - **Decidido por:** Claude
-- **Estado:** vale (o cálculo do `id` entra no PR 3)
+- **Estado:** vale
 
 Num banco de dados, a chave única impede registrar duas vezes a mesma execução. Sem banco, a solução é esta:
 
-- Foi acrescentado o campo `external_run_id` em `runs`. **Ele não existe na tabela `system_runs` da especificação.** Guarda o identificador da execução de fora, por exemplo `github-actions:<run_id>:<tentativa>`.
-- Quando ele é informado, o `id` é um UUID versão 5 calculado a partir dele. A mesma execução externa sempre gera o mesmo `id`, portanto o mesmo arquivo, e o sistema percebe a repetição ao ver que o arquivo já existe.
+- Foi acrescentado o campo `external_run_id` em `runs`. **Ele não existe na tabela `system_runs` da especificação.** Guarda o identificador da execução de fora, por exemplo `github-actions:<run_id>:<tentativa>:<rotina>` (veja a D-024).
+- Quando ele é informado, o `id` é um UUID versão 5 calculado a partir dele, com um identificador fixo do projeto (`RUN_ID_NAMESPACE`, em `src/core/uuid.ts`, que nunca deve mudar, senão todos os `id` mudariam). A mesma execução externa sempre gera o mesmo `id`, portanto o mesmo arquivo, e o sistema percebe a repetição ao ver que o arquivo já existe.
 - Sem `external_run_id`, o `id` é um UUID aleatório.
 - O estado de uma execução só avança pelas transições permitidas. Ao gravar, o sistema lê o arquivo que já existe e confere a transição. Execução terminada não muda mais.
 
@@ -210,7 +210,7 @@ Como o repositório é público, um segredo gravado nos dados ficaria exposto pa
 - nunca repete o valor encontrado: a mensagem diz só o caminho e o motivo;
 - usa expressões com limites de tamanho, para continuar rápido mesmo com textos enormes.
 
-**Limite conhecido.** Nenhuma detecção é perfeita. Só texto é verificado (um número dentro de um campo com nome de credencial passa), e um segredo num formato desconhecido também passa. É uma segunda barreira: a regra principal continua sendo nunca colocar segredo nos dados. A mesma verificação será usada nos logs (PR 3).
+**Limite conhecido.** Nenhuma detecção é perfeita. Só texto é verificado (um número dentro de um campo com nome de credencial passa), e um segredo num formato desconhecido também passa. É uma segunda barreira: a regra principal continua sendo nunca colocar segredo nos dados. A mesma proteção vale para os logs e para as mensagens de erro: `redactSecrets` troca o trecho suspeito por `[REDACTED]` (D-021).
 
 Os testes montam os segredos falsos na hora, em pedaços, para que nenhum texto parecido com uma credencial real entre no repositório.
 
@@ -229,9 +229,80 @@ Os testes montam os segredos falsos na hora, em pedaços, para que nenhum texto 
 
 - **Data:** 28/11/2026
 - **Decidido por:** Claude
-- **Estado:** vale (a comparação automática entra no PR 3)
+- **Estado:** vale
 
-É o equivalente das "migrações" do banco de dados. A versão atual é 1. Ela fica no código (`SCHEMA_VERSION`) e nos dados (`settings/schema_version.json`). A verificação de saúde (PR 3) compara as duas e falha se forem diferentes. O procedimento para mudar o formato está na seção 8 de [`data-model.md`](data-model.md). O conteúdo inicial da branch `data` é criado por `npm run storage:init`.
+É o equivalente das "migrações" do banco de dados. A versão atual é 1. Ela fica no código (`SCHEMA_VERSION`) e nos dados (`settings/schema_version.json`). A verificação de saúde (`schema_version`) compara as duas e falha se forem diferentes. O procedimento para mudar o formato está na seção 8 de [`data-model.md`](data-model.md). O conteúdo inicial da branch `data` é criado por `npm run storage:init`.
+
+## D-020 — Health Check em dois jobs (escrita isolada)
+
+- **Data:** 28/11/2026
+- **Decidido por:** Claude, dentro da exceção aprovada na D-013
+- **Estado:** vale
+
+A especificação manda o `health-check.yml` usar só `contents: read`. Sem banco de dados, guardar o registro da execução exige escrever na branch `data`. Para deixar a escrita o mais isolada possível, o workflow tem dois jobs:
+
+1. **`health`** (só leitura): baixa o código e a branch `data`, instala as dependências, roda `npm run health` e transforma o que mudou nos dados num arquivo de alterações (`git diff`), enviado como artefato (guardado por 1 dia). Se a verificação falhar, o job só falha no último passo, depois de guardar o resultado, para que a falha também fique registrada.
+2. **`save-data`** (`contents: write`): não instala nem roda código do projeto. Confere o arquivo de alterações e o aplica na branch `data`, num commit do `github-actions[bot]`.
+
+A conferência aceita só arquivos `.json` comuns dentro de `runs/`, `sources/` e `settings/`, com nomes simples (nada começa com ponto), e recusa binários, links simbólicos, renomeações, cópias, mudanças de permissão e arquivos acima de 5 MB. Assim, mesmo que o código ou uma dependência do job `health` fosse comprometido, o arquivo de alterações não conseguiria colocar um workflow nem outro arquivo estranho na branch `data`.
+
+Se o envio for recusado porque outro chegou antes, o job recomeça a partir da versão mais recente da branch, até 5 vezes, com espera crescente (5, 10, 15 e 20 segundos). O grupo de concorrência `health-check`, sem cancelar execuções em andamento, impede duas execuções ao mesmo tempo.
+
+**Desvio da especificação.** "Permissões mínimas: `contents: read`" vale para o workflow e para o job que roda código. O job `save-data` tem `contents: write`. É consequência direta de guardar os dados no GitHub (D-001 e D-013), aprovada pelo dono do projeto.
+
+**Alternativas descartadas.** Um job só, com permissão de escrita (o código do projeto e todas as dependências rodariam com permissão de gravar). Gravar pela API de conteúdos do GitHub (um arquivo por chamada e mais difícil de conferir). Abrir um pull request a cada execução (inviável).
+
+**Limites conhecidos.** O GitHub recomenda no máximo cerca de 6 envios por minuto por repositório. Com uma execução por dia há muita folga, mas isso deve ser revisto na Fase 2, quando os coletores rodarem a cada 30 minutos. Se o dono do projeto ativar uma regra que exija pull request na branch `data`, o job `save-data` deixa de funcionar.
+
+**Validação.** Os passos de shell do `save-data` têm testes com Git de verdade (`tests/integration/workflow-save-data.test.ts`). O que só o GitHub faz (baixar a branch e o artefato, o token de escrita) é validado numa execução real do workflow, descrita no relatório de entrega.
+
+## D-021 — Códigos de saída e logs
+
+- **Data:** 28/11/2026
+- **Decidido por:** Claude
+- **Estado:** vale
+
+**Códigos de saída.** `0`: sucesso (inclusive o encerramento parcial). `1`: falha crítica, ou seja, uma verificação essencial falhou ou houve um erro inesperado. `2`: configuração inválida. As rotinas não terminam com nenhum outro código.
+
+**Logs.** Uma linha JSON por evento, com `timestamp` (UTC), `level`, `module`, `message`, `run_id` (quando existe) e os campos do evento. Os campos centrais não podem ser sobrescritos. Níveis: `debug`, `info`, `warn` e `error`, escolhidos por `LOG_LEVEL`. Avisos e erros saem pelo canal de erros; o resto, pelo canal normal. As mensagens são em português.
+
+**Proteção.** Chaves com nome de credencial e textos com formato de credencial viram `[REDACTED]` (D-017). Nos registros de execução, que são públicos, o `error_summary` usa só o código e a mensagem dos erros do próprio sistema; um erro inesperado aparece apenas pelo nome do tipo, sem a mensagem. O texto é limitado a 2.000 caracteres. Os logs de um repositório público também são públicos, por isso passam pelos mesmos filtros.
+
+## D-022 — Rotinas e verificações de saúde
+
+- **Data:** 28/11/2026
+- **Decidido por:** Claude
+- **Estado:** vale
+
+- **Rotinas.** `app-startup` (`npm run dev`) e `health-check` (`npm run health`) fazem a mesma verificação, com nomes diferentes no registro. As rotinas dos coletores entram nas próximas fases.
+- **Verificações**, equivalentes às da especificação (§9.1): `configuration`, `storage` (no lugar de `database`), `runs` (`system_runs`), `sources`, `settings` (`system_settings`) e `schema_version` (acréscimo, D-019).
+- **Teste de fumaça** (§9.2). Em cada coleção, grava um registro claramente marcado como teste, lê de volta, compara e apaga. A execução de teste tem `workflow_name` `storage-smoke-test` e `external_run_id` `smoke-test:<8 caracteres>`; a fonte, o domínio `smoke-test-<8 caracteres>.example.com`; a configuração, a chave `smoke-test.<8 caracteres>`. Os registros são apagados no fim, mesmo se o teste falhar, e a ausência deles é conferida. Por isso não ficam nos dados e não se confundem com execuções reais.
+- **Encerramento parcial** (§7.3). Se só uma verificação opcional falha, o relatório fica `degraded`, a execução termina como `partial` e o código de saída é 0. Hoje nenhuma verificação é opcional: o mecanismo existe e tem testes, mas não é usado.
+- **A pasta de dados nunca é criada por uma rotina.** Se `DATA_DIR` não existe, a verificação falha, para não gravar no lugar errado. Quem cria é `npm run storage:init`.
+- **Não construído:** uma verificação dos limites do GitHub (tamanho de pastas e arquivos). Não faz parte dos critérios da Fase 1. Rever na Fase 2, quando houver volume real de dados.
+
+## D-023 — Testes: rápidos e de integração, sem mocks
+
+- **Data:** 28/11/2026
+- **Decidido por:** Claude
+- **Estado:** vale
+
+- `tests/unit` (`npm test`): rápidos, sem gravar dados.
+- `tests/integration` (`npm run test:integration`): gravam arquivos de verdade numa pasta temporária e usam o Git de verdade. Não usam rede nem credenciais. O CI roda os dois conjuntos. (A especificação pede só os testes unitários no CI; rodar também os de integração é possível porque, sem banco externo, eles são locais.)
+- **Sem mocks do armazenamento** (regra de trabalho nº 3). As únicas simulações são a captura dos logs da tela e um armazenamento com defeito proposital (`CorruptingStore`), que prova que o teste de fumaça percebe quando o que é lido não é o que foi gravado.
+- `tests/unit/architecture.test.ts` confere a regra de camadas de [`architecture.md`](architecture.md).
+- **Limite:** o que só o GitHub exerce (baixar a branch `data`, o artefato entre jobs, o token de escrita) só é exercitado numa execução real do workflow, descrita no relatório de entrega.
+
+## D-024 — Disparo e identificador da execução
+
+- **Data:** 28/11/2026
+- **Decidido por:** Claude
+- **Estado:** vale
+
+- **Tipo de disparo** (`trigger_type`), a partir de `GITHUB_EVENT_NAME`: `schedule` vira `scheduled`; `repository_dispatch` vira `api`; qualquer outro (inclusive `workflow_dispatch` e `push`) vira `manual`. Fora do GitHub, é `manual`.
+- **`external_run_id`** é `github-actions:<RUN_ID>:<RUN_ATTEMPT>:<rotina>`. Só é gerado se `GITHUB_RUN_ID` (até 20 dígitos) e `GITHUB_RUN_ATTEMPT` (até 5 dígitos) forem só números; qualquer outro valor é ignorado e o campo fica vazio, para que texto estranho do ambiente nunca vá para os dados. A rotina faz parte do identificador porque todos os jobs de uma execução do GitHub compartilham o mesmo número.
+- *Re-run* no GitHub cria uma nova tentativa (`RUN_ATTEMPT` maior), portanto um novo `id`. Rodar duas vezes a mesma tentativa é recusado (`DUPLICATE_RECORD`) e o registro original fica intacto.
+- **Limite conhecido.** O sistema só percebe a repetição se a segunda tentativa começar no mesmo dia (UTC) da primeira ou no dia seguinte, porque o arquivo fica na pasta do dia em que a execução começou (D-015).
 
 ---
 

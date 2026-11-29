@@ -32,7 +32,18 @@ describe("configuração base do projeto", () => {
   });
 
   it("tem os scripts de qualidade exigidos", () => {
-    for (const nome of ["typecheck", "test", "test:watch", "build", "ci"]) {
+    for (const nome of [
+      "typecheck",
+      "test",
+      "test:integration",
+      "test:watch",
+      "build",
+      "ci",
+      "dev",
+      "health",
+      "storage:smoke",
+      "storage:init",
+    ]) {
       expect(pacote.scripts?.[nome], `script "${nome}" ausente`).toBeTypeOf("string");
     }
   });

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { containsSecret, findSecretLikeValues, isSecretLikeKey } from "../../src/core/secrets.js";
+import { containsSecret, findSecretLikeValues, isSecretLikeKey, redactSecrets } from "../../src/core/secrets.js";
 
 // Credenciais FALSAS, montadas na hora: assim nenhum texto do repositório tem o
 // formato de uma credencial real e a proteção de envio do GitHub não é acionada.
@@ -141,5 +141,28 @@ describe("findSecretLikeValues", () => {
     const start = performance.now();
     findSecretLikeValues({ texto: hostile });
     expect(performance.now() - start).toBeLessThan(2000);
+  });
+});
+
+describe("redactSecrets", () => {
+  it.each(fakeSecrets)("troca por [REDACTED]: %s", (_reason, secret) => {
+    const redacted = redactSecrets(`erro com ${secret} no meio`);
+    expect(redacted).not.toContain(secret);
+    expect(redacted).toContain("[REDACTED]");
+    expect(redacted.startsWith("erro com ")).toBe(true);
+  });
+
+  it("troca todos os segredos de um mesmo texto e mantém o resto", () => {
+    const [, github] = fakeSecrets[1] ?? ["", ""];
+    const [, aws] = fakeSecrets[3] ?? ["", ""];
+    expect(redactSecrets(`a ${github} b ${aws} c ${github}`)).toBe("a [REDACTED] b [REDACTED] c [REDACTED]");
+  });
+
+  it("não mexe em texto comum e dá sempre o mesmo resultado", () => {
+    const text = "Governo anuncia novo pacote https://g1.globo.com/politica/";
+    expect(redactSecrets(text)).toBe(text);
+    const [, github] = fakeSecrets[1] ?? ["", ""];
+    expect(redactSecrets(github)).toBe(redactSecrets(github));
+    expect(redactSecrets(redactSecrets(github))).toBe("[REDACTED]");
   });
 });
