@@ -9,6 +9,10 @@
  * anterior e a execução encerrada não pode mais ser alterada.
  */
 
+/** O que disparou a execução. */
+export const TRIGGER_TYPES = ["manual", "scheduled", "api"] as const;
+export type TriggerType = (typeof TRIGGER_TYPES)[number];
+
 export const RUN_STATUSES = ["pending", "running", "succeeded", "partial", "failed"] as const;
 export type RunStatus = (typeof RUN_STATUSES)[number];
 

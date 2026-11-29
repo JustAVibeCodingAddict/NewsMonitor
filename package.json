@@ -8,12 +8,16 @@
     "node": ">=26 <27"
   },
   "scripts": {
+    "dev": "tsx src/index.ts",
+    "health": "tsx scripts/health-check.ts",
+    "storage:smoke": "tsx scripts/storage-smoke-test.ts",
+    "storage:init": "tsx scripts/storage-init.ts",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run",
+    "test": "vitest run tests/unit",
+    "test:integration": "vitest run tests/integration",
     "test:watch": "vitest",
     "build": "tsc",
-    "storage:init": "tsx scripts/storage-init.ts",
-    "ci": "npm run typecheck && npm run test && npm run build"
+    "ci": "npm run typecheck && npm run test && npm run test:integration && npm run build"
   },
   "dependencies": {
     "dotenv": "18.0.10",

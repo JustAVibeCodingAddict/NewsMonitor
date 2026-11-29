@@ -1,0 +1,181 @@
+name: Health Check
+
+# Verificação diária de saúde do sistema (Fase 1). Não usa nenhum Secret:
+# o armazenamento é a branch `data` deste mesmo repositório.
+#
+# Como funciona (decisão D-020 em docs/decisions.md; operação em docs/operations.md):
+#   1. O job "health" baixa o código e os dados (branch `data`), roda `npm run health`
+#      e guarda o que mudou nos dados num arquivo de alterações (patch). Ele só tem
+#      permissão de LEITURA, e é o único que roda código do projeto.
+#   2. O job "save-data" apenas confere esse arquivo e o aplica na branch `data`.
+#      Tem permissão de escrita, mas não instala nem roda código do projeto.
+on:
+  workflow_dispatch:
+  schedule:
+    # 06:17 UTC (03:17 em Brasília). O GitHub pode atrasar horários agendados.
+    - cron: "17 6 * * *"
+
+# Permissão mínima para o workflow todo. Só o job "save-data" pede escrita.
+permissions:
+  contents: read
+
+# Nunca duas execuções ao mesmo tempo: uma espera a outra terminar.
+concurrency:
+  group: health-check
+  cancel-in-progress: false
+
+defaults:
+  run:
+    # Este bash para no primeiro erro (-e) e também quando falha um comando no meio de um "|" (pipefail).
+    shell: bash
+
+jobs:
+  health:
+    name: Verificar a saúde
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    outputs:
+      has_patch: ${{ steps.patch.outputs.has_patch }}
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Configurar o Node.js (versão do arquivo .nvmrc)
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Instalar as dependências (instalação limpa)
+        run: npm ci
+
+      - name: Baixar os dados (branch data)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: data
+          path: data-store
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Rodar a verificação de saúde
+        id: health
+        # Não para aqui: o resultado, mesmo uma falha, precisa ser guardado antes de o job falhar (último passo).
+        continue-on-error: true
+        run: npm run health
+        env:
+          DATA_DIR: data-store
+          NODE_ENV: production
+          LOG_LEVEL: info
+
+      - name: Preparar as alterações dos dados
+        id: patch
+        run: |
+          # Sobras de gravações interrompidas nunca vão para os dados.
+          find data-store -name '.tmp-*' -not -path 'data-store/.git/*' -delete
+          git -C data-store add -A
+          git -C data-store diff --cached > "$RUNNER_TEMP/data.patch"
+          if [ -s "$RUNNER_TEMP/data.patch" ]; then
+            echo "has_patch=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_patch=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Mostrar o resultado no resumo da execução
+        if: always()
+        continue-on-error: true
+        run: |
+          run_file=$(git -C data-store diff --cached --name-only | grep -E '^runs/.*\.json$' | head -n 1 || true)
+          {
+            echo "## Health Check"
+            if [ -n "$run_file" ]; then
+              jq -r '"- Estado: **\(.status)**", "- Disparo: \(.trigger_type)", "- Duração: \(.duration_ms) ms", "- Verificações: \((.summary.health.checks // {}) | to_entries | map("\(.key)=\(.value)") | join(", "))"' "data-store/$run_file"
+            else
+              echo "- Nenhum registro de execução foi gerado. Veja o log do passo \"Rodar a verificação de saúde\"."
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Guardar as alterações dos dados
+        if: steps.patch.outputs.has_patch == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          # O número da tentativa evita conflito quando a execução é refeita.
+          name: data-patch-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/data.patch
+          retention-days: 1
+          if-no-files-found: error
+
+      - name: Falhar se a verificação de saúde falhou
+        if: steps.health.outcome == 'failure'
+        run: |
+          echo "::error title=Verificação de saúde::A verificação de saúde falhou. Veja o log do passo 'Rodar a verificação de saúde'."
+          exit 1
+
+  save-data:
+    name: Salvar os dados
+    needs: health
+    # Roda mesmo que a verificação tenha falhado: uma execução com falha também precisa ficar registrada.
+    if: ${{ !cancelled() && needs.health.outputs.has_patch == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Baixar a branch data
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: data
+          fetch-depth: 1
+          # Aqui o token precisa ficar disponível, para enviar os dados. Nada do projeto roda neste job.
+          persist-credentials: true
+
+      - name: Baixar as alterações
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: data-patch-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/patch
+
+      - name: Conferir as alterações
+        run: |
+          patch="$RUNNER_TEMP/patch/data.patch"
+          fail() { echo "::error title=Alterações recusadas::$1"; exit 1; }
+
+          [ -s "$patch" ] || fail "O arquivo de alterações não existe ou está vazio."
+          [ "$(stat -c %s "$patch")" -le 5242880 ] || fail "O arquivo de alterações passa de 5 MB."
+
+          # Só arquivos .json dentro de runs/, sources/ e settings/, em pastas e com nomes simples
+          # (nada começa com ponto, então nada de .git, .github, arquivos ocultos ou "..").
+          git apply --numstat "$patch" | cut -f3- | while IFS= read -r path; do
+            [[ "$path" =~ ^(runs|sources|settings)(/[A-Za-z0-9_-][A-Za-z0-9._-]*)+\.json$ ]] || fail "Caminho não permitido: $path"
+          done
+
+          # Nada de arquivo binário, renomeação, cópia, mudança de permissão ou link simbólico.
+          if grep -Eq '^(old mode|new mode|rename from|rename to|copy from|copy to|similarity index|dissimilarity index|GIT binary patch|Binary files)( |$)' "$patch"; then
+            fail "O arquivo de alterações tem binário, renomeação, cópia ou mudança de permissão."
+          fi
+          if grep -Pq '^(new|deleted) file mode (?!100644$)' "$patch"; then
+            fail "O arquivo de alterações cria ou apaga algo que não é um arquivo comum."
+          fi
+
+      - name: Salvar na branch data
+        run: |
+          patch="$RUNNER_TEMP/patch/data.patch"
+          message="Dados: execução $GITHUB_RUN_ID do Health Check ($GITHUB_EVENT_NAME)"
+          # Se outro envio chegou primeiro, começa de novo a partir da versão mais recente da branch.
+          for attempt in 1 2 3 4 5; do
+            git fetch --depth=1 --quiet origin +refs/heads/data:refs/remotes/origin/data
+            git reset --hard --quiet origin/data
+            git apply --index "$patch"
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit --quiet -m "$message"
+            if git push --quiet origin HEAD:data; then
+              echo "Dados salvos na branch data (tentativa $attempt)."
+              exit 0
+            fi
+            echo "::warning::Não foi possível enviar os dados (tentativa $attempt de 5). Vou tentar de novo."
+            sleep $((attempt * 5))
+          done
+          echo "::error title=Dados não salvos::Não foi possível enviar os dados para a branch data depois de 5 tentativas."
+          exit 1

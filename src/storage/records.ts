@@ -14,13 +14,13 @@
 
 import { z } from "zod";
 import { findSecretLikeValues, isSecretLikeKey } from "../core/secrets.js";
-import { RUN_STATUSES, isFinalStatus } from "../core/run-state.js";
+import { RUN_STATUSES, TRIGGER_TYPES, isFinalStatus } from "../core/run-state.js";
 import { SETTING_KEY_REGEX, UUID_REGEX, normalizeDomain } from "./layout.js";
 
 /** Versão do formato dos dados. Só muda junto com uma migração documentada em docs/data-model.md. */
 export const SCHEMA_VERSION = 1;
 
-export const TRIGGER_TYPES = ["manual", "scheduled", "api"] as const;
+export { TRIGGER_TYPES };
 export const SOURCE_TYPES = ["official", "publisher", "news_agency", "aggregator", "community", "other"] as const;
 export const SOURCE_STATUSES = ["candidate", "monitored", "restricted", "blocked"] as const;
 export const ASSESSMENT_STATUSES = ["pending", "assessed", "rejected"] as const;

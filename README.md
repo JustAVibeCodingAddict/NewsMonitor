@@ -46,13 +46,14 @@ Toda mudança entra por branch e pull request, com verificação automática ant
 Requisitos: Git, Node.js 26 (o arquivo `.nvmrc` indica a versão) e npm.
 
 ```bash
-npm ci                 # instala as dependências (instalação limpa)
-cp .env.example .env   # cria a configuração local (nunca vai para o repositório)
-npm test               # roda os testes
-npm run ci             # typecheck + testes + build, igual à verificação automática
+npm ci                               # instala as dependências (instalação limpa)
+cp .env.example .env                 # cria a configuração local (nunca vai para o repositório)
+npm run storage:init -- .local-data  # cria os dados iniciais numa pasta só sua
+npm run health                       # verificação de saúde: confere tudo e registra uma execução
+npm run ci                           # typecheck + testes + build, igual à verificação automática
 ```
 
-Por enquanto não há nada mais para executar. A aplicação e a verificação de saúde chegam nos próximos PRs da Fase 1.
+A aplicação ainda não coleta notícias: por enquanto ela só confere que a base está pronta (configuração, armazenamento e registro de execuções). No GitHub, o workflow **Health Check** faz essa mesma verificação todo dia às 06:17 UTC e guarda o resultado na branch `data`. O guia completo está em [Operação](docs/operations.md).
 
 ## Documentação
 

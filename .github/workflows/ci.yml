@@ -49,5 +49,9 @@ jobs:
       - name: Testes unitários
         run: npm test
 
+      # Gravam arquivos de verdade numa pasta temporária. Não usam rede nem credenciais.
+      - name: Testes de integração
+        run: npm run test:integration
+
       - name: Build
         run: npm run build
