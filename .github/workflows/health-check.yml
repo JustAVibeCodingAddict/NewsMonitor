@@ -14,9 +14,6 @@ on:
   schedule:
     # 06:17 UTC (03:17 em Brasília). O GitHub pode atrasar horários agendados.
     - cron: "17 6 * * *"
-  # TEMPORÁRIO: só para validar o workflow antes do merge. REMOVER antes de juntar na main.
-  push:
-    branches: [fase-1/aplicacao-e-health-check]
 
 # Permissão mínima para o workflow todo. Só o job "save-data" pede escrita.
 permissions:
@@ -70,7 +67,7 @@ jobs:
         continue-on-error: true
         run: npm run health
         env:
-          DATA_DIR: data-store/nao-existe  # TEMPORÁRIO: força uma falha para validar o caminho de erro. REMOVER.
+          DATA_DIR: data-store
           NODE_ENV: production
           LOG_LEVEL: info
 
