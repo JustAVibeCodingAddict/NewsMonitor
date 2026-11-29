@@ -70,7 +70,7 @@ jobs:
         continue-on-error: true
         run: npm run health
         env:
-          DATA_DIR: data-store
+          DATA_DIR: data-store/nao-existe  # TEMPORÁRIO: força uma falha para validar o caminho de erro. REMOVER.
           NODE_ENV: production
           LOG_LEVEL: info
 
