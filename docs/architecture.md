@@ -1,6 +1,6 @@
 # Arquitetura
 
-Estado: Fase 1, PR 3. O que ainda não existe no código está marcado como **planejado**. Esta página é atualizada a cada PR.
+Estado: Fase 1 entregue (aguardando revisão). O que ainda não existe no código está marcado como **planejado**. Esta página é atualizada a cada PR.
 
 ## 1. Os quatro blocos
 
