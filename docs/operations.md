@@ -59,7 +59,7 @@ O Health Check roda sozinho todo dia às **06:17 UTC**, que é **03:17 no horár
 
 Observações sobre os agendamentos do GitHub:
 
-- eles podem atrasar e não funcionam em tempo real. No primeiro dia deste projeto, o agendamento rodou cerca de 9 horas depois do horário (previsto 06:17 UTC, rodou às 15:31 UTC). O campo `started_at` de cada registro em `runs/` mostra a hora real da execução;
+- eles podem atrasar e não funcionam em tempo real. No primeiro dia deste projeto, o agendamento rodou cerca de 9 horas depois do horário (previsto 06:17 UTC, rodou às 15:31 UTC). O campo `started_at` de cada registro em `runs/` mostra a hora real da execução. Em 30/11 a execução das 06:17 UTC ainda não tinha rodado 6 horas depois. A cadência e a medição do atraso estão na D-026 de [`decisions.md`](decisions.md);
 - o primeiro agendamento só acontece depois que o workflow estiver na `main`;
 - em repositório público, o GitHub desativa os agendamentos quando passa muito tempo (60 dias) sem atividade no repositório. Para reativar: aba *Actions* → escolher o workflow → *Enable workflow*.
 

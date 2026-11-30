@@ -308,16 +308,38 @@ Se o envio for recusado porque outro chegou antes, o job recomeça a partir da v
 
 - **Data:** 30/11/2026
 - **Decidido por:** Claude
-- **Estado:** vale (os itens 2 e 4 ainda têm uma ação pela frente)
+- **Estado:** vale (o item 2 ainda tem uma ação pela frente, veja a D-026)
 
 1. **Valor falso de teste e o `gitleaks`.** O `gitleaks` aponta `tests/unit/secrets.test.ts` (linha 8) como segredo, mas é um valor falso, montado em tempo de execução para provar que o detector de segredos funciona. A linha ganhou a marca `gitleaks:allow`. Os commits antigos continuam sendo apontados por quem rodar a ferramenta sobre o histórico (falsos positivos conhecidos, relatório de entrega, seção 9). O histórico não foi reescrito, porque nenhum segredo real vazou.
-2. **Atraso do agendamento.** O primeiro Health Check agendado rodou cerca de 9h14 depois do horário (marcado para 06:17 UTC, rodou às 15:31 UTC). A especificação (§10.3) já avisa que o GitHub pode atrasar, e a Fase 1 só precisa de uma verificação por dia, então não é um defeito desta fase. Mas as fases de coleta pedem execuções a cada 30 minutos, e um atraso desse tamanho seria um problema. Com poucas amostras não dá para concluir nada, então nada foi mudado. O campo `started_at` de cada registro em `runs/` mostra a hora real. Decisão: medir por alguns dias e decidir no plano da Fase 2 (aceitar o atraso, ou acionar a coleta de outro jeito).
+2. **Atraso do agendamento.** O primeiro Health Check agendado rodou cerca de 9h14 depois do horário (marcado para 06:17 UTC, rodou às 15:31 UTC). A especificação (§10.3) já avisa que o GitHub pode atrasar, e a Fase 1 só precisa de uma verificação por dia, então não é um defeito desta fase. Mas as fases de coleta pedem execuções a cada 30 minutos, e um atraso desse tamanho seria um problema. Em 30/11, às 12:37 UTC, a execução das 06:17 ainda não tinha rodado (mais de 6 horas), e só existia 1 execução agendada em 2 dias. Com poucas amostras não dá para concluir nada, então nada foi mudado. O campo `started_at` de cada registro em `runs/` mostra a hora real. Decisão: medir por alguns dias e decidir no plano da Fase 2 (aceitar o atraso, ou acionar a coleta de outro jeito).
 3. **Revisão independente por outro agente: não feita.** Foram duas tentativas, e o limite de uso da conta interrompeu as duas com resultado só parcial. Não tentei de novo. A confiança na fase vem dos testes, das execuções reais no GitHub e da auditoria do relatório de entrega. Repetir a revisão na Fase 8.
-4. **Proteções de segurança do repositório no GitHub.** *Secret scanning*, *Push protection* e *Dependabot* estão desligados (conferido pela API em 30/11/2026). A especificação não exige. É recomendado ligar os dois primeiros (custo zero; só o dono do repositório pode, em *Settings → Code security*).
+4. **Proteções de segurança do repositório no GitHub.** *Secret scanning*, *Push protection* e *Dependabot* estavam desligados (conferido pela API em 30/11/2026). A especificação não exige. O dono ligou o *Secret scanning* e a *Push protection* no mesmo dia (conferido pela API). O *Dependabot security updates* segue desligado de propósito, para não gerar pull requests automáticos no meio da Fase 2.
+
+## D-026 — Agendamento, cadência e limites (análise do repositório de referência)
+
+- **Data:** 30/11/2026
+- **Decidido por:** Claude, com aprovação do dono
+- **Estado:** vale; a cadência final será confirmada com as medições da Fase 2
+
+**Contexto.** O dono indicou o repositório público `4lwayz/portwatch-vi`, que atualiza um site a cada 3 horas pelo GitHub Actions. Li o código e o histórico (sem executar nada) e medi o agendamento.
+
+**O que foi observado**
+- Lá: 70 execuções do scout em 9 dias (21 a 30/11), exatamente 8 por dia nos dias completos, nenhuma pulada. O atraso até o commit ficou entre 40 e 142 minutos, com mediana de 66 (o número inclui o tempo do próprio scout).
+- Aqui: 1 execução agendada em 2 dias, e a de 30/11 (06:17 UTC) não tinha rodado às 12:37 UTC. A causa da diferença é desconhecida. Hipóteses, nenhuma comprovada: gatilho de 3 em 3 horas contra um diário, mais atividade no repositório deles, ou acaso.
+- IA lá: roda só quando algo mudou; no máximo 12 chamadas por execução; notícias escritas por IA no máximo a cada 11 horas; em caso de 429 pula o item e segue, sem insistir; a resposta é limitada e validada; sem a chave tudo continua funcionando. Não usam MapReduce.
+
+**Decisões**
+1. **Cadência.** Na implantação gradual (Tarefa 8 da Fase 2) todos os coletores rodam de hora em hora, para juntar as 48 execuções do F2-19 em cerca de 2 dias. A cadência final (30 minutos e 1 hora na especificação) só é fixada depois da medição. A expectativa é a cada 3 horas, porque com cerca de 1 hora de atraso rodar a cada 30 minutos não faz sentido. Se o atraso ou as falhas persistirem, avaliar um disparo externo (exige guardar uma chave fora do GitHub, decisão do dono).
+2. **Medição.** A partir da Fase 2, o registro de cada execução agendada guarda o atraso (hora prevista contra hora real de início), e o relatório de entrega mostra a distribuição.
+3. **Limite de dados.** O volume é medido nas primeiras 48 horas. Depois, propor um teto de tamanho e uma retenção simples (por exemplo, 30 dias), antecipando parte da Fase 8. Nada é apagado antes da aprovação do dono.
+4. **Coleta sem IA.** A IA, se entrar, será depois e opcional, com estas regras: só sobre o que mudou; teto por execução e por período; em caso de 429, pular sem insistir e respeitar o tempo que o provedor pedir; cache por conteúdo; entrada com teto de tamanho; saída validada; trabalho por acontecimento, não por artigo; sem a chave, tudo segue funcionando. A chave do dono é gratuita e tem limite de uso. MapReduce não é necessário hoje. Só faria sentido para resumir grupos pequenos e juntar os resumos.
+5. **Fontes.** Começar com 15 fontes validadas, escolhidas da lista de 70 enviada pelo dono, e ampliar depois. 9 dos 70 itens são páginas iniciais, não feeds, e alguns veículos pagos costumam proibir uso automatizado nos termos. Cada feed é validado por requisição real e tem os termos registrados em `docs/sources.md`.
+6. **Para a Fase 7.** Um commit feito pelo Actions com o `GITHUB_TOKEN` não dispara outros workflows, então a publicação do site deve ser encadeada ao fluxo de coleta (como `workflow_call`). O deploy do Pages também deve ter até 3 tentativas.
+7. **Não copiado do repositório de referência:** commit direto na `main`, arquivo único para todos os dados e fontes fora do escopo (redes sociais).
 
 ---
 
 ## Pendências de decisão
 
-1. **Atraso do agendamento do GitHub** (D-025, item 2). Decidir no plano da Fase 2, com os dados de `started_at` dos próximos dias. Não bloqueia a Fase 1.
-2. **Ligar *Secret scanning* e *Push protection*** (D-025, item 4). Depende do dono do repositório. Sugestão: ligar. Não bloqueia a Fase 1.
+1. **Cadência final do agendamento** (D-026, item 1). Confirmar depois das 48 horas de observação da Fase 2.
+2. **Plano da Fase 2.** Aprovação do dono, lista de fontes e trechos públicos (as 3 perguntas feitas no plano). Não bloqueia nada já entregue.
