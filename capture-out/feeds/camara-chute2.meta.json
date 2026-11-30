@@ -1,0 +1,17 @@
+{
+  "id": "camara-chute2",
+  "url": "https://www.camara.leg.br/noticias/rss/dinamico/ULTIMAS",
+  "capturado_em": "2026-11-30T23:03:03.342Z",
+  "status": 200,
+  "url_final": "https://www.camara.leg.br/noticias/rss/dinamico/ULTIMAS",
+  "redirecionou": false,
+  "bytes": 519,
+  "truncado": false,
+  "ms": 184,
+  "headers": {
+    "content-type": "text/xml; charset=utf-8",
+    "content-encoding": "gzip",
+    "etag": "W/\"207-hShSFF2lr3gtio6Prm7yM7/9kXQ\"",
+    "server": "envoy"
+  }
+}

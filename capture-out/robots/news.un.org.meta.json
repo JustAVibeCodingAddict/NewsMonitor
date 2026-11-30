@@ -1,0 +1,18 @@
+{
+  "id": "news.un.org",
+  "url": "https://news.un.org/robots.txt",
+  "capturado_em": "2026-11-30T23:03:37.421Z",
+  "status": 200,
+  "url_final": "https://news.un.org/en/robots.txt",
+  "redirecionou": true,
+  "bytes": 5341,
+  "truncado": false,
+  "ms": 137,
+  "headers": {
+    "content-type": "text/plain",
+    "content-length": "1901",
+    "content-encoding": "br",
+    "etag": "W/\"6b0b0788-14dd\"",
+    "last-modified": "Sat, 28 Nov 2026 16:55:36 GMT"
+  }
+}

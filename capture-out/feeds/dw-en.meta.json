@@ -1,0 +1,17 @@
+{
+  "id": "dw-en",
+  "url": "https://rss.dw.com/xml/rss-en-all",
+  "capturado_em": "2026-11-30T23:02:39.473Z",
+  "status": 200,
+  "url_final": "https://rss.dw.com/xml/rss-en-all",
+  "redirecionou": false,
+  "bytes": 90172,
+  "truncado": false,
+  "ms": 520,
+  "headers": {
+    "content-type": "application/xml; charset=UTF-8",
+    "content-length": "25392",
+    "content-encoding": "gzip",
+    "cache-control": "private, max-age=50"
+  }
+}

@@ -1,0 +1,9 @@
+#
+# robots.txt
+#
+
+User-Agent: *
+Disallow: /
+Allow: /wp-content/uploads/sites/
+Allow: /wp-content/themes/master-theme/assets/img/
+Allow: /sitemap-news.xml

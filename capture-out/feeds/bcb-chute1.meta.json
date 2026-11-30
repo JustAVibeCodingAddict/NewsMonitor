@@ -1,0 +1,16 @@
+{
+  "id": "bcb-chute1",
+  "url": "https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/noticias",
+  "capturado_em": "2026-11-30T23:03:09.799Z",
+  "status": 200,
+  "url_final": "https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/noticias",
+  "redirecionou": false,
+  "bytes": 54124,
+  "truncado": false,
+  "ms": 1368,
+  "headers": {
+    "content-type": "application/atom+xml",
+    "etag": "\"da21c857-3d90-49b6-838e-8b76cce4ffc2\"",
+    "cache-control": "max-age=1"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "feeds.folha.uol.com.br",
+  "url": "https://feeds.folha.uol.com.br/robots.txt",
+  "capturado_em": "2026-11-30T23:03:16.495Z",
+  "status": 200,
+  "url_final": "https://feeds.folha.uol.com.br/robots.txt",
+  "redirecionou": false,
+  "bytes": 7141,
+  "truncado": false,
+  "ms": 1389,
+  "headers": {
+    "content-type": "text/plain",
+    "content-length": "1523",
+    "content-encoding": "gzip",
+    "etag": "\"f8a6bb-1be5-651c7c14302de-gzip\"",
+    "last-modified": "Thu, 14 May 2026 14:17:23 GMT",
+    "cache-control": "max-age=60",
+    "server": "nginx"
+  }
+}

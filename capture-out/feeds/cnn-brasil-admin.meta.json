@@ -1,0 +1,19 @@
+{
+  "id": "cnn-brasil-admin",
+  "url": "https://admin.cnnbrasil.com.br/feed/",
+  "capturado_em": "2026-11-30T23:02:15.271Z",
+  "status": 200,
+  "url_final": "https://admin.cnnbrasil.com.br/feed/",
+  "redirecionou": false,
+  "bytes": 610834,
+  "truncado": true,
+  "ms": 444,
+  "headers": {
+    "content-type": "application/rss+xml; charset=UTF-8",
+    "content-encoding": "br",
+    "etag": "W/\"376f098dd6558add7c1f79d0cd0da313\"",
+    "last-modified": "Mon, 30 Nov 2026 22:43:07 GMT",
+    "cache-control": "max-age=300, must-revalidate",
+    "server": "nginx"
+  }
+}

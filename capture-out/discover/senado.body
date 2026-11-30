@@ -1,0 +1,1399 @@
+
+    
+
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+    
+        <link rel="canonical" href="https://www12.senado.leg.br/noticias" />
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Senado Federal" />
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+      <script src="https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js"></script>
+    <![endif]-->
+
+    
+
+<title>Senado Notícias</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        
+        
+        
+            <link rel="stylesheet" type="text/css" href="https://www12.senado.leg.br/noticias/++plone++senado_noticias/frontend/capa.css" />
+        
+
+    
+<script>PORTAL_URL = 'https://www12.senado.leg.br/noticias';</script>
+
+
+  
+
+    
+
+    
+
+    <script type="text/javascript" src="https://www12.senado.leg.br/noticias/++plone++production/++unique++2026-10-06T15:01:59.447925/default.js" data-bundle="production"></script>
+
+    
+
+    
+
+  
+
+  
+
+    
+
+    
+
+    <script type="text/javascript" src="https://www12.senado.leg.br/noticias/++plone++senado_noticias/++unique++2026-11-30%2012%3A31%3A00/bundles/senado_noticias-bundle.min.js" data-bundle="senado_noticias-js-bundle"></script>
+
+    
+
+    
+
+  
+
+  
+
+    
+
+    
+
+    <script type="text/javascript" src="https://www12.senado.leg.br/noticias/++plone++senado_datetimepicker/++unique++2026-11-30%2012%3A30%3A56/bundles/datetimepicker.min.js" data-bundle="senado_datetimepicker-js-bundle"></script>
+
+    
+
+    
+
+  
+
+  
+
+    
+
+    
+
+    <script type="text/javascript" src="https://www12.senado.leg.br/noticias/++plone++senado_widgets/++unique++2026-11-30%2012%3A31%3A00/bundles/senado_widgets.min.js" data-bundle="senado_widgets-js-bundle"></script>
+
+    
+
+    
+
+  
+
+  
+
+    
+
+    
+
+    <script type="text/javascript" src="https://www12.senado.leg.br/noticias/++plone++static/++unique++2024-05-04%2010%3A02%3A26.370688/formwidget.autocomplete.min.js" data-bundle="formwidget-autocomplete"></script>
+
+    
+
+    
+
+  
+
+  
+
+    
+
+    
+
+    <script type="text/javascript" src="https://www12.senado.leg.br/noticias/++plone++senado_noticias/++unique++2026-11-30%2012%3A31%3A00/bundles/senado_noticias_essencial-bundle.min.js" data-bundle="senado_noticias_essencial-bundle"></script>
+
+    
+
+    
+
+  
+
+  
+
+    
+
+    
+
+    <script type="text/javascript" src="https://www12.senado.leg.br/noticias/++plone++senado_formwidget_textocomcontadordecaracteres/++unique++2026-11-30%2012%3A30%3A57/bundles/senado_formwidget_textocomcontadordecaracteres.min.js" data-bundle="senado_formwidget_textocomcontadordecaracteres-js-bundle"></script>
+
+    
+
+    
+
+  
+
+
+    
+            
+            <script type="text/javascript" src="https://www12.senado.leg.br/noticias/++plone++senado_noticias/audiojs/audio.min.js"></script>
+            <script type="text/javascript" src="https://www12.senado.leg.br/noticias/++plone++senado_noticias/audiojs/audiojs-doc-ready.js"></script>
+            <script type="text/javascript" src="https://www12.senado.leg.br/noticias/++plone++senado_noticias/script/youtubeEvents.js"></script>
+        
+
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+
+    
+    <link rel="apple-touch-icon" sizes="180x180" href="https://www12.senado.leg.br/noticias/++plone++senado_noticias/favicon/apple-touch-icon.png?v=697oma3x8q"/>
+    <link rel="icon" type="image/png" sizes="32x32" href="https://www12.senado.leg.br/noticias/++plone++senado_noticias/favicon/favicon-32x32.png?v=697oma3x8q"/>
+    <link rel="icon" type="image/png" sizes="16x16" href="https://www12.senado.leg.br/noticias/++plone++senado_noticias/favicon/favicon-16x16.png?v=697oma3x8q"/>
+    <link rel="manifest" href="https://www12.senado.leg.br/noticias/++plone++senado_noticias/favicon/manifest.json?v=697oma3x8q"/>
+    <link rel="mask-icon" color="#00305c" href="https://www12.senado.leg.br/noticias/++plone++senado_noticias/favicon/safari-pinned-tab.svg?v=697oma3x8q"/>
+    <link rel="shortcut icon" href="https://www12.senado.leg.br/noticias/++plone++senado_noticias/favicon/favicon.ico?v=697oma3x8q"/>
+    <meta name="apple-mobile-web-app-title" content="Senado Federal"/>
+    <meta name="application-name" content="Senado Federal"/>
+    <meta name="msapplication-config" content="https://www12.senado.leg.br/noticias/++plone++senado_noticias/favicon/browserconfig.xml?v=697oma3x8q"/>
+    <meta name="theme-color" content="#00305c"/>
+
+
+    <link rel="search" href="https://www12.senado.leg.br/noticias/busca" title="Buscar neste site" />
+
+
+
+    <link rel="alternate" href="https://www12.senado.leg.br/noticias/RSS" title="Senado Notícias - RSS 1.0" type="application/rss+xml" />
+
+    <link rel="alternate" href="https://www12.senado.leg.br/noticias/rss.xml" title="Senado Notícias - RSS 2.0" type="application/rss+xml" />
+
+    <link rel="alternate" href="https://www12.senado.leg.br/noticias/atom.xml" title="Senado Notícias - Atom" type="application/rss+xml" />
+
+
+
+
+
+<link rel="stylesheet" href="https://www12.senado.leg.br/noticias/++plone++production/++unique++2026-10-06T15:01:59.447925/default.css" data-bundle="production" /><link rel="stylesheet" href="https://www12.senado.leg.br/noticias/++plone++static/++unique++2026-11-23%2013%3A01%3A10/plone-glyphicons-compiled.css" data-bundle="plone-glyphicons" /><link rel="stylesheet" href="https://www12.senado.leg.br/noticias/++plone++senado_datetimepicker/++unique++2026-11-30%2012%3A30%3A56/bundles/datetimepicker.min.css" data-bundle="senado_datetimepicker-css-bundle" /><link rel="stylesheet" href="https://www12.senado.leg.br/noticias/++plone++senado_widgets/++unique++2026-11-30%2012%3A31%3A00/bundles/senado_widgets.min.css" data-bundle="senado_widgets-css-bundle" /><link rel="stylesheet" href="https://www12.senado.leg.br/noticias/++plone++static/++unique++2026-11-23%2013%3A01%3A10/plone-fontello-compiled.css" data-bundle="plone-fontello" /><link rel="stylesheet" href="https://www12.senado.leg.br/noticias/++plone++senado_noticias/++unique++2026-11-30%2012%3A31%3A00/bundles/senado_noticias-css-bundle.min.css" data-bundle="senado_noticias-css-bundle" /><link rel="stylesheet" href="https://www12.senado.leg.br/noticias/++plone++static/++unique++2024-05-04%2010%3A02%3A26.370688/formwidget.autocomplete.min.css" data-bundle="formwidget-autocomplete" /><link rel="stylesheet" href="https://www12.senado.leg.br/noticias/++plone++senado_noticias/++unique++2026-11-30%2012%3A31%3A00/bundles/senado_noticias_essencial-bundle.min.css" data-bundle="senado_noticias_essencial-bundle" />
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0" />
+    <meta name="description" content="Portal de Notícias do Senado Federal: matérias, entrevistas e informações oficiais sobre a atividade legislativa." />
+
+    
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-CW3ZH25XMK"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-19XVN78DZV', );
+        gtag('config', 'G-CW3ZH25XMK');
+    </script>
+    
+
+    
+</head>
+
+<body id="sfcss" data-i18ncatalogurl="https://www12.senado.leg.br/noticias/plonejsi18n" data-view-url="https://www12.senado.leg.br/noticias" data-portal-url="https://www12.senado.leg.br/noticias" data-pat-pickadate="{&quot;selectYears&quot;: 200}" data-base-url="https://www12.senado.leg.br/noticias" class="frontend icons-on portaltype-plone-site site-noticias template-index thumbs-on userrole-anonymous viewpermission-view">
+
+    
+    
+
+    <a id="ancora-irconteudoprincipal" class="sr-only" href="#conteudoPrincipal">Ir para conteúdo principal</a>
+
+    
+        
+        
+    
+    
+
+    <div class="sf-wrapper">
+        <div class="js-sidebar-mountpoint" data-url="/hpsenado/wssidebar.json"></div>
+    </div>
+    
+<div class="sf-wrapper">
+    <nav class="Triad navbar_global">
+        <div>
+            <button class="btn btn-lg btn-secondary js-sidebar-action" id="jstoggle" type="button" aria-label="Menu Senado">
+                <i class="fas fa-bars"></i>
+                <span class="u-hideLower title-n"> Menu</span>
+            </button>
+        </div>
+        <div>
+            <a class="navbar_global-brand" href="https://www.senado.leg.br" title="Senado Federal">
+                <img src="https://www.senado.leg.br/noticias/essencial/images/senado.svg" alt="Title">
+            </a>
+        </div>
+        <div>
+            <div class="Rail Rail--fenced u-hideLower">
+                <a class="js-vlibras" role="button" title="Acessibilidade">
+                    <img src="https://www.senado.leg.br/noticias/essencial/images/hands.svg" width="25px" height="27px" alt="Acessibilidade">
+                </a>
+                <a class="link link-deep" href="https://www12.senado.leg.br/institucional/responsabilidade-social/acessibilidade">Acessibilidade</a>
+                <a class="link link-deep" href="http://www12.senado.gov.br/institucional/falecomosenado">Fale com o Senado</a>
+            </div>
+            <a class="btn btn-lg btn-secondary u-hideUpper" href="http://www12.senado.gov.br/institucional/falecomosenado" arial-label="Fale com o Senado">
+                <i class="fas fa-phone"></i>
+                <span class="sr-only">Fale com o Senado</span>
+            </a>
+        </div>
+    </nav>
+</div>
+
+    
+        
+<div class="sf-wrapper">
+    <div class="menu-local">
+        <div class="pt-2">
+            <a class="nav_control-title" href="/noticias" title="Senado Notícias">
+                <img class="img-fluid" src="/noticias/++plone++senado_noticias/img/logo_branca.svg" alt="Senado Notícias" height="auto" width="100%">
+            </a>
+        </div>
+        <button class="btn_control-res btn btn-tertiary btn-lg" type="button" data-toggle="collapse.se" data-target="#menu-local__form" aria-controls="menu-local__form" aria-expanded="false" aria-label="Exibe busca">
+            <i class="fas fa-search" aria-hidden="true"></i>
+            <span class="sr-only">Buscar</span>
+        </button>
+        <div class="menu-local__social">
+            <a class="link link-deep--whatsapp" href="https://www12.senado.leg.br/noticias/whatsapp" target="_blank" title="WhatsApp">
+                <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                <span class="sr-only">Clique para receber notícias do Senado em seu Whatsapp</span>
+            </a>
+            <a class="link link-deep--facebook" href="http://www.facebook.com/senadofederal" target="_blank" title="Facebook">
+                <i class="fab fa-facebook" aria-hidden="true"></i>
+                <span class="sr-only">Facebook do Senado Federal</span>
+            </a>
+            <a class="link link-deep--twitter" href="https://twitter.com/senadofederal" target="_blank" title="Twitter">
+                <i class="fab fa-x-twitter" aria-hidden="true"></i>
+                <span class="sr-only">Twitter do Senado Federal</span>
+            </a>
+            <a class="link link-deep--youtube" href="http://www.youtube.com/user/TVSenadoOficial" target="_blank" title="YouTube">
+                <i class="fab fa-youtube" aria-hidden="true"></i>
+                <span class="sr-only">Canal Youtube da TV Senado</span>
+            </a>
+            <a class="link link-deep--flickr" href="http://www.flickr.com/agenciasenado" target="_blank" title="Flickr">
+                <i class="fab fa-flickr" aria-hidden="true"></i>
+                <span class="sr-only">Flickr da Agência Senado</span>
+            </a>
+            <a class="link link-deep--instagram" href="http://instagram.com/senadofederal" target="_blank" title="Instagram">
+                <i class="fab fa-instagram" aria-hidden="true"></i>
+                <span class="sr-only">Instagram do Senado Federal</span>
+            </a>
+            <a class="link link-deep--telegram" href="https://t.me/SenadoNoTelegram" target="_blank" title="Telegram">
+                <i class="fab fa-telegram-plane" aria-hidden="true"></i>
+                <span class="sr-only">Senado Federal no Telegram</span>
+            </a>
+            <a class="link link-deep--linkedin" href="https://www.linkedin.com/company/senadofederal/" target="_blank" title="Linkedin">
+                <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                <span class="sr-only">Linkedin do Senado Federal</span>
+            </a>
+        </div>
+        <form class="menu-local__form collapse" id="menu-local__form" action="https://www12.senado.leg.br/noticias/busca">
+            <div class="search-wrapper">
+                <label for="input-buscar" class="sr-only">Buscar</label>
+                <input class="form-control search-out" type="search" placeholder="Buscar" name="SearchableText" id="input-buscar">
+                <button class="search-btn" type="submit" aria-label="Buscar">
+                    <i class="fas fa-search" aria-hidden="true"></i>
+                    <span class="sr-only">Buscar</span>
+                </button>
+            </div>
+        </form>
+    </div>
+    <nav class="navbar navbar_control navbar-expand-lg navbar--sf">
+        <button class="navbar-toggler navbar-toggler--sf" type="button" data-toggle="collapse.se" data-target="#js-navbar-dropdown" aria-controls="js-navbar-dropdown" aria-expanded="false" aria-label="Menu Desta Seção">
+            <div class="btn btn-secondary">
+                <i class="fas fa-bars"></i>
+            </div>
+            <div class="ml-2">MENU DESTA SEÇÃO</div>
+        </button>
+        <div class="collapse navbar-collapse-se" id="js-navbar-dropdown">
+            <ul class="navbar-nav navbar-nav--sf">
+                <li class="nav-item dropdown"><a class="link link--nav dropdown-toggle" id="js-menu-2" href="#" data-toggle="dropdown.se" aria-haspopup="true" aria-expanded="false">Especiais</a>
+                    <div class="dropdown-menu dropdown-menu--sf" aria-labelledby="js-menu-2">
+                        <a class="dropdown-item" href="https://www12.senado.leg.br/orcamentofacil" target="_blank">Orçamento Fácil</a>
+                        <a class="dropdown-item" href="/noticias/infomaterias">Reportagens</a>
+                        <a class="dropdown-item" href="/noticias/especiais/arquivo-s">Arquivo S</a>
+                        <a class="dropdown-item" href="/noticias/infomaterias/ultimas_webstories">Web Stories</a>
+                        <a class="dropdown-item" href="/noticias/ao-vivo">Grandes coberturas</a>
+                        <a class="dropdown-item" href="/noticias/acervo-historico">Acervo</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown"><a class="link link--nav dropdown-toggle" id="js-menu-3" href="#" data-toggle="dropdown.se" aria-haspopup="true" aria-expanded="false">Fotos</a>
+                    <div class="dropdown-menu dropdown-menu--sf" aria-labelledby="js-menu-3">
+                        <a class="dropdown-item" href="http://www12.senado.leg.br/fotos">Banco de imagens</a>
+                        <a class="dropdown-item" href="/noticias/galerias">Galerias</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown"><a class="link link--nav dropdown-toggle" id="js-menu-4" href="#" data-toggle="dropdown.se" aria-haspopup="true" aria-expanded="false">Serviços</a>
+                    <div class="dropdown-menu dropdown-menu--sf" aria-labelledby="js-menu-4">
+                        <a class="dropdown-item" href="https://www12.senado.leg.br/multimidia">Senado Multimídia</a>
+                        <a class="dropdown-item js-sfn-offer" href="#">Notificações</a>
+                        <a class="dropdown-item" href="/noticias/newsletter">Newsletter</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown"><a class="link link--nav dropdown-toggle" id="js-menu-5" href="#" data-toggle="dropdown.se" aria-haspopup="true" aria-expanded="false">Saiba Mais</a>
+                    <div class="dropdown-menu dropdown-menu--sf" aria-labelledby="js-menu-5">
+                        <a class="dropdown-item" href="/noticias/glossario-legislativo">Glossário</a>
+                        <a class="dropdown-item" href="/noticias/entenda-o-assunto">Entenda o assunto</a>
+                        <a class="dropdown-item" href="/manualdecomunicacao">Manual de Comunicação</a>
+                        <a class="dropdown-item" href="/noticias/constituicoes">Constituições</a>
+                    </div>
+                </li>
+                <li class="nav-item dropdown"><a class="link link--nav dropdown-toggle" id="js-menu-6" href="#" data-toggle="dropdown.se" aria-haspopup="true" aria-expanded="false">Expediente</a>
+                    <div class="dropdown-menu dropdown-menu--sf" aria-labelledby="js-menu-6">
+                        <a class="dropdown-item" href="/noticias/quem-somos">Quem somos</a>
+                        <a class="dropdown-item" href="/noticias/fale-conosco">Fale com a gente</a>
+                        <a class="dropdown-item" href="/noticias/politica-de-uso">Política de uso</a>
+                        <a class="dropdown-item" href="/noticias/politica-de-uso-das-redes-sociais">Política de uso para redes sociais</a>
+                    </div>
+                </li>
+                <li class="nav-spacer"></li>
+                <li class="nav-item">
+                    <a class="link link--nav" href="/noticias/destaques/orcamento-2027">Orçamento 2027</a>
+                </li>
+                <li class="nav-item">
+                    <a class="link link--nav" href="/noticias/destaques/emendas-parlamentares">Emendas parlamentares</a>
+                </li>
+                <li class="nav-item">
+                    <a class="link link--nav" href="/noticias/destaques/codigo-civil">Código Civil</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+</div>
+
+    
+
+
+    
+    
+    
+        
+
+        
+    
+    
+    
+
+    
+    
+    
+    
+
+    
+    <div id="conteudoPrincipal" class="container" role="main">
+        <!-- início bannner-->
+        
+        
+        <!-- fim bannner-->
+        
+  
+
+
+        <span id="social-tags-body" style="display: none" itemscope itemtype="http://schema.org/WebPage">
+  
+</span>
+
+        
+
+        
+        <div class="row" id="linha1">
+
+            
+                
+                    
+                        
+
+                        
+            
+                
+                <div class="col-lg-12">
+                    <div class="my-4">
+                        
+                    </div>
+                </div>
+            
+        
+
+                        <div class="col-xs-12 col-md-9">
+                        
+
+            <section>
+                <div class="row">
+                    
+                        <section class="col-md-12">
+                            <article class="row">
+                                
+                                <div class="col-lg-8 col-md-9">
+                                    
+                                        
+
+    
+
+    
+        
+
+    
+
+    
+
+
+    
+
+    <figure class="Dialog mb-3">
+        <a class="Link Link--text" href="/noticias/materias/2026/11/30/eunicio-oliveira-deixa-trajetoria-de-destaque-na-politica-nacional">
+
+            
+
+            
+
+            <div class="Dialog-imgwrapper">
+                
+                    <div class="EmbedResponsive EmbedResponsive--3by2">
+                        <img class="EmbedResponsive-item" src="/noticias/materias/2026/11/30/eunicio-oliveira-deixa-trajetoria-de-destaque-na-politica-nacional/mural/manchete?130010" alt="À mesa, presidente do Senado Federal, senador Eunício Oliveira (PMDB-CE), conduz sessão. " />
+                    </div>
+                
+                
+            </div>
+            
+
+            <figcaption class="f8">
+                <strong>Eunício Oliveira deixa trajetória de destaque na política nacional </strong>
+                
+            </figcaption>
+
+            
+        </a>
+    </figure>
+
+    
+
+    
+
+
+                                    
+                                </div>
+                                
+                                <div class="col-lg-4 col-md-3">
+                                    
+                                        
+
+    
+
+    
+        
+
+    
+
+    
+
+
+    
+
+    <figure class="Dialog mb-3">
+        <a class="Link Link--text" href="/noticias/materias/2026/11/29/davi-lamenta-morte-de-eunicio-e-anuncia-tres-dias-de-luto-no-senado">
+
+            
+
+            
+
+            <div class="Dialog-imgwrapper">
+                
+                    <div class="EmbedResponsive EmbedResponsive--3by2">
+                        <img class="EmbedResponsive-item" src="/noticias/home/manchetes/manchete-2/mural/espelho?134843" alt="O deputado federal Eunício Oliveira (MDB-CE) foi presidente do Senado de 2017 a 2019. O parlamentar será velado no Salão Negro do Congresso Nacional." />
+                    </div>
+                
+                
+            </div>
+            
+
+            
+
+            <figcaption>
+                <strong>Davi lamenta morte de Eunício e anuncia três dias de luto </strong>
+                
+            </figcaption>
+        </a>
+    </figure>
+
+    
+
+    
+
+
+                                    
+                                        
+
+    
+
+    
+        
+
+    
+
+    
+
+
+    
+
+    <figure class="Dialog mb-3">
+        <a class="Link Link--text" href="/noticias/materias/2026/11/30/pec-do-fundo-constitucional-do-df-esta-na-pauta-do-plenario-de-quarta">
+
+            
+
+            
+
+            <div class="Dialog-imgwrapper">
+                
+                    <div class="EmbedResponsive EmbedResponsive--3by2">
+                        <img class="EmbedResponsive-item" src="/noticias/materias/2026/11/30/pec-do-fundo-constitucional-do-df-esta-na-pauta-do-plenario-de-quarta/mural/espelho?175711" alt="À mesa, presidente e requerente desta sessão, senador Izalci Lucas (PL-DF), conduz sessão." />
+                    </div>
+                
+                
+            </div>
+            
+
+            
+
+            <figcaption>
+                <strong>PEC do Fundo Constitucional do DF está na pauta de quarta </strong>
+                
+            </figcaption>
+        </a>
+    </figure>
+
+    
+
+    
+
+
+                                    
+                                </div>
+                            </article>
+                        </section>
+                    
+                </div>
+            </section>
+
+            <!-- ### CONFIGURAÇÕES ###  -->
+            
+
+        
+                        </div>
+                    
+                
+            
+
+            <div class="col-xs-12 col-md-3 d-flex flex-column" id="linha1-colunadireita">
+                
+                
+                    
+                    
+        
+            <div class="mb-3 position-relative">
+                
+                <a class="Link" href="https://www12.senado.leg.br/noticias/agenda-da-semana">
+                    <img class="EmbedResponsive-item" alt="banner comemorativo Agência Senado 27 anos" width="255" height="143" src="/noticias/home/banner/boxjornal/senado-jornal/@@images/image/espelho">
+                </a>
+            </div>
+        
+    
+                    
+        
+            <ul class="nav nav-tabs nav-tabs--lined" role="tablist">
+                
+                <li role="presentation" class="active">
+                    <a data-toggle="tab" href="#ultimas" role="tab" aria-controls="ultimas">Últimas</a>
+                </li>
+                <li role="presentation">
+                    <a data-toggle="tab" href="#maislidas" role="tab" aria-controls="maislidas">Mais vistas</a>
+                </li>
+            </ul>
+            <div class="tab-content tab-content--lined tab-content--fill mb-3">
+                
+
+                <div id="ultimas" role="tabpanel" class="active tab-pane">
+                    
+                        <div class="Dialog Dialog--list px-2 / SideWidget / PerfectScroll">
+                            <ul class="f3">
+                                <li>
+                                    <a class="Link Link--text" href="/noticias/infomaterias/2026/11/eunicio-oliveira-1952-2026">Eunício Oliveira: (1952-2026)</a>
+                                </li>
+                                <li>
+                                    <a class="Link Link--text" href="/noticias/audios/2026/11/velorio-de-eunicio-oliveira-sera-nesta-terca-no-salao-negro-do-congresso">Velório de Eunício Oliveira será nesta terça no Salão Negro do Congresso</a>
+                                </li>
+                                <li>
+                                    <a class="Link Link--text" href="/noticias/materias/2026/11/30/novo-marco-legal-para-sistema-de-pagamentos-esta-na-pauta-da-ccj">Novo marco legal para sistema de pagamentos está na pauta da CCJ</a>
+                                </li>
+                                <li>
+                                    <a class="Link Link--text" href="/noticias/materias/2026/11/30/senado-pode-votar-aumento-de-punicao-para-uso-de-celular-em-presidios">Senado pode votar aumento de punição para uso de celular em presídios</a>
+                                </li>
+                                <li>
+                                    <a class="Link Link--text" href="/noticias/materias/2026/11/30/pec-do-fundo-constitucional-do-df-esta-na-pauta-do-plenario-de-quarta">PEC do Fundo Constitucional do DF está na pauta do Plenário de quarta</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="text-right px-2">
+                            <a class="Link Link--text" href="https://www12.senado.leg.br/noticias/ultimas">
+                                <small aria-hidden="true">Veja mais ›</small>
+                                <span class="sr-only">Veja mais últimas notícias</span>
+                            </a>
+                        </div>
+                    
+                </div>
+
+                <div id="maislidas" role="tabpanel" class="tab-pane" >
+                    
+                        <div class="Dialog Dialog--list px-2 / SideWidget / PerfectScroll">
+                            <ul class="f3">
+                                <li>
+                                    <a class="Link Link--text" href="/noticias/materias/2026/11/30/eunicio-oliveira-deixa-trajetoria-de-destaque-na-politica-nacional">Eunício Oliveira deixa trajetória de destaque na política nacional</a>
+                                </li>
+                                <li>
+                                    <a class="Link Link--text" href="/noticias/materias/2026/11/30/lei-homenageia-engenheiro-piauiense">Lei homenageia engenheiro piauiense</a>
+                                </li>
+                                <li>
+                                    <a class="Link Link--text" href="/noticias/materias/2026/11/30/sancionada-lei-que-cria-campanha-contra-o-cancer-ginecologico">Sancionada lei que cria campanha contra o câncer ginecológico</a>
+                                </li>
+                                <li>
+                                    <a class="Link Link--text" href="/noticias/audios/2026/11/projeto-estabelece-piso-salarial-de-engenharia-agronomia-e-geociencias">Projeto estabelece piso salarial de engenharia, agronomia e geociências</a>
+                                </li>
+                                <li>
+                                    <a class="Link Link--text" href="/noticias/materias/2026/11/30/lei-cria-campanha-permanente-de-prevencao-de-engasgos">Lei cria campanha permanente de prevenção de engasgos</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="text-right px-2">
+                            <a class="Link Link--text" href="https://www12.senado.leg.br/noticias/maisvistas">
+                                <small aria-hidden="true">Veja mais ›</small>
+                                <span class="sr-only">Veja outras</span>
+                            </a>
+                        </div>
+                    
+                </div>
+            </div>
+        
+    
+                    
+                     
+                
+                
+            </div>
+        </div>
+        
+        
+
+            <div class="row">
+                <section class="col-lg-9 col-md-12">
+                    <article class="row">
+                        
+                            
+                            <div class="col-lg-4 col-md-4">
+                                
+                                    
+
+    
+
+    
+        
+
+    
+
+    
+
+
+    
+
+    <figure class="Dialog mb-3">
+        <a class="Link Link--text" href="/noticias/materias/2026/11/30/senado-pode-votar-aumento-de-punicao-para-uso-de-celular-em-presidios">
+
+            
+
+            
+
+            <div class="Dialog-imgwrapper">
+                
+                    <div class="EmbedResponsive EmbedResponsive--3by2">
+                        <img class="EmbedResponsive-item" src="/noticias/materias/2026/11/30/senado-pode-votar-aumento-de-punicao-para-uso-de-celular-em-presidios/mural/espelho?180936" alt="Mesa: 
+1ª secretária da Mesa do Senado Federal, senadora Daniella Ribeiro (PP-PB); 
+presidente do Senado Federal, senador Davi Alcolumbre (União-AP); 
+secretário-geral da Mesa do Senado Federal, Danilo Augusto Barboza de Aguiar;
+senador Camilo Santana (PT-CE)." />
+                    </div>
+                
+                
+            </div>
+            
+
+            
+
+            <figcaption>
+                <strong>Plenário analisa aumentar punição para celular em presídio </strong>
+                
+            </figcaption>
+        </a>
+    </figure>
+
+    
+
+    
+
+
+                                
+                            </div>
+                            <div class="col-lg-4 col-md-4">
+                                
+                                    
+
+    
+
+    
+        
+
+    
+
+    
+
+
+    
+
+    <figure class="Dialog mb-3">
+        <a class="Link Link--text" href="/noticias/materias/2026/11/30/novo-marco-legal-para-sistema-de-pagamentos-esta-na-pauta-da-ccj">
+
+            
+
+            
+
+            <div class="Dialog-imgwrapper">
+                
+                    <div class="EmbedResponsive EmbedResponsive--3by2">
+                        <img class="EmbedResponsive-item" src="/noticias/materias/2026/11/30/novo-marco-legal-para-sistema-de-pagamentos-esta-na-pauta-da-ccj/mural/espelho?180902" alt="Bancada:
+senador Fabiano Contarato (PT-ES); 
+senador Hamilton Mourão (Republicanos-RS);
+senadora Soraya Thronicke (PSB-MS); 
+senador Izalci Lucas (PL-DF); 
+senador Laércio Oliveira (PP-SE); 
+senador Jayme Campos (União-MT);
+assessor institucional do Conselho Federal dos Técnicos Agrícolas (CFTA), Valdir Raupp." />
+                    </div>
+                
+                
+            </div>
+            
+
+            
+
+            <figcaption>
+                <strong>Regras para sistema de pagamentos estão na pauta da CCJ </strong>
+                
+            </figcaption>
+        </a>
+    </figure>
+
+    
+
+    
+
+
+                                
+                            </div>
+                            <div class="col-lg-4 col-md-4">
+                                
+                                    
+
+    
+
+    
+        
+
+    
+
+    
+
+
+    
+
+    <figure class="Dialog mb-3">
+        <a class="Link Link--text" href="/noticias/materias/2026/11/30/mp-que-subsidia-diesel-e-prorrogada-medida-anterior-perde-a-validade">
+
+            
+
+            
+
+            <div class="Dialog-imgwrapper">
+                
+                    <div class="EmbedResponsive EmbedResponsive--3by2">
+                        <img class="EmbedResponsive-item" src="/noticias/materias/2026/11/30/mp-que-subsidia-diesel-e-prorrogada-medida-anterior-perde-a-validade/mural/espelho?174734" alt="Mesa: 
+presidente da CMO, deputado Domingos Neto (PSD-CE); 
+deputado Neto Carletto (AVANTE - BA);
+secretário da comissão, Walbinson Tavares de Araújo. " />
+                    </div>
+                
+                
+            </div>
+            
+
+            
+
+            <figcaption>
+                <strong>Nova MP prorroga subsídio ao diesel </strong>
+                
+            </figcaption>
+        </a>
+    </figure>
+
+    
+
+    
+
+
+                                
+                            </div>
+                        
+                    </article>
+                </section>
+                
+                <aside class="col-lg-3" id="multimidiaestatico">
+                    
+                        
+                            
+        
+            
+                
+                <a class="Link Link--text mb-3" href="https://www12.senado.leg.br/multimidia">
+                    <figure class="Unbox">
+                        <div class="title">
+                            <img src="/noticias/++plone++senado_noticias/img/multimidia.svg" width="102px" height="21px" alt="Logo Senado Multimídia">
+                        </div>
+                        <div class="EmbedResponsive EmbedResponsive--16by9 EmbedResponsive--mediaSm my-2">
+                            <img class="EmbedResponsive-item" width="155px" height="87px" src="/noticias/home/banner/boxmultimidia/senado-multimidia/mural/mini" alt="None">
+                        </div>
+                        <figcaption class="text"><p>Assista, recorte, baixe e compartilhe os vídeos do Senado</p></figcaption>
+                    </figure>
+                </a>
+            
+        
+    
+                        
+                    
+                </aside>
+            </div>
+
+            <section class="row u-spacer--md">
+
+                
+
+                <!-- ### WEBSTORIES ###  -->
+                <div class="col-lg-3 col-md-12">
+                    <div class="Webstories">
+                        <header>
+                            <div class="Maintitle Maintitle--primary">
+                                <h2 class="f6">
+                                    <a href="/noticias/infomaterias/ultimas_webstories" class="Link Link--text" target="_top"> Web Stories</a>
+                                </h2>
+                            </div>
+                        </header>
+
+                        
+                            <iframe class="mb-3 Webstories-iframe JanelaEmbed" allowfullscreen="" title="Web Stories" src="https://webstories.senado.leg.br/web-stories/eunicio-oliveira-1952-2026/"></iframe>
+                        
+                    </div>
+                </div>
+
+                <!-- ### ESPECIAIS ###  -->
+                <div class="col-lg-9 col-md-12">
+                    <div class="row">
+                        <header class="col-lg-12">
+                            <div class="Maintitle Maintitle--primary">
+                                <h2 class="f6">
+                                    <a href="/noticias/infomaterias" class="Link Link--text" target="_top">Especiais</a>
+                                </h2>
+                            </div>
+                        </header>
+                        
+                        <div class="col-lg-4 col-md-12">
+                            
+                                
+
+    
+
+    
+
+    <figure class="Dialog mb-3">
+        <a class="Link Link--text" href="/noticias/infomaterias/2026/10/aprovada-nao-e-cumprida-por-que-leis-nao-saem-do-papel">
+
+            
+
+            
+
+            <div class="Dialog-imgwrapper">
+                
+                    <div class="EmbedResponsive EmbedResponsive--3by2">
+                        <img class="EmbedResponsive-item" src="/noticias/infomaterias/2026/10/aprovada-nao-e-cumprida-por-que-leis-nao-saem-do-papel/mural/espelho" alt="" />
+                    </div>
+                
+                
+            </div>
+            
+
+            
+
+            <figcaption>
+                <strong>Aprovada não é cumprida: por que leis não saem do papel? </strong>
+                
+            </figcaption>
+        </a>
+    </figure>
+
+    
+
+    
+
+
+                            
+                        </div>
+                        <div class="col-lg-4 col-md-12">
+                            
+                                
+
+    
+
+    
+
+    <figure class="Dialog mb-3">
+        <a class="Link Link--text" href="/noticias/infomaterias/2026/11/autodeclaracao-racial-revela-preconceitos-e-combate-desigualdades">
+
+            
+
+            
+
+            <div class="Dialog-imgwrapper">
+                
+                    <div class="EmbedResponsive EmbedResponsive--3by2">
+                        <img class="EmbedResponsive-item" src="/noticias/infomaterias/2026/11/autodeclaracao-racial-revela-preconceitos-e-combate-desigualdades/mural/espelho" alt="" />
+                    </div>
+                
+                
+            </div>
+            
+
+            
+
+            <figcaption>
+                <strong>Autodeclaração racial revela preconceitos e combate desigualdades </strong>
+                
+            </figcaption>
+        </a>
+    </figure>
+
+    
+
+    
+
+
+                            
+                        </div>
+                        <div class="col-lg-4 col-md-12">
+                            
+                                
+
+    
+
+    
+
+    <figure class="Dialog mb-3">
+        <a class="Link Link--text" href="/noticias/infomaterias/2026/11/paim-40-anos-de-congresso-nacional">
+
+            
+
+            
+
+            <div class="Dialog-imgwrapper">
+                
+                    <div class="EmbedResponsive EmbedResponsive--3by2">
+                        <img class="EmbedResponsive-item" src="/noticias/infomaterias/2026/11/paim-40-anos-de-congresso-nacional/mural/espelho" alt="" />
+                    </div>
+                
+                
+            </div>
+            
+
+            
+
+            <figcaption>
+                <strong>Paim: 40 anos de Congresso Nacional </strong>
+                
+            </figcaption>
+        </a>
+    </figure>
+
+    
+
+    
+
+
+                            
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-lg-6 col-md-12">
+                            
+                                
+
+    
+
+    
+
+    
+
+    
+        <a class="Link Link--text" href="/noticias/especiais/arquivo-s/tropas-brasileiras-patrulharam-faixa-de-gaza-por-10-anos-para-evitar-guerra">
+            <div class="Media mb-3">
+                
+                <div class="EmbedResponsive EmbedResponsive--3by2 EmbedResponsive--mediaMd">
+                    
+                        <img class="EmbedResponsive-item" src="/noticias/especiais/arquivo-s/tropas-brasileiras-patrulharam-faixa-de-gaza-por-10-anos-para-evitar-guerra/mural/espelho" alt="" />
+                    
+                </div>
+                
+                <div class="Media-body">
+                    
+                    <p>Tropas brasileiras patrulharam Faixa de Gaza por 10 anos para evitar guerra</p>
+                </div>
+            </div>
+        </a>
+    
+
+    
+
+
+                            
+                        </div>
+                        <div class="col-lg-6 col-md-12">
+                            
+                                
+
+    
+
+    
+        
+
+    
+
+    
+
+
+    
+
+    
+
+    
+        <a class="Link Link--text" href="https://www12.senado.leg.br/noticias/25anos">
+            <div class="Media mb-3">
+                
+                <div class="EmbedResponsive EmbedResponsive--3by2 EmbedResponsive--mediaMd">
+                    
+                        <img class="EmbedResponsive-item" src="/noticias/home/especiais/especial-1/mural/espelho?154139" alt="" />
+                    
+                </div>
+                
+                <div class="Media-body">
+                    
+                    <p>Veja o que foi notícia na Agência, nessa data, ao longo dos anos</p>
+                </div>
+            </div>
+        </a>
+    
+
+    
+
+
+                            
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Imagens do Senado -->
+            <div class="VitrineHeader">
+                <div class="text-right visible-xs">
+                    <a class="Link Link--white" data-toggle="collapse" href="#vitrine-links" role="button" aria-expanded="false" aria-controls="vitrine-links" aria-label="Vitrine-Menu">
+                        <i class="glyphicon glyphicon-align-justify"></i>
+                    </a>
+                            </div>
+                <div class="VitrineHeader-nav collapse" id="vitrine-links">
+                    <a class="Link Link--white / mr-auto" href="https://www12.senado.leg.br/fotos">Imagens do Senado</a>
+                    <div class="Fence Fence--xl Fence--stackable">
+                        <a class="Link Link--white" href="https://www12.senado.leg.br/fotos">Banco de imagens</a>
+                        <a class="Link Link--white" href="https://www12.senado.leg.br/noticias/galerias">Galerias</a>
+                        <a class="Link Link--white" href="https://www.instagram.com/agenciasenado/" target="_blank">Instagram</a>
+                                </div>
+                            </div>
+                        </div>
+
+            <div class="carousel carousel--vitrine slide u-spacer--xl" id="carousel-vitrine" data-interval="false" data-ride="carousel" data-lazy-carousel>
+                            
+                    <ol class="carousel-indicators">
+                        <li data-target="#carousel-vitrine" data-slide-to="0" class="active"></li>
+                        <li data-target="#carousel-vitrine" data-slide-to="1" class=""></li>
+                        <li data-target="#carousel-vitrine" data-slide-to="2" class=""></li>
+                        <li data-target="#carousel-vitrine" data-slide-to="3" class=""></li>
+                        <li data-target="#carousel-vitrine" data-slide-to="4" class=""></li>
+                        <li data-target="#carousel-vitrine" data-slide-to="5" class=""></li>
+                        <li data-target="#carousel-vitrine" data-slide-to="6" class=""></li>
+                        <li data-target="#carousel-vitrine" data-slide-to="7" class=""></li>
+                        <li data-target="#carousel-vitrine" data-slide-to="8" class=""></li>
+                        <li data-target="#carousel-vitrine" data-slide-to="9" class=""></li>
+                                </ol>
+                    <div class="carousel-inner">
+                        <div class="item active">
+                                        <div class="EmbedResponsive EmbedResponsive--13by5">
+                                <img  class="EmbedResponsive-item" src="/noticias/home/fotografia/20261125_03896t.jpg" data-original="/noticias/home/fotografia/20261125_03896t.jpg" alt="Mesa: 
+líder do governo no Senado Federal, senadora Teresa Leitão (PT-PE);
+1ª secretária da Mesa do Senado Federal, senadora Daniella Ribeiro (PP-PB);
+presidente do Senado Federal, senador Davi Alcolumbre (União-AP); 
+secretário-geral da Mesa do Senado Federal, Danilo Augusto Barboza de Aguiar;
+líder do governo no Congresso Nacional, senador Randolfe Rodrigues (PT-AP);
+senador Sérgio Petecão (PSD-AC)."/>
+                                        </div>
+                            <div class="carousel-caption">
+                                <div>(25.nov.2026) Visão geral do Plenário durante sessão deliberativa</div>
+                                <div class="small text-right">
+                                    <em>Ton Molina/Agência Senado</em>
+                                        </div>
+                                    </div>
+                                </div>
+                        <div class="item">
+                                        <div class="EmbedResponsive EmbedResponsive--13by5">
+                                <img  class="EmbedResponsive-item" src="/noticias/home/fotografia/20261125_04039t.jpg/@@images/image/imagem_carrossel" data-original="/noticias/home/fotografia/20261125_04039t.jpg" alt="Mesa: 
+senador Sérgio Petecão (PSD-AC); 
+senadora Zenaide Maia (PSD-RN); 
+senadora Eliziane Gama (PSD-MA);
+senadora Daniella Ribeiro (PP-PB);
+presidente do Senado Federal, senador Davi Alcolumbre (União-AP)."/>
+                                        </div>
+                            <div class="carousel-caption">
+                                <div>(25.nov.2026) Movimentação à mesa do Plenário durante sessão deliberativa</div>
+                                <div class="small text-right">
+                                    <em>Ton Molina/Agência Senado</em>
+                                        </div>
+                                    </div>
+                                </div>
+                        <div class="item">
+                                        <div class="EmbedResponsive EmbedResponsive--13by5">
+                                <img  class="EmbedResponsive-item" src="/noticias/home/fotografia/20261125_04483jp.jpg/@@images/image/imagem_carrossel" data-original="/noticias/home/fotografia/20261125_04483jp.jpg" alt="Mesa: 
+1º suplente do senador Sergio Moro (PL-PR), Luís Felipe Cunha; 
+presidente do Senado Federal, senador Davi Alcolumbre (União-AP); 
+senador Randolfe Rodrigues (PT-AP); 
+senador Laércio Oliveira (PP-SE); 
+senador Marcos do Val (Avante-ES); 
+secretário-geral da Mesa do Senado Federal, Danilo Augusto Barboza de Aguiar. "/>
+                                        </div>
+                            <div class="carousel-caption">
+                                <div>(25.nov.2026) Movimentação à mesa do Plenário durante sessão deliberativa</div>
+                                <div class="small text-right">
+                                    <em>Jonas Pereira/Agência Senado</em>
+                                        </div>
+                                    </div>
+                                </div>
+                        <div class="item">
+                                        <div class="EmbedResponsive EmbedResponsive--13by5">
+                                <img  class="EmbedResponsive-item" src="/noticias/home/fotografia/20261125_03797t.jpg/@@images/image/imagem_carrossel" data-original="/noticias/home/fotografia/20261125_03797t.jpg" alt="Bancada:
+senador Rogerio Marinho (PL-RN) em pronunciamento; 
+senador Fernando Dueire (PSD-PE); 
+senadora Zenaide Maia (PSD-RN); 
+senador Randolfe Rodrigues (PT-AP)."/>
+                                        </div>
+                            <div class="carousel-caption">
+                                <div>(25.nov.2026) Visão geral da bancada do Plenário durante sessão deliberativa</div>
+                                <div class="small text-right">
+                                    <em>Ton Molina/Agência Senado</em>
+                                        </div>
+                                    </div>
+                                </div>
+                        <div class="item">
+                                        <div class="EmbedResponsive EmbedResponsive--13by5">
+                                <img  class="EmbedResponsive-item" src="/noticias/home/fotografia/20261125_03952t.jpg/@@images/image/imagem_carrossel" data-original="/noticias/home/fotografia/20261125_03952t.jpg" alt="Mesa: 
+senadora Teresa Leitão (PT-PE); 
+senador Nelsinho Trad (PSD-MS);
+1ª secretária da Mesa do Senado Federal, senadora Daniella Ribeiro (PP-PB)."/>
+                                        </div>
+                            <div class="carousel-caption">
+                                <div>(25.nov.2026) Teresa Leitão, Nelsinho Trad e Daniella Ribeiro à mesa do Plenário durante sessão deliberativa</div>
+                                <div class="small text-right">
+                                    <em>Ton Molina/Agência Senado</em>
+                                        </div>
+                                    </div>
+                                </div>
+                        <div class="item">
+                                        <div class="EmbedResponsive EmbedResponsive--13by5">
+                                <img  class="EmbedResponsive-item" src="/noticias/home/fotografia/20261125_03016t.jpg/@@images/image/imagem_carrossel" data-original="/noticias/home/fotografia/20261125_03016t.jpg" alt="No painel, senador Esperidião Amin (PP-SC) em pronunciamento via videoconferência."/>
+                                        </div>
+                            <div class="carousel-caption">
+                                <div>(25.nov.2026) Visão geral do painel eletrônico do Plenário durante sessão deliberativa</div>
+                                <div class="small text-right">
+                                    <em>Ton Molina/Agência Senado</em>
+                                        </div>
+                                    </div>
+                                </div>
+                        <div class="item">
+                                        <div class="EmbedResponsive EmbedResponsive--13by5">
+                                <img  class="EmbedResponsive-item" src="/noticias/home/fotografia/20261125_03467t.jpg/@@images/image/imagem_carrossel" data-original="/noticias/home/fotografia/20261125_03467t.jpg" alt="Participam: 
+presidente do Senado Federal, senador Davi Alcolumbre (União-AP); 
+senadora Daniella Ribeiro (PP-PB)."/>
+                                        </div>
+                            <div class="carousel-caption">
+                                <div>(25.nov.2026) Davi Alcolumbre e Daniella Ribeiro no Plenário durante sessão deliberativa</div>
+                                <div class="small text-right">
+                                    <em>Ton Molina/Agência Senado</em>
+                                        </div>
+                                    </div>
+                                </div>
+                        <div class="item">
+                                        <div class="EmbedResponsive EmbedResponsive--13by5">
+                                <img  class="EmbedResponsive-item" src="/noticias/home/fotografia/20261125_00881e.jpg/@@images/image/imagem_carrossel" data-original="/noticias/home/fotografia/20261125_00881e.jpg" alt="Bancada:
+senador Fabiano Contarato (PT-ES); 
+senador Carlos Portinho (PL-RJ)."/>
+                                        </div>
+                            <div class="carousel-caption">
+                                <div>(25.nov.2026) Fabiano Contarato e Carlos Portinho na reunião da CCJ</div>
+                                <div class="small text-right">
+                                    <em>Edilson Rodrigues/Agência Senado</em>
+                                        </div>
+                                    </div>
+                                </div>
+                        <div class="item">
+                                        <div class="EmbedResponsive EmbedResponsive--13by5">
+                                <img  class="EmbedResponsive-item" src="/noticias/home/fotografia/20261125_00087cc.jpg/@@images/image/imagem_carrossel" data-original="/noticias/home/fotografia/20261125_00087cc.jpg" alt="Mesa: 
+presidente da CAS, senador Marcelo Castro (MDB-PI);
+vice-presidente da CAS, senadora Dra. Eudócia (PSDB-AL)."/>
+                                        </div>
+                            <div class="carousel-caption">
+                                <div>(25.nov.2026) Marcelo Castro e Dra. Eudócia na reunião da CAS</div>
+                                <div class="small text-right">
+                                    <em>Carolina Curi/Agência Senado</em>
+                                        </div>
+                                    </div>
+                                </div>
+                        <div class="item">
+                                        <div class="EmbedResponsive EmbedResponsive--13by5">
+                                <img  class="EmbedResponsive-item" src="/noticias/home/fotografia/20261125_02103pg.jpg/@@images/image/imagem_carrossel" data-original="/noticias/home/fotografia/20261125_02103pg.jpg" alt="Participam:
+senadora Professora Dorinha Seabra (União-TO); 
+presidente do Senado Federal, senador Davi Alcolumbre (União-AP); 
+senadora eleita pelo Distrito Federal em 4 de outubro de 2026, deputada Bia Kicis (PL-DF);
+senadora eleita por Minas Gerais em 4 de outubro de 2026, Marília Campos (PT-MG);
+senadora Zenaide Maia (PSD-RN);
+diretora-geral do Senado Federal, Ilana Trombka."/>
+                                        </div>
+                            <div class="carousel-caption">
+                                <div>(25.nov.2026) Bancada feminina reunida na Residência Oficial da Presidência do Senado</div>
+                                <div class="small text-right">
+                                    <em>Pedro Gontijo/Senado Federal</em>
+                                        </div>
+                                    </div>
+                                </div>
+                    </div>
+                    <a role="button" class="left carousel-control" href="#carousel-vitrine" data-slide="prev">
+                        <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
+                                    <span class="sr-only">Previous</span>
+                    </a>
+                    <a role="button" class="right carousel-control" href="#carousel-vitrine" data-slide="next">
+                        <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
+                                    <span class="sr-only">Next</span>
+                    </a>
+                            
+                        </div>
+
+        
+        
+        
+        
+    </div>
+    
+
+    
+    
+        
+    <div class="sf-wrapper">
+        <footer class="Footer">
+            <div class="container">
+                <div class="Triad Triad--stackable">
+                    <div class="Rail gamma my-2">
+                        <a class="link link-deep--facebook" href="https://www.facebook.com/SenadoFederal" aria-label="Facebook do Senado Federal" target="_blank"><i class="fab fa-facebook" aria-hidden="true"></i></a><a class="link link-deep--twitter" href="https://twitter.com/senadofederal" title="Twitter" target="_blank"><i class="fab fa-x-twitter"></i></a><a class="link link-deep--instagram" href="https://www.instagram.com/senadofederal" aria-label="Instagram do Senado Federal" target="_blank"><i class="fab fa-instagram" aria-hidden="true"></i></a><a class="link link-deep--youtube" href="https://www.youtube.com/user/TVSenadoOficial" aria-label="Canal Youtube da TV Senado" target="_blank"><i class="fab fa-youtube" aria-hidden="true"></i></a></div>
+                    <ul class="Rail my-2">
+                        <li><a href="https://www.camara.leg.br" title="Câmara dos Deputados" target="_blank"><img src="https://www.senado.leg.br/noticias/essencial/images/icon-camara.svg" alt="Câmara dos Deputados" width="23px" height="23px"></a></li>
+                        <li><a href="https://www.congressonacional.leg.br" title="Congresso Nacional" target="_blank"><img src="https://www.senado.leg.br/noticias/essencial/images/icon-congresso.svg" alt="Congresso Nacional" width="42px" height="23px"></a></li>
+                        <li><a href="https://www.tcu.gov.br" title="Tribunal de Contas da União" target="_blank"><img src="https://www.senado.leg.br/noticias/essencial/images/icon-tcu.svg" alt="Tribunal de Contas da União" width="28px" height="23px"></a></li>
+                    </ul>
+                    <ul class="Rail Rail--fenced my-2">
+                        <li><a class="link link-deep" href="https://www12.senado.leg.br/institucional/carta-de-servicos/en/carta-de-servicos">ENGLISH</a></li>
+                        <li><a class="link link-deep" href="https://www12.senado.leg.br/institucional/carta-de-servicos/es/carta-de-servicos">ESPAÑOL</a></li>
+                        <li><a class="link link-deep" href="https://www12.senado.leg.br/institucional/carta-de-servicos/fr/carta-de-servicos">FRANÇAIS</a></li>
+                    </ul>
+                </div>
+                <div class="divider my-2"></div>
+                <div class="Triad Triad--stackable Triad--x">
+                    <div class="my-2"><a class="link link-deep" href="https://intranet.senado.leg.br" title="Intranet"><i class="fas fa-lock mr-1"></i> Intranet</a></div>
+                    <ul class="Rail Rail--fenced Rail--stackable my-2">
+                        <li><a class="link link-deep" href="https://www12.senado.leg.br/institucional/pessoas/pessoas">Servidor efetivo</a></li>
+                        <li><a class="link link-deep" href="https://www12.senado.leg.br/institucional/pessoas/pessoas">Servidor comissionado</a></li>
+                        <li><a class="link link-deep" href="https://www12.senado.leg.br/institucional/pessoas/pessoas">Servidor aposentado</a></li>
+                        <li><a class="link link-deep" href="https://www12.senado.leg.br/institucional/pessoas/pessoas">Pensionista</a></li>
+                    </ul>
+                    <ul class="Rail Rail--fenced Rail--stackable my-2">
+                        <li><a class="link link-deep" href="https://www12.senado.leg.br/institucional/protecao-dados">Proteção de dados (LGPD)</a></li>
+                        <li><a class="link link-deep" href="https://www12.senado.leg.br/institucional/falecomosenado" title="Fale com o Senado" aria-label="Fale com o Senado"><i class="fas fa-phone u-flip-x mr-1"></i> Fale com o Senado</a></li>
+                    </ul>
+                </div>
+                <div class="divider my-2"></div>
+                <div class="d-flex justify-content-xl-center"><span class="my-2">Senado Federal - Praça dos Três Poderes - Brasília DF - CEP 70165-900 | <span class="text-nowrap">Telefone: 0800 0 61 2211</span></span></div>
+            </div>
+        </footer>
+    </div>
+
+    
+
+    
+        <div class="modal / js-autoplay" id="js-modal-video" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-sm" role="document">
+                <div class="modal-content">
+                    <div class="modal-body">
+                        <button type="button" class="modal-close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                        <div class="Embed Embed--3by2 / js-modal-video-content">
+                            <iframe class="hide" frameborder='0' allowfullscreen=""></iframe>
+                            <video class="hide" controls="true"></video>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+
+    <div class="Modal" id="modal-sfn" aria-hidden="true">
+        <div class="Modal-overlay" tabindex="-1" data-micromodal-close="">
+            <div class="Modal-container" role="dialog" aria-modal="true" aria-labelledby="modal-sfn-title">
+                <header class="Modal-header">
+                    <img alt="Logo Senado Notícias" class='Modal-logo' src='/noticias/++plone++senado_noticias/img/logo.svg'/>
+                </header>
+                <main class="Modal-content">
+                    <p id='modal-sfn-title'>
+                        Quer receber notificações do portal Senado Notícias?
+                    </p>
+                </main>
+                <footer class="Modal-footer">
+                    <button class="Modal-btn Modal-btn--primary" data-sfn-subscribe-topic='portal'>
+                        Receber notificações
+                    </button>
+                    <button class="Modal-btn" data-micromodal-close="" aria-label="Close this dialog window">
+                        Agora não
+                    </button>
+                </footer>
+            </div>
+        </div>
+    </div>
+
+    
+    
+</body>
+</html>
+
+

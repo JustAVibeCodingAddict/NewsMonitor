@@ -1,0 +1,19 @@
+{
+  "id": "www.cartacapital.com.br",
+  "url": "https://www.cartacapital.com.br/robots.txt",
+  "capturado_em": "2026-11-30T23:03:27.368Z",
+  "status": 200,
+  "url_final": "https://www.cartacapital.com.br/robots.txt",
+  "redirecionou": false,
+  "bytes": 253,
+  "truncado": false,
+  "ms": 89,
+  "headers": {
+    "content-type": "text/plain; charset=UTF-8",
+    "content-length": "133",
+    "content-encoding": "gzip",
+    "last-modified": "Mon, 08 Jul 2024 21:45:53 GMT",
+    "cache-control": "max-age=7200",
+    "server": "cloudflare"
+  }
+}

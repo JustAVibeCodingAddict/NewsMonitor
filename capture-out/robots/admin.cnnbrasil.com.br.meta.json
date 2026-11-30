@@ -1,0 +1,17 @@
+{
+  "id": "admin.cnnbrasil.com.br",
+  "url": "https://admin.cnnbrasil.com.br/robots.txt",
+  "capturado_em": "2026-11-30T23:03:21.146Z",
+  "status": 200,
+  "url_final": "https://admin.cnnbrasil.com.br/robots.txt",
+  "redirecionou": false,
+  "bytes": 154,
+  "truncado": false,
+  "ms": 387,
+  "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "content-encoding": "br",
+    "cache-control": "max-age=300, must-revalidate",
+    "server": "nginx"
+  }
+}

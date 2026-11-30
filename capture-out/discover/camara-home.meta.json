@@ -1,0 +1,16 @@
+{
+  "id": "camara-home",
+  "url": "https://www.camara.leg.br/noticias/",
+  "capturado_em": "2026-11-30T23:03:48.384Z",
+  "status": 200,
+  "url_final": "https://www.camara.leg.br/noticias/",
+  "redirecionou": false,
+  "bytes": 96408,
+  "truncado": false,
+  "ms": 363,
+  "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "content-encoding": "gzip",
+    "server": "envoy"
+  }
+}

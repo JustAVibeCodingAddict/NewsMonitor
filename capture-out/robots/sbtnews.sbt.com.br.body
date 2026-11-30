@@ -1,0 +1,8 @@
+# *
+User-agent: *
+Allow: /
+Disallow: /search
+
+# Sitemaps
+Sitemap: https://sbtnews.sbt.com.br/sitemap.xml
+Sitemap: https://sbtnews.sbt.com.br/sitemap-news.xml

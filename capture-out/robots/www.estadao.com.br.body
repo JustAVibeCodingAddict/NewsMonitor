@@ -1,0 +1,134 @@
+User-agent: *
+Disallow: /ewok
+Disallow: /logs
+Disallow: /robos-linux
+Disallow: /shared
+Disallow: /estadao
+Disallow: /newsletter/
+Disallow: /correcoes/enviar?url=*
+Disallow: /ext/
+Disallow: /eleicoes/2018/busca*
+Disallow: /eleicoes/2020/busca*
+Disallow: /feed/$
+Disallow: /politica/eleicoes/2024/candidatos-*/*/vice-prefeito/$
+Disallow: /politica/eleicoes/2024/candidatos-*/prefeito/$
+Disallow: /politica/eleicoes/2024/candidatos-*/vereador/$
+Disallow: /politica/eleicoes/2024/candidatos-*/vice-prefeito/$
+Disallow: /politica/eleicoes/2024/candidatos/*
+Disallow: /blog/wp-content/uploads/sites/*
+Disallow: /blogs/blog/wp-content/uploads/sites/*
+Allow: /politica/eleicoes/2024/candidatos-*/*/prefeito/$
+Allow: /politica/eleicoes/2024/candidatos-*/*/vereador/$
+Allow: /ext/.pdf
+Allow: /estadao-verifica
+
+Sitemap: https://www.estadao.com.br/arc/outboundfeeds/sitemap-index-by-day/?outputType=xml
+Sitemap: https://www.estadao.com.br/sitemaps/custom/www.estadao
+Sitemap: https://www.estadao.com.br/sitemap/galerias/www.estadao/auto.xml
+
+User-agent: GPTBot
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: ChatGPT-User
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: CCBot
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: Bytespider
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /opiniao/*
+
+User-agent: OAI-SearchBot
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: ClaudeBot
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: PerplexityBot
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: anthropic-ai
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: PetalBot
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: FacebookBot
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: Amazonbot
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: Applebot-Extended
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: MistralAI-Training
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: cohere-ai
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: cohere-training-data-crawler
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: Ai2Bot
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: Ai2Bot-Dolma
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: DeepSeekBot
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: Grok
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: GrokBot
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: Diffbot
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: Omgilibot
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: Timpibot
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: ImagesiftBot
+Allow: /tecmundo/
+Disallow: /
+
+User-agent: Webzio-Extended
+Allow: /tecmundo/
+Disallow: /

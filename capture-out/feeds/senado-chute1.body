@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<?xml-stylesheet type="text/xsl" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" href="/noticias/rss.xsl" ?>
+
+<rss version="2.0" xmlns:syn="http://purl.org/rss/1.0/modules/syndication/">
+
+
+
+    
+    <channel>
+        <title>Senado Federal</title>
+        <link>https://www12.senado.leg.br/noticias</link>
+        <language>pt-br</language>
+
+        <description></description>
+        <image>
+            <url>https://www12.senado.leg.br/noticias/++plone++senado_noticias/img/logorss.gif</url>
+            <title>Portal de Notícias do Senado Federal</title>
+            <link>https://www12.senado.leg.br/noticias</link>
+        </image>
+
+        
+        <item>
+            <title>Eunício Oliveira: (1952-2026)</title>
+            <link>https://www12.senado.leg.br/noticias/infomaterias/2026/11/eunicio-oliveira-1952-2026</link>
+            
+            <source>Senado Federal</source>
+            <author>Da Agência Senado</author>
+            <pubDate>2026-11-30T21:31:05Z</pubDate>
+            <dataFormatada>30/11/2026 18:31</dataFormatada>
+        </item>
+        
+        <item>
+            <title>Áudio: Velório de Eunício Oliveira será nesta terça no Salão Negro do Congresso</title>
+            <link>https://www12.senado.leg.br/noticias/audios/2026/11/velorio-de-eunicio-oliveira-sera-nesta-terca-no-salao-negro-do-congresso</link>
+            <description>O velório do ex-presidente do Senado Eunício Oliveira, que morreu no domingo (29), será nesta terça-feira (1º), no Salão Negro do Congresso Nacional. A cerimônia, aberta ao público, acontecerá das 10h às 13h. O sepultamento será no cemitério Campo da Esperança, na Asa Sul de Brasília.</description>
+            <source>Senado Federal</source>
+            
+            <pubDate>2026-11-30T21:21:53Z</pubDate>
+            <dataFormatada>30/11/2026 18:21</dataFormatada>
+        </item>
+        
+        <item>
+            <title>Novo marco legal para sistema de pagamentos está na pauta da CCJ</title>
+            <link>https://www12.senado.leg.br/noticias/materias/2026/11/30/novo-marco-legal-para-sistema-de-pagamentos-esta-na-pauta-da-ccj</link>
+            <description>A Comissão de Constituição e Justiça (CCJ) pode votar nesta quarta-feira (2), em reunião marcada para as 9h, o projeto que cria um novo marco legal para o Sistema de Pagamentos Brasileiro (SPB). O sistema é responsável por intermediar as operações de transferência de fundos, valores mobiliários e outros ativos financeiros.
+O objetivo do PL 2.926/2023 é modernizar o sistema, aumentar a segurança das transações e ampliar o poder de regulação e fiscalização do Banco Central e da Comissão de Valores Mobiliários (CVM), em linha com as exigências internacionais. A proposta redefine as regras de funcionamento, fiscalização e gerenciamento de riscos no SPB e deixa mais claras as responsabilidades dos órgãos reguladores.
+A complexidade das operações financeiras e a necessidade de eficiência, rapidez e confiabilidade exigem que os sistemas das infraestruturas do mercado financeiro (IMFs) funcionem de forma integrada. As instituições que operam essas infraestruturas são responsáveis por intermediar as operações financeiras, do pagamento de boletos a negociações complexas de títulos e ativos.
+Pelo projeto, o Banco Central poderá definir quais operadoras de IMF serão consideradas sistemicamente importantes, como as que têm grande volume de operações. Essas instituições deverão contar com uma contraparte central ou com um garantidor para assegurar a liquidação das obrigações.
+A proposta, do Poder Executivo, já foi aprovada na Comissão de Assuntos Econômicos (CAE), com parecer favorável do senador Rogério Carvalho (PT-SE), que também é o relator na CCJ. No novo relatório, o senador ajustou um dispositivo para dar tratamento adequado ao registro público feito pelos serviços notariais e de registro, em especial pela Central Nacional de Serviços Eletrônicos Compartilhados.
+Se for aprovado na CCJ, o projeto segue para o Plenário.
+Violência política
+Também está na pauta o Projeto de Resolução do Senado (PRS) 59/2026, que muda o Código de Ética e Decoro Parlamentar do Senado para punir com suspensão ou cassação do mandato os senadores que praticarem violência política de gênero ou de raça contra mulheres parlamentares.
+Pelo texto, passa a ser infração assediar, constranger, humilhar, perseguir ou ameaçar, por qualquer meio, uma mulher com mandato eletivo, por ela ser mulher ou em razão de sua cor, raça ou etnia, com o objetivo de atrapalhar ou impedir o seu trabalho político.
+Na primeira infração, a punição será a suspensão temporária do mandato. Em caso de reincidência, o senador perderá o mandato. Os processos sobre esses casos terão prioridade no Conselho de Ética, com garantia do direito de defesa do acusado.
+O projeto é da senadora Leany Lemos (PSB-DF) e tem relatório favorável da senadora Eliziane Gama (PSD-MA). Depois da CCJ, o texto ainda precisa passar pela Comissão Diretora antes de ir à votação final no Plenário.
+Recém-nascidos
+Na mesma reunião, a comissão deve votar em turno suplementar o projeto que obriga maternidades públicas e privadas a coletar a impressão digital da mãe e a impressão da sola do pé do recém-nascido (PL 1.447/2026).
+Pelo texto, sempre que houver condições técnicas, a coleta deverá ser feita por sistema biométrico digital. Se não houver a tecnologia adequada, poderá ser usado o método de impressão por tinta ou carimbo.
+O projeto é da ex-senadora Margareth Buzetti (MT) e tem como relatora a senadora Roberta Acioly (Republicanos-RR). Como a CCJ aprovou em agosto um texto substitutivo da relatora, a proposta precisa passar por um turno suplementar de votação. A decisão da comissão é terminativa: se o texto for aprovado e não houver recurso para votação no Plenário, seguirá para a Câmara dos Deputados.
+Em vez de criar uma regra isolada, a relatora incluiu a exigência na lei que já trata da Declaração de Nascido Vivo (DNV), documento emitido pelo hospital logo após o parto. A DNV deverá ter, de preferência em formato eletrônico, um campo próprio para o registro da identificação digital que liga a mãe ao bebê, seguindo padrões técnicos definidos pelo Poder Executivo.
+A identificação digital, individualizada e rastreável, deverá ser usada exclusivamente para confirmar a identidade da mãe e do recém-nascido, evitar a falsificação de documentos e a troca de bebês e apoiar a identificação civil. O tratamento e o armazenamento dos dados deverão seguir a Lei Geral de Proteção de Dados Pessoais (LGPD), com finalidade específica e acesso restrito aos órgãos autorizados.</description>
+            <source>Senado Federal</source>
+            <author>Da Agência Senado</author>
+            <pubDate>2026-11-30T21:07:25Z</pubDate>
+            <dataFormatada>30/11/2026 18:07</dataFormatada>
+        </item>
+        
+        <item>
+            <title>Senado pode votar aumento de punição para uso de celular em presídios</title>
+            <link>https://www12.senado.leg.br/noticias/materias/2026/11/30/senado-pode-votar-aumento-de-punicao-para-uso-de-celular-em-presidios</link>
+            <description>Entre os itens que podem ir a votação no Plenário do Senado na quinta (3), em sessão que começa às 11h, está uma proposta que dificulta o uso de celulares por facções criminosas nas prisões.
+É o PL 2.905/2022, projeto de lei que aumenta as punições para: quem levar esses aparelhos aos presídios, o detento em regime fechado que for flagrado com celular e o agente público que não impedir o acesso dos presos a tais equipamentos.
+O texto também prevê o cadastramento biométrico obrigatório dos presos; a inspeção de visitantes por escâneres e detectores; e investimentos em infraestrutura para a chamada "revista invertida", na qual o detento é revistado antes e depois de receber visitas.
+A proposta autoriza os diretores de presídios a destruir os celulares apreendidos — desde que haja aval da Justiça — e determina que as operadoras de telecomunicações terão de auxiliar os gestores prisionais a bloquear sinais para esses aparelhos.
+Além disso, o projeto aumenta a punição para o crime de constituição de milícia privada.
+A proposta (um substitutivo da Câmara dos Deputados ao PLS 179/2005, projeto apresentado pelo ex-senador Demóstenes Torres) foi aprovada no último dia 11 na Comissão de Constituição e Justiça do Senado (CCJ).
+Créditos extraordinários
+Também estão na pauta duas medidas provisórias (MPs) de créditos extraordinários — que são autorizações de despesa no Orçamento para situações imprevisíveis e urgentes não previstas na Lei Orçamentária Anual (LOA).
+A MP 1.389/2026 destina R$ 6,6 bilhões para o Ministério de Minas e Energia — mais especificamente, para a Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP). Esse montante deve ser utilizado no pagamento de subvenções econômicas à produção e à importação de gasolina e óleo diesel.
+Já a MP 1.398/2026 destina R$ 300 milhões para o Ministério da Integração e do Desenvolvimento Regional. Os recursos devem financiar ações de proteção e defesa civil em municípios afetados por desastres climáticos em diferentes regiões do país.
+Alimentos
+Outro item na pauta é o PL 5.807/2025, projeto de lei que altera o Código Penal para tipificar o crime de posse de artefatos e embalagens destinados à falsificação de alimentos, bebidas e suplementos alimentares.
+Além disso, o texto amplia o alcance do crime de falsificação de produtos alimentícios (previsto no artigo 272 do Código Penal) ao incluir, expressamente, bebidas e suplementos alimentares entre os produtos cuja falsificação, corrupção, adulteração ou alteração podem resultar em responsabilização criminal.
+Mulheres
+O Plenário também pode votar o projeto de decreto legislativo que aprova o Acordo sobre o Reconhecimento Mútuo de Medidas de Proteção às Mulheres do Mercosul e Estados Associados (PDL 274/2026).
+O acordo permite que uma mulher com medida protetiva contra violência de gênero em um país do Mercosul (ou estado associado) solicite que essa medida também tenha validade em outro país do bloco.
+Transportes
+Também está na pauta o projeto de lei complementar que prorroga, até janeiro de 2032, o prazo de isenção do Adicional ao Frete para a Renovação da Marinha Mercante para transportes marítimos e fluviais que tenham origem ou destino em portos das regiões Norte ou Nordeste (PLP 80/2026).
+Outro projeto de lei que pode ser votado pelo Plenário é o PL 1.134/2025, segundo o qual os padrões de segurança dos motoristas profissionais devem seguir exclusivamente as especificações dos fabricantes dos veículos, conforme aprovado pela autoridade competente.</description>
+            <source>Senado Federal</source>
+            <author>Da Agência Senado</author>
+            <pubDate>2026-11-30T20:56:53Z</pubDate>
+            <dataFormatada>30/11/2026 17:56</dataFormatada>
+        </item>
+        
+        <item>
+            <title>PEC do Fundo Constitucional do DF está na pauta do Plenário de quarta</title>
+            <link>https://www12.senado.leg.br/noticias/materias/2026/11/30/pec-do-fundo-constitucional-do-df-esta-na-pauta-do-plenario-de-quarta</link>
+            <description>O Plenário do Senado pode votar nesta quarta-feira (2) proposta que garante na Constituição a correção anual dos repasses da União ao Fundo Constitucional do Distrito Federal (FCDF), que custeia as polícias e o Corpo de Bombeiros do Distrito Federal. A Proposta de Emenda à Constituição (PEC) 1/2025 prevê que os valores sejam atualizados pela variação da receita corrente líquida da União e busca dar mais autonomia ao governo distrital na organização e manutenção das polícias civil, penal e militar e do Corpo de Bombeiros.
+O primeiro signatário da PEC é o senador Izalci Lucas (PL-DF). Segundo ele, a estrutura atual ainda reflete distorções do modelo anterior à eleição direta para governador do Distrito Federal. Izalci argumenta que o modelo dificulta a autonomia administrativa e atrasa decisões essenciais, como a abertura de concursos e a execução de despesas.
+Na quarta-feira (25), o Plenário aprovou um calendário especial para a tramitação da proposta, o que deve agilizar a votação.
+Aprendiz
+Também pode ser votado na quarta o projeto que cria o Estatuto do Aprendiz e reorganiza as regras da aprendizagem profissional (PL 6.461/2019). O texto é do ex-deputado André de Paula, atual ministro da Agricultura, e tem como relator o senador Veneziano Vital do Rêgo (MDB-PB).
+O estatuto define a aprendizagem profissional como um contrato de trabalho voltado à formação técnico-profissional, que combina aulas teóricas e práticas com tarefas de complexidade progressiva. O texto traz regras sobre contrato, direitos, deveres e cotas, e prevê prioridade para pessoas em situação de vulnerabilidade ou risco social.
+Estatais
+Está na pauta ainda o PL 2.896/2022, que muda a Lei de Responsabilidade das Estatais. O projeto reduz de 36 meses para 30 dias a quarentena exigida de dirigentes partidários e de quem atuou em campanhas eleitorais antes de assumir cargos de direção em empresas estatais e agências reguladoras. A proposta foi apresentada pela então deputada Celina Leão, hoje governadora do Distrito Federal, e tem como relatora a senadora Eliziane Gama (PSD-MA).
+Equoterapia
+Outro item da pauta é o projeto que inclui a equoterapia na Política Nacional de Práticas Integrativas e Complementares do SUS (PL 3.446/2019).
+MPs
+Os senadores também devem analisar três medidas provisórias, já aprovadas pela Câmara:
+
+a MP 1.383/2026 destina R$ 360 milhões ao Ministério da Integração e do Desenvolvimento Regional para ações de proteção e defesa civil em emergências causadas por desastres naturais;
+a MP 1.384/2026 destina R$ 925 milhões aos ministérios do Desenvolvimento Agrário e do Desenvolvimento Social para enfrentar os impactos do El Niño em 2026 e 2027, com a formação de estoques públicos de alimentos e a distribuição de alimentos a populações em insegurança alimentar;
+a MP 1.397/2026 abre crédito extraordinário de R$ 6,5 bilhões para o Fundo de Garantia à Exportação, que financia exportadores e fornecedores afetados por restrições ao comércio internacional, como as impostas pelos Estados Unidos.
+</description>
+            <source>Senado Federal</source>
+            <author>Da Agência Senado</author>
+            <pubDate>2026-11-30T20:09:23Z</pubDate>
+            <dataFormatada>30/11/2026 17:09</dataFormatada>
+        </item>
+        
+        <item>
+            <title>Áudio: Lei oficializa campanha de conscientização sobre cânceres ginecológicos</title>
+            <link>https://www12.senado.leg.br/noticias/audios/2026/11/lei-oficializa-campanha-de-conscientizacao-sobre-canceres-ginecologicos</link>
+            <description>A Campanha Setembro em Flor, destinada à conscientização sobre os tumores ginecológicos e que já existe há alguns anos, foi oficializada por meio da Lei 15.557, de 2026, publicada no Diário Oficial da União desta segunda-feira (30). Ouça o áudio.</description>
+            <source>Senado Federal</source>
+            
+            <pubDate>2026-11-30T20:04:54Z</pubDate>
+            <dataFormatada>30/11/2026 17:04</dataFormatada>
+        </item>
+        
+        <item>
+            <title>MP que subsidia diesel é prorrogada; medida anterior perde a validade</title>
+            <link>https://www12.senado.leg.br/noticias/materias/2026/11/30/mp-que-subsidia-diesel-e-prorrogada-medida-anterior-perde-a-validade</link>
+            <description>O Congresso Nacional prorrogou por mais 60 dias a medida provisória (MP) que destina R$ 7,52 bilhões a subsídios para produtores e importadores de combustíveis, a maior parte para o diesel. Outra MP com o mesmo objetivo, de R$ 3,33 bilhões, perdeu a validade sem ter sido votada. Os atos foram publicados no Diário Oficial da União desta segunda-feira (30).
+As duas medidas fazem parte do conjunto de MPs editadas pelo governo para conter os efeitos da alta internacional do petróleo sobre os preços dos combustíveis.
+A prorrogação da MP 1.395/2026 foi formalizada pela Mesa do Congresso. Publicada em 9 de outubro, a medida abre crédito extraordinário em favor do Ministério de Minas e Energia (MME) para o pagamento de subvenções econômicas a produtores e importadores de combustíveis. Do total, R$ 6,17 bilhões são destinados ao diesel rodoviário e R$ 1,35 bilhão a outros derivados de petróleo.
+A MP está na Comissão Mista de Orçamento (CMO). O relator é o deputado Hugo Leal (PSD-RJ), e o relator revisor, o senador Lucas Barreto (PSD-AP). A medida recebeu quatro emendas. Com a prorrogação, o Congresso tem até 18 de março de 2027 para votá-la.
+Validade
+A MP 1.380/2026, publicada em 23 de julho, perdeu a validade em 19 de novembro. Ela abria crédito extraordinário de R$ 3,33 bilhões para o MME financiar subvenções à produção e à importação de derivados de petróleo, incluindo o diesel rodoviário.
+A medida já havia sido prorrogada por 60 dias, mas não foi votada dentro do prazo constitucional. Na CMO, o relator era o deputado Igor Timo (União-MG), e o relator revisor, Lucas Barreto.
+O fim da vigência não anula automaticamente o que foi feito enquanto a MP estava em vigor. O Congresso tem até 28 de fevereiro de 2027 para aprovar um decreto legislativo que regule essas situações. Se não aprovar, elas continuam regidas pelo texto da MP.</description>
+            <source>Senado Federal</source>
+            <author>Da Agência Senado</author>
+            <pubDate>2026-11-30T19:49:44Z</pubDate>
+            <dataFormatada>30/11/2026 16:49</dataFormatada>
+        </item>
+        
+        <item>
+            <title>Áudio: Regras para descarte de armas e outros produtos controlados estão em análise na CMA</title>
+            <link>https://www12.senado.leg.br/noticias/audios/2026/11/regras-para-descarte-de-armas-e-outros-produtos-controlados-esta-em-analise-na-cma</link>
+            <description>Está em análise na Comissão de Meio Ambiente do Senado (CMA) um projeto com regras para o descarte e a destinação adequada de produtos controlados pelo poder público — como armas, munições e determinados produtos químicos. Apesar de ter sido aprovado na última terça-feira (24) pela CMA, o projeto (PL 5.771/2025) ainda terá de passar por votação em turno suplementar nessa comissão. Ouça o áudio.</description>
+            <source>Senado Federal</source>
+            
+            <pubDate>2026-11-30T18:02:09Z</pubDate>
+            <dataFormatada>30/11/2026 15:02</dataFormatada>
+        </item>
+        
+        <item>
+            <title>Áudio: Dispositivo que abre porta-malas por dentro pode se tornar obrigatório</title>
+            <link>https://www12.senado.leg.br/noticias/audios/2026/11/dispositivo-que-abre-porta-malas-por-dentro-pode-se-tornar-obrigatorio</link>
+            <description>A Comissão de Constituição e Justiça (CCJ) vai analisar a obrigatoriedade de dispositivo de abertura do porta-malas dos veículos pelo lado de dentro para carros novos fabricados no Brasil ou importados (PL 1.434/2023). O objetivo é aumentar a segurança em situações de crianças presas durante brincadeiras e de vítimas de sequestro relâmpago. Favorável à medida, o relator da proposta na Comissão de Serviços de Infraestrutura (CI), senador Astronauta Marcos Pontes (PL-SP), disse que o dispositivo é uma solução consolidada e já adotada pelo mercado norte-americano.</description>
+            <source>Senado Federal</source>
+            
+            <pubDate>2026-11-30T17:59:36Z</pubDate>
+            <dataFormatada>30/11/2026 14:59</dataFormatada>
+        </item>
+        
+        <item>
+            <title>Áudio: Representantes dos três Poderes lamentam morte de Eunício Oliveira</title>
+            <link>https://www12.senado.leg.br/noticias/audios/2026/11/representantes-dos-tres-poderes-lamentam-morte-de-eunicio-oliveira</link>
+            <description>Autoridades dos três Poderes lamentaram a morte do ex-presidente do Senado Eunício Oliveira, que ocorreu no domingo (29). Ouça o áudio.</description>
+            <source>Senado Federal</source>
+            
+            <pubDate>2026-11-30T17:11:02Z</pubDate>
+            <dataFormatada>30/11/2026 14:11</dataFormatada>
+        </item>
+        
+        <item>
+            <title>Áudio: Projeto exige que motéis sejam cadastrados como meios de hospedagem</title>
+            <link>https://www12.senado.leg.br/noticias/audios/2026/11/projeto-exige-que-moteis-sejam-cadastrados-como-meios-de-hospedagem</link>
+            <description>O projeto de lei que exige o registro de motéis no Cadastro de Prestadores de Serviços Turísticos (Cadastur) recebeu na última quarta-feira (25) parecer favorável na Comissão de Constituição e Justiça do Senado. Agora o projeto (PL 1.383/2024) segue para análise na Comissão de Desenvolvimento Regional do Senado. Ouça o áudio.</description>
+            <source>Senado Federal</source>
+            
+            <pubDate>2026-11-30T17:02:05Z</pubDate>
+            <dataFormatada>30/11/2026 14:02</dataFormatada>
+        </item>
+        
+        <item>
+            <title>Áudio: CSP analisa confisco de bens usados em crimes sexuais e tráfico de crianças</title>
+            <link>https://www12.senado.leg.br/noticias/audios/2026/11/copy_of_csp-analisa-confisco-de-bens-usados-em-crimes-sexuais-e-trafico-de-criancas</link>
+            <description>Um projeto em análise na Comissão de Segurança Pública (CSP) autoriza o confisco de bens móveis e imóveis usados em crimes contra a dignidade sexual e no tráfico de crianças e adolescentes. O PL 1.668/2023 também pune expressamente quem cede imóveis ou apoia esses abusos e pode elevar a pena de exploração sexual de menores.</description>
+            <source>Senado Federal</source>
+            
+            <pubDate>2026-11-30T16:55:29Z</pubDate>
+            <dataFormatada>30/11/2026 13:55</dataFormatada>
+        </item>
+        
+        <item>
+            <title>Lei cria campanha permanente de prevenção de engasgos</title>
+            <link>https://www12.senado.leg.br/noticias/materias/2026/11/30/lei-cria-campanha-permanente-de-prevencao-de-engasgos</link>
+            <description>Restaurantes, bares e lanchonetes terão de afixar cartazes com orientações sobre manobras de desengasgo. A exigência faz parte de uma campanha nacional permanente, criada pela Lei 15.556, de 2026, para divulgar informações sobre prevenção e primeiros socorros em casos de engasgo e obstrução das vias respiratórias. 
+A campanha, chamada de “Recrutando anjos”, também prevê ações educativas nos meios de comunicação, capacitação de profissionais das redes de ensino e de saúde e distribuição de materiais informativos em escolas e estabelecimentos de saúde. A norma foi sancionada pelo presidente Luiz Inácio Lula da Silva e publicada nesta segunda-feira (30) no Diário Oficial da União. As medidas entram em vigor em 180 dias.
+A lei prevê ainda ações educativas para prevenir acidentes na primeira infância, período que vai do nascimento aos seis anos de idade. As iniciativas deverão ser promovidas por instituições que oferecem acompanhamento pré-natal e realizam partos e serão direcionadas a gestantes e acompanhantes. Para isso, a norma altera o Estatuto da Criança e do Adolescente (ECA).
+A medida tem origem no PL 1.435/2023, de autoria do deputado Capitão Alden (PL-BA). No Senado, a relatora, senadora Damares Alves (Republicanos-DF), apresentou parecer favorável na forma de um substitutivo (texto alternativo) que resgatou o conteúdo do PL 2.275/2022, da senadora Margareth Buzetti (PSD-MT), suplente do senador Carlos Fávaro (PSD-MT). A proposta de Buzetti havia sido aprovada pelo Senado em 2023, mas foi arquivada na Câmara dos Deputados. Posteriormente, os deputados aprovaram a campanha por meio do PL 1.435/2023.</description>
+            <source>Senado Federal</source>
+            <author>Da Agência Senado</author>
+            <pubDate>2026-11-30T16:54:31Z</pubDate>
+            <dataFormatada>30/11/2026 13:54</dataFormatada>
+        </item>
+        
+        <item>
+            <title>Áudio: Vai à CAE projeto que protege aeroclubes de remoção sem necessidade comprovada</title>
+            <link>https://www12.senado.leg.br/noticias/audios/2026/11/vai-a-cae-projeto-que-protege-aeroclubes-de-remocao-sem-necessidade-comprovada</link>
+            <description>O projeto de lei que autoriza os aeroclubes instalados há mais de dez anos em aeroportos públicos a utilizar gratuitamente as áreas essenciais às suas atividades, além de protegê-los contra remoções sem necessidade comprovada (PL 6.144/2025) foi aprovado pela Comissão de Infraestrutura do Senado (CI). Mas, após solicitação da líder do governo no Senado, Teresa Leitão (PT-PE), a matéria também será analisada na Comissão de Assuntos Econômicos do Senado (CAE) e no Plenário da Casa. Ouça o áudio.</description>
+            <source>Senado Federal</source>
+            
+            <pubDate>2026-11-30T16:50:45Z</pubDate>
+            <dataFormatada>30/11/2026 13:50</dataFormatada>
+        </item>
+        
+        <item>
+            <title>Áudio: Debate abordará projeto que criminaliza cirurgia de transexualização em menores</title>
+            <link>https://www12.senado.leg.br/noticias/audios/2026/11/debate-abordara-projeto-que-criminaliza-cirurgia-de-transexualizacao-em-menores</link>
+            <description>A Comissão de Direitos Humanos e Legislação Participativa do Senado (CDH) aprovou um requerimento, o REQ 142/2026 - CDH, para que seja discutido em audiência pública o projeto de lei do senador Magno Malta (PL-ES) que torna crime o procedimento de afirmação de gênero em menores de 18 anos (PL 501/2023). A data da audiência ainda será marcada.</description>
+            <source>Senado Federal</source>
+            
+            <pubDate>2026-11-30T16:39:08Z</pubDate>
+            <dataFormatada>30/11/2026 13:39</dataFormatada>
+        </item>
+        
+    </channel>
+
+
+</rss>

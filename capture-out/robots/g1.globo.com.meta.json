@@ -1,0 +1,18 @@
+{
+  "id": "g1.globo.com",
+  "url": "https://g1.globo.com/robots.txt",
+  "capturado_em": "2026-11-30T23:03:14.416Z",
+  "status": 200,
+  "url_final": "https://g1.globo.com/robots.txt",
+  "redirecionou": false,
+  "bytes": 608,
+  "truncado": false,
+  "ms": 1579,
+  "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "content-encoding": "gzip",
+    "etag": "W/\"6af463d9-260\"",
+    "last-modified": "Wed, 11 Nov 2026 12:47:21 GMT",
+    "cache-control": "max-age=60"
+  }
+}

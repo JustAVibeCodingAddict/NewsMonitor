@@ -1,0 +1,18 @@
+{
+  "id": "guardian",
+  "url": "https://www.theguardian.com/world/rss",
+  "capturado_em": "2026-11-30T23:02:34.367Z",
+  "status": 200,
+  "url_final": "https://www.theguardian.com/world/rss",
+  "redirecionou": false,
+  "bytes": 145870,
+  "truncado": false,
+  "ms": 191,
+  "headers": {
+    "content-type": "text/xml; charset=UTF-8",
+    "content-length": "31144",
+    "content-encoding": "gzip",
+    "etag": "W/\"hash8133990996445613131\"",
+    "cache-control": "max-age=60, stale-while-revalidate=6, stale-if-error=864000, private"
+  }
+}

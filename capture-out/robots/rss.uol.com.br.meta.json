@@ -1,0 +1,18 @@
+{
+  "id": "rss.uol.com.br",
+  "url": "https://rss.uol.com.br/robots.txt",
+  "capturado_em": "2026-11-30T23:03:18.386Z",
+  "status": 404,
+  "url_final": "https://rss.uol.com.br/robots.txt",
+  "redirecionou": false,
+  "bytes": 506,
+  "truncado": false,
+  "ms": 1491,
+  "headers": {
+    "content-type": "text/html",
+    "content-length": "306",
+    "content-encoding": "gzip",
+    "etag": "\"1fa-55757f236c440-gzip\"",
+    "last-modified": "Tue, 22 Aug 2017 13:55:21 GMT"
+  }
+}

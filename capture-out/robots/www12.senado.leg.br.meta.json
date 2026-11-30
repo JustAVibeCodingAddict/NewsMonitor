@@ -1,0 +1,16 @@
+{
+  "id": "www12.senado.leg.br",
+  "url": "https://www12.senado.leg.br/robots.txt",
+  "capturado_em": "2026-11-30T23:03:41.544Z",
+  "status": 200,
+  "url_final": "https://www12.senado.leg.br/robots.txt",
+  "redirecionou": false,
+  "bytes": 162,
+  "truncado": false,
+  "ms": 1652,
+  "headers": {
+    "content-type": "text/plain; charset=utf-8",
+    "content-length": "162",
+    "server": "nginx"
+  }
+}

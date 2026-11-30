@@ -1,0 +1,17 @@
+{
+  "id": "nbc",
+  "url": "https://feeds.nbcnews.com/nbcnews/public/news",
+  "capturado_em": "2026-11-30T23:02:49.953Z",
+  "status": 200,
+  "url_final": "https://feeds.nbcnews.com/nbcnews/public/news",
+  "redirecionou": false,
+  "bytes": 46964,
+  "truncado": false,
+  "ms": 401,
+  "headers": {
+    "content-type": "text/xml; charset=UTF-8",
+    "content-length": "7615",
+    "content-encoding": "gzip",
+    "server": "nginx"
+  }
+}

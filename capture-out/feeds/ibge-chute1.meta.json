@@ -1,0 +1,16 @@
+{
+  "id": "ibge-chute1",
+  "url": "https://agenciadenoticias.ibge.gov.br/agencia-rss.xml",
+  "capturado_em": "2026-11-30T23:03:12.668Z",
+  "status": 403,
+  "url_final": "https://agenciadenoticias.ibge.gov.br/agencia-rss.xml",
+  "redirecionou": false,
+  "bytes": 5710,
+  "truncado": false,
+  "ms": 246,
+  "headers": {
+    "content-type": "text/html; charset=UTF-8",
+    "content-encoding": "gzip",
+    "server": "cloudflare"
+  }
+}

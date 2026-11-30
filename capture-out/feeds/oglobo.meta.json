@@ -1,0 +1,18 @@
+{
+  "id": "oglobo",
+  "url": "https://oglobo.globo.com/rss.xml",
+  "capturado_em": "2026-11-30T23:02:23.280Z",
+  "status": 200,
+  "url_final": "https://oglobo.globo.com/rss.xml",
+  "redirecionou": false,
+  "bytes": 403,
+  "truncado": false,
+  "ms": 1870,
+  "headers": {
+    "content-type": "application/xml",
+    "content-length": "269",
+    "content-encoding": "gzip",
+    "last-modified": "Thu, 03 Apr 2025 00:29:55 GMT",
+    "cache-control": "public, max-age=3600"
+  }
+}

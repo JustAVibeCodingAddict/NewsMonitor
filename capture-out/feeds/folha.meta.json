@@ -1,0 +1,19 @@
+{
+  "id": "folha",
+  "url": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml",
+  "capturado_em": "2026-11-30T23:02:08.406Z",
+  "status": 200,
+  "url_final": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml",
+  "redirecionou": false,
+  "bytes": 122421,
+  "truncado": false,
+  "ms": 1211,
+  "headers": {
+    "content-type": "text/xml",
+    "content-encoding": "br",
+    "etag": "W/\"e8f806-1de35-6618663320b80\"",
+    "last-modified": "Mon, 30 Nov 2026 23:01:18 GMT",
+    "cache-control": "max-age=60",
+    "server": "nginx"
+  }
+}

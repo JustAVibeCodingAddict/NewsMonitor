@@ -1,0 +1,20 @@
+{
+  "id": "aljazeera",
+  "url": "https://www.aljazeera.com/xml/rss/all.xml",
+  "capturado_em": "2026-11-30T23:02:36.059Z",
+  "status": 200,
+  "url_final": "https://www.aljazeera.com/xml/rss/all.xml",
+  "redirecionou": false,
+  "bytes": 17215,
+  "truncado": false,
+  "ms": 189,
+  "headers": {
+    "content-type": "application/rss+xml; charset=UTF-8",
+    "content-length": "4183",
+    "content-encoding": "gzip",
+    "etag": "W/\"c0c62a113ec47b8a8cae6ddddc9ae3c9\"",
+    "last-modified": "Mon, 30 Nov 2026 22:30:04 GMT",
+    "cache-control": "max-age=300, must-revalidate",
+    "server": "nginx"
+  }
+}

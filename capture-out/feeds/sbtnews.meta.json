@@ -1,0 +1,16 @@
+{
+  "id": "sbtnews",
+  "url": "https://sbtnews.sbt.com.br/feed",
+  "capturado_em": "2026-11-30T23:02:30.330Z",
+  "status": 404,
+  "url_final": "https://sbtnews.sbt.com.br/feed",
+  "redirecionou": false,
+  "bytes": 114692,
+  "truncado": false,
+  "ms": 811,
+  "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "content-encoding": "gzip",
+    "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate"
+  }
+}

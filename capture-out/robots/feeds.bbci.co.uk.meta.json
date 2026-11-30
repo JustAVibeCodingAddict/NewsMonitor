@@ -1,0 +1,20 @@
+{
+  "id": "feeds.bbci.co.uk",
+  "url": "https://feeds.bbci.co.uk/robots.txt",
+  "capturado_em": "2026-11-30T23:03:20.378Z",
+  "status": 200,
+  "url_final": "https://feeds.bbci.co.uk/robots.txt",
+  "redirecionou": false,
+  "bytes": 904,
+  "truncado": false,
+  "ms": 268,
+  "headers": {
+    "content-type": "text/plain",
+    "content-length": "389",
+    "content-encoding": "gzip",
+    "etag": "\"528f2bd6544cfa651f0996e45bde5007\"",
+    "last-modified": "Tue, 21 Apr 2026 05:46:29 GMT",
+    "cache-control": "public, max-age=2320",
+    "server": "nginx"
+  }
+}

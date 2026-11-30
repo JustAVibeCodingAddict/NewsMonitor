@@ -1,0 +1,20 @@
+{
+  "id": "agenciabrasil",
+  "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
+  "capturado_em": "2026-11-30T23:02:51.854Z",
+  "status": 200,
+  "url_final": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
+  "redirecionou": false,
+  "bytes": 74736,
+  "truncado": false,
+  "ms": 443,
+  "headers": {
+    "content-type": "application/rss+xml; charset=utf-8",
+    "content-length": "20868",
+    "content-encoding": "gzip",
+    "etag": "\"1796079509-1\"",
+    "last-modified": "Mon, 30 Nov 2026 22:58:29 GMT",
+    "cache-control": "max-age=0, no-cache, no-store",
+    "server": "nginx"
+  }
+}

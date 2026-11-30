@@ -1,0 +1,16 @@
+{
+  "id": "senado-chute1",
+  "url": "https://www12.senado.leg.br/noticias/rss",
+  "capturado_em": "2026-11-30T23:03:05.028Z",
+  "status": 200,
+  "url_final": "https://www12.senado.leg.br/noticias/rss",
+  "redirecionou": false,
+  "bytes": 26620,
+  "truncado": false,
+  "ms": 1595,
+  "headers": {
+    "content-type": "text/xml;charset=utf-8",
+    "content-length": "26620",
+    "server": "nginx"
+  }
+}

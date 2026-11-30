@@ -1,0 +1,18 @@
+{
+  "id": "www.euronews.com",
+  "url": "https://www.euronews.com/robots.txt",
+  "capturado_em": "2026-11-30T23:03:32.841Z",
+  "status": 200,
+  "url_final": "https://www.euronews.com/robots.txt",
+  "redirecionou": false,
+  "bytes": 2461,
+  "truncado": false,
+  "ms": 77,
+  "headers": {
+    "content-type": "text/plain; charset=UTF-8",
+    "content-length": "472",
+    "content-encoding": "br",
+    "etag": "\"7f93129000c3fd6ad513b9f74a8a088a-br\"",
+    "cache-control": "max-age=600, public"
+  }
+}

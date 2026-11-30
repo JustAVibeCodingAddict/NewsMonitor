@@ -1,0 +1,20 @@
+{
+  "id": "r7",
+  "url": "https://noticias.r7.com/feed.xml",
+  "capturado_em": "2026-11-30T23:02:21.330Z",
+  "status": 404,
+  "url_final": "https://noticias.r7.com/feed.xml",
+  "redirecionou": false,
+  "bytes": 1867728,
+  "truncado": true,
+  "ms": 449,
+  "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "content-length": "185614",
+    "content-encoding": "gzip",
+    "etag": "W/\"1c7fd0-6t5HClmOZbTwyhyOcloON3Y7Xlc\"",
+    "last-modified": "Mon, 30 Nov 2026 23:01:38 GMT",
+    "cache-control": "private, max-age=60",
+    "server": "openresty"
+  }
+}

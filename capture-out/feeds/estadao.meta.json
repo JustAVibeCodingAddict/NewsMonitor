@@ -1,0 +1,20 @@
+{
+  "id": "estadao",
+  "url": "https://www.estadao.com.br/rss/",
+  "capturado_em": "2026-11-30T23:02:19.287Z",
+  "status": 404,
+  "url_final": "https://www.estadao.com.br/rss/",
+  "redirecionou": false,
+  "bytes": 446619,
+  "truncado": true,
+  "ms": 541,
+  "headers": {
+    "content-type": "text/html; charset=utf-8",
+    "content-length": "94678",
+    "content-encoding": "gzip",
+    "etag": "W/\"6d09b-8Qw72BgRAecN8A78O0OentMJjyg\"",
+    "last-modified": "Mon, 30 Nov 2026 23:01:16 GMT",
+    "cache-control": "private, max-age=60",
+    "server": "openresty"
+  }
+}

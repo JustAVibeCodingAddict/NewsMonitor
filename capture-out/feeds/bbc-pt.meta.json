@@ -1,0 +1,18 @@
+{
+  "id": "bbc-pt",
+  "url": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+  "capturado_em": "2026-11-30T23:02:13.520Z",
+  "status": 200,
+  "url_final": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+  "redirecionou": false,
+  "bytes": 26508,
+  "truncado": false,
+  "ms": 250,
+  "headers": {
+    "content-type": "text/xml; charset=utf-8",
+    "content-length": "6865",
+    "content-encoding": "gzip",
+    "cache-control": "public, max-age=3",
+    "server": "Belfrage"
+  }
+}

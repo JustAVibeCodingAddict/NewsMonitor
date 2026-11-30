@@ -1,0 +1,19 @@
+{
+  "id": "euronews",
+  "url": "https://www.euronews.com/rss",
+  "capturado_em": "2026-11-30T23:02:43.155Z",
+  "status": 200,
+  "url_final": "https://www.euronews.com/rss",
+  "redirecionou": false,
+  "bytes": 33166,
+  "truncado": false,
+  "ms": 128,
+  "headers": {
+    "content-type": "text/xml; charset=UTF-8",
+    "content-length": "8705",
+    "content-encoding": "br",
+    "etag": "\"be7f6c886373008897a4b72f4ec03cd5-br\"",
+    "last-modified": "Mon, 30 Nov 2026 22:01:03 GMT",
+    "cache-control": "max-age=60, public"
+  }
+}

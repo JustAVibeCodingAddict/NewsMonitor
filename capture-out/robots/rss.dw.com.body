@@ -1,0 +1,11 @@
+User-agent: Yahoo! Slurp
+User-agent: Yahoo!
+User-agent: psbot/0.1
+User-agent: msnbot/1.0
+User-agent: Baiduspider+
+User-agent: Ask Jeeves/Teoma
+User-agent: MJ12bot/v1.0.5
+Disallow: /
+
+User-agent: Googlebot
+Disallow:

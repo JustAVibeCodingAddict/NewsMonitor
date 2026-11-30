@@ -1,0 +1,1849 @@
+<style>
+* {
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box;
+}
+
+body {
+		font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+		color: #333;
+		line-height: 1.6;
+}
+/* GERAL ajuste de correcao */
+.g-chamada__retranca {
+	font-size: 0.875rem !important ;
+	color: #5F5F5E !important;
+	text-transform: uppercase !important;
+	margin-bottom: 4px !important;
+}
+.g-chamada__imagem {
+	margin-bottom: 4px !important;
+}
+.noticias-principais-conteiner, .secao-bloco-noticias-imagem-1, .secao-bloco-noticias-imagem-2, .secao-bloco-noticias-especial, .eh-noticias-institucionais {
+	margin-bottom: 32px !important;
+}
+.noticias-conteiner {
+	margin-top: 32px !important;
+}
+/* TÍTULOS DE SEÇÃO */
+.ds-titulo-secao {
+	border-bottom: 1px solid #dfdfdf;
+	font-size: 1.563rem;
+	font-weight: 600;
+	line-height: 1.36;
+	margin-bottom: 1rem;
+	margin-top: 1.5625rem !important;
+	text-transform: uppercase;
+	text-decoration: none;
+}
+.ds-titulo-secao__texto {
+		display: inline-block;
+}
+.ds-titulo-secao__texto, .linha-abaixo-texto-titulo {
+	padding-bottom: .5rem;
+	position: relative;
+}
+.ds-titulo-secao__link, .ds-titulo-subsecao__link:not(.ds-titulo-subsecao__collapsible-trigger), .icone-link-cabecalho {
+		align-items: center;
+		display: flex;
+		gap: .5rem;
+}
+.ds-titulo-secao:has(.ds-titulo-secao__link:hover) .ds-titulo-secao__link {
+	text-decoration: none;
+}
+.ds-titulo-secao__link:after {
+	color: #26704f;
+	content: "\F0A9";
+	display: inline-block;
+	font-family: Font Awesome\ 5 Free;
+	font-size: 1.0625rem;
+	font-weight: 900;
+	line-height: 1;
+	transform: rotate(315deg) translate(2px, -1px);
+}
+.ds-titulo-secao__texto:after {
+	background: linear-gradient(to right, #000 30%, #363636 30%);
+	bottom: -1px;
+	content: "";
+	height: 1px;
+	left: 0;
+	position: absolute;
+	right: 0;
+}
+.linha-abaixo-texto-titulo:after {
+	background-color: #363636;
+	bottom: -1px;
+	content: "";
+	height: 1px;
+	left: 0;
+	position: absolute;
+	right: 0;
+}
+.ds-titulo-secao__texto:after {
+		background: linear-gradient(to right, #000 30%, #363636 30%);
+		bottom: -1px;
+		content: "";
+		height: 1px;
+		left: 0;
+		position: absolute;
+		right: 0;
+}
+.linha-abaixo-texto-titulo:after {
+		background-color: #363636;
+		bottom: -1px;
+		content: "";
+		height: 1px;
+		left: 0;
+		position: absolute;
+		right: 0;
+}
+
+/* ÚLTIMAS NOTÍCIAS */
+.agencia-ultimas, #eh-ultimas-noticias-container .veja-mais__item {
+	font-weight: bold;
+}
+.ultimas-noticias__titulo {
+		font-weight: bold;
+		font-size: 1.125rem !important;
+		padding-left: 16px !important;
+		padding-right: 16px !important;
+	}
+.ultimas-noticias .l-lista-noticias {
+		padding-left: 16px !important;
+		padding-right: 16px !important;
+	}
+.ultimas-noticias__mais {
+	padding: 0 1rem .6rem !important;
+}
+
+/* DEBATES */
+.secao-bloco-noticias-imagem-2 .ds-titulo-secao {
+    border-bottom: 1px solid transparent;
+    border-image: linear-gradient(to right, #000 14%, #dfdfdf 14%) 1;
+}
+.secao-bloco-noticias-imagem-2 .l-grid__item {
+	margin-bottom: 16px !important;
+}
+
+/* MAIS DESTAQUES */
+.secao-bloco-noticias-especial .l-grid__item:first-child  {
+	margin-bottom: 16px !important;
+}
+.mais-destaques__side .g-chamada:first-child {
+	margin-bottom: 48px !important;
+}
+
+/* CÂMARA APROVA */
+.noticias-conteiner .g-chamada {
+	border-top: none !important;
+}
+.secao-bloco-noticias-imagem-1 .l-grid__item:first-child .g-chamada{
+	padding-top: 0 !important;
+}
+
+/* CONTEÚDO ESPECIAL */
+.conteudo-especial h3 {
+	font-size: 1.125rem !important;
+}
+.secao-bloco-noticias-especial .g-chamada {
+	margin-top: 16px !important;
+	margin-bottom: 16px !important;
+}
+
+/* MAIS DESTAQUES */
+.mais-destaques__side .g-chamada:first-child {
+	margin-bottom: 16px !important;
+}
+.mais-destaques__side {
+	margin-bottom: 16px !important;
+}
+
+.l-grid.l-grid--lg-3-3-3-3 {
+	margin-top: 16px !important;
+}
+/* NOTÍCIAS INSTITUCIONAIS */
+.eh-noticias-institucionais-titulo {
+		font-size: 1rem;
+		font-weight: 400;
+		line-height: 1.5;
+		color: #333;
+		text-decoration: none;
+}
+
+/* OCULTAR CRÉDITOS DE IMAGEM NO HOVER */
+.midia-creditos,
+.image-container .midia-creditos,
+.g-chamada .midia-creditos,
+.g-chamada__imagem-creditos {
+	display: none !important;
+	visibility: hidden !important;
+}
+
+/* Responsividade para diferentes dispositivos */
+
+/* Mobile extra pequeno (até 576px) */
+@media (max-width: 575.98px) {
+	/* sections */
+	.noticias-principais-conteiner, .secao-bloco-noticias-imagem-1, .secao-bloco-noticias-imagem-2, .secao-bloco-noticias-especial, .eh-noticias-institucionais {
+		margin-bottom: 24px !important;
+	}
+	.ds-titulo-secao {
+		font-size: 1.25rem;
+	}
+	.g-chamada--manchete {
+		margin-top: 11px !important;
+	}
+	.g-chamada--manchete .g-chamada__titulo {
+		font-weight: 900  !important;
+	}
+	.g-chamada--manchete img,
+	.g-chamada--manchete iframe,
+	.g-chamada--manchete video {
+		padding-left: 8px;
+		padding-right: 8px;
+		margin-bottom: 4px !important;
+		max-width: 100% !important;
+		height: auto !important;
+	}
+	.g-chamada--manchete iframe {
+		aspect-ratio: 16 / 9;
+	}
+	.g-chamada--manchete .embed-responsive {
+		padding-left: 8px;
+		padding-right: 8px;
+		margin-bottom: 4px !important;
+	}
+	.g-chamada--manchete .g-chamada__titulo {
+		font-size: 1.375rem !important;
+	}
+	.eh-noticias-institucionais .l-grid__item {
+		margin-bottom: 16px !important;
+	}
+	.eh-noticias-institucionais .l-grid__item:last-child {
+		margin-bottom: 0 !important;
+	}
+	/* Debates */
+	.secao-bloco-noticias-imagem-2 .g-l-chamada-lateral-xs__imagem, .secao-bloco-noticias-imagem-2 .g-l-chamada-lateral-xs__texto {
+		flex: none !important;
+		max-width: none !important;
+	}
+	.secao-bloco-noticias-imagem-2 .g-l-chamada-lateral-xs__texto {
+		padding-left: 0 !important;
+	}
+	/* Câmara aprova */
+	.secao-bloco-noticias-imagem-1 .l-grid__item {
+		margin-bottom: 16px !important;
+	}
+	.secao-bloco-noticias-imagem-1 .l-grid__item:last-child {
+		margin-bottom: 0 !important;
+	}
+}
+/* Mobile (576px até 767.98px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+	/* sections */
+	.noticias-principais-conteiner, .secao-bloco-noticias-imagem-1, .secao-bloco-noticias-imagem-2, .secao-bloco-noticias-especial, .eh-noticias-institucionais {
+		margin-bottom: 24px !important;
+	}
+		.ds-titulo-secao {
+		font-size: 1.25rem;
+	}
+		.g-chamada--manchete {
+		margin-top: 11px !important;
+	}
+		.g-chamada--manchete .g-chamada__titulo {
+		font-weight: 900  !important;
+	}
+	.g-chamada--manchete img,
+	.g-chamada--manchete iframe,
+	.g-chamada--manchete video {
+		padding-left: 8px;
+		padding-right: 8px;
+		margin-bottom: 4px !important;
+		max-width: 100% !important;
+		height: auto !important;
+	}
+	.g-chamada--manchete iframe {
+		aspect-ratio: 16 / 9;
+	}
+	.g-chamada--manchete .embed-responsive {
+		padding-left: 8px;
+		padding-right: 8px;
+		margin-bottom: 4px !important;
+	}
+	.g-chamada--manchete .g-chamada__titulo {
+		font-size: 1.375rem !important;
+	}
+	.eh-noticias-institucionais .l-grid__item {
+		margin-bottom: 16px !important;
+	}
+	.eh-noticias-institucionais .l-grid__item:last-child {
+		margin-bottom: 0 !important;
+	}
+	/* Debates */
+	.secao-bloco-noticias-imagem-2 .g-l-chamada-lateral-xs__imagem, .secao-bloco-noticias-imagem-2 .g-l-chamada-lateral-xs__texto {
+		flex: none !important;
+		max-width: none !important;
+	}
+	.secao-bloco-noticias-imagem-2 .g-l-chamada-lateral-xs__texto {
+		padding-left: 0 !important;
+	}
+	/* Câmara aprova */
+	.secao-bloco-noticias-imagem-1 .l-grid__item {
+		margin-bottom: 16px !important;
+	}
+	.secao-bloco-noticias-imagem-1 .l-grid__item:last-child {
+		margin-bottom: 0 !important;
+	}
+}
+
+</style>
+
+
+<!doctype html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="pt-br"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8" lang="pt-br"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9" lang="pt-br"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js" lang="pt-br">
+<!--<![endif]-->
+
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="facebook-domain-verification" content="bxxobfdomarwwsu1tu7b9wv9oy0gw2" />
+  
+  <title>
+      Agência Câmara de Notícias - Portal da Câmara dos Deputados
+  </title>
+  <meta name="description" content="Saiba tudo que acontece no Plenário e nas comissões">
+  
+  <meta name="msapplication-TileColor" content="#00a300">
+  <meta name="msapplication-TileImage" content="https://www.camara.leg.br/tema/mstile-144x144.png">
+  <meta name="theme-color" content="#009e49">
+  
+  
+  <meta itemprop="name" content="Notícias da Câmara dos Deputados" />
+  
+  <meta itemprop="description" content="Saiba tudo que acontece no Plenário e nas comissões" />
+  
+  <meta itemprop="image" content="https://www.camara.leg.br/tema/assets/images/imagens-compartilhamento/noticias.jpg" />
+  
+  <meta itemprop="url" content="https://www.camara.leg.br//noticias" />
+  
+  <meta property="og:site_name" content="Portal da Câmara dos Deputados" />
+  <meta property="fb:app_id" content="305358806340223" />
+  
+  <meta property="og:title" content="Notícias da Câmara dos Deputados" />
+  
+  <meta property="og:description" content="Saiba tudo que acontece no Plenário e nas comissões">
+  
+  <meta property="og:url" content="https://www.camara.leg.br//noticias" />
+  
+  <meta property="og:type" content="website" />
+  
+  <meta property="og:image:secure_url" content="https://www.camara.leg.br/tema/assets/images/imagens-compartilhamento/noticias.jpg" />
+  
+      <meta property="og:image" content="https://www.camara.leg.br/tema/assets/images/imagens-compartilhamento/noticias.jpg" />
+  <meta name="twitter:card" content="summary" />
+  
+  <meta name="twitter:title" content="Notícias da Câmara dos Deputados" />
+  
+  <meta name="twitter:description" content="Saiba tudo que acontece no Plenário e nas comissões" />
+  
+  <meta name="twitter:image" content="https://www.camara.leg.br/tema/assets/images/imagens-compartilhamento/noticias.jpg" />
+  
+  
+  
+  
+
+  <link rel="apple-touch-icon" href="https://www.camara.leg.br/tema/apple-touch-icon.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="https://www.camara.leg.br/tema/apple-touch-icon-152x152.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="https://www.camara.leg.br/tema/apple-touch-icon-180x180.png">
+  <link rel="apple-touch-icon-precomposed" href="https://www.camara.leg.br/tema/apple-touch-icon-precomposed.png">
+  <link rel="apple-touch-icon-precomposed" sizes="152x152" href="https://www.camara.leg.br/tema/apple-touch-icon-152x152-precomposed.png">
+  <link rel="apple-touch-icon-precomposed" sizes="180x180" href="https://www.camara.leg.br/tema/apple-touch-icon-180x180-precomposed.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="https://www.camara.leg.br/tema/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="https://www.camara.leg.br/tema/favicon-16x16.png">
+  <link rel="manifest" href="https://www.camara.leg.br/tema/site.webmanifest">
+  <link rel="mask-icon" href="https://www.camara.leg.br/tema/safari-pinned-tab.svg" color="#009e49">
+  <link rel="stylesheet" rel="preload" as="style" href="https://www.camara.leg.br/tema/global/vendor-bundle.css">
+  <link rel="stylesheet" rel="preload" as="style" href="https://www.camara.leg.br/tema/global/camara-custom.css">
+
+<link rel="stylesheet" href="https://www.camara.leg.br/tema/comunicacao/noticias.css">
+
+  <style type="text/css">
+    /* Regra geral para no-fouc */
+    .js .u-no-fouc {
+      visibility: hidden;
+      opacity: 0
+    }
+
+    /* Elementos no-fouc que não podem ocupar espaço durante a carga da página */
+    .js .u-no-fouc--no-size {
+      display: none
+    }
+  </style>
+  <script type="text/javascript">
+    // Concatena a classe 'js' à tag html
+    document.documentElement.className += ' js';
+  </script>
+
+</head>
+
+<body>
+  <div class="js-mmenu-container">
+    <header class="l-cabecalho-portal" role="banner">
+      <ul aria-label="Acesso direto" class="acesso-direto">
+        <!-- Links para saltar diretamente para áreas importantes da página accesskey 2 = conteúdo e 3 = navegação -->
+        <li><a class="acesso-direto__link" href="#main-content" accesskey="2">Ir ao conteúdo</a></li>
+        <li><a class="acesso-direto__link" href="#main-nav" accesskey="3">Ir à navegação principal</a></li>
+      </ul>
+    
+      <!--[if lte IE 9]>
+        <p class="browserupgrade">Você está usando um navegador <strong>defasado</strong>. Por favor, <a href="https://browsehappy.com/">atualize seu navegador</a> para melhorar sua experiência e sua segurança.</p>
+        <![endif]-->
+    
+      <div class="nav-top">
+        <div class="container nav-top--container">
+          <a href="https://www.camara.leg.br" class="logo-camara" accesskey="1"><span class="sr-only">Página inicial</span></a>
+    
+        <div class="nav-top__palacio">
+    
+        </div>
+        
+        <div class="nav-top__menu-superior">
+          <ul aria-label="Ferramentas de apoio" class="links-apoio ">
+              <li class="links-apoio__item links-apoio__item--acessibilidade"><a href="https://www2.camara.leg.br/acessibilidade/recursos-de-acessibilidade" accesskey="0">Acessibilidade</a></li>
+              <li class="links-apoio__item links-apoio__item--faleconosco"><a href="https://www.camara.leg.br/fale-conosco" accesskey="9">Fale Conosco</a></li>
+          </ul>
+          <ul class="orgaos-parceiros" aria-label="Órgãos parceiros">
+            <li class="orgaos-parceiros__item orgaos-parceiros__item--congresso"><a
+                href="http://www.congressonacional.leg.br"><span>Congresso</span></a></li>
+            <li class="orgaos-parceiros__item orgaos-parceiros__item--senado"><a
+                href="http://www.senado.leg.br"><span>Senado</span></a></li>
+          </ul>
+    
+          <div class="lista-idiomas">
+              <button class="botao-idioma-topo" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" data-offset="4,0">
+                  <span class="botao-idioma-topo__sigla">PT</span>
+              </button>
+          
+              <ul class="dropdown-menu dropdown-menu-right l-lista-idiomas" aria-label="Idioma">
+                  <li class="l-lista-idiomas__item">
+                      <a href="https://www2.camara.leg.br/english" class="idioma-topo">
+                          <span class="idioma-topo__bandeira idioma-topo__bandeira--ingles" aria-hidden="true"></span>
+                          <span class="idioma-topo__nome">English</span>
+                          <span class="idioma-topo__sigla">EN</span>
+                      </a>
+                  </li>
+                  <li class="l-lista-idiomas__item">
+                      <a href="https://www2.camara.leg.br/espanol" class="idioma-topo">
+                          <span class="idioma-topo__bandeira idioma-topo__bandeira--espanhol" aria-hidden="true"></span>
+                          <span class="idioma-topo__nome">Español</span>
+                          <span class="idioma-topo__sigla">ES</span>            
+                      </a>
+                  </li>
+              </ul>
+          </div>
+            <a href="https://www.camara.leg.br/login" class="btn nav-top__botao-entrar">Entrar</a>
+        </div>
+        </div>
+      </div>
+    
+      <nav class="menu-global navbar navbar-expand-lg" role="navigation" aria-label="Navegação principal" id="menuglobal">
+        <div class="container menu-global--container">
+    
+          <!-- icone menu -->
+          <a href="#navbarportal" class="menu-global--btnmenu navbar-toggler"
+            aria-label="Navegação principal - abrir/fechar">
+            <span class="menu-global--icon"></span>
+          </a>
+    
+          <!-- icone busca -->
+          <button class="menu-global--btnsearch" type="button" data-toggle="collapse" data-target="#buscaportal"
+            aria-controls="buscaportal" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="fa fa-search"></span>
+          </button>
+    
+          <div class="js-mmenu u-no-fouc u-no-fouc--no-size" id="navbarportal">
+            <ul aria-label="Navegação Principal" id="main-nav" class="">
+                <li class="">
+                  <span class="menu-global__item-temas" id="temas">Assuntos</span>
+                  <ul class="" aria-labelledby="temas">
+                      <li class=""><a href="https://www.camara.leg.br/assuntos/agropecuaria">Agropecuária</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/assuntos/cidades-e-transportes">Cidades e transportes</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/assuntos/ciencia-tecnologia-e-comunicacoes">Ciência, tecnologia e comunicações</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/assuntos/consumidor">Consumidor</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/assuntos/direitos-humanos">Direitos humanos</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/assuntos/economia">Economia</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/assuntos/educacao-cultura-e-esportes">Educação, cultura e esportes</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/assuntos/meio-ambiente-e-energia">Meio ambiente e energia</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/assuntos/politica-e-administracao-publica">Política e administração pública</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/assuntos/relacoes-exteriores">Relações exteriores</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/assuntos/saude">Saúde</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/assuntos/seguranca">Segurança</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/assuntos/trabalho-previdencia-e-assistencia">Trabalho, previdência e assistência</a></li>
+                  </ul>
+                </li>
+                <li class="">
+                  <span class="menu-global__item-institucional" id="institucional">Institucional</span>
+                  <ul class="" aria-labelledby="institucional">
+                      <li class=""><a href="https://www.camara.leg.br/agenda">Agenda</a></li>
+                      <li class=""><a href="https://www2.camara.leg.br/transparencia/servicos-ao-cidadao">Serviços</a></li>
+                      <li class=""><a href="https://www2.camara.leg.br/a-camara/estruturaadm/mesa/presidencia">Presidência</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/biblioteca-e-publicacoes/">Biblioteca e publicações</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/escola-da-camara/">Escola da Câmara</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/papel-e-estrutura/">Papel e estrutura</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/historia-e-arquivo/">História e arquivo</a></li>
+                      <li class=""><a href="https://www2.camara.leg.br/a-camara/visiteacamara">Visite</a></li>
+                  </ul>
+                </li>
+                <li class="">
+                  <span class="menu-global__item-deputados" id="deputados">Deputados</span>
+                  <ul class="" aria-labelledby="deputados">
+                      <li class=""><a href="https://www.camara.leg.br/deputados/quem-sao">Quem são</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/deputados/liderancas-e-bancadas-partidarias">Lideranças e bancadas</a></li>
+                      <li class=""><a href="https://www2.camara.leg.br/deputados/frentes-e-grupos-parlamentares">Frentes e grupos parlamentares</a></li>
+                  </ul>
+                </li>
+                <li class="">
+                  <span class="menu-global__item-atvlegislativa" id="atvlegislativa">Atividade Legislativa</span>
+                  <ul class="" aria-labelledby="atvlegislativa">
+                      <li class=""><a href="https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada">Propostas legislativas</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/plenario">Plenário</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/comissoes">Comissões</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/sessoesereunioes">Sessões e reuniões</a></li>
+                      <li class=""><a href="https://www2.camara.leg.br/atividade-legislativa/estudos-e-notas-tecnicas">Estudos legislativos</a></li>
+                      <li class=""><a href="https://www2.camara.leg.br/atividade-legislativa/orcamento-da-uniao">Orçamento da União</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/legislacao">Legislação</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/entenda-o-processo-legislativo/">Entenda o processo legislativo</a></li>
+                      <li class=""><a href="https://www2.camara.leg.br/atividade-legislativa/participe">Participe</a></li>
+                  </ul>
+                </li>
+                <li class="">
+                  <span class="menu-global__item-comunicacao" id="comunicacao">Comunicação</span>
+                  <ul class="" aria-labelledby="comunicacao">
+                      <li class=""><a href="https://www.camara.leg.br/noticias">Agência Câmara de Notícias</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/radio">Rádio Câmara</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/tv">TV Câmara</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/banco-imagens">Banco de Imagens</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/assessoria-de-imprensa">Assessoria de Imprensa</a></li>
+                      <li class=""><a href="https://www.camara.leg.br/comprove">Comprove uma notícia</a></li>
+                  </ul>
+                </li>
+                <li class="">
+                  <span class="menu-global__item-transprestcontas" id="transprestcontas">Transparência e prestação de contas</span>
+                  <ul class="" aria-labelledby="transprestcontas">
+                      <li class=""><a href="https://www.camara.leg.br/transparencia/">Transparência</a></li>
+                      <li class=""><a href="https://www2.camara.leg.br/transparencia/prestacao-de-contas">Prestação de contas</a></li>
+                      <li class=""><a href="https://dadosabertos.camara.leg.br/">Dados abertos</a></li>
+                  </ul>
+                </li>
+            </ul>
+          </div>
+    
+          <div class="collapse box-search" id="buscaportal">
+            <form role="search" accesskey="4" class="box-search__busca form-inline" method="get"
+              action="https://www.camara.leg.br/busca-geral">
+              <label for="termo-busca-geral" class="sr-only box-search__label">Pesquise no Portal da Câmara</label>
+              <input class="form-control box-search__campo" type="search" name="termo" id="termo-busca-geral"
+                placeholder="Buscar" aria-label="Search">
+              <button class="btn sr-only box-search__botao" type="submit">Buscar</button>
+              <!-- Colque aqui a estrutura de seu formulário de busca -->
+            </form>
+          </div>
+        </div>
+      </nav>
+    
+    </header>
+
+    <main role="main" id="main-content">
+      <!-- Os cabeçalhos devem aparecer nesta área -->
+        <div class="container largest-container">
+            <nav aria-label="Onde estou">
+                <ol class="breadcrumb portal-breadcrumbs">
+                    <li class="breadcrumb-item"><a href="/">Início</a></li>
+                    <li class="breadcrumb-item">
+                            <a href="https://www2.camara.leg.br/comunicacao">
+                        Comunicação
+                            </a>
+                    </li>
+
+                    <li class="breadcrumb-item active" aria-current="page">Esta página</li>
+                </ol>
+            </nav>
+        </div>
+
+        <div class="g-contexto-compartilhamento u-template-breadcrumbs
+            
+            ">
+        </div>
+
+        <div class="l-identificacao-landing">
+            <div class="container">
+                <h1 class="titulo-landing">
+                        Agência Câmara de Notícias
+                </h1>
+                    <a role="button" data-toggle="collapse" aria-expanded="false" href="#js-nesta-secao" class="nesta-secao collapsed">
+                        <span class="fas fa-bars nesta-secao__icone-menu" aria-hidden="true"></span>
+                        <span>MENU DESTA SEÇÃO</span>
+                        <span class="nesta-secao__icon"></span>
+                    </a>
+                    <div id="js-nesta-secao" class="collapse">
+                        <ul class="localnav">
+                                <li class="localnav__item">
+                                    <a class="localnav__link" href="https://www.camara.leg.br/banco-imagens" >Banco de imagens</a>
+                                </li>
+                                <li class="localnav__item">
+                                    <a class="localnav__link" href="https://www.camara.leg.br/boletins/noticias/siga" >Siga notícias por tema</a>
+                                </li>
+                                <li class="localnav__item">
+                                    <a class="localnav__link" href="https://www.camara.leg.br/noticias/rss" >RSS</a>
+                                </li>
+                                <li class="localnav__item">
+                                    <a class="localnav__link" href="https://www.camara.leg.br/noticias/ultimas/noticias?tipo&#x3D;institucional" >Notícias institucionais</a>
+                                </li>
+                                <li class="localnav__item">
+                                    <a class="localnav__link" href="https://www2.camara.leg.br/comunicacao/politica-de-comunicacao" >Política de Comunicação</a>
+                                </li>
+                        </ul>
+                    </div>
+            </div>
+        </div>
+        <div class="g-contexto-compartilhamento
+            
+            ">
+        </div>
+
+
+
+
+<div class="noticias-conteiner">
+
+  <section id="eh-noticias-destaque-topo-container" class="secao-hot-call eh-destaque-topo-container"></section>
+
+  <section class="noticias-principais-conteiner" id="noticias-principais">
+
+    <div class="container">
+
+      <h2 class="sr-only">Notícias principais</h2>
+
+      <div class="l-grid l-grid--lg-6-3-3">
+
+        <div class="l-grid__item">
+
+          <article id="eh-1" class="g-chamada g-chamada--manchete">
+
+
+            <a id="eh-midia-1" class="midia-wrapper">
+              <img id="eh-imagem-1" class="g-chamada__imagem" src="https://www.camara.leg.br/midias/image/2026/11/dep-eurides-oliveira-768x452.jpg" alt="Texto Alternativo" style="display: block;" title="">
+            </a>
+
+            <div id="eh-responsive-1" class="embed-responsive" style="padding-bottom: 60.5%; display: none;">
+              <iframe id="eh-youtube-1" src="" allowfullscreen="" style="display: none;"></iframe>
+
+              <video id="eh-video-1" class="" controls="" poster="" preload="metadata" style="width: 100%; height: 100%; display: none;" src="">
+                <source src="" type="video/mp4;codecs="avc1.4D401E, mp4a.40.2"">
+              </video>
+            </div>
+
+            <span id="eh-tema-1" class="g-chamada__retranca text-uppercase">Administração Pública</span>
+
+            <h3 class="g-chamada__titulo">
+              <a id="eh-link-1" class="g-chamada__titulo-link" href="https://www.camara.leg.br/noticias/1324108-camara-cancela-atividades-legislativas-desta-segunda-e-terca-feira"><qb-highlighter style="display: none;"><qb-div spellcheck="false" class="qb-highlighter__wrapper" style="width: 603.027px !important; height: 78.75px !important; transform: none !important; transform-origin: 0px 0px !important; zoom: 1 !important; margin-top: -2.5px !important;"><qb-div class="qb-highlighter__scroll-element" style="top: 0px !important; left: 0px !important; width: 603px !important; height: 78.75px !important;"><canvas class="qb-highlighter__canvas" width="178" height="41" style="display: none; top: 38px !important; left: 194px !important;"></canvas></qb-div></qb-div></qb-highlighter><qb-highlighter style="display: none;"><qb-div spellcheck="false" class="qb-highlighter__wrapper" style="width: 566.688px !important; height: 116px !important; transform: none !important; transform-origin: 0px 0px !important; zoom: 1 !important; margin-top: -2px !important;"><qb-div class="qb-highlighter__scroll-element" style="top: 0px !important; left: 0px !important; width: 566.688px !important; height: 116px !important;"><canvas class="qb-highlighter__canvas" width="184" height="41" style="display: none; top: 75px !important; left: 0px !important;"></canvas></qb-div></qb-div></qb-highlighter><qb-highlighter style="display: none;"><qb-div spellcheck="false" class="qb-highlighter__wrapper" style="width: 585.703px !important; height: 116px !important; transform: none !important; transform-origin: 0px 0px !important; zoom: 1 !important; margin-top: -2px !important;"><qb-div class="qb-highlighter__scroll-element" style="top: 0px !important; left: 0px !important; width: 585.703px !important; height: 116px !important;"><canvas class="qb-highlighter__canvas" width="135" height="41" style="display: none; top: 75px !important; left: 161px !important;"></canvas></qb-div></qb-div></qb-highlighter><span id="eh-titulo-1" data-qb-tmp-id="lt-582596" spellcheck="false" data-gramm="false">Câmara cancela atividades legislativas desta segunda e terça-feira</span></a>
+            </h3>
+
+          </article>
+
+          <div class="l-grid l-grid--lg-6-6">
+
+            <div class="l-grid__item">
+
+              <article id="eh-2" class="g-chamada">
+                <span id="eh-tema-2" class="g-chamada__retranca text-uppercase">Administração Pública</span>
+
+
+                <h3 class="g-chamada__titulo">
+                  <a id="eh-link-2" class="g-chamada__titulo-link" href="https://www.camara.leg.br/noticias/1323916-morre-aos-74-anos-o-deputado-eunicio-oliveira-ex-senador-e-ex-presidente-do-congresso-nacional"><qb-highlighter style="display: none;"><qb-div spellcheck="false" class="qb-highlighter__wrapper" style="width: 271.059px !important; height: 76.6667px !important; transform: none !important; transform-origin: 0px 0px !important; zoom: 1 !important; margin-top: -1.11108px !important;"><qb-div class="qb-highlighter__scroll-element" style="top: 0px !important; left: 0px !important; width: 271px !important; height: 76.6667px !important;"><canvas class="qb-highlighter__canvas" width="39" height="27" style="display: none; top: 50px !important; left: 148px !important;"></canvas></qb-div></qb-div></qb-highlighter><qb-highlighter style="display: none;"><qb-div spellcheck="false" class="qb-highlighter__wrapper" style="width: 269.844px !important; height: 76.6667px !important; transform: none !important; transform-origin: 0px 0px !important; zoom: 1 !important; margin-top: -1.11108px !important;"><qb-div class="qb-highlighter__scroll-element" style="top: 0px !important; left: 0px !important; width: 269.844px !important; height: 76.6667px !important;"><canvas class="qb-highlighter__canvas" width="77" height="27" style="display: none; top: 50px !important; left: 67px !important;"></canvas></qb-div></qb-div></qb-highlighter><qb-highlighter style="display: none;"><qb-div spellcheck="false" class="qb-highlighter__wrapper" style="width: 300.875px !important; height: 77px !important; transform: none !important; transform-origin: 0px 0px !important; zoom: 1 !important; margin-top: -1px !important;"><qb-div class="qb-highlighter__scroll-element" style="top: 0px !important; left: 0px !important; width: 300.875px !important; height: 77px !important;"><canvas class="qb-highlighter__canvas" width="77" height="27" style="display: none; top: 50px !important; left: 145px !important;"></canvas></qb-div></qb-div></qb-highlighter><span id="eh-titulo-2" data-qb-tmp-id="lt-301838" spellcheck="false" data-gramm="false">Morre aos 74 anos o deputado Eunício Oliveira, ex-senador e ex-presidente do Congresso Nacional</span></a>
+                </h3>
+              </article>
+
+            </div>
+
+            <div class="l-grid__item">
+
+              <article id="eh-3" class="g-chamada">
+                <span id="eh-tema-3" class="g-chamada__retranca text-uppercase">Administração Pública</span>
+
+
+                <h3 class="g-chamada__titulo">
+                  <a id="eh-link-3" class="g-chamada__titulo-link" href="https://www.camara.leg.br/noticias/1324049-hugo-motta-lamenta-a-morte-de-eunicio-e-decreta-luto-oficial-de-tres-dias-na-camara"><qb-highlighter style="display: none;"><qb-div spellcheck="false" class="qb-highlighter__wrapper" style="width: 265.729px !important; height: 76.6667px !important; transform: none !important; transform-origin: 0px 0px !important; zoom: 1 !important; margin-top: -1.11108px !important;"><qb-div class="qb-highlighter__scroll-element" style="top: 0px !important; left: 0px !important; width: 265.729px !important; height: 76.6667px !important;"><canvas class="qb-highlighter__canvas" width="48" height="27" style="display: none; top: 50px !important; left: 177px !important;"></canvas></qb-div></qb-div></qb-highlighter><qb-highlighter style="display: none;"><qb-div spellcheck="false" class="qb-highlighter__wrapper" style="width: 300.26px !important; height: 101.667px !important; transform: none !important; transform-origin: 0px 0px !important; zoom: 1 !important; margin-top: -1.11108px !important;"><qb-div class="qb-highlighter__scroll-element" style="top: 0px !important; left: 0px !important; width: 300px !important; height: 101.667px !important;"><canvas class="qb-highlighter__canvas" width="59" height="27" style="display: none; top: 75px !important; left: 0px !important;"></canvas></qb-div></qb-div></qb-highlighter><qb-highlighter style="display: none;"><qb-div spellcheck="false" class="qb-highlighter__wrapper" style="width: 223.715px !important; height: 76.6667px !important; transform: none !important; transform-origin: 0px 0px !important; zoom: 1 !important; margin-top: -1.11108px !important;"><qb-div class="qb-highlighter__scroll-element" style="top: 0px !important; left: 0px !important; width: 223.715px !important; height: 76.6667px !important;"><canvas class="qb-highlighter__canvas" width="47" height="27" style="display: none; top: 50px !important; left: 143px !important;"></canvas></qb-div></qb-div></qb-highlighter><span id="eh-titulo-3" data-qb-tmp-id="lt-343568" spellcheck="false" data-gramm="false">Hugo Motta lamenta a morte de Eunício e decreta luto oficial de três dias na Câmara</span></a>
+                </h3>
+              </article>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="l-grid__item">
+
+          <div class="noticias-centro">
+
+            <article id="eh-4" class="g-chamada">
+              <div class="g-l-chamada-lateral-xs">
+                <div class="g-l-chamada-lateral-xs__imagem">
+                  <a id="eh-midia-4" class="midia-wrapper">
+                    <img id="eh-imagem-4" class="g-chamada__imagem" src="https://camaranews.camara.leg.br/wp-content/uploads/midias/file/2026/11/senado-768x509.jfif" alt="" style="display: block;" title="Geraldo Magela/Agência Senado">
+                  </a>
+
+                  <div id="eh-responsive-4" class="embed-responsive" style="padding-bottom: 60.5%; display: none;">
+                    <iframe id="eh-youtube-4" src="" allowfullscreen="" style="display: none;"></iframe>
+                    <video id="eh-video-4" class="" controls="" poster="" data-mejsoptions='{"stretching":"responsive"}' src="" style="display: none;">
+                      <source src="" type="video/mp4;codecs="avc1.4D401E, mp4a.40.2"">
+                    </video>
+                  </div>
+                </div>
+
+                <div class="g-l-chamada-lateral-xs__texto">
+                  <span id="eh-tema-4" class="g-chamada__retranca text-uppercase">Administração Pública</span>
+
+                  <h3 class="g-chamada__titulo">
+                    <a id="eh-link-4" class="g-chamada__titulo-link" href="https://www.camara.leg.br/noticias/1324083-relatorias-em-temas-economicos-marcam-trajetoria-parlamentar-de-eunicio-oliveira"><qb-highlighter style="display: none;"><qb-div spellcheck="false" class="qb-highlighter__wrapper" style="width: 274.774px !important; height: 76.6667px !important; transform: none !important; transform-origin: 0px 0px !important; zoom: 1 !important; margin-top: -1.11111px !important;"><qb-div class="qb-highlighter__scroll-element" style="top: 0px !important; left: 0px !important; width: 274.774px !important; height: 76.6667px !important;"><canvas class="qb-highlighter__canvas" width="96" height="27" style="display: none; top: 50px !important; left: 143px !important;"></canvas></qb-div></qb-div></qb-highlighter><qb-highlighter style="display: none;"><qb-div spellcheck="false" class="qb-highlighter__wrapper" style="width: 258.854px !important; height: 101.667px !important; transform: none !important; transform-origin: 0px 0px !important; zoom: 1 !important; margin-top: -1.11111px !important;"><qb-div class="qb-highlighter__scroll-element" style="top: 0px !important; left: 0px !important; width: 258.854px !important; height: 101.667px !important;"><canvas class="qb-highlighter__canvas" width="84" height="27" style="display: none; top: 75px !important; left: 0px !important;"></canvas></qb-div></qb-div></qb-highlighter><span id="eh-titulo-4" data-qb-tmp-id="lt-846248" spellcheck="false" data-gramm="false">Relatorias em temas econômicos marcam trajetória parlamentar de Eunício Oliveira</span></a>
+                  </h3>
+                </div>
+              </div>
+            </article>
+
+            <article id="eh-5" class="g-chamada">
+              <div class="g-l-chamada-lateral-xs">
+                <div class="g-l-chamada-lateral-xs__imagem">
+                  <a id="eh-midia-5" class="midia-wrapper">
+                    <img id="eh-imagem-5" class="g-chamada__imagem" src="https://www.camara.leg.br/midias/image/2026/11/img20261112103127717-768x473.jpg" alt="Texto Alternativo" style="display: block;">
+                  </a>
+
+                  <div id="eh-responsive-5" class="embed-responsive" style="padding-bottom: 60.5%; display: none;">
+                    <iframe id="eh-youtube-5" src="" allowfullscreen="" style="display: none;"></iframe>
+                    <video id="eh-video-5" class="" controls="" poster="" data-mejsoptions='{"stretching":"responsive"}' src="" style="display: none;">
+                      <source src="" type="video/mp4;codecs="avc1.4D401E, mp4a.40.2"">
+                    </video>
+                  </div>
+                </div>
+
+                <div class="g-l-chamada-lateral-xs__texto">
+                  <span id="eh-tema-5" class="g-chamada__retranca text-uppercase" data-qb-tmp-id="lt-225314" spellcheck="false" data-gramm="false">Administração Pública</span>
+
+                  <h3 class="g-chamada__titulo">
+                    <a id="eh-link-5" class="g-chamada__titulo-link" href="https://www.camara.leg.br/noticias/1323945-para-alcolumbre-eunicio-foi-um-homem-firme-e-honrou-a-confianca-do-povo-cearense"><span id="eh-titulo-5">Para Alcolumbre, Eunício foi um homem firme e honrou a confiança do povo cearense</span></a>
+                  </h3>
+                </div>
+              </div>
+            </article>
+
+          </div>
+
+        </div>
+
+        <div class="l-grid__item">
+
+          <!--  ultimas notícias container -->
+          <div id="eh-ultimas-noticias-container" class="ultimas-noticias eh-bloco-dinamico"><h2 id="ultimas-noticias-titulo" class="ultimas-noticias__titulo">
+	<a class="link-com-icone agencia-ultimas" href="https://www.camara.leg.br/noticias/ultimas/noticias?tipo=agencia">Últimas</a>
+</h2>
+
+<ul class="l-lista-noticias" aria-labelledby="ultimas-noticias-titulo">
+
+	<li class="l-lista-noticias__item">
+		<article class="g-chamada">
+			<a class="g-chamada__titulo-link" href="https://www.camara.leg.br/noticias/1323383-comissao-avalia-acoes-de-protecao-durante-a-cop30-contra-exploracao-sexual-infantil">
+
+					<span class="ultimas-noticias__hora">18h43 </span>
+				Comissão avalia ações de proteção durante a COP30 contra exploração sexual infantil
+			</a>
+		</article>
+	</li>
+	<li class="l-lista-noticias__item">
+		<article class="g-chamada">
+			<a class="g-chamada__titulo-link" href="https://www.camara.leg.br/noticias/1324250-comissao-aprova-proposta-para-retirar-alimentacao-escolar-do-teto-fiscal">
+
+					<span class="ultimas-noticias__hora">18h24 </span>
+				Comissão aprova proposta para retirar alimentação escolar do teto fiscal
+			</a>
+		</article>
+	</li>
+	<li class="l-lista-noticias__item">
+		<article class="g-chamada">
+			<a class="g-chamada__titulo-link" href="https://www.camara.leg.br/noticias/1324278-comissao-aprova-limites-de-alunos-por-turma-na-educacao-basica-publica">
+
+					<span class="ultimas-noticias__hora">18h04 </span>
+				Comissão aprova limites de alunos por turma na educação básica pública
+			</a>
+		</article>
+	</li>
+	<li class="l-lista-noticias__item">
+		<article class="g-chamada">
+			<a class="g-chamada__titulo-link" href="https://www.camara.leg.br/noticias/1324254-comissao-aprova-criterios-para-isentar-de-imposto-de-renda-gratificacoes-de-professores">
+
+					<span class="ultimas-noticias__hora">17h41 </span>
+				Comissão aprova critérios para isentar de Imposto de Renda gratificações de professores
+			</a>
+		</article>
+	</li>
+</ul>
+
+<div class="ultimas-noticias__mais" style="text-align: right !important; padding-right: 5% !important;">
+	<a href="https://www.camara.leg.br/noticias/ultimas/noticias?tipo=agencia">
+		Ver todas <span aria-hidden="true">→</span>
+	</a>
+</div>
+</div> <!-- fim ultimas notícias container-->
+
+        </div>
+      </div>
+
+    </div>
+
+</section></div>
+
+
+
+
+<section class="secao-bloco-noticias-imagem-2" id="debates">
+
+  <div class="container">
+    <header class="habilita-desabilita-titulo">
+      <h2 class="ds-titulo-secao" style="pointer-events: auto;">
+        <span class="ds-titulo-secao__texto ">Comissões aprovam</span></h2>
+    </header>
+
+    <div class="l-grid l-grid--lg-3-3-3-3" data-eh-secao="debates" data-eh-habilitada="true">
+      
+      
+
+      <div class="l-grid__item">
+
+        <article id="eh-10" class="g-chamada">
+          <div class="g-l-chamada-lateral-xs">
+            <div class="g-l-chamada-lateral-xs__imagem" style="width: 100%; aspect-ratio: 16 / 9;">
+              <a id="eh-midia-10" class="midia-wrapper">
+                <img id="eh-imagem-10" class="g-chamada__imagem" src="https://www.camara.leg.br/midias/image/2026/08/transporte-urbano-mcamgo-abr-09082023-3-768x512.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block;" title="Marcelo Camargo/Agência Brasil">
+              </a>
+
+              <div id="eh-responsive-10" class="embed-responsive" style="padding-bottom: 60.5%; display: none;">
+                <iframe id="eh-youtube-10" src="" frameborder="0" allowfullscreen="" style="display: none;"></iframe>
+                <video id="eh-video-10" class="" controls="" poster="" data-mejsoptions='{"stretching":"responsive"}' src="" style="display: none;">
+                  <source src="" type="video/mp4;codecs="avc1.4D401E, mp4a.40.2"">
+                </video>
+              </div>
+            </div>
+            <div class="g-l-chamada-lateral-xs__texto">
+              <span id="eh-tema-10" class="g-chamada__retranca text-uppercase">Transportes</span>
+
+              <h3 class="g-chamada__titulo">
+                <a id="eh-link-10" class="g-chamada__titulo-link" href="https://www.camara.leg.br/noticias/1324017-comissao-aprova-incentivo-a-tecnologias-de-conforto-e-acessibilidade-no-transporte-publico"><span id="eh-titulo-10">Incentivo a tecnologias de conforto e acessibilidade no transporte público</span></a>
+              </h3>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="l-grid__item">
+
+        <article id="eh-11" class="g-chamada">
+          <div class="g-l-chamada-lateral-xs">
+            <div class="g-l-chamada-lateral-xs__imagem" style="width: 100%; aspect-ratio: 16 / 9;">
+              <a id="eh-midia-11" class="midia-wrapper">
+                <img id="eh-imagem-11" class="g-chamada__imagem" src="https://www.camara.leg.br/midias/image/2025/08/entregador-de-plataforma-digital-aplicativo.jpg" alt="Trabalho - entregador de aplicativo - trabalhador de entrega por aplicativo - entrega e moto" style="width: 100%; height: 100%; object-fit: cover; display: block;" title="Getty Images">
+              </a>
+
+              <div id="eh-responsive-11" class="embed-responsive" style="padding-bottom: 60.5%; display: none;">
+                <iframe id="eh-youtube-11" src="" frameborder="0" allowfullscreen="" style="display: none;"></iframe>
+                <video id="eh-video-11" class="" controls="" poster="" data-mejsoptions='{"stretching":"responsive"}' src="" style="display: none;">
+                  <source src="" type="video/mp4;codecs="avc1.4D401E, mp4a.40.2"">
+                </video>
+              </div>
+            </div>
+            <div class="g-l-chamada-lateral-xs__texto">
+              <span id="eh-tema-11" class="g-chamada__retranca text-uppercase">Transportes</span>
+
+              <h3 class="g-chamada__titulo">
+                <a id="eh-link-11" class="g-chamada__titulo-link" href="https://www.camara.leg.br/noticias/1323756-comissao-aprova-criacao-de-corredores-exclusivos-para-motos-e-regras-para-circulacao-entre-faixas"><span id="eh-titulo-11">Criação de corredores exclusivos para motos e regras para circulação entre faixas</span></a>
+              </h3>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="l-grid__item">
+
+        <article id="eh-12" class="g-chamada">
+          <div class="g-l-chamada-lateral-xs">
+            <div class="g-l-chamada-lateral-xs__imagem" style="width: 100%; aspect-ratio: 16 / 9;">
+              <a id="eh-midia-12" class="midia-wrapper">
+                <img id="eh-imagem-12" class="g-chamada__imagem" src="https://www.camara.leg.br/midias/image/2026/09/img20180323150217303-jpg-2-666x394.jpg" alt="Alimentos - alimentação saudável escolar merendas crianças frutas infantil" style="width: 100%; height: 100%; object-fit: cover; display: block;" title="Toninho Tavares/Agência Brasília">
+              </a>
+
+              <div id="eh-responsive-12" class="embed-responsive" style="padding-bottom: 60.5%; display: none;">
+                <iframe id="eh-youtube-12" src="" frameborder="0" allowfullscreen="" style="display: none;"></iframe>
+                <video id="eh-video-12" class="" controls="" poster="" data-mejsoptions='{"stretching":"responsive"}' src="" style="display: none;">
+                  <source src="" type="video/mp4;codecs="avc1.4D401E, mp4a.40.2"">
+                </video>
+              </div>
+            </div>
+            <div class="g-l-chamada-lateral-xs__texto">
+              <span id="eh-tema-12" class="g-chamada__retranca text-uppercase">Agropecuária</span>
+
+              <h3 class="g-chamada__titulo">
+                <a id="eh-link-12" class="g-chamada__titulo-link" href="https://www.camara.leg.br/noticias/1323754-comissao-aprova-direito-de-associacoes-rurais-contestarem-dispensa-de-compra-para-merenda"><span id="eh-titulo-12">Direito de associações rurais contestarem dispensa de compra para merenda</span></a>
+              </h3>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="l-grid__item">
+
+        <article id="eh-13" class="g-chamada">
+          <div class="g-l-chamada-lateral-xs">
+            <div class="g-l-chamada-lateral-xs__imagem" style="width: 100%; aspect-ratio: 16 / 9;">
+              <a id="eh-midia-13" class="midia-wrapper">
+                <img id="eh-imagem-13" class="g-chamada__imagem" src="https://www.camara.leg.br/midias/image/2026/11/img20200120172024258-jpg-6-759x449.jpg" alt="Agropecuária - plantações - tecnologia campo agricultura precisão celular aplicativo colheitas produção agrícola agricultores (aplicativo DF Rural, da Emater-DF)" style="width: 100%; height: 100%; object-fit: cover; display: block;" title="Renato Araújo/Agência Brasília">
+              </a>
+
+              <div id="eh-responsive-13" class="embed-responsive" style="padding-bottom: 60.5%; display: none;">
+                <iframe id="eh-youtube-13" src="" frameborder="0" allowfullscreen="" style="display: none;"></iframe>
+                <video id="eh-video-13" class="" controls="" poster="" data-mejsoptions='{"stretching":"responsive"}' src="" style="display: none;">
+                  <source src="" type="video/mp4;codecs="avc1.4D401E, mp4a.40.2"">
+                </video>
+              </div>
+            </div>
+            <div class="g-l-chamada-lateral-xs__texto">
+              <span id="eh-tema-13" class="g-chamada__retranca text-uppercase">Comunicação</span>
+
+              <h3 class="g-chamada__titulo">
+                <a id="eh-link-13" class="g-chamada__titulo-link" href="https://www.camara.leg.br/noticias/1323328-comissao-aprova-diretriz-para-estimular-telefonia-movel-na-area-rural"><span id="eh-titulo-13">Diretriz para estimular telefonia móvel na área rural</span></a>
+              </h3>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<section class="secao-bloco-noticias-especial" id="conteudo-especial">
+  <div class="container">
+
+    <div class="l-grid l-grid--lg-8-4" data-eh-secao="conteudo_especial" data-eh-habilitada="true">
+
+      <div class="l-grid__item mais-destaques">
+        <div class="section-header">
+          <h2 class="ds-titulo-secao">
+            <span class="ds-titulo-secao__texto">Mais Destaques</span>
+          </h2>
+        </div>
+        <div class="l-grid l-grid--lg-6-6">
+
+          <div class="l-grid__item">
+            <article id="eh-14" class="g-chamada">
+              <a id="eh-midia-14" class="midia-wrapper">
+                <img id="eh-imagem-14" class="g-chamada__imagem" src="https://www.camara.leg.br/midias/image/2026/11/img20191111130741269-768x512.jpg" alt="Texto Alternativo" style="object-fit: cover; aspect-ratio: calc(0.9) / 1; display: block;">
+              </a>
+
+              <div id="eh-responsive-14" class="embed-responsive" style="padding-bottom: 101.5%; display: none;">
+                <iframe id="eh-youtube-14" src="" frameborder="0" allowfullscreen="" style="display: none;"></iframe>
+                <video id="eh-video-14" class="" controls="" poster="" data-mejsoptions='{"stretching":"responsive"}' src="" style="display: none;">
+                  <source src="" type="video/mp4;codecs="avc1.4D401E, mp4a.40.2"">
+                </video>
+              </div>
+
+              <span id="eh-tema-14" class="g-chamada__retranca text-uppercase">Administração Pública</span>
+
+              <h3 class="g-chamada__titulo">
+                <a id="eh-link-14" class="g-chamada__titulo-link" href="https://www.camara.leg.br/noticias/1324115-relatorio-setorial-do-orcamento-preve-aumento-de-65-nos-recursos-para-o-ministerio-do-esporte-em-2027"><span id="eh-titulo-14">Relatório setorial do Orçamento prevê aumento de 65% nos recursos para o Ministério do Esporte em 2027</span></a>
+              </h3>
+            </article>
+          </div>
+
+          <div class="l-grid__item mais-destaques__side">
+
+            <article id="eh-15" class="g-chamada">
+              <a id="eh-midia-15" class="midia-wrapper">
+                <img id="eh-imagem-15" class="g-chamada__imagem" src="https://www.camara.leg.br/midias/image/2026/11/img20201026135216278-768x432.jpg" alt="Texto Alternativo" style="display: block;">
+              </a>
+
+              <div id="eh-responsive-15" class="embed-responsive" style="padding-bottom: 61%; display: none;">
+                <iframe id="eh-youtube-15" src="" frameborder="0" allowfullscreen="" style="display: none;"></iframe>
+                <video id="eh-video-15" class="" controls="" poster="" data-mejsoptions='{"stretching":"responsive"}' src="" style="display: none;">
+                  <source src="" type="video/mp4;codecs="avc1.4D401E, mp4a.40.2"">
+                </video>
+              </div>
+
+              <span id="eh-tema-15" class="g-chamada__retranca text-uppercase">Administração Pública</span>
+
+              <h3 class="g-chamada__titulo">
+                <a id="eh-link-15" class="g-chamada__titulo-link" href="https://www.camara.leg.br/noticias/1324090-integracao-e-meio-ambiente-recebem-mais-r-25-bilhoes-em-emendas-no-orcamento-de-2027"><span id="eh-titulo-15">Integração e Meio Ambiente recebem mais R$ 2,5 bilhões em emendas no Orçamento de 2027</span></a>
+              </h3>
+            </article>
+
+            <article id="eh-16" class="g-chamada">
+              <span id="eh-tema-16" class="g-chamada__retranca text-uppercase">Administração Pública</span>
+
+              <h3 class="g-chamada__titulo">
+                <a id="eh-link-16" class="g-chamada__titulo-link" href="https://www.camara.leg.br/noticias/1324183-relatorio-setorial-de-trabalho-e-previdencia-do-orcamento-de-2027-aponta-incertezas-sobre-despesas-e-receitas"><span id="eh-titulo-16">Relatório setorial de Trabalho e Previdência do Orçamento de 2027 aponta incertezas sobre despesas e receitas</span></a>
+              </h3>
+
+              <p id="eh-resumo-16" class="g-chamada__descricao">STF decidiu pelo fim da exigência de idade mínima para as aposentadorias especiais, mas que o julgamento ainda não foi concluído</p>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="l-grid__item">
+        <div id="eh-infograficos-container">
+          <div class="section-header">
+            <h2 class="ds-titulo-secao">
+              <a href="https://especial.camara.leg.br" class="g-titulo-secao__link link-com-icone">
+                <span class="ds-titulo-secao__texto">Conteúdo Especial</span>
+              </a>
+            </h2>
+          </div>
+
+          <article id="eh-17" class="g-chamada">
+            <div class="ratio ratio-17x9 mb-2">
+              <a id="eh-midia-17" class="midia-wrapper">
+                <img id="eh-imagem-17" class="g-chamada__imagem" src="https://www.camara.leg.br/midias/image/2026/10/posse-2-612x269.png" alt="" style="display: block; object-fit: cover; height: 160px;" title="">
+              </a>
+
+              <div id="eh-responsive-17" class="embed-responsive" style="padding-bottom: 60.5%; display: none;">
+                <iframe id="eh-youtube-17" src="" frameborder="0" allowfullscreen="" style="display: none;"></iframe>
+                <video id="eh-video-17" class="" controls="" poster="" data-mejsoptions='{"stretching":"responsive"}' src="" style="display: none;">
+                  <source src="" type="video/mp4;codecs="avc1.4D401E, mp4a.40.2"">
+                </video>
+              </div>
+            </div>
+            <div>
+              <h3 class="g-chamada__titulo">
+                <a id="eh-link-17" class="g-chamada__titulo-link eh-noticias-institucionais-link" href="https://especial.camara.leg.br/posse2027"><span id="eh-titulo-17" class="ehf_titulo eh-conteudo-especial-titulo">Portal da Posse traz orientações para os deputados eleitos</span></a>
+              </h3>
+            </div>
+          </article>
+
+          <article id="eh-18" class="g-chamada">
+            <div class="ratio ratio-21x9 mb-2">
+              <a id="eh-midia-18" class="midia-wrapper">
+                <img id="eh-imagem-18" class="g-chamada__imagem" src="https://www.camara.leg.br/midias/image/2025/11/banner-home-200anos-cd-copiar.jpg" alt="" style="display: block; object-fit: cover; height: 160px;" title="">
+              </a>
+
+              <div id="eh-responsive-18" class="embed-responsive" style="padding-bottom: 60.5%; display: none;">
+                <iframe id="eh-youtube-18" src="" frameborder="0" allowfullscreen="" style="display: none;"></iframe>
+                <video id="eh-video-18" class="" controls="" poster="" data-mejsoptions='{"stretching":"responsive"}' src="" style="display: none;">
+                  <source src="" type="video/mp4;codecs="avc1.4D401E, mp4a.40.2"">
+                </video>
+              </div>
+            </div>
+            <div>
+              <h3 class="g-chamada__titulo">
+                <a id="eh-link-18" class="g-chamada__titulo-link eh-noticias-institucionais-link" href="https://especial.camara.leg.br/200anos"><span id="eh-titulo-18" class="ehf_titulo eh-conteudo-especial-titulo">Acompanhe as comemorações dos 200 anos da Câmara</span></a>
+              </h3>
+            </div>
+          </article>
+
+          <div class="conteudo-especial__mais text-right">
+            <a href="https://especial.camara.leg.br">Ver tudo <span class="" aria-hidden="true">→</span></a>
+          </div>
+
+        </div>
+      </div>
+
+      
+
+    </div>
+  </div>
+</section>
+
+
+<section class="eh-noticias-institucionais" id="noticias-institucionais">
+
+  <div class="container">
+    <header class="habilita-desabilita-titulo">
+       <h2 class="ds-titulo-secao" style="pointer-events: auto;">
+  			<span class="ds-titulo-secao__texto">
+    			<a href="https://www.camara.leg.br/noticias/ultimas/noticias?tipo=institucional" target="_blank" class="ds-titulo-secao__link">Notícias Institucionais</a>
+  			</span>
+	 </h2>
+    </header>
+
+    <div class="l-grid l-grid--lg-3-3-3-3" data-eh-secao="noticias_institucionais" data-eh-habilitada="true">
+      
+      
+
+      <div class="l-grid__item">
+
+        <article id="eh-19" class="g-chamada">
+          <a id="eh-midia-19" class="midia-wrapper">
+            </a><div class="d-flex"><a id="eh-midia-19" class="midia-wrapper">
+              <div class="col-4 p-0 m-0 ratio ratio-1x1 align-self-baseline">
+                <img id="eh-imagem-19" class="g-chamada__imagem" src="https://www.camara.leg.br/midias/image/2026/09/whatsapp-image-2026-09-23-at-12-01-32-377x377.jpeg" style="width: 100px; height: 100px; object-fit: cover; display: block;" alt="" title="">
+              </div>
+              </a><div class="col-8 mx-1 px-1 align-self-baseline"><a id="eh-midia-19" class="midia-wrapper">
+                <div>
+                  <span id="eh-tema-19" class="g-chamada__retranca mb-0 text-uppercase">Cidadania</span>
+                </div>
+                </a><div><a id="eh-midia-19" class="midia-wrapper">
+                  <span class="g-chamada__titulo">
+                    </span></a><a id="eh-link-19" class="g-chamada__titulo-link eh-noticias-institucionais-link" href="https://www.camara.leg.br/assessoria-de-imprensa/1323812-portal-da-camara-tem-nova-pagina-com-dados-de-participacao-popular"><span id="eh-titulo-19" class="ehf_titulo eh-noticias-institucionais-titulo">Dados de Participação Popular no Portal da Câmara</span></a>
+                  
+                </div>
+              </div>
+            </div>
+          
+        </article>
+
+      </div>
+
+      <div class="l-grid__item">
+
+        <article id="eh-20" class="g-chamada">
+          <a id="eh-midia-20" class="midia-wrapper">
+            </a><div class="d-flex"><a id="eh-midia-20" class="midia-wrapper">
+              <div class="col-4 p-0 m-0 ratio ratio-1x1 align-self-baseline">
+                <img id="eh-imagem-20" class="g-chamada__imagem" src="https://www.camara.leg.br/midias/image/2026/10/banner-624x351-12-345x345.png" style="width: 100px; height: 100px; object-fit: cover; display: block;" alt="" title="">
+              </div>
+              </a><div class="col-8 mx-1 px-1 align-self-baseline"><a id="eh-midia-20" class="midia-wrapper">
+                <div>
+                  <span id="eh-tema-20" class="g-chamada__retranca mb-0 text-uppercase">Concursos e seleção</span>
+                </div>
+                </a><div><a id="eh-midia-20" class="midia-wrapper">
+                  <span class="g-chamada__titulo">
+                    </span></a><a id="eh-link-20" class="g-chamada__titulo-link eh-noticias-institucionais-link" href="https://www.camara.leg.br/assessoria-de-imprensa/1323216-camara-publica-resultado-de-selecao-para-aluno-especial-do-mestrado-profissional-em-poder-legislativo"><span id="eh-titulo-20" class="ehf_titulo eh-noticias-institucionais-titulo">Resultado da seleção para aluno especial do Mestrado&nbsp;</span></a>
+                  
+                  <div>
+                  </div>
+                </div>
+          
+        </div></div></article>
+
+      </div>
+
+      <div class="l-grid__item">
+
+        <article id="eh-21" class="g-chamada">
+          <a id="eh-midia-21" class="midia-wrapper">
+            </a><div class="d-flex"><a id="eh-midia-21" class="midia-wrapper">
+              <div class="col-4 p-0 m-0 ratio ratio-1x1 align-self-baseline">
+                <img id="eh-imagem-21" class="g-chamada__imagem" src="https://www.camara.leg.br/midias/image/2026/11/bni-625x380px_intercambio-legislativo-002-372x372.jpg" style="width: 100px; height: 100px; object-fit: cover; display: block;" alt="" title="">
+              </div>
+              </a><div class="col-8 mx-1 px-1 align-self-baseline"><a id="eh-midia-21" class="midia-wrapper">
+                <div>
+                  <span id="eh-tema-21" class="g-chamada__retranca mb-0 text-uppercase">Institucional</span>
+                </div>
+                </a><div><a id="eh-midia-21" class="midia-wrapper">
+                  <span class="g-chamada__titulo">
+                    </span></a><a id="eh-link-21" class="g-chamada__titulo-link eh-noticias-institucionais-link" href="https://www.camara.leg.br/assessoria-de-imprensa/1322356-programa-intercambio-legislativo-traz-a-camara-vereadores-de-todo-o-pais-em-dezembro"><span id="eh-titulo-21" class="ehf_titulo eh-noticias-institucionais-titulo">Intercâmbio traz à Câmara vereadores de todo o país&nbsp;</span></a>
+                  
+                </div>
+              </div>
+            </div>
+          
+        </article>
+
+      </div>
+
+      <div class="l-grid__item">
+
+        <article id="eh-22" class="g-chamada">
+          <a id="eh-midia-22" class="midia-wrapper">
+            </a><div class="d-flex"><a id="eh-midia-22" class="midia-wrapper">
+              <div class="col-4 p-0 m-0 ratio ratio-1x1 align-self-baseline">
+                <img id="eh-imagem-22" class="g-chamada__imagem" src="https://www.camara.leg.br/midias/image/2026/11/624x351-6-325x325.png" style="width: 100px; height: 100px; object-fit: cover; display: block;" alt="" title="">
+              </div>
+              </a><div class="col-8 mx-1 px-1 align-self-baseline"><a id="eh-midia-22" class="midia-wrapper">
+                <div>
+                  <span id="eh-tema-22" class="g-chamada__retranca mb-0 text-uppercase">Transparência</span>
+                </div>
+                </a><div><a id="eh-midia-22" class="midia-wrapper">
+                  <span class="g-chamada__titulo">
+                    </span></a><a id="eh-link-22" class="g-chamada__titulo-link eh-noticias-institucionais-link" href="https://www.camara.leg.br/assessoria-de-imprensa/1323938-camara-promove-encontro-de-ouvidorias-e-orgaos-de-transparencia-do-legislativo-nesta-quarta-e-quinta-feira"><span id="eh-titulo-22" class="ehf_titulo eh-noticias-institucionais-titulo">Encontro de Ouvidorias e Órgãos de Transparência</span></a>
+                  
+                </div>
+              </div>
+            </div>
+          
+        </article>
+      </div>
+    </div>
+    <div class="veja-mais text-right">
+      <a href="https://www.camara.leg.br/noticias/ultimas/noticias?tipo=institucional" target="_blank">Ver todas <span class="" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="secao-banco-imagens-infograficos">
+  <div class="container">
+    <div class="l-grid l-grid--full-width">
+
+      <div class="l-grid__item">
+        <div id="eh-banco-imagens-jornal-container" class="eh-bloco-dinamico eh-bloco-dinamico-row-wide eh-bloco-dinamico-height-redux"><section class="secao-banco-imagens-infograficos" style="margin-left: -13px !important;">
+	<div class="container">
+		<header>
+			<h2 class="ds-titulo-secao titulo-secao--content-editor">
+				<span class="ds-titulo-secao__texto">
+					<a href="https://www.camara.leg.br/banco-imagens" class="ds-titulo-secao__link  eh_titulo_edt">
+					Banco de imagens
+					</a>
+				</span>
+			</h2>
+		</header>
+	</div>
+</section>
+
+<section class="secao-galeria">
+	<div class="l-galeria-horizontal">
+		<div class="g-galeria-horizontal js-slider standard-slider standard-slider--lateral-nav standard-slider--chamada" style="margin-bottom: 0 !important;">
+			<div class="standard-slider__frame js-slider__frame">
+				<ul class="standard-slider__list js-slider__group" style="margin-bottom: 0 !important;">
+					<li class="standard-slider__item js-slider__item">
+						<figure class="g-galeria-horizontal__item">
+							<a href="https://www.camara.leg.br/banco-imagens">
+								<div class="g-galeria-horizontal__content">
+									<div role="img" aria-label="4ª edição do Concurso “Eu e a Lei”. Entrevistadora, Cibelle Colmanetti."
+										class="g-galeria-horizontal__mask"
+										style="background-image: url('https://www.camara.leg.br/internet/bancoimagem/banco/2026/11/img20261127161001730PEQ.jpg')">
+									</div>
+									<figcaption class="g-galeria-horizontal__legenda text-dark">4ª edição do Concurso “Eu e a Lei”. Entrevistadora, Cibelle Colmanetti.</figcaption>
+								</div>
+							</a>
+						</figure>
+					</li>
+
+					<li class="standard-slider__item js-slider__item">
+						<figure class="g-galeria-horizontal__item">
+							<a href="https://www.camara.leg.br/banco-imagens">
+								<div class="g-galeria-horizontal__content">
+									<div role="img" aria-label="4ª edição do Concurso “Eu e a Lei”. Professora, Fernanda Valesca Mendes da Silva."
+										class="g-galeria-horizontal__mask"
+										style="background-image: url('https://www.camara.leg.br/internet/bancoimagem/banco/2026/11/img20261127160955546PEQ.jpg')">
+									</div>
+									<figcaption class="g-galeria-horizontal__legenda text-dark">4ª edição do Concurso “Eu e a Lei”. Professora, Fernanda Valesca Mendes da Silva.</figcaption>
+								</div>
+							</a>
+						</figure>
+					</li>
+
+					<li class="standard-slider__item js-slider__item">
+						<figure class="g-galeria-horizontal__item">
+							<a href="https://www.camara.leg.br/banco-imagens">
+								<div class="g-galeria-horizontal__content">
+									<div role="img" aria-label="4ª edição do Concurso “Eu e a Lei”. Professora, Giorgia Eliza Valério Princiotti."
+										class="g-galeria-horizontal__mask"
+										style="background-image: url('https://www.camara.leg.br/internet/bancoimagem/banco/2026/11/img20261127160952712PEQ.jpg')">
+									</div>
+									<figcaption class="g-galeria-horizontal__legenda text-dark">4ª edição do Concurso “Eu e a Lei”. Professora, Giorgia Eliza Valério Princiotti.</figcaption>
+								</div>
+							</a>
+						</figure>
+					</li>
+
+					<li class="standard-slider__item js-slider__item">
+						<figure class="g-galeria-horizontal__item">
+							<a href="https://www.camara.leg.br/banco-imagens">
+								<div class="g-galeria-horizontal__content">
+									<div role="img" aria-label="4ª edição do Concurso “Eu e a Lei”. Estudante vencedora, Aimée Gama."
+										class="g-galeria-horizontal__mask"
+										style="background-image: url('https://www.camara.leg.br/internet/bancoimagem/banco/2026/11/img20261127160924409PEQ.jpg')">
+									</div>
+									<figcaption class="g-galeria-horizontal__legenda text-dark">4ª edição do Concurso “Eu e a Lei”. Estudante vencedora, Aimée Gama.</figcaption>
+								</div>
+							</a>
+						</figure>
+					</li>
+
+					<li class="standard-slider__item js-slider__item">
+						<figure class="g-galeria-horizontal__item">
+							<a href="https://www.camara.leg.br/banco-imagens">
+								<div class="g-galeria-horizontal__content">
+									<div role="img" aria-label="4ª edição do Concurso “Eu e a Lei”. Estudante vencedora, Giovanna Balbino."
+										class="g-galeria-horizontal__mask"
+										style="background-image: url('https://www.camara.leg.br/internet/bancoimagem/banco/2026/11/img20261127160921564PEQ.jpg')">
+									</div>
+									<figcaption class="g-galeria-horizontal__legenda text-dark">4ª edição do Concurso “Eu e a Lei”. Estudante vencedora, Giovanna Balbino.</figcaption>
+								</div>
+							</a>
+						</figure>
+					</li>
+
+					<li class="standard-slider__item js-slider__item">
+						<figure class="g-galeria-horizontal__item">
+							<a href="https://www.camara.leg.br/banco-imagens">
+								<div class="g-galeria-horizontal__content">
+									<div role="img" aria-label="4ª edição do Concurso “Eu e a Lei”. Estudante vencedora, Maria Francieli dos Santos da Conceição."
+										class="g-galeria-horizontal__mask"
+										style="background-image: url('https://www.camara.leg.br/internet/bancoimagem/banco/2026/11/img20261127160918656PEQ.jpg')">
+									</div>
+									<figcaption class="g-galeria-horizontal__legenda text-dark">4ª edição do Concurso “Eu e a Lei”. Estudante vencedora, Maria Francieli dos Santos da Conceição.</figcaption>
+								</div>
+							</a>
+						</figure>
+					</li>
+
+					<li class="standard-slider__item js-slider__item">
+						<figure class="g-galeria-horizontal__item">
+							<a href="https://www.camara.leg.br/banco-imagens">
+								<div class="g-galeria-horizontal__content">
+									<div role="img" aria-label="4ª edição do Concurso “Eu e a Lei”."
+										class="g-galeria-horizontal__mask"
+										style="background-image: url('https://www.camara.leg.br/internet/bancoimagem/banco/2026/11/img20261127160915705PEQ.jpg')">
+									</div>
+									<figcaption class="g-galeria-horizontal__legenda text-dark">4ª edição do Concurso “Eu e a Lei”.</figcaption>
+								</div>
+							</a>
+						</figure>
+					</li>
+
+					<li class="standard-slider__item js-slider__item">
+						<figure class="g-galeria-horizontal__item">
+							<a href="https://www.camara.leg.br/banco-imagens">
+								<div class="g-galeria-horizontal__content">
+									<div role="img" aria-label="4ª edição do Concurso “Eu e a Lei”. Estudante vencedor, Iuri Silva de Sousa. Professora, Marília Cibeli Pires Navarqui. Professor, Benedito Fialho Machado. Diretora da Rádio Câmara, Verônica Lima."
+										class="g-galeria-horizontal__mask"
+										style="background-image: url('https://www.camara.leg.br/internet/bancoimagem/banco/2026/11/img20261127151829957PEQ.jpg')">
+									</div>
+									<figcaption class="g-galeria-horizontal__legenda text-dark">4ª edição do Concurso “Eu e a Lei”. Estudante vencedor, Iuri Silva de Sousa. Professora, Marília Cibeli Pires Navarqui. Professor, Benedito Fialho Machado. Diretora da Rádio Câmara, Verônica Lima.</figcaption>
+								</div>
+							</a>
+						</figure>
+					</li>
+
+					<li class="standard-slider__item js-slider__item">
+						<figure class="g-galeria-horizontal__item">
+							<a href="https://www.camara.leg.br/banco-imagens">
+								<div class="g-galeria-horizontal__content">
+									<div role="img" aria-label="4ª edição do Concurso “Eu e a Lei”. Diretora da Rádio Câmara, Verônica Lima."
+										class="g-galeria-horizontal__mask"
+										style="background-image: url('https://www.camara.leg.br/internet/bancoimagem/banco/2026/11/img20261127151826940PEQ.jpg')">
+									</div>
+									<figcaption class="g-galeria-horizontal__legenda text-dark">4ª edição do Concurso “Eu e a Lei”. Diretora da Rádio Câmara, Verônica Lima.</figcaption>
+								</div>
+							</a>
+						</figure>
+					</li>
+				</ul>
+			</div>
+
+
+		</div>
+
+		<div class="veja-mais text-right">
+			<a href="https://www.camara.leg.br/banco-imagens" class="veja-mais__item">
+				Todas as imagens <span class="" aria-hidden="true">&rarr;</span>
+			</a>
+		</div>
+	</div>
+</section>
+
+<style>
+
+/* Seletores mais abrangentes para pegar as setas */
+.secao-galeria button[class*="nav"],
+.secao-galeria button[class*="prev"],
+.secao-galeria button[class*="next"],
+.secao-galeria .flickity-button,
+.secao-galeria .flickity-prev-next-button {
+		color: #031d0e !important;
+		font-size: 60px !important;
+		width: 50px !important;
+		height: 50px !important;
+}
+
+/* Aproxima setas - esquerda */
+.secao-galeria button[class*="prev"],
+.secao-galeria .flickity-button.previous,
+.secao-galeria .standard-slider__nav--prev {
+		left: 5px !important;
+}
+
+/* Aproxima setas - direita */
+.secao-galeria button[class*="next"],
+.secao-galeria .flickity-button.next,
+.secao-galeria .standard-slider__nav--next {
+		right: 5px !important;
+}
+
+/* Remove altura fixa da lista para ajustar ao conteúdo */
+.standard-slider__frame > .standard-slider__list {
+	height: auto !important;
+}
+
+/* Aumenta o ícone SVG dentro das setas */
+.secao-galeria button svg,
+.secao-galeria button path,
+.secao-galeria .flickity-button svg {
+		fill: #1a5233 !important;
+		stroke: #1a5233 !important;
+		width: 40px !important;
+		height: 40px !important;
+		transform: scale(1.5) !important;
+}
+
+/* Hover */
+.secao-galeria button:hover svg,
+.secao-galeria button:hover path {
+		fill: #0f3820 !important;
+		stroke: #0f3820 !important;
+}
+
+.g-galeria-horizontal__legenda {
+	color: #363636 !important;
+}
+.secao-banco-imagens-infograficos {
+	margin-bottom: 16px !important;
+}
+.l-titulo-secao-editor {
+	margin-bottom: 0 !important;
+}
+
+@media (max-width: 575.98px) {
+	.secao-galeria button[class*="prev"], .secao-galeria .flickity-button.previous, .secao-galeria .standard-slider__nav--prev {
+		left: -23px !important;
+	}
+	.secao-galeria button[class*="next"], .secao-galeria .flickity-button.next, .secao-galeria .standard-slider__nav--next {
+		right: -23px !important
+	}
+}
+
+@media (min-width: 576px) and (max-width: 767.98px) {
+	.secao-galeria button[class*="prev"], .secao-galeria .flickity-button.previous, .secao-galeria .standard-slider__nav--prev {
+		left: -65px !important;
+	}
+.secao-galeria button[class*="next"], .secao-galeria .flickity-button.next, .secao-galeria .standard-slider__nav--next {
+	right: -16px !important;
+}
+}
+
+</style>
+
+<script>
+(function() {
+	function forceOneByOneNavigation() {
+		const carousel = document.querySelector('.secao-galeria .js-slider');
+		if (!carousel) return false;
+		
+		if (!window.Flickity || !Flickity.data) return false;
+		
+		const flkty = Flickity.data(carousel);
+		if (!flkty) return false;
+		
+		// Força opções para mover 1 por vez
+		flkty.options.groupCells = false;
+		flkty.options.cellAlign = 'left';
+		flkty.options.contain = true;
+		
+		// Sobrescreve os métodos next e previous
+		const originalNext = flkty.next.bind(flkty);
+		const originalPrevious = flkty.previous.bind(flkty);
+		
+		flkty.next = function(isWrapped, isInstant) {
+			// Move apenas 1 célula
+			const nextIndex = this.selectedIndex + 1;
+			if (nextIndex < this.cells.length) {
+				this.select(nextIndex, isWrapped, isInstant);
+			}
+		};
+		
+		flkty.previous = function(isWrapped, isInstant) {
+			// Move apenas 1 célula
+			const prevIndex = this.selectedIndex - 1;
+			if (prevIndex >= 0) {
+				this.select(prevIndex, isWrapped, isInstant);
+			}
+		};
+		
+		console.log('✓ Carrossel reconfigurado: 1 imagem por vez (8 total)');
+		return true;
+	}
+	
+	let attempts = 0;
+	const checkInterval = setInterval(function() {
+		attempts++;
+		
+		if (forceOneByOneNavigation()) {
+			clearInterval(checkInterval);
+		} else if (attempts >= 25) {
+			clearInterval(checkInterval);
+		}
+	}, 200);
+})();
+</script>
+</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<div class="modal fade media-modal" id="video-modal-mediaelement" tabindex="-1" role="dialog"
+    aria-labelledby="video-modal-mediaelement-label" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content media-modal__conteudo">
+            <div class="modal-header media-modal__titulo">
+                <h5 class="modal-title" id="video-modal-mediaelement-label">Por quê boa parte dos projetos não passa
+                    pelo
+                    plenário?
+                </h5>
+                <button type="button" class="close media-modal__close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div id="video-mediaelement-modal-body" class="modal-body" style="display: none;">
+                <video id="video-mediaelement" class="media-modal__video js-mejs-reset-on-hide" controls preload='auto'
+                    data-mejsoptions='{"stretching":"responsive"}'>
+                    <source id="sourceModalVideo" src=""
+                        type='video/mp4;codecs="avc1.4D401E, mp4a.40.2"'>
+                    <p>Seu navegador não consegue mostrar o vídeo aqui. Você pode tentar fazer o seu <a id="downloadModalVideo"
+                            href="">download</a>.</p>
+                </video>
+                <iframe src="" id="video-iframe" style="width: 100%; height: 563px;" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+</div>
+    </main>
+
+
+    <div class="user-feedback">
+    
+    		<div class="links-adicionais__link" data-toggle="modal" data-target="#user-feedback-form">
+    			 
+    			    <article class="ds-component-wrapper">
+    			        <a href="#user-feedback-form" class="ds-link-capsula">
+    			            <span class="ds-link-capsula__icone">
+    			                <svg width="62" height="62" viewBox="0 0 62 62" fill="none" xmlns="http://www.w3.org/2000/svg"
+    			                    class="ds-icone icone"
+    			                aria-hidden="true">
+    			                    <path class="icone__contorno"
+    			                        d="M31 1C47.5685 1 61 14.4315 61 31C61 47.5685 47.5685 61 31 61C14.4315 61 1 47.5685 1 31C1 14.4315 14.4315 1 31 1Z"
+    			                        stroke="white" stroke-width="2" />
+    			                    <path
+    			                        d="M50.9768 28.4868H47.1745C46.4656 28.4868 45.9501 29.0668 45.9501 29.7112C45.9501 30.3556 46.5301 30.9356 47.1745 30.9356H50.9768C51.6856 30.9356 52.2012 30.3556 52.2012 29.7112C52.2012 29.0668 51.6212 28.4868 50.9768 28.4868Z"
+    			                        fill="white" />
+    			                    <path
+    			                        d="M46.788 33.8356C46.2724 33.3201 45.4991 33.3201 45.048 33.8356C44.5324 34.3512 44.5324 35.1245 45.048 35.5756L47.5613 38.0889C48.0769 38.6045 48.8502 38.6045 49.3013 38.0889C49.8169 37.5734 49.8169 36.8001 49.3013 36.3489L46.788 33.8356Z"
+    			                        fill="white" />
+    			                    <path
+    			                        d="M46.788 25.6512L49.3013 23.1378C49.8169 22.6223 49.8169 21.849 49.3013 21.3979C48.7858 20.8823 48.0124 20.8823 47.5613 21.3979L45.048 23.9112C44.5324 24.4267 44.5324 25.2001 45.048 25.6512C45.4991 26.1667 46.3369 26.1667 46.788 25.6512Z"
+    			                        fill="white" />
+    			                    <path
+    			                        d="M15.0813 23.5245H14.8235C12.0524 23.5245 9.79688 25.7801 9.79688 28.4868C9.79688 31.2579 12.1169 33.449 14.8235 33.449H15.0813C15.5969 34.8668 16.9502 35.9623 18.5613 35.9623H24.748V21.0757H18.5613C16.9502 21.0757 15.5969 22.1068 15.0813 23.5245Z"
+    			                        fill="white" />
+    			                    <path
+    			                        d="M39.6991 13.6001C38.3458 13.6001 37.1858 14.6956 37.1858 16.1134V40.989C37.1858 42.3423 38.2814 43.5023 39.6991 43.5023C41.0525 43.5023 42.2125 42.4068 42.2125 40.989V16.1134C42.2125 14.6956 41.0525 13.6001 39.6991 13.6001Z"
+    			                        fill="white" />
+    			                    <path
+    			                        d="M17.337 38.3468V44.6623C17.337 46.7245 19.0126 48.4001 21.0748 48.4001C23.137 48.4001 24.8126 46.7245 24.8126 44.6623V38.4757H18.6259C18.1748 38.4757 17.7237 38.4112 17.337 38.3468Z"
+    			                        fill="white" />
+    			                    <path
+    			                        d="M27.2613 20.9468V36.0912C29.6457 36.349 31.9013 37.3801 33.6413 39.1201L34.7368 40.2157V16.8223L33.6413 17.9179C31.9013 19.6579 29.6457 20.689 27.2613 20.9468Z"
+    			                        fill="white" />
+    			                </svg>            </span>
+    			
+    			            <span class="ds-link-capsula__texto">Comunicar erro</span>
+    			        </a>
+    			    </article>
+    			
+    		</div>
+    
+        <div class="user-feedback__modal">
+            <div id="user-feedback-form" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true" aria-labelledby="user-feedback-form-heading">
+                <div class="modal-dialog modal-user-feedback__dialog" role="document">
+                    <div class="modal-content modal-user-feedback__content">
+    
+                        <div class="modal-header modal-user-feedback__header">
+                            <h2 id="user-feedback-form-heading" class="modal-user-feedback__heading">Comunicar erro ou fazer sugestão</h2>
+                            <button type="button" class="close modal-user-feedback__close" data-dismiss="modal" aria-label="Fechar">
+                                <span aria-hidden="true">&times;</span>
+                            </button>
+                        </div>
+    
+                        <div class="modal-body modal-user-feedback__body">
+                            <p>
+                                Use esse formulário para comunicar erros ou fazer sugestões sobre o novo portal da Câmara dos Deputados.
+                                Para qualquer outro assunto, utilize o <a href="https://www.camara.leg.br/fale-conosco">Fale Conosco</a>.
+                            </p>
+                            <div id="mensagemErroFeedback" class="alert alert-danger alert-dismissible" style="display: none;" role="alert">
+                                <span id="textoMensagemErroFeedback">Mensagem</span>
+                                <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+                                    <span aria-hidden="true">&times;</span>
+                                </button>
+                            </div>
+                            <form id="feedback">
+                                <div class="form-group">
+                                    <label for="feedbackEmail">Seu e-mail</label>
+                                    <input type="email" class="form-control" id="feedbackEmail" placeholder="Informe seu endereço de e-mail" required="required">
+                                </div>
+                                <div class="form-group">
+                                    <label for="feedbackContent">Descrição do erro ou sugestão (máximo de 500 caracteres).</label>
+                                    <textarea rows="6" class="form-control" id="feedbackContent" required="required" maxlength="500"></textarea>
+                                </div>
+                                <button id="btnEnviarSugestaoOuErro" type="submit" class="button">Enviar</button>
+                                <button type="reset" class="button button--secondary" data-dismiss="modal">Cancelar</button>
+                            </form>
+    
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+            <div class="user-feedback__modal user-feedback__modal--finish">
+                <div id="user-feedback-finish" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true" aria-labelledby="user-feedback-finish-heading">
+                    <div class="modal-dialog modal-user-feedback__dialog" role="document">
+                        <div class="modal-content modal-user-feedback__content">
+        
+                            <div class="modal-header modal-user-feedback__header">
+                                <span id="user-feedback-finish-heading" class="modal-user-feedback__heading">Mensagem enviada</span>
+                                <button type="button" class="close modal-user-feedback__close" data-dismiss="modal" aria-label="Fechar">
+                                    <span aria-hidden="true">&times;</span>
+                                </button>
+                            </div>
+        
+                            <div class="modal-body modal-user-feedback__body">
+                                <p>Sua mensagem foi enviada.</p>
+                                <button type="button" class="button" data-dismiss="modal">Fechar</button>
+        
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+    </div>
+    
+    
+    <footer role="contentinfo" class="rodape-portal">
+    
+        <!-- Coloque aqui o endereço e demais informações de assinatura -->
+        <address class="rodape-portal-info">
+            <div class="container">
+    
+                <div class="rodape-portal-info__nome">
+                    <p>
+                        <strong id="legislaturaRodape"></strong>
+                    </p>
+                </div>
+    
+                <div class="l-rodape-info">
+                    <div class="l-rodape-info__local rodape-portal-info__texto">
+                        <span class="rodape-info">Câmara dos Deputados - Palácio do Congresso Nacional - Praça dos Três
+                            Poderes</span>
+                        <span class="rodape-info">Brasília - DF - Brasil - CEP 70160-900</span>
+                        <span class="rodape-info"><span class="rodape-info__destaque">CNPJ:</span> 00.530.352/0001-59</span>
+                    </div>
+    
+                    <div class="l-rodape-info__telefones rodape-portal-info__texto">
+                        <ul class="list-unstyled" aria-label="Número para contato e horário de atendimento">
+                            <li><span class="rodape-info__destaque">Disque-Câmara:</span>
+                                <a href="tel:0800-0-619-619">0800-0-619-619</a>, das 8h às 20h
+                            </li>
+                            <li><span class="rodape-info__destaque">Atendimento por WhatsApp:</span>
+                                <a href="https://wa.me//556132160000?text">(61) 3216-0000</a>, das 8h às 19h
+                            </li>
+                            <li><span class="rodape-info__destaque">Atendimento presencial:</span> das 9h às 19h</li>
+                        </ul>
+                    </div>
+                </div>
+    
+            </div>
+        </address>
+        <!-- Coloque aqui a lista de redes sociais da Câmara -->
+        <div class="rodape-portal-links rodape-portal-links--redes-sociais">
+            <div class="container">
+                <ul class="rodape-portal-links__lista" aria-label="Câmara nas redes sociais">
+                    <li class="rodape-portal-links__item">
+                        <a href="https://whatsapp.com/channel/0029Va2fexI3gvWgfMs6Fv31" class="rodape-portal-links__link">
+                            <span class="g-social-icon-outline g-social-icon-outline--whatsapp" aria-hidden="true"></span>
+                            <span class="sr-only">Whatsapp</span>
+                        </a>
+                    </li>
+    
+                    <li class="rodape-portal-links__item">
+                        <a href="https://t.me/CamaradosDeputados" class="rodape-portal-links__link">
+                            <span class="g-social-icon-outline g-social-icon-outline--telegram" aria-hidden="true"></span>
+                            <span class="sr-only">Telegram</span>
+                        </a>
+                    </li>
+    
+                    <li class="rodape-portal-links__item">
+                        <a href="https://www.facebook.com/camaradeputados" class="rodape-portal-links__link">
+                            <span class="g-social-icon-outline g-social-icon-outline--facebook" aria-hidden="true"></span>
+                            <span class="sr-only">Facebook</span>
+                        </a>
+                    </li>
+    
+                    <li class="rodape-portal-links__item">
+                        <a href="https://twitter.com/camaradeputados" class="rodape-portal-links__link">
+                            <span class="g-social-icon-outline g-social-icon-outline--twitter" aria-hidden="true"></span>
+                            <span class="sr-only">X</span>
+                        </a>
+                    </li>
+    
+                    <li class="rodape-portal-links__item">
+                        <a href="https://www.youtube.com/channel/UC-ZkSRh-7UEuwXJQ9UMCFJA"
+                            class="rodape-portal-links__link">
+                            <span class="g-social-icon-outline g-social-icon-outline--youtube" aria-hidden="true"></span>
+                            <span class="sr-only">Youtube</span>
+                        </a>
+                    </li>
+    
+                    <li class="rodape-portal-links__item">
+                        <a href="https://tiktok.com/@camaradosdeputados" class="rodape-portal-links__link">
+                            <span class="g-social-icon-outline g-social-icon-outline--tiktok" aria-hidden="true"></span>
+                            <span class="sr-only">Tiktok</span>
+                        </a>
+                    </li>
+    
+                    <li class="rodape-portal-links__item">
+                        <a href="https://www.instagram.com/camaradosdeputados" class="rodape-portal-links__link">
+                            <span class="g-social-icon-outline g-social-icon-outline--instagram" aria-hidden="true"></span>
+                            <span class="sr-only">Instagram</span>
+                        </a>
+                    </li>
+    
+                    <li class="rodape-portal-links__item">
+                        <a href="https://www.threads.com/@camaradosdeputados" class="rodape-portal-links__link">
+                            <span class="g-social-icon-outline g-social-icon-outline--threads" aria-hidden="true"></span>
+                            <span class="sr-only">Threads</span>
+                        </a>
+                    </li>
+    
+                    <li class="rodape-portal-links__item">
+                        <a href="https://bsky.app/profile/camara.leg.br" class="rodape-portal-links__link">
+                            <span class="g-social-icon-outline g-social-icon-outline--bluesky" aria-hidden="true"></span>
+                            <span class="sr-only">Bluesky</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- Coloque aqui a lista de links de apoio do rodapé -->
+        <div class="rodape-portal-links rodape-portal-links--apoio">
+            <div class="container">
+                <ul class="rodape-portal-links__lista" aria-label="Links de apoio">
+                    <li class="rodape-portal-links__item">
+                        <a href="https://www2.camara.leg.br/sobre-o-portal" class="rodape-portal-links__link">Sobre o
+                            portal</a>
+                    </li>
+    
+                    <li class="rodape-portal-links__item">
+                        <a href="https://www2.camara.leg.br/termo-de-uso-e-politica-de-privacidade"
+                            class="rodape-portal-links__link">Termos de uso</a>
+                    </li>
+    
+                    <li class="rodape-portal-links__item">
+                        <a href="https://www2.camara.leg.br/aplicativos/" class="rodape-portal-links__link">Aplicativos</a>
+                    </li>
+    
+                    <li class="rodape-portal-links__item">
+                        <a href="https://www.camara.leg.br/extranet" class="rodape-portal-links__link">Extranet</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        //Google Tag Manager
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-T3NRZN7V');
+        //End Google Tag Manager
+    
+        function numeroLegislatura(data) {
+            data.setDate(data.getDate() - 31);
+            return Math.floor((data.getFullYear() - 1795) / 4);
+        }
+    
+        function numeroSessaoLegislativa(data) {
+            data.setDate(data.getDate() - 1);
+            return ((data.getFullYear() - 1795) % 4) + 1;
+        }
+    
+        const hoje = new Date();
+        document.getElementById("legislaturaRodape").innerHTML = `${numeroLegislatura(hoje)}ª Legislatura - ${numeroSessaoLegislativa(hoje)}ª Sessão Legislativa Ordinária`
+    
+    </script>
+    
+    <script src="https://www.camara.leg.br/tema/global/vendor-bundle.js"></script>
+    <script src="https://www.camara.leg.br/tema/global/camara-bundle.js"></script>
+<script src="https://www.camara.leg.br/tema/home/index.js"></script>
+
+    <script>
+      /*
+       * Tratamento do problema do Flash Of Unstyled Content - FOUC
+       * Usa uma função imediatamente invocada para não poluir o namespace global.
+       * Há muito javascript aqui sem jQuery; tem que ser assim para maior robustez na solução.
+       * É preciso ter o cuidado de escrever código o mais compatível possível.
+       */
+      (function () {
+
+        var isJQueryLoaded;
+
+        // Remove a classe informada de todos os elementos que a possuam
+        function removeClass(className) {
+
+          var elements,
+            test;
+
+          // Cria uma expressão regular usando o nome da classe
+          test = new RegExp('(?:^|\\s)' + className + '(?!\\S)', 'g');
+          // Obtém uma HTMLCollection (live) com os elementos que possuem a classe
+          elements = document.getElementsByClassName(className);
+          // Enquanto houver elementos na coleção, remove a classe
+          while (elements.length > 0) {
+            elements[0].className = elements[0].className.replace(test, '');
+          }
+        }
+
+        // Teste para ver se o jQuery pôde ser carregado.
+        try {
+          // Se $ tiver sido definido, avalia como true.
+          // Se não tiver sido definido, provoca uma exceção.
+          isJQueryLoaded = ($ !== undefined);
+        } catch (e) {
+          isJQueryLoaded = false;
+        }
+
+        if (isJQueryLoaded) {
+          // Se o jQuery tiver sido carregado, remove as classes no-fouc quando no document.ready
+          $(function () {
+            $('.u-no-fouc').removeClass('u-no-fouc u-no-fouc--no-size');
+          });
+        } else {
+          // Se o jQuery não tiver sido carregado,
+          // não espera mais nada e remove as classes no-fouc imediatamente.
+          // Aqui, sem depender de qualquer biblioteca externa.
+          removeClass('u-no-fouc');
+          removeClass('u-no-fouc--no-size');
+        }
+      })();
+    </script>
+  </div>
+  
+  <script defer src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script defer src="https://www.camara.leg.br/tema/assets/vlibras-init.js"></script>
+  
+</body>
+
+</html>
