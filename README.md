@@ -32,7 +32,7 @@ Toda mudança entra por branch e pull request, com verificação automática ant
 
 | Fase | Tema | Estado |
 | :--- | :--- | :--- |
-| 1 | Fundação: estrutura, testes, verificação automática e verificação de saúde | Em andamento |
+| 1 | Fundação: estrutura, testes, verificação automática e verificação de saúde | Entregue, aguardando sua revisão |
 | 2 | Coletores: GDELT, Google News, RSS e fontes oficiais | Não iniciada |
 | 3 | Descoberta de fontes | Não iniciada |
 | 4 | Processamento: normalização, repetidas, classificação e acontecimentos | Não iniciada |
@@ -49,7 +49,10 @@ Requisitos: Git, Node.js 26 (o arquivo `.nvmrc` indica a versão) e npm.
 npm ci                               # instala as dependências (instalação limpa)
 cp .env.example .env                 # cria a configuração local (nunca vai para o repositório)
 npm run storage:init -- .local-data  # cria os dados iniciais numa pasta só sua
+npm run dev                          # inicia a aplicação (hoje: confere que a base está pronta)
 npm run health                       # verificação de saúde: confere tudo e registra uma execução
+npm test                             # testes rápidos (unitários)
+npm run test:integration             # testes de integração (gravam arquivos de verdade numa pasta temporária)
 npm run ci                           # typecheck + testes + build, igual à verificação automática
 ```
 

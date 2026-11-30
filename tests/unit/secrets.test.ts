@@ -5,7 +5,7 @@ import { containsSecret, findSecretLikeValues, isSecretLikeKey, redactSecrets } 
 // formato de uma credencial real e a proteção de envio do GitHub não é acionada.
 // Cada item é [motivo esperado, valor falso].
 const fakeSecrets: ReadonlyArray<readonly [string, string]> = [
-  ["chave secreta do Supabase", ["sb", "secret", "AbCd1234EfGh5678"].join("_")],
+  ["chave secreta do Supabase", ["sb", "secret", "AbCd1234EfGh5678"].join("_")], // gitleaks:allow (valor falso, montado em tempo de execução)
   ["token do GitHub", ["gh", "p_"].join("") + "A".repeat(36)],
   ["token do GitHub", ["github", "pat", ""].join("_") + "B".repeat(40)],
   ["chave de acesso da AWS", "AKIA" + "A".repeat(16)],

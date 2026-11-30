@@ -51,7 +51,7 @@ Onde ver o resultado:
 - **Logs** do passo *Rodar a verificação de saúde*: uma linha JSON por evento.
 - **Registro da execução:** um arquivo novo em `runs/AAAA/MM/DD/` na branch `data` (veja a seção 7).
 
-O workflow tem dois jobs: *Verificar a saúde* (só lê) e *Salvar os dados* (grava na branch `data`). Os dois precisam ficar verdes. Quando a verificação falha, o job *Verificar a saúde* fica vermelho, mas o *Salvar os dados* ainda roda para guardar o registro da falha.
+O workflow tem dois jobs: *Verificar a saúde* (só lê) e *Salvar os dados* (grava na branch `data`). Os dois precisam ficar verdes. Quando a verificação falha, o job *Verificar a saúde* fica vermelho, mas o *Salvar os dados* ainda roda para guardar o registro da falha. Se a falha acontece antes de existir um registro (por exemplo, a pasta de dados não foi baixada), não há o que guardar e o *Salvar os dados* é pulado.
 
 ## 5. Execução agendada
 
@@ -59,7 +59,7 @@ O Health Check roda sozinho todo dia às **06:17 UTC**, que é **03:17 no horár
 
 Observações sobre os agendamentos do GitHub:
 
-- eles podem atrasar (às vezes dezenas de minutos) e não funcionam em tempo real;
+- eles podem atrasar e não funcionam em tempo real. No primeiro dia deste projeto, o agendamento rodou cerca de 9 horas depois do horário (previsto 06:17 UTC, rodou às 15:31 UTC). O campo `started_at` de cada registro em `runs/` mostra a hora real da execução;
 - o primeiro agendamento só acontece depois que o workflow estiver na `main`;
 - em repositório público, o GitHub desativa os agendamentos quando passa muito tempo (60 dias) sem atividade no repositório. Para reativar: aba *Actions* → escolher o workflow → *Enable workflow*.
 

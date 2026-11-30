@@ -304,8 +304,20 @@ Se o envio for recusado porque outro chegou antes, o job recomeça a partir da v
 - *Re-run* no GitHub cria uma nova tentativa (`RUN_ATTEMPT` maior), portanto um novo `id`. Rodar duas vezes a mesma tentativa é recusado (`DUPLICATE_RECORD`) e o registro original fica intacto.
 - **Limite conhecido.** O sistema só percebe a repetição se a segunda tentativa começar no mesmo dia (UTC) da primeira ou no dia seguinte, porque o arquivo fica na pasta do dia em que a execução começou (D-015).
 
+## D-025 — Fechamento da Fase 1
+
+- **Data:** 30/11/2026
+- **Decidido por:** Claude
+- **Estado:** vale (os itens 2 e 4 ainda têm uma ação pela frente)
+
+1. **Valor falso de teste e o `gitleaks`.** O `gitleaks` aponta `tests/unit/secrets.test.ts` (linha 8) como segredo, mas é um valor falso, montado em tempo de execução para provar que o detector de segredos funciona. A linha ganhou a marca `gitleaks:allow`. Os commits antigos continuam sendo apontados por quem rodar a ferramenta sobre o histórico (falsos positivos conhecidos, relatório de entrega, seção 9). O histórico não foi reescrito, porque nenhum segredo real vazou.
+2. **Atraso do agendamento.** O primeiro Health Check agendado rodou cerca de 9h14 depois do horário (marcado para 06:17 UTC, rodou às 15:31 UTC). A especificação (§10.3) já avisa que o GitHub pode atrasar, e a Fase 1 só precisa de uma verificação por dia, então não é um defeito desta fase. Mas as fases de coleta pedem execuções a cada 30 minutos, e um atraso desse tamanho seria um problema. Com poucas amostras não dá para concluir nada, então nada foi mudado. O campo `started_at` de cada registro em `runs/` mostra a hora real. Decisão: medir por alguns dias e decidir no plano da Fase 2 (aceitar o atraso, ou acionar a coleta de outro jeito).
+3. **Revisão independente por outro agente: não feita.** Foram duas tentativas, e o limite de uso da conta interrompeu as duas com resultado só parcial. Não tentei de novo. A confiança na fase vem dos testes, das execuções reais no GitHub e da auditoria do relatório de entrega. Repetir a revisão na Fase 8.
+4. **Proteções de segurança do repositório no GitHub.** *Secret scanning*, *Push protection* e *Dependabot* estão desligados (conferido pela API em 30/11/2026). A especificação não exige. É recomendado ligar os dois primeiros (custo zero; só o dono do repositório pode, em *Settings → Code security*).
+
 ---
 
 ## Pendências de decisão
 
-Nenhuma no momento.
+1. **Atraso do agendamento do GitHub** (D-025, item 2). Decidir no plano da Fase 2, com os dados de `started_at` dos próximos dias. Não bloqueia a Fase 1.
+2. **Ligar *Secret scanning* e *Push protection*** (D-025, item 4). Depende do dono do repositório. Sugestão: ligar. Não bloqueia a Fase 1.
