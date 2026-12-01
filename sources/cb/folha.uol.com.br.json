@@ -1,0 +1,24 @@
+{
+  "id": "c703c3ac-7167-4db9-89ee-f2d4bc976c69",
+  "name": "folha.uol.com.br",
+  "domain": "folha.uol.com.br",
+  "base_url": "https://folha.uol.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "BR",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "eco-pt-gdelt",
+    "run_id": "88f04808-3abd-5728-b59d-8c30cb5c3ac9"
+  },
+  "created_at": "2026-12-01T13:16:04.197Z",
+  "updated_at": "2026-12-01T13:16:04.197Z"
+}

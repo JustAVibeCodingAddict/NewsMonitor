@@ -1,0 +1,24 @@
+{
+  "id": "4ae5b347-3b15-42bc-b4a2-4ce785e52755",
+  "name": "paranashop.com.br",
+  "domain": "paranashop.com.br",
+  "base_url": "https://paranashop.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "BR",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "eco-pt-gdelt",
+    "run_id": "88f04808-3abd-5728-b59d-8c30cb5c3ac9"
+  },
+  "created_at": "2026-12-01T13:16:04.196Z",
+  "updated_at": "2026-12-01T13:16:04.196Z"
+}

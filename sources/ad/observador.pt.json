@@ -1,0 +1,24 @@
+{
+  "id": "d1c5caca-80e8-40cc-89b5-91c4177818d5",
+  "name": "observador.pt",
+  "domain": "observador.pt",
+  "base_url": "https://observador.pt/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "PT",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "eco-pt-gdelt",
+    "run_id": "88f04808-3abd-5728-b59d-8c30cb5c3ac9"
+  },
+  "created_at": "2026-12-01T13:16:04.195Z",
+  "updated_at": "2026-12-01T13:16:04.195Z"
+}
