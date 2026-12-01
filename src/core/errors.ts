@@ -51,6 +51,48 @@ export class InvalidTransitionError extends AppError {
   }
 }
 
+/** Códigos de erro da coleta (Fase 2, §6.2). */
+export const FETCH_ERROR_CODES = [
+  "ERR_URL_INVALID",
+  "ERR_BLOCKED_ADDRESS",
+  "ERR_DNS",
+  "ERR_TIMEOUT",
+  "ERR_TOO_LARGE",
+  "ERR_HTTP_4XX",
+  "ERR_HTTP_429",
+  "ERR_HTTP_5XX",
+  "ERR_CONTENT_TYPE",
+  "ERR_PARSE",
+  "ERR_SCHEMA",
+  "ERR_REDIRECT",
+] as const;
+export type FetchErrorCode = (typeof FETCH_ERROR_CODES)[number];
+
+/**
+ * Falha ao buscar ou interpretar uma resposta externa. A mensagem cita só o
+ * host, nunca cabeçalhos, credenciais ou o corpo da resposta.
+ */
+export class FetchError extends AppError {
+  declare readonly code: FetchErrorCode;
+  /** Status HTTP, quando houve resposta. */
+  readonly status: number | null;
+  /** Tempo pedido pelo servidor (Retry-After), em milissegundos. */
+  readonly retryAfterMs: number | null;
+  /** Falha passageira de DNS (EAI_AGAIN), que vale tentar de novo. */
+  readonly transient: boolean;
+
+  constructor(
+    code: FetchErrorCode,
+    message: string,
+    extra: { status?: number; retryAfterMs?: number | null; transient?: boolean; cause?: unknown } = {},
+  ) {
+    super(code, message, { cause: extra.cause });
+    this.status = extra.status ?? null;
+    this.retryAfterMs = extra.retryAfterMs ?? null;
+    this.transient = extra.transient ?? false;
+  }
+}
+
 const MAX_SUMMARY_LENGTH = 2000;
 
 /**

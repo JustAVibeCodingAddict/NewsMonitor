@@ -385,6 +385,19 @@ Se o envio for recusado porque outro chegou antes, o job recomeça a partir da v
 6. **Chaves de configuração:** `collectors.google_news` e `collectors.official_sources` (com sublinhado), porque as chaves só aceitam minúsculas (Fase 1). O GDELT ganhou três campos (D-027).
 7. **Migração automática nos workflows:** o Health Check (e a coleta, quando existir) roda `npm run storage:migrate -- data-store` antes de usar os dados. Ela é idempotente e só acrescenta: nunca apaga nem sobrescreve uma configuração já existente.
 
+## D-029 — Fase 2: rede segura
+
+- **Data:** 01/12/2026
+- **Decidido por:** Claude
+- **Estado:** vale
+
+1. **Dependências novas**, com versão exata e publicadas há pelo menos 2 semanas: `undici` 8.12.4 (permite conferir o endereço IP antes de conectar, o que o `fetch` nativo não permite) e `fast-xml-parser` 5.12.1 (leitura de RSS/Atom, usada a partir da Tarefa 5).
+2. **Um único DNS por conexão.** O `safe-fetch` resolve o nome, confere **todos** os endereços (se um só for interno, recusa) e entrega à conexão exatamente o resultado conferido. Não há segunda consulta, então não há DNS rebinding.
+3. **IPv4 mapeado em IPv6** (`::ffff:a.b.c.d`) é sempre recusado, como a especificação pede. Também são bloqueadas as redes de documentação, NAT64 e descarte, além das listadas na especificação.
+4. **Conexão recusada ou interrompida** (sem resposta HTTP) vira `ERR_TIMEOUT`. A taxonomia da especificação não tem um código para isso, e as duas situações pedem o mesmo tratamento: tentar de novo.
+5. **Compressão:** o pedido aceita só `gzip`, `deflate` e `br`. Uma resposta em outra codificação (ex.: `zstd`) vira `ERR_CONTENT_TYPE`. O limite de tamanho vale depois de descomprimir.
+6. **Limitação conhecida:** a recusa de redirecionamento de https para http está no código, mas não tem teste automático, porque exigiria um servidor HTTPS com certificado nos testes. Todo o resto da suíte SSRF roda na CI.
+
 ---
 
 ## Pendências de decisão

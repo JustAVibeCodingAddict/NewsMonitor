@@ -28,8 +28,9 @@ Cada camada só usa as camadas que aparecem **acima** dela nesta tabela. Configu
 | :--- | :--- | :--- | :--- |
 | core | `src/core` | Erros (`errors.ts`), logs estruturados sem segredos (`logger.ts`), contexto de execução (`run-context.ts`), detecção de segredos (`secrets.ts`), estados da execução (`run-state.ts`) e identificadores (`uuid.ts`) | pronto |
 | config | `src/config` | Ler e validar as variáveis de ambiente (`env.ts`). A aplicação não inicia se algo estiver ausente ou inválido | pronto |
-| storage | `src/storage` | Formato dos registros (`records.ts`), caminhos (`layout.ts`), texto dos arquivos (`serialize.ts`), arquivos iniciais (`initial-data.ts`) e leitura e gravação segura (`file-store.ts`) | pronto |
-| repositories | `src/repositories` | Única porta de entrada para guardar e consultar dados: execuções, fontes e configurações. Permite trocar o armazenamento no futuro | pronto |
+| http | `src/http` | **Único caminho de rede** (Fase 2): `safe-fetch.ts` (proteção contra SSRF, limites de tempo e tamanho, redirecionamentos conferidos), `url-guard.ts`, `rate-limiter.ts`, `retry.ts` e `circuit-breaker.ts`. Um teste confere que nenhum outro arquivo acessa a rede | pronto |
+| storage | `src/storage` | Formato dos registros (`records.ts`), caminhos (`layout.ts`), texto dos arquivos (`serialize.ts`), arquivos iniciais (`initial-data.ts`), leitura e gravação segura (`file-store.ts`), configurações da coleta (`collection-settings.ts`) e migração do formato (`migrations.ts`) | pronto |
+| repositories | `src/repositories` | Única porta de entrada para guardar e consultar dados: execuções, fontes, configurações e, na Fase 2, artigos (`article.repository.ts`, que faz o papel de `ingest_articles`), checkpoints e execuções de coletor. Permite trocar o armazenamento no futuro | pronto |
 | services | `src/services` | Regras do sistema: verificação de saúde (`health.service.ts`) e teste de fumaça do armazenamento (`storage-smoke.service.ts`) | pronto |
 | aplicação | `src/app.ts` | Liga as peças, roda uma rotina do começo ao fim e devolve o código de saída | pronto |
 | comandos | `src/index.ts`, `scripts/` | O que se executa: `npm run dev`, `npm run health`, `npm run storage:smoke`, `npm run storage:init`. Só chamam as camadas acima | pronto |
