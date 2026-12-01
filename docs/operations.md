@@ -142,7 +142,7 @@ O workflow **Coleta** (`.github/workflows/collect.yml`) roda `npm run collect` e
 - *Coletores*: deixe vazio para todos, ou escreva, por exemplo, `rss,officialSources`;
 - *Ensaio*: marque para coletar sem gravar nada.
 
-**Agendamento:** durante a implantação (D-026), roda de hora em hora, no minuto 22 (UTC). O resumo de cada execução mostra o horário previsto e o atraso real. A cadência final será decidida depois das 48 execuções de observação.
+**Agendamento:** durante a implantação (D-026), roda de hora em hora, no minuto 22 (UTC). O resumo de cada execução mostra o horário previsto e o atraso real. A cadência final será decidida depois das 48 execuções de observação. Atenção: em 01/12 o GitHub não disparou nenhuma execução agendada da coleta nas primeiras 7 horas; as opções estão na D-033.
 
 **Onde ver o resultado:**
 
