@@ -10,6 +10,7 @@
   "scripts": {
     "dev": "tsx src/index.ts",
     "health": "tsx scripts/health-check.ts",
+    "collect": "tsx scripts/collect.ts",
     "storage:smoke": "tsx scripts/storage-smoke-test.ts",
     "storage:init": "tsx scripts/storage-init.ts",
     "storage:migrate": "tsx scripts/storage-migrate.ts",

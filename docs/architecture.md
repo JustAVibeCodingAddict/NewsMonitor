@@ -33,9 +33,9 @@ Cada camada só usa as camadas que aparecem **acima** dela nesta tabela. Configu
 | normalization | `src/normalization` | Funções puras (Fase 2): URL canônica, datas, texto, idioma, hashes e o formato `RawDocument` que os coletores entregam | pronto |
 | collectors | `src/collectors` | Os quatro coletores (Fase 2): `feed.collector.ts` (rss e officialSources), `gdelt.collector.ts`, `google-news.collector.ts`, a leitura de RSS/Atom (`feed-parser.ts`), os ajustes por fonte (`feed-adapters.ts`) e o provedor de consultas. Só coletam: não gravam nada nem leem arquivos de configuração | pronto |
 | repositories | `src/repositories` | Única porta de entrada para guardar e consultar dados: execuções, fontes, configurações e, na Fase 2, artigos (`article.repository.ts`, que faz o papel de `ingest_articles`), checkpoints e execuções de coletor. Permite trocar o armazenamento no futuro | pronto |
-| services | `src/services` | Regras do sistema: verificação de saúde (`health.service.ts`) e teste de fumaça do armazenamento (`storage-smoke.service.ts`) | pronto |
+| services | `src/services` | Regras do sistema: verificação de saúde (`health.service.ts`), teste de fumaça do armazenamento (`storage-smoke.service.ts`) e, na Fase 2, a coleta (`collection.service.ts`: coletores → normalização → fonte → gravação em lotes → checkpoints), a resolução de fontes (`source-resolver.service.ts`) e a leitura de `config/` (`collection-config.ts`) | pronto |
 | aplicação | `src/app.ts` | Liga as peças, roda uma rotina do começo ao fim e devolve o código de saída | pronto |
-| comandos | `src/index.ts`, `scripts/` | O que se executa: `npm run dev`, `npm run health`, `npm run storage:smoke`, `npm run storage:init`. Só chamam as camadas acima | pronto |
+| comandos | `src/index.ts`, `scripts/` | O que se executa: `npm run dev`, `npm run health`, `npm run storage:smoke`, `npm run storage:init`, `npm run storage:migrate` e `npm run collect`. Só chamam as camadas acima | pronto |
 
 ## 4. Verificação automática (CI)
 
