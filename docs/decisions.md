@@ -477,7 +477,7 @@ Se o envio for recusado porque outro chegou antes, o job recomeça a partir da v
 - **Registrado por:** Claude (regra: contradição entre a especificação e a realidade). A correção é técnica e fica só na configuração, então Claude decidiu, com a autorização do dono ("pode continuar o projeto e tomar as decisões recomendadas", 01/12/2026, 01:14; "Pode continuar", 08:56). O dono revisa depois
 - **Estado:** vale; falta uma coleta real gravar notícias do GDELT (F2-04)
 
-**Contexto.** O F2-04 pede notícias reais do GDELT gravadas. As 3 coletas reais e 4 rodadas de teste mostraram dois problemas separados: o GDELT **recusa** a maior parte dos pedidos (D-027 item 1, D-033 item 4) e, nos poucos que ele **aceitou** nas consultas em português, a resposta veio **vazia**, enquanto a mesma consulta em inglês trouxe 75 notícias.
+**Contexto.** O F2-04 pede notícias reais do GDELT gravadas. As 3 coletas reais e as rodadas de teste 3 a 5 mostraram dois problemas separados: o GDELT **recusa** a maior parte dos pedidos (D-027 item 1, D-033 item 4) e, nos poucos que ele **aceitou** nas consultas em português, a resposta veio **vazia**, enquanto a mesma consulta em inglês trouxe 75 notícias.
 
 **O que foi testado** (pelo GitHub Actions, numa branch descartável. Na última rodada, 5 execuções em paralelo, o GDELT aceitou 21 de 91 pedidos; os outros deram 429 ou tempo esgotado). Todas as consultas abaixo usam `sourcelang:portuguese` e janela de 6 horas:
 
