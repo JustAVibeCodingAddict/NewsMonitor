@@ -411,6 +411,19 @@ Se o envio for recusado porque outro chegou antes, o job recomeça a partir da v
 5. **`original_url`** é o link como veio (até 4.096 caracteres). A `canonical_url` (até 2.048) é a chave. Se a URL canônica passar do limite, o artigo é descartado como `invalid_url`.
 6. **Idioma:** o metadado aceita códigos (`pt-BR`, `en_US`) e nomes ("Portuguese", usado pelo GDELT). A heurística só decide entre português e inglês, com pelo menos 2 palavras funcionais e margem de 2.
 
+## D-031 — Fase 2: coletores
+
+- **Data:** 01/12/2026
+- **Decidido por:** Claude
+- **Estado:** vale
+
+1. **`rss` e `officialSources` usam o mesmo código** (`feed.collector.ts`), com a mesma leitura de RSS 2.0, Atom 1.0 e RSS 1.0. A única diferença é o filtro: fonte oficial ou não. Nenhuma fonte oficial escolhida tem API JSON, então não há adaptador JSON. Um `metadata.adapter` desconhecido é erro de configuração.
+2. **Leitura segura do XML:** `<!DOCTYPE`/`<!ENTITY` são recusados antes da leitura, e o XML é validado antes de ser interpretado. Assim, um feed truncado ou malformado vira `ERR_PARSE`, e nunca dado pela metade. A codificação vem da declaração XML, depois do cabeçalho HTTP, depois UTF-8. É assim que a UOL, que não tem declaração XML, é lida certo.
+3. **GDELT** (D-027): rodízio de no máximo 8 consultas por execução, as que esperam há mais tempo primeiro. A recusa 429 não é repetida na hora, e depois de 3 recusas seguidas o GDELT para naquela execução. Isso troca, só para o GDELT, a regra geral de "até 3 tentativas para 429" (§6.4), porque cada recusa do GDELT demora cerca de 12 segundos. País do veículo vem pelo nome (`config/countries.json`). Nome desconhecido vira `null` e aparece em `unknown_countries` nas métricas, para a lista ser ampliada com dados reais.
+4. **Alerta de feed parado:** se o feed respondeu, mas o item mais novo tem mais de 7 dias, o domínio aparece em `stale_feeds` nas métricas.
+5. **Prazo final:** escopos que não começaram antes do prazo contam como "não iniciados" e deixam o coletor `partial`. O que já começou termina normalmente.
+6. **Testes com transporte simulado:** os coletores são testados com as respostas reais de `tests/fixtures`, sem rede. O teste com rede real é feito no GitHub Actions, em `--dry-run` (Tarefa 8), porque o ambiente de desenvolvimento não alcança esses sites.
+
 ---
 
 ## Pendências de decisão

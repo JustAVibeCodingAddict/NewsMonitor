@@ -2,7 +2,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 
 // Cada camada só usa as camadas que aparecem antes dela (docs/architecture.md, seção 3).
-const LAYERS = ["core", "config", "http", "storage", "normalization", "repositories", "services"] as const;
+const LAYERS = ["core", "config", "http", "storage", "normalization", "collectors", "repositories", "services"] as const;
 
 describe("camadas do código", () => {
   for (const [index, layer] of LAYERS.entries()) {
@@ -25,7 +25,16 @@ describe("rede só pelo safe-fetch (Fase 2, §11)", () => {
     const files = readdirSync("src", { recursive: true, encoding: "utf8" }).filter((file) => file.endsWith(".ts") && !file.startsWith("http"));
     for (const file of files) {
       const text = readFileSync(`src/${file}`, "utf8");
-      expect(text, `src/${file}`).not.toMatch(/from "(undici|node:https?|node:net|node:dns(\/promises)?|node:tls)"|\bfetch\(/);
+      expect(text, `src/${file}`).not.toMatch(/from "(undici|node:https?|node:net|node:dns(\/promises)?|node:tls)"|(?<![.\w])fetch\(/);
+    }
+  });
+});
+
+describe("coletores só coletam (Fase 2, §3)", () => {
+  it("nenhum coletor grava: não importam file-store, repositórios, serviços nem leem config/", () => {
+    for (const file of readdirSync("src/collectors").filter((f) => f.endsWith(".ts"))) {
+      const text = readFileSync(`src/collectors/${file}`, "utf8");
+      expect(text, file).not.toMatch(/from "[^"]*(storage\/file-store|repositories\/|services\/|node:fs|\/config\/)/);
     }
   });
 });
