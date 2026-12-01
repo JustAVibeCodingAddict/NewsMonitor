@@ -436,6 +436,40 @@ Se o envio for recusado porque outro chegou antes, o job recomeça a partir da v
 4. **Arquivo de alterações de até 25 MB na coleta** (5 MB no Health Check). A primeira coleta pode trazer alguns milhares de artigos, e cada um tem cerca de 1 KB.
 5. **Entradas manuais** (`collectors`, `dry_run`) passam só por variáveis de ambiente e nunca são coladas dentro do comando, para evitar injeção. O próprio programa valida os nomes dos coletores.
 
+## D-033 — Fase 2: o agendador do GitHub atrasa ou não dispara, e o que as primeiras coletas reais mostraram
+
+- **Data:** 01/12/2026
+- **Registrado por:** Claude. **A escolha entre as opções abaixo é do dono** (regra: contradição entre a especificação e a realidade)
+- **Estado:** aberta; vale o padrão (opção A) até o dono escolher outra
+
+**Contexto.** A Fase 2 conta com 48 execuções agendadas em cerca de 2 dias (F2-19, D-026). O agendador do GitHub não está cumprindo os horários deste repositório.
+
+**O que foi observado** (até 01/12, 12:05 UTC)
+1. **Coleta (de hora em hora, minuto 22).** O fluxo foi ativado em 01/12 às 04:45 UTC. Em 7 h 20 min, **nenhuma execução agendada** (7 horários perdidos, de 05:22 a 11:22).
+2. **Health Check (diário, 06:17 UTC).** Rodou em 29/11 às 15:31 UTC (9 h 14 min depois do horário) e em 30/11 às 19:09 (12 h 52 min depois). O de 01/12 ainda não tinha rodado às 12:05 (5 h 48 min depois).
+3. **Execuções manuais começam em segundos** (disparo às 12:00:44, início às 12:00:49). O atraso está no agendador, não nos servidores que executam o trabalho.
+4. **Outras pessoas relatam o mesmo.** Discussão [#201738](https://github.com/orgs/community/discussions/201738) da comunidade do GitHub (julho/2026): repositório público novo com execuções diárias 8 a 14 horas atrasadas e algumas que nunca apareceram. O GitHub não deu explicação. A documentação diz só que o evento agendado "pode atrasar em períodos de carga alta". A ideia de que repositórios e contas novos ficam numa fila de baixa prioridade circula na comunidade, sem fonte oficial. Não consegui abrir a página de status do GitHub daqui, então não sei se há incidente em andamento.
+5. **Efeito prático.** Sem execução, não há coleta. Os feeds mostram só as últimas dezenas de notícias; com intervalos de 10 horas ou mais, notícias de feeds muito movimentados podem escapar entre uma execução e outra.
+
+**Opções (decisão do dono)**
+- **A. Esperar (padrão e recomendada).** Sem custo. A janela vai até **04/12/2026, 04:45 UTC (01:45 em Brasília)**, 72 horas depois da ativação. Se até lá houver menos de 48 execuções agendadas, volto com a quantidade e o atraso medidos para escolher entre B e C.
+- **B. Relógio externo.** Um serviço gratuito de terceiros chama a API do GitHub na hora certa. Exige criar uma chave (token) restrita a este repositório e guardá-la no serviço externo, ou seja, fora dos Secrets do GitHub; por isso precisa da aprovação do dono. Essas execuções contam como "disparo manual", não como "agendadas": o F2-19 só as aceitaria se o dono aprovar a mudança.
+- **C. Aceitar o relógio do GitHub e mudar o F2-19** (por exemplo, "todas as execuções agendadas em 7 dias, sem sobreposição, com o atraso medido"). Reduz o escopo, então só com aprovação do dono.
+
+**O que as três primeiras coletas reais mostraram** (01/12, todas por disparo manual no GitHub Actions)
+
+| Execução | Hora (UTC) | O que rodou | Notícias novas | Revisadas | Resultado |
+| :-- | :-- | :-- | --: | --: | :-- |
+| 46578299880 | 04:47 | todos os coletores | 1.219 | 0 | GDELT parcial (3 de 4 pedidos recusados) |
+| 46641941312 | 12:00 | todos os coletores | 1.242 | 12 | GDELT falhou; France 24 deu erro 403 |
+| 46642583076 | 12:04 | só RSS | 27 | 5 | os 10 feeds responderam |
+
+1. **Repetir a coleta não duplica (F2-10, com dados reais).** Ao final: 2.488 notícias, 2.488 endereços diferentes e nenhum arquivo inválido pelos esquemas do projeto. A terceira coleta recebeu 418 documentos válidos dos feeds e só 27 eram novos. 17 notícias tiveram o título mudado pela fonte e viraram revisão, e não cópia (exemplo: uma matéria em inglês trocou "How gaming chip maker Nvidia became an AI giant worth trillions – in charts" por "How Nvidia became a money-making machine worth trillions").
+2. **O limite de 200 fontes novas por execução (§9.2) foi atingido nas duas coletas completas.** O Google News traz domínios demais: 1.452 e 1.237 documentos foram descartados por falta de vaga. Ficaram 400 fontes candidatas, sem avaliação, como manda a Fase 2. Mantive o limite da especificação. Com coletas mais frequentes a tendência é cair, e a Fase 3 precisa estar pronta para avaliar centenas de candidatas.
+3. **France 24 deu HTTP 403 em 1 das 3 coletas** e voltou a responder na seguinte (as falhas seguidas voltaram a 0). A falha não parou os outros 9 feeds. Se virar rotina, o disjuntor segura e a fonte é trocada pela regra já aprovada (D-027, item 2).
+4. **GDELT segue sem gravar nenhuma notícia.** Nas duas coletas completas foram 8 consultas tentadas: 1 aceita (veio vazia), 6 recusadas com 429 e 1 com tempo esgotado (nas capturas anteriores: 2 de 11). **O F2-04 continua sem prova.** O combinado em D-027 vale: se nas 48 execuções ele entregar quase nada, o assunto volta para o dono.
+5. **Tamanho.** A branch `data` tem 4,3 MB em 2.979 arquivos (JSON) depois das 3 coletas, e cada coleta completa de cerca de 7 horas de notícias gravou cerca de 2 MB. O ritmo normal só se mede com execuções regulares (D-026, item 3).
+
 ---
 
 ## Pendências de decisão
@@ -443,3 +477,4 @@ Se o envio for recusado porque outro chegou antes, o job recomeça a partir da v
 1. **Cadência final do agendamento** (D-026, item 1). Confirmar depois das 48 horas de observação da Fase 2.
 2. **GDELT** (D-027, item 1). Se nas 48 horas ele entregar quase nada, decidir com o dono se continua.
 3. **Termos não verificados** (D-027, item 4). O dono pode ler os termos das fontes marcadas como "não verificado" em `sources.md` e tirar alguma.
+4. **Agendamento do GitHub** (D-033). Vale a opção A (esperar até 04/12/2026, 01:45 em Brasília). O dono pode escolher B (relógio externo) ou C (mudar o F2-19) a qualquer momento.
