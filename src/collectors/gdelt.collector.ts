@@ -12,6 +12,9 @@
  * - Erros chegam com HTTP 200 e texto (ex.: "Timespan is too short."): o texto
  *   de limite vira ERR_HTTP_429; outro texto vira ERR_SCHEMA; JSON quebrado vira ERR_PARSE.
  * - `seendate` é a hora em que o GDELT VIU o artigo: base `collector_seen`.
+ * - O GDELT só procura na tradução em inglês (D-034): os termos das consultas dele são em
+ *   inglês e `sourcelang:` (vindo de `query.language`) escolhe o idioma da publicação.
+ *   Consulta aceita e vazia é válida, mas fica listada em `metrics.empty`.
  */
 
 import { z } from "zod";
@@ -84,6 +87,7 @@ export const gdeltCollector: Collector = {
     const checkpointUpdates: CollectorResult["checkpointUpdates"] = [];
     const counts = { ok: 0, failed: 0, deadline: 0, waiting: 0 };
     const saturated: string[] = [];
+    const empty: string[] = [];
     const unknownCountries = new Set<string>();
     let httpRequests = 0;
     let consecutive429 = 0;
@@ -141,6 +145,7 @@ export const gdeltCollector: Collector = {
         consecutive429 = 0;
         const items = outcome.value;
         if (items.length >= s.max_records) saturated.push(query.id);
+        if (items.length === 0) empty.push(query.id);
         let newest = 0;
         for (const raw of items) {
           const article = ArticleSchema.safeParse(raw);
@@ -195,6 +200,7 @@ export const gdeltCollector: Collector = {
         queries_left_for_next_run: notRunThisTime + counts.deadline,
         stopped_by_rate_limit: stoppedByRateLimit,
         saturated,
+        empty,
         unknown_countries: [...unknownCountries].slice(0, 20),
       },
       checkpointUpdates,
