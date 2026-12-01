@@ -142,7 +142,14 @@ O workflow **Coleta** (`.github/workflows/collect.yml`) roda `npm run collect` e
 - *Coletores*: deixe vazio para todos, ou escreva, por exemplo, `rss,officialSources`;
 - *Ensaio*: marque para coletar sem gravar nada.
 
-**Agendamento:** durante a implantação (D-026), roda de hora em hora, no minuto 22 (UTC). O resumo de cada execução mostra o horário previsto e o atraso real. A cadência final será decidida depois das 48 execuções de observação. Atenção: em 01/12 o GitHub não disparou nenhuma execução agendada da coleta nas primeiras 7 horas; as opções estão na D-033.
+**Agendamento:** durante a implantação (D-026), roda de hora em hora, no minuto 22 (UTC). O resumo de cada execução mostra o último horário previsto e o tempo desde então; **numa coleta de hora em hora esse número nunca passa de 59 minutos e não mede o atraso real** (o GitHub não diz para qual horário o evento era). A cadência final será decidida depois das 48 execuções de observação. Atenção: em 01/12 o GitHub não disparou nenhuma execução agendada da coleta nas primeiras 7 horas; as opções estão na D-033.
+
+**Conferir os dados** (só leitura): baixe a branch `data` e rode a auditoria, que valida todos os arquivos com os esquemas do projeto e mostra o volume por coletor e por fonte, a taxa de falha, o tempo médio, o intervalo entre as coletas agendadas e se alguma coleta se sobrepôs a outra. Sai com código 1 se achar arquivo inválido, notícia repetida ou sobreposição.
+
+```bash
+git clone --depth 1 --branch data https://github.com/JustAVibeCodingAddict/NewsMonitor.git dados
+npm run audit:data -- dados
+```
 
 **Onde ver o resultado:**
 
