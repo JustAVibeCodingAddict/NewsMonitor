@@ -84,6 +84,7 @@ export const gdeltCollector: Collector = {
     const checkpointUpdates: CollectorResult["checkpointUpdates"] = [];
     const counts = { ok: 0, failed: 0, deadline: 0, waiting: 0 };
     const saturated: string[] = [];
+    const empty: string[] = [];
     const unknownCountries = new Set<string>();
     let httpRequests = 0;
     let consecutive429 = 0;
@@ -141,6 +142,7 @@ export const gdeltCollector: Collector = {
         consecutive429 = 0;
         const items = outcome.value;
         if (items.length >= s.max_records) saturated.push(query.id);
+        if (items.length === 0) empty.push(query.id);
         let newest = 0;
         for (const raw of items) {
           const article = ArticleSchema.safeParse(raw);
@@ -195,6 +197,7 @@ export const gdeltCollector: Collector = {
         queries_left_for_next_run: notRunThisTime + counts.deadline,
         stopped_by_rate_limit: stoppedByRateLimit,
         saturated,
+        empty,
         unknown_countries: [...unknownCountries].slice(0, 20),
       },
       checkpointUpdates,

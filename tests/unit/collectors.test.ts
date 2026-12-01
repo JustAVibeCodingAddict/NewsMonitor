@@ -269,6 +269,13 @@ describe("GDELT", () => {
     expect((await gdeltCollector.collect(ctx)).metrics["saturated"]).toEqual(["pol-pt"]);
   });
 
+  it("lista as consultas aceitas que voltaram vazias, para não passarem por sucesso comum", async () => {
+    const { ctx } = context(gdeltOnly("{}"), { settings: settings({ "collectors.gdelt": { max_queries_per_run: 2 } }) });
+    const result = await gdeltCollector.collect(ctx);
+    expect(result.status).toBe("succeeded");
+    expect(result.metrics["empty"]).toEqual(["pol-pt", "pol-en"]);
+  });
+
   it("janela: primeira vez 6 h; depois lacuna + 15 min, entre 60 min e 24 h", () => {
     const s = settings()["collectors.gdelt"];
     expect(timespanMinutes(null, NOW, s)).toBe(360);
