@@ -170,6 +170,7 @@ npm run audit:data -- dados
 | `error_code` / `error_message` | A primeira falha. `metrics.failures` lista até 20 falhas, com o feed ou a consulta |
 | `metrics.stale_feeds` | Feeds que responderam, mas cujo item mais novo tem mais de 7 dias |
 | `metrics.stopped_by_rate_limit` (GDELT) | O GDELT recusou 3 vezes seguidas e parou naquela execução (D-027). As consultas restantes ficam para a próxima |
+| `metrics.empty` (GDELT) | Consultas que o GDELT aceitou e devolveu vazias. Vazio é um resultado válido, mas se a mesma consulta aparece aqui em várias execuções, os termos estão errados (D-034) |
 
 **Desligar um coletor** (sem mudar o código): na branch `data`, edite `settings/collectors.<nome>.json` e troque `"enabled": true` por `"enabled": false`. Os nomes são `gdelt`, `google_news`, `rss` e `official_sources`. Pela interface do GitHub: abra o arquivo na branch `data` → lápis (*Edit*) → *Commit changes*. A próxima coleta já registra o coletor como `skipped`.
 
@@ -182,6 +183,7 @@ npm run audit:data -- dados
 | Sintoma | O que verificar |
 | :--- | :--- |
 | GDELT `failed` com `ERR_HTTP_429` | Esperado de vez em quando: o GDELT recusa muitos pedidos vindos do GitHub (D-027). Só vira problema se acontecer em todas as execuções |
+| GDELT `succeeded`, mas sem notícias e com a mesma consulta em `metrics.empty` | O GDELT só procura na tradução em inglês (D-034). Os termos das consultas dele em `config/keywords.json` precisam estar em inglês; o idioma da notícia vem do filtro `sourcelang:`, que o coletor acrescenta sozinho |
 | Feed com `ERR_HTTP_4XX` (404) | O endereço do feed mudou. Confira em `docs/sources.md` e corrija em `config/sources.json` (por pull request) e no arquivo da fonte em `sources/` |
 | `ERR_PARSE` num feed | O feed veio malformado ou cortado. Se repetir, a fonte entra em espera sozinha |
 | Coleta `failed` com `Falta settings/...` | Os dados não foram migrados. O workflow roda a migração sozinho. Localmente, rode `npm run storage:migrate -- <pasta>` |

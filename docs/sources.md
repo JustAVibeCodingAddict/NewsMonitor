@@ -48,6 +48,8 @@ Este documento lista as fontes que o News Monitor lê, quando cada feed foi veri
 | GDELT DOC 2.0 | `https://api.gdeltproject.org/api/v2/doc/doc` | Página "About": uso livre ("unlimited and unrestricted use for any academic, commercial, or governmental use"), com uma condição: "any use or redistribution of the data must include a citation to the GDELT Project and a link to this website". O site da Fase 7 precisa citar o GDELT | Título, link, domínio, idioma, país do veículo e data de detecção. A imagem (`socialimage`) não é guardada |
 | Google News RSS | `https://news.google.com/rss/search` | Aviso dentro do próprio feed: "made available solely for the purpose of rendering Google News results within a personal feed reader for personal, non-commercial use. Any other use of the feed is expressly prohibited." O projeto é de uso pessoal, mas os dados ficam num repositório público. Risco aceito pelo dono em 01/12/2026 (D-027) | Título, link do Google (sem resolver), nome e domínio do veículo e data. A descrição não é usada |
 
+**Idioma da busca.** O GDELT DOC 2.0 só procura na **tradução em inglês** das notícias (blog do GDELT, 19/12/2017, e testes reais em D-034). Por isso as consultas dele em `config/keywords.json` usam termos em inglês, e o filtro `sourcelang:` escolhe o idioma em que a notícia foi publicada. O Google News procura em português e usa as consultas `-pt` normais.
+
 ## Fontes testadas e não usadas
 
 | Fonte | Motivo |

@@ -51,6 +51,10 @@ describe("configuração da coleta (config/)", () => {
     }
   });
 
+  it("o GDELT só busca na tradução em inglês: consulta dele com letra acentuada é termo em português (D-034)", () => {
+    for (const k of config.keywords.filter((q) => q.collectors.includes("gdelt"))) expect(k.query, k.id).toMatch(/^[\x20-\x7e]+$/);
+  });
+
   it("recusa domínio repetido", () => {
     expect(problems(configWith("sources.json", (s) => [...s, s[0]]))).toContain("domínio repetido");
   });
@@ -78,7 +82,7 @@ describe("configuração da coleta (config/)", () => {
   it("recusa mais de 40 consultas ativas e tema sem consulta", () => {
     const many = (k: any[]) => [...k, ...Array.from({ length: 20 }, (_, i) => ({ ...k[0], id: `extra-${i}` }))];
     expect(problems(configWith("keywords.json", many))).toContain("máximo 40");
-    expect(problems(configWith("keywords.json", (k) => k.filter((x: any) => x.id !== "pol-pt")))).toContain("POL em pt");
+    expect(problems(configWith("keywords.json", (k) => k.filter((x: any) => !x.id.startsWith("pol-pt"))))).toContain("POL em pt");
   });
 
   it("explica quando um arquivo não existe", () => {
