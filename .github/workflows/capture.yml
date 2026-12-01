@@ -1,31 +1,29 @@
 name: Captura de feeds (temporário)
 
-# TEMPORÁRIO: só existe na branch de captura. Baixa respostas reais de feeds e dos
-# serviços GDELT e Google News e grava na própria branch, para virarem fixtures.
-# Não usa Secrets. Não vai para a main.
+# TEMPORÁRIO: só existe na branch de captura. Rodada 5: cinco trabalhos em paralelo
+# testam consultas do GDELT e escrevem só no log. Não usa Secrets. Não vai para a main.
 on:
   push:
     branches: ['captura/**']
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   capturar:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        job_index: [0, 1, 2, 3, 4]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version-file: .nvmrc
       - name: Capturar
-        run: node capture4.mjs
-      - name: Guardar na branch
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add capture-out4
-          git commit -m "Captura automática de respostas reais" || exit 0
-          git push
+        env:
+          JOB_INDEX: ${{ matrix.job_index }}
+        run: node capture5.mjs
