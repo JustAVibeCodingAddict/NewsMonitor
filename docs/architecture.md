@@ -35,7 +35,7 @@ Cada camada só usa as camadas que aparecem **acima** dela nesta tabela. Configu
 | repositories | `src/repositories` | Única porta de entrada para guardar e consultar dados: execuções, fontes, configurações e, na Fase 2, artigos (`article.repository.ts`, que faz o papel de `ingest_articles`), checkpoints e execuções de coletor. Permite trocar o armazenamento no futuro | pronto |
 | services | `src/services` | Regras do sistema: verificação de saúde (`health.service.ts`), teste de fumaça do armazenamento (`storage-smoke.service.ts`) e, na Fase 2, a coleta (`collection.service.ts`: coletores → normalização → fonte → gravação em lotes → checkpoints), a resolução de fontes (`source-resolver.service.ts`) e a leitura de `config/` (`collection-config.ts`) | pronto |
 | aplicação | `src/app.ts` | Liga as peças, roda uma rotina do começo ao fim e devolve o código de saída | pronto |
-| comandos | `src/index.ts`, `scripts/` | O que se executa: `npm run dev`, `npm run health`, `npm run storage:smoke`, `npm run storage:init`, `npm run storage:migrate` e `npm run collect`. Só chamam as camadas acima | pronto |
+| comandos | `src/index.ts`, `scripts/` | O que se executa: `npm run dev`, `npm run health`, `npm run storage:smoke`, `npm run storage:init`, `npm run storage:migrate`, `npm run collect` e `npm run audit:data`. Só chamam as camadas acima | pronto |
 
 ## 4. Verificação automática (CI)
 

@@ -53,6 +53,7 @@ npm run dev                          # inicia a aplicação (hoje: confere que a
 npm run health                       # verificação de saúde: confere tudo e registra uma execução
 npm run collect -- --dry-run         # coleta de notícias sem gravar nada (ensaio)
 npm run collect                      # coleta de notícias e grava em DATA_DIR
+npm run audit:data -- <pasta>        # auditoria só de leitura dos dados (validação, volume, execuções)
 npm test                             # testes rápidos (unitários)
 npm run test:integration             # testes de integração (gravam arquivos de verdade numa pasta temporária)
 npm run ci                           # typecheck + testes + build, igual à verificação automática
