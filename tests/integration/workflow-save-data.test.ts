@@ -1,5 +1,5 @@
 /**
- * Confere os passos de shell do job `save-data` (.github/workflows/health-check.yml) com o Git de verdade.
+ * Confere os passos de shell do workflow reutilizável `save-data` (.github/workflows/save-data.yml) com o Git de verdade.
  * Os trechos são extraídos do próprio arquivo do workflow, então o teste quebra se alguém os alterar para pior.
  * O que só o GitHub faz (baixar a branch e o artefato, token de escrita) é validado numa execução real.
  */
@@ -23,7 +23,7 @@ function git(cwd: string, ...args: string[]): string {
 
 /** O bloco `run` de um passo do workflow, tal como o GitHub o executaria. */
 function stepScript(stepName: string): string {
-  const lines = readFileSync(".github/workflows/health-check.yml", "utf8").split("\n");
+  const lines = readFileSync(".github/workflows/save-data.yml", "utf8").split("\n");
   const start = lines.findIndex((line) => line.trim() === `- name: ${stepName}`);
   const run = lines.findIndex((line, index) => index > start && line.trim() === "run: |");
   expect(start, `passo "${stepName}" não encontrado`).toBeGreaterThanOrEqual(0);
@@ -61,7 +61,7 @@ async function dataRepository(): Promise<{ remote: string; workdir: string; tmp:
   git(base, "clone", "-q", "--depth", "1", "--branch", "data", `file://${remote}`, workdir);
   const tmp = join(base, "runner-temp");
   mkdirSync(join(tmp, "patch"), { recursive: true });
-  return { remote, workdir, tmp, env: { RUNNER_TEMP: tmp, GITHUB_RUN_ID: "123456", GITHUB_EVENT_NAME: "workflow_dispatch" } };
+  return { remote, workdir, tmp, env: { RUNNER_TEMP: tmp, GITHUB_RUN_ID: "123456", GITHUB_EVENT_NAME: "workflow_dispatch", ROUTINE: "Health Check", MAX_PATCH_BYTES: "5242880" } };
 }
 
 /** Faz as alterações numa cópia e devolve o texto do patch, como o job `health` o produz. */
@@ -90,11 +90,14 @@ describe("job save-data: conferência das alterações", () => {
       return runStep(stepScript("Conferir as alterações"), workdir, env);
     });
 
-  it("aceita arquivos .json normais de runs, sources e settings", async () => {
+  it("aceita arquivos .json normais de todas as coleções (Fase 1 e Fase 2)", async () => {
     const patch = await patchFor((dir) => {
       put(dir, "runs/2026/11/29/aef8bb9e-5ae4-4a10-8325-0c246bba0a79.json");
       put(dir, "sources/ab/example.com.json");
       put(dir, "settings/pipeline.limits.json");
+      put(dir, `articles/ab/ab${"0".repeat(62)}.json`);
+      put(dir, "collector-runs/2026/12/01/aef8bb9e-5ae4-4a10-8325-0c246bba0a79.json");
+      put(dir, "checkpoints/googleNews/query-pol-pt.json");
     });
     const result = await check(patch);
     expect(result.status, result.stderr).toBe(0);
@@ -115,6 +118,7 @@ describe("job save-data: conferência das alterações", () => {
     ["mudança de permissão de um arquivo que já existia", (dir) => chmodSync(join(dir, "settings/schema_version.json"), 0o755)],
     ["renomeação", (dir) => (put(dir, "settings/outro.json", "{}\n"), writeFileSync(join(dir, "settings/schema_version.json"), "{}\n"), git(dir, "mv", "-f", "settings/schema_version.json", "settings/renomeado.json"))],
     ["mais de 5 MB", (dir) => put(dir, "runs/2026/11/29/grande.json", "x".repeat(5 * 1024 * 1024 + 1))],
+    ["coleção que não existe", (dir) => put(dir, "outra/x.json")],
   ])("recusa %s", async (_nome, change) => {
     const result = await check(await patchFor(change));
     expect(result.status, "a conferência devia ter recusado").not.toBe(0);

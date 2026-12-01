@@ -1,0 +1,90 @@
+name: Salvar dados (reutilizável)
+
+# Grava na branch `data` as alterações preparadas por outro job (D-020, D-032).
+# Usado pelo Health Check e pela Coleta. Este job NÃO instala nem roda código do
+# projeto: só confere o arquivo de alterações e o aplica.
+on:
+  workflow_call:
+    inputs:
+      routine:
+        description: Nome da rotina, para a mensagem do commit
+        type: string
+        required: true
+      max_patch_bytes:
+        description: Tamanho máximo do arquivo de alterações
+        type: number
+        default: 5242880
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  save:
+    name: Salvar os dados
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    env:
+      ROUTINE: ${{ inputs.routine }}
+      MAX_PATCH_BYTES: ${{ inputs.max_patch_bytes }}
+    steps:
+      - name: Baixar a branch data
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: data
+          fetch-depth: 1
+          # Aqui o token precisa ficar disponível, para enviar os dados. Nada do projeto roda neste job.
+          persist-credentials: true
+
+      - name: Baixar as alterações
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: data-patch-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/patch
+
+      - name: Conferir as alterações
+        run: |
+          patch="$RUNNER_TEMP/patch/data.patch"
+          fail() { echo "::error title=Alterações recusadas::$1"; exit 1; }
+
+          [ -s "$patch" ] || fail "O arquivo de alterações não existe ou está vazio."
+          [ "$(stat -c %s "$patch")" -le "$MAX_PATCH_BYTES" ] || fail "O arquivo de alterações passa de $((MAX_PATCH_BYTES / 1048576)) MB."
+
+          # Só arquivos .json dentro das coleções de dados, em pastas e com nomes simples
+          # (nada começa com ponto, então nada de .git, .github, arquivos ocultos ou "..").
+          git apply --numstat "$patch" | cut -f3- | while IFS= read -r path; do
+            [[ "$path" =~ ^(runs|sources|settings|articles|collector-runs|checkpoints)(/[A-Za-z0-9_-][A-Za-z0-9._-]*)+\.json$ ]] || fail "Caminho não permitido: $path"
+          done
+
+          # Nada de arquivo binário, renomeação, cópia, mudança de permissão ou link simbólico.
+          if grep -Eq '^(old mode|new mode|rename from|rename to|copy from|copy to|similarity index|dissimilarity index|GIT binary patch|Binary files)( |$)' "$patch"; then
+            fail "O arquivo de alterações tem binário, renomeação, cópia ou mudança de permissão."
+          fi
+          if grep -Pq '^(new|deleted) file mode (?!100644$)' "$patch"; then
+            fail "O arquivo de alterações cria ou apaga algo que não é um arquivo comum."
+          fi
+
+      - name: Salvar na branch data
+        run: |
+          patch="$RUNNER_TEMP/patch/data.patch"
+          message="Dados: execução $GITHUB_RUN_ID do $ROUTINE ($GITHUB_EVENT_NAME)"
+          # Se outro envio chegou primeiro, começa de novo a partir da versão mais recente da branch.
+          for attempt in 1 2 3 4 5; do
+            git fetch --depth=1 --quiet origin +refs/heads/data:refs/remotes/origin/data
+            git reset --hard --quiet origin/data
+            git apply --index "$patch"
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit --quiet -m "$message"
+            if git push --quiet origin HEAD:data; then
+              echo "Dados salvos na branch data (tentativa $attempt)."
+              exit 0
+            fi
+            echo "::warning::Não foi possível enviar os dados (tentativa $attempt de 5). Vou tentar de novo."
+            sleep $((attempt * 5))
+          done
+          echo "::error title=Dados não salvos::Não foi possível enviar os dados para a branch data depois de 5 tentativas."
+          exit 1

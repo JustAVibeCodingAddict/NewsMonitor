@@ -424,6 +424,18 @@ Se o envio for recusado porque outro chegou antes, o job recomeça a partir da v
 5. **Prazo final:** escopos que não começaram antes do prazo contam como "não iniciados" e deixam o coletor `partial`. O que já começou termina normalmente.
 6. **Testes com transporte simulado:** os coletores são testados com as respostas reais de `tests/fixtures`, sem rede. O teste com rede real é feito no GitHub Actions, em `--dry-run` (Tarefa 8), porque o ambiente de desenvolvimento não alcança esses sites.
 
+## D-032 — Fase 2: workflow de coleta
+
+- **Data:** 01/12/2026
+- **Decidido por:** Claude
+- **Estado:** vale; a cadência muda depois das 48 execuções de observação (D-026)
+
+1. **`collect.yml` segue o desenho do Health Check** (D-020): o job que roda o código só lê, e o job que grava não roda código do projeto. O job que grava virou o **workflow reutilizável `save-data.yml`**, usado pelos dois, para a conferência das alterações existir num lugar só. A lista de pastas permitidas ganhou `articles`, `collector-runs` e `checkpoints`.
+2. **Agendamento na implantação:** `22 * * * *` para os quatro coletores (D-026), no lugar dos dois horários da especificação (`7,37` e `22`). A especificação também pede, nesta etapa, "agendamento a cada hora por 48 horas".
+3. **Sem Secrets** (D-001). Concorrência `news-monitor-pipeline` sem cancelar, `timeout-minutes: 25` e o identificador externo `GITHUB_RUN_ID` + tentativa. Isso segue a especificação.
+4. **Arquivo de alterações de até 25 MB na coleta** (5 MB no Health Check). A primeira coleta pode trazer alguns milhares de artigos, e cada um tem cerca de 1 KB.
+5. **Entradas manuais** (`collectors`, `dry_run`) passam só por variáveis de ambiente e nunca são coladas dentro do comando, para evitar injeção. O próprio programa valida os nomes dos coletores.
+
 ---
 
 ## Pendências de decisão
