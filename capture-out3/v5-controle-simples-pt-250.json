@@ -1,0 +1,47 @@
+{
+  "id": "v5-controle-simples-pt-250",
+  "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=sourcelang%3Aportuguese+sourcecountry%3Abrazil&mode=ArtList&format=json&sort=DateDesc&maxrecords=250&timespan=120min",
+  "aceito": true,
+  "resultado": {
+    "corpo": "json",
+    "chaves": [
+      "articles"
+    ],
+    "artigos": 38,
+    "dominios": 14,
+    "titulos": [
+      "Governo Lula anuncia Alckmin no Ministério da Segurança Pública",
+      "Governo monitora aéreas após relatos de alta nas passagens para a posse de Lula",
+      "  De que país você é ?: Homem é indiciado após ofender juiz por desconhecer prato gaúcho –"
+    ]
+  },
+  "tentativas": [
+    {
+      "n": 1,
+      "em": "2026-12-01T12:32:09.803Z",
+      "status": 429,
+      "ms": 12704,
+      "tipo": null,
+      "bytes": 444
+    },
+    {
+      "n": 2,
+      "em": "2026-12-01T12:33:04.947Z",
+      "status": 200,
+      "ms": 15141,
+      "tipo": "application/json; charset=utf-8",
+      "bytes": 19340,
+      "corpo": "json",
+      "chaves": [
+        "articles"
+      ],
+      "artigos": 38,
+      "dominios": 14,
+      "titulos": [
+        "Governo Lula anuncia Alckmin no Ministério da Segurança Pública",
+        "Governo monitora aéreas após relatos de alta nas passagens para a posse de Lula",
+        "  De que país você é ?: Homem é indiciado após ofender juiz por desconhecer prato gaúcho –"
+      ]
+    }
+  ]
+}

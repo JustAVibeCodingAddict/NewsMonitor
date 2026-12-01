@@ -1,0 +1,56 @@
+[
+  {
+    "id": "v1-pol-pt-exata-250",
+    "aceito": true,
+    "artigos": 0,
+    "corpo": "{}",
+    "status_por_tentativa": [
+      429,
+      429,
+      429,
+      200
+    ]
+  },
+  {
+    "id": "v2-pol-pt-exata-75",
+    "aceito": true,
+    "artigos": 0,
+    "corpo": "{}",
+    "status_por_tentativa": [
+      429,
+      200
+    ]
+  },
+  {
+    "id": "v3-pol-pt-sem-acento-75",
+    "aceito": false,
+    "artigos": null,
+    "corpo": null,
+    "status_por_tentativa": [
+      429,
+      429,
+      429,
+      429,
+      429
+    ]
+  },
+  {
+    "id": "v4-pol-en-exata-75",
+    "aceito": true,
+    "artigos": 75,
+    "corpo": "json",
+    "status_por_tentativa": [
+      200
+    ]
+  },
+  {
+    "id": "v5-controle-simples-pt-250",
+    "aceito": true,
+    "artigos": 38,
+    "corpo": "json",
+    "status_por_tentativa": [
+      429,
+      200
+    ]
+  }
+]

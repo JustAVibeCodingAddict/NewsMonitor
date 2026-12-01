@@ -1,0 +1,39 @@
+{
+  "id": "v4-pol-en-exata-75",
+  "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28election+OR+parliament+OR+congress+OR+%22supreme+court%22+OR+%22prime+minister%22+OR+president%29+sourcelang%3Aenglish&mode=ArtList&format=json&sort=DateDesc&maxrecords=75&timespan=360min",
+  "aceito": true,
+  "resultado": {
+    "corpo": "json",
+    "chaves": [
+      "articles"
+    ],
+    "artigos": 75,
+    "dominios": 59,
+    "titulos": [
+      "Netanyahu backed off from striking Iran this week after failing to get US support , offici",
+      "A pig in a poke - Watts Up With That ? ",
+      "This artist explores the revolutionary potential of remix culture"
+    ]
+  },
+  "tentativas": [
+    {
+      "n": 1,
+      "em": "2026-12-01T12:31:42.095Z",
+      "status": 200,
+      "ms": 16823,
+      "tipo": "application/json; charset=utf-8",
+      "bytes": 37000,
+      "corpo": "json",
+      "chaves": [
+        "articles"
+      ],
+      "artigos": 75,
+      "dominios": 59,
+      "titulos": [
+        "Netanyahu backed off from striking Iran this week after failing to get US support , offici",
+        "A pig in a poke - Watts Up With That ? ",
+        "This artist explores the revolutionary potential of remix culture"
+      ]
+    }
+  ]
+}
