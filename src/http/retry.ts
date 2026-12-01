@@ -47,12 +47,13 @@ export async function withRetry<T>(
   options: RetryOptions = DEFAULT_RETRY,
   random: () => number = Math.random,
   onRetry?: (error: FetchError, waitMs: number) => void,
+  shouldRetry: (error: unknown) => boolean = isRetryable,
 ): Promise<T> {
   for (let attempt = 1; ; attempt += 1) {
     try {
       return await task(attempt);
     } catch (error) {
-      if (attempt >= options.attempts || !isRetryable(error)) throw error;
+      if (attempt >= options.attempts || !shouldRetry(error)) throw error;
       const fetchError = error as FetchError;
       if (fetchError.retryAfterMs !== null && fetchError.retryAfterMs > options.maxRetryAfterMs) throw error;
       const wait = fetchError.retryAfterMs ?? backoffMs(attempt, options, random);
