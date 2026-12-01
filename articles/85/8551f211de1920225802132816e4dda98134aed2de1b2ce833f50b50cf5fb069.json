@@ -1,7 +1,7 @@
 {
   "id": "0d34c4f4-5471-46cd-afff-02e56d93171b",
-  "title": "Fashion Awards 2026: Stars on the red carpet in pictures",
-  "title_normalized": "fashion awards 2026 stars on the red carpet in pictures",
+  "title": "Who won and what stars wore to the Fashion Awards 2026",
+  "title_normalized": "who won and what stars wore to the fashion awards 2026",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cmze7604xre3o",
   "original_url": "https://www.bbc.co.uk/news/articles/cmze7604xre3o?at_medium=RSS&at_campaign=rss",
   "url_hash": "8551f211de1920225802132816e4dda98134aed2de1b2ce833f50b50cf5fb069",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "fb9eae608f3997a59b5ef794c456c6dc83af7312b92e6881a296b8b27bfbca3a",
+  "content_hash": "58cf4182a5226b22957308b7e332658ae969af7e12c408631e79b0fc90da54b9",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "01490632-ddf1-5bcb-9292-8511707d3d9d",
   "first_seen_at": "2026-12-01T04:49:15.939Z",
   "last_seen_at": "2026-12-01T04:49:15.939Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-01T12:02:51.573Z",
   "created_at": "2026-12-01T04:49:15.939Z",
-  "updated_at": "2026-12-01T04:49:15.939Z"
+  "updated_at": "2026-12-01T12:02:51.573Z"
 }

@@ -1,0 +1,56 @@
+{
+  "id": "c43119d8-fe51-484b-ae44-7615823c94f7",
+  "run_id": "1549d147-4e18-5ff3-a94d-909b1729e06f",
+  "collector": "gdelt",
+  "status": "failed",
+  "started_at": "2026-12-01T12:01:02.862Z",
+  "finished_at": "2026-12-01T12:02:50.986Z",
+  "duration_ms": 108124,
+  "http_requests": 7,
+  "documents_received": 0,
+  "documents_valid": 0,
+  "documents_invalid": 0,
+  "articles_inserted": 0,
+  "articles_updated": 0,
+  "articles_changed": 0,
+  "sources_created": 0,
+  "error_code": "ERR_TIMEOUT",
+  "error_message": "4 escopo(s) com falha; primeira: Tempo esgotado em api.gdeltproject.org",
+  "metrics": {
+    "queries_available": 24,
+    "queries_selected": 8,
+    "queries_succeeded": 0,
+    "queries_failed": 4,
+    "queries_waiting": 0,
+    "queries_left_for_next_run": 20,
+    "stopped_by_rate_limit": true,
+    "saturated": [],
+    "unknown_countries": [],
+    "invalid_by_reason": {},
+    "out_of_window": 0,
+    "future_dates": 0,
+    "documents_over_run_limit": 0,
+    "failures": [
+      {
+        "scope_key": "query:geo-pt",
+        "code": "ERR_TIMEOUT",
+        "message": "Tempo esgotado em api.gdeltproject.org"
+      },
+      {
+        "scope_key": "query:geo-en",
+        "code": "ERR_HTTP_429",
+        "message": "HTTP 429 em api.gdeltproject.org"
+      },
+      {
+        "scope_key": "query:con-pt",
+        "code": "ERR_HTTP_429",
+        "message": "HTTP 429 em api.gdeltproject.org"
+      },
+      {
+        "scope_key": "query:con-en",
+        "code": "ERR_HTTP_429",
+        "message": "HTTP 429 em api.gdeltproject.org"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "71c363bc-71ba-4d1d-b24f-584c93fd1522",
+  "name": "The Hollywood Reporter",
+  "domain": "hollywoodreporter.com",
+  "base_url": "https://hollywoodreporter.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "1549d147-4e18-5ff3-a94d-909b1729e06f"
+  },
+  "created_at": "2026-12-01T12:02:51.042Z",
+  "updated_at": "2026-12-01T12:02:51.042Z"
+}

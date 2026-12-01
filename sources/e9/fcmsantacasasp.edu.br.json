@@ -1,0 +1,24 @@
+{
+  "id": "ec2ac02e-9259-44ee-b0e0-3dde28e48e54",
+  "name": "Faculdade de Ciências Médicas da Santa Casa de São Paulo",
+  "domain": "fcmsantacasasp.edu.br",
+  "base_url": "https://fcmsantacasasp.edu.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-pt",
+    "run_id": "1549d147-4e18-5ff3-a94d-909b1729e06f"
+  },
+  "created_at": "2026-12-01T12:02:51.065Z",
+  "updated_at": "2026-12-01T12:02:51.065Z"
+}

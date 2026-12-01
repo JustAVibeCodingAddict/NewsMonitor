@@ -1,7 +1,7 @@
 {
   "id": "42326f53-795b-4259-ace1-49146d585735",
-  "title": "Massacre dos Porongos: a história da emboscada que vitimou mais de 100 soldados negros durante a Guerra dos Farrapos",
-  "title_normalized": "massacre dos porongos a historia da emboscada que vitimou mais de 100 soldados negros durante a guerra dos farrapos",
+  "title": "Massacre dos Porongos: a história da emboscada que vitimou mais de 100 soldados negros no RS",
+  "title_normalized": "massacre dos porongos a historia da emboscada que vitimou mais de 100 soldados negros no rs",
   "canonical_url": "https://www.bbc.com/portuguese/articles/cmrlg2z9y26xo",
   "original_url": "https://www.bbc.com/portuguese/articles/cmrlg2z9y26xo?at_medium=RSS&at_campaign=rss",
   "url_hash": "a10d5fa3df3ad9479b86f5aae4b3f2bc46dc10e8bd9a8a14f39a71ee82d788cc",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "eff8ebf279cba95b81d83fbffd5708560bd1f138dbf120a23d2780d7c0c94d4a",
+  "content_hash": "ae6da0342399974c3eda47cac13506d6f8a637eb1ce18bbf18ca2a42f13bbdce",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "01490632-ddf1-5bcb-9292-8511707d3d9d",
   "first_seen_at": "2026-12-01T04:49:16.020Z",
   "last_seen_at": "2026-12-01T04:49:16.020Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-01T12:02:51.648Z",
   "created_at": "2026-12-01T04:49:16.020Z",
-  "updated_at": "2026-12-01T04:49:16.020Z"
+  "updated_at": "2026-12-01T12:02:51.648Z"
 }

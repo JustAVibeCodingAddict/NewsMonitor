@@ -1,0 +1,24 @@
+{
+  "id": "ba592b6c-13ab-4e10-bee3-04cbbe457127",
+  "name": "Demócrata",
+  "domain": "democrata.es",
+  "base_url": "https://democrata.es/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-pt",
+    "run_id": "1549d147-4e18-5ff3-a94d-909b1729e06f"
+  },
+  "created_at": "2026-12-01T12:02:51.117Z",
+  "updated_at": "2026-12-01T12:02:51.117Z"
+}
