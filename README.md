@@ -2,8 +2,8 @@
 
 Um monitor automático de notícias, de uso pessoal. Ele busca publicações em várias fontes, junta as que falam do mesmo fato e mostra tudo num site simples, com relatórios diários.
 
-> **Estado atual: Fase 1 de 8 (Fundação), em andamento.**
-> Ainda não coleta notícias. Agora estamos montando a base do projeto: estrutura, testes automáticos e uma verificação diária de saúde.
+> **Estado atual: Fase 2 de 8 (Coletores), em andamento.**
+> A base (Fase 1) está pronta. Agora estamos construindo a coleta de notícias reais. As fontes escolhidas e os termos de uso de cada uma estão em [`docs/sources.md`](docs/sources.md).
 
 ## O que o News Monitor vai fazer
 
@@ -32,8 +32,8 @@ Toda mudança entra por branch e pull request, com verificação automática ant
 
 | Fase | Tema | Estado |
 | :--- | :--- | :--- |
-| 1 | Fundação: estrutura, testes, verificação automática e verificação de saúde | Entregue, aguardando sua revisão |
-| 2 | Coletores: GDELT, Google News, RSS e fontes oficiais | Não iniciada |
+| 1 | Fundação: estrutura, testes, verificação automática e verificação de saúde | Entregue |
+| 2 | Coletores: GDELT, Google News, RSS e fontes oficiais | Em andamento |
 | 3 | Descoberta de fontes | Não iniciada |
 | 4 | Processamento: normalização, repetidas, classificação e acontecimentos | Não iniciada |
 | 5 | Evidências e contexto | Não iniciada |

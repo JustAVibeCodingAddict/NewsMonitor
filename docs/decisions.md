@@ -337,9 +337,40 @@ Se o envio for recusado porque outro chegou antes, o job recomeça a partir da v
 6. **Para a Fase 7.** Um commit feito pelo Actions com o `GITHUB_TOKEN` não dispara outros workflows, então a publicação do site deve ser encadeada ao fluxo de coleta (como `workflow_call`). O deploy do Pages também deve ter até 3 tentativas.
 7. **Não copiado do repositório de referência:** commit direto na `main`, arquivo único para todos os dados e fontes fora do escopo (redes sociais).
 
+## D-027 — Fase 2: respostas reais diferentes do esperado e escolha das fontes
+
+- **Data:** 01/12/2026
+- **Decidido por:** Claude, com a autorização do dono ("pode continuar o projeto e tomar as decisões recomendadas", 01/12/2026, 01:14)
+- **Estado:** vale; o volume real do GDELT será medido nas 48 horas da Fase 2
+
+**Contexto.** A Tarefa 1 da Fase 2 manda conferir os formatos contra respostas reais e registrar as diferenças. Duas capturas foram feitas pelo GitHub Actions (30/11, 23:03 UTC, e 01/12, 04:06 UTC), numa branch descartável (`captura/feeds-1`, que não vai para a `main`). Detalhes por fonte estão em [`sources.md`](sources.md).
+
+**Diferenças entre a especificação e a realidade**
+
+1. **GDELT recusa a maior parte dos pedidos vindos do GitHub.** A documentação fala em 1 pedido a cada 5 segundos. Mesmo com 15 segundos de pausa, só 2 de 11 pedidos deram certo: 1 estourou o tempo de conexão (10 s) e 8 voltaram com **HTTP 429 de verdade**, cada um demorando 11 a 17 segundos para responder. A explicação mais provável, não comprovada, é que os robôs do GitHub saem por endereços compartilhados com outros usuários do GDELT.
+2. **GDELT responde erros com HTTP 200 e texto, não JSON.** Exemplo real: `Timespan is too short.` com `content-type: text/html`. Por isso, a janela mínima de 15 minutos da especificação (§7.2) não funciona. A menor janela que funcionou foi de 120 minutos, e o coletor vai usar **no mínimo 60 minutos**.
+3. **GDELT:** a data de detecção vem em blocos de 15 minutos, e alguns títulos chegam sem letras acentuadas (ex.: "operao" no lugar de "operação"). As duas coisas ficam como vieram.
+4. **Folha:** os links passam por `redir.folha.com.br/...*https://www1.folha.uol.com.br/...`. O endereço real vem escrito depois do `*`, e o ajuste `folha` só recorta o texto (nenhum acesso à rede). O feed é ISO-8859-1 e as datas não têm dia da semana.
+5. **UOL:** o feed é ISO-8859-1 sem declaração XML (a codificação vem só no cabeçalho HTTP). As datas usam dia da semana em português ("Seg,") e fuso `-0200`, quando os horários batem com o de Brasília (`-0300`). O ajuste `uol` troca `-0200` por `-0300`. Se a UOL corrigir o fuso, o ajuste simplesmente deixa de agir. Alguns links terminam em `.ghtm`, e ficam como vieram.
+6. **Senado:** `pubDate` em ISO 8601 (`2026-11-30T21:31:05Z`), e não no formato RFC 822. **Banco Central:** Atom com BOM, e ignora o pedido condicional. **Senado** não manda validadores, então é baixado sempre.
+7. **Codificação:** alguns servidores respondem em `zstd` quando o pedido aceita. O projeto vai pedir só `gzip` e `br`.
+
+**Decisões**
+
+1. **GDELT fica como coleta de "melhor esforço".** O coletor faz poucas consultas por execução, em rodízio, e **para de consultar o GDELT naquela execução depois de 3 recusas seguidas** (429). As consultas que faltaram vão nas próximas. Isso não afeta os outros coletores. O critério F2-04 é provado com artigos reais gravados e o relatório mostra a taxa real de recusa. Se nas 48 horas o GDELT entregar quase nada, o assunto volta para o dono.
+2. **Fontes trocadas** (regra aprovada pelo dono: trocar por reserva se faltar feed válido ou se o uso automático for proibido). CNN Brasil e ONU News saem por causa do robots.txt, Al Jazeera pelos termos (proíbem robôs) e OMS porque o feed não tem notícia recente. Entram Poder360, Euronews, Banco Central e NASA. NPR também foi trocada, porque o próprio feed diz "For Personal Use Only" e os dados ficam públicos.
+3. **robots.txt é respeitado.** A fonte é descartada se o robots.txt do endereço que entrega o feed bloqueia o caminho.
+4. **Termos não verificados:** onde não consegui ler os termos, a fonte continua, guardando só título, link, data e nome. **O trecho só é guardado na Câmara e no Senado**, que permitem a reprodução citando a fonte (campo `excerpt_allowed` em `config/sources.json`).
+5. **Google News continua** (F2-05 é obrigatório). O aviso do feed restringe o uso a "personal feed reader for personal, non-commercial use". O projeto é pessoal, mas o repositório é público. Para reduzir o risco, só são guardados título, link do Google, nome do veículo e data. Risco aceito pelo dono.
+6. **GDELT pede citação.** O site da Fase 7 precisa citar o GDELT com link (anotado para a Fase 7).
+7. **Fonte de cada artigo de feed** é a fonte dona do feed, e não o domínio do link. Por exemplo, o feed da UOL tem links da Folha, e esses artigos ficam como UOL. No GDELT e no Google News, a fonte vem do domínio informado pelo serviço.
+8. **`www.` no domínio:** a especificação da Fase 2 (§9.2) manda o resolvedor de fontes tirar o `www.` antes de procurar a fonte. A chave guardada continua sendo o domínio normalizado da Fase 1, e as sementes já estão sem `www.`. Isso só muda como o resolvedor procura.
+9. **RSS 1.0:** nenhuma das fontes usa. O suporte existe e é testado com um exemplo escrito à mão, marcado como tal.
+
 ---
 
 ## Pendências de decisão
 
 1. **Cadência final do agendamento** (D-026, item 1). Confirmar depois das 48 horas de observação da Fase 2.
-2. **Plano da Fase 2.** Aprovação do dono, lista de fontes e trechos públicos (as 3 perguntas feitas no plano). Não bloqueia nada já entregue.
+2. **GDELT** (D-027, item 1). Se nas 48 horas ele entregar quase nada, decidir com o dono se continua.
+3. **Termos não verificados** (D-027, item 4). O dono pode ler os termos das fontes marcadas como "não verificado" em `sources.md` e tirar alguma.

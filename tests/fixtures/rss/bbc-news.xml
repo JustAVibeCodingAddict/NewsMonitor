@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+    <channel>
+        <title><![CDATA[BBC News]]></title>
+        <description><![CDATA[BBC News - News Front Page]]></description>
+        <link>https://www.bbc.co.uk/news</link>
+        <image>
+            <url>https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif</url>
+            <title>BBC News</title>
+            <link>https://www.bbc.co.uk/news</link>
+        </image>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Mon, 30 Nov 2026 23:02:25 GMT</lastBuildDate>
+        <atom:link href="https://feeds.bbci.co.uk/news/rss.xml" rel="self" type="application/rss+xml"/>
+        <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
+        <language><![CDATA[en-gb]]></language>
+        <ttl>15</ttl>
+<item>
+            <title><![CDATA[Burnham warns AI reaching a 'tipping point' as he calls for new safeguards]]></title>
+            <description><![CDATA[The prime minister's remarks came as he said AI tools were likely used to carry out a cyber attack on the DWP.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o#1</guid>
+            <pubDate>Mon, 30 Nov 2026 20:50:53 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/984a/live/f3e1ecb0-eced-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+<item>
+            <title><![CDATA[New GCSEs and reduced exam time - key takeaways from England's curriculum changes]]></title>
+            <description><![CDATA[The government is overhauling what is taught in England's schools and how it is assessed.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqz0kxx24zrro?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqz0kxx24zrro#1</guid>
+            <pubDate>Mon, 30 Nov 2026 18:02:15 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b39/live/56d3c410-ece9-11f1-99a1-253766e7ad8b.jpg"/>
+        </item>
+<item>
+            <title><![CDATA[Spain's right wing seeks coalition as PM resigns as party leader over election loss]]></title>
+            <description><![CDATA[Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmly52nyq0ldo#1</guid>
+            <pubDate>Mon, 30 Nov 2026 15:46:43 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg"/>
+        </item>
+</channel>
+</rss>
