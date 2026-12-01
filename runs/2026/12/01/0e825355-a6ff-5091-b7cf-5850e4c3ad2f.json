@@ -1,0 +1,39 @@
+{
+  "id": "0e825355-a6ff-5091-b7cf-5850e4c3ad2f",
+  "workflow_name": "collect",
+  "trigger_type": "manual",
+  "status": "succeeded",
+  "started_at": "2026-12-01T12:04:57.372Z",
+  "finished_at": "2026-12-01T12:05:00.180Z",
+  "duration_ms": 2808,
+  "summary": {
+    "collect": {
+      "collectors": {
+        "rss": {
+          "status": "succeeded",
+          "documents_received": 455,
+          "documents_valid": 418,
+          "documents_invalid": 0,
+          "articles_inserted": 27,
+          "articles_updated": 5,
+          "articles_changed": 5,
+          "sources_created": 0
+        }
+      },
+      "invalid_examples": [],
+      "dry_run": false,
+      "schedule": null
+    },
+    "metrics": {
+      "collectors": 1,
+      "documents_valid": 418,
+      "articles_inserted": 27,
+      "sources_created": 0,
+      "seeds_created": 0,
+      "candidates_dropped_limit": 0
+    }
+  },
+  "error_summary": null,
+  "external_run_id": "github-actions:46642583076:1:collect",
+  "created_at": "2026-12-01T12:04:57.372Z"
+}
