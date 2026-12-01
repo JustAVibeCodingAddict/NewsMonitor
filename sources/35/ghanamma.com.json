@@ -1,0 +1,24 @@
+{
+  "id": "b80037c4-2a8e-464f-82ef-eec37e041263",
+  "name": "ghanamma.com",
+  "domain": "ghanamma.com",
+  "base_url": "https://ghanamma.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "GH",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "tec-en",
+    "run_id": "2f96f4d7-8ac5-582e-8a14-a399d4a744c7"
+  },
+  "created_at": "2026-12-01T23:58:26.019Z",
+  "updated_at": "2026-12-01T23:58:26.019Z"
+}

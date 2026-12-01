@@ -1,7 +1,7 @@
 {
   "id": "3ae78e16-eab2-4413-a500-559df6d59fe6",
-  "title": "Russia launches mass missile and drone strikes on Ukraine",
-  "title_normalized": "russia launches mass missile and drone strikes on ukraine",
+  "title": "UK ambassador’s Kyiv residence damaged amid Russian missile and drone strikes",
+  "title_normalized": "uk ambassador s kyiv residence damaged amid russian missile and drone strikes",
   "canonical_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tMUTBhX0hKWnFFeGxFWF9PaGpDVUhfWW4wRUY4U21PQnE5eFdBMlQ1bEx0bm8wb1o0UGJBbE1KcjBuMndSZVlOWVRwckZaQlFTVVNIZklLUlZLN09SdHkteF9vQXIwY2NTWGkwNzFQbm9BSHV1S040dENCNGhHUkEyT2hqSWlpQU8zSkdlTl9wc01sNXVqNkctMGlEUFZ3VU5DLXdB?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tMUTBhX0hKWnFFeGxFWF9PaGpDVUhfWW4wRUY4U21PQnE5eFdBMlQ1bEx0bm8wb1o0UGJBbE1KcjBuMndSZVlOWVRwckZaQlFTVVNIZklLUlZLN09SdHkteF9vQXIwY2NTWGkwNzFQbm9BSHV1S040dENCNGhHUkEyT2hqSWlpQU8zSkdlTl9wc01sNXVqNkctMGlEUFZ3VU5DLXdB?oc=5",
   "url_hash": "f1acdea222f357738edd34eec80649f6f5bdbd9e76656001fb4dedd482bbd886",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "e56c70fac34337524cceeb67d047b2f61ce89d8db729f1d1afb8386a010f69ae",
+  "content_hash": "16d4576b79ecb4c3241e25704a86c7917b4818eb6c7585972dbcb922f3d0d264",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "1549d147-4e18-5ff3-a94d-909b1729e06f",
   "first_seen_at": "2026-12-01T12:02:51.425Z",
   "last_seen_at": "2026-12-01T12:02:51.425Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-01T23:58:26.372Z",
   "created_at": "2026-12-01T12:02:51.425Z",
-  "updated_at": "2026-12-01T12:02:51.425Z"
+  "updated_at": "2026-12-01T23:58:26.372Z"
 }

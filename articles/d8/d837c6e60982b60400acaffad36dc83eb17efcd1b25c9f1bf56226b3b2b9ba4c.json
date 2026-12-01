@@ -1,7 +1,7 @@
 {
   "id": "9c7da1eb-c133-4ad1-9330-f2a8be384bc6",
-  "title": "UN investigation says Israel likely committed war crimes in Lebanon",
-  "title_normalized": "un investigation says israel likely committed war crimes in lebanon",
+  "title": "UN investigation says Israel committed war crimes in Lebanon",
+  "title_normalized": "un investigation says israel committed war crimes in lebanon",
   "canonical_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb09Bckw5dGV4dDk1dEg2R2JkN0E1cFVHNVVXRVYzU3c3UTlJX2MwR3dhZWVtWkZqdGZZbGt2TndmZ2tDQUxaQmt1aFBla3h5c2E2UVo2TzhfTllsQW5XM0RTclZCTXdDU01abWFxVlRzZFBxTko3dnU4SEdiMUt4b3RCWVhCVDM2bEI0eDQwVnV0X25JQVhjTXZyV2dKNkllR2ZoTFNFak1GRXNLSWE3YkgyRdIBuAFBVV95cUxOVTRyZE01Mk5VakVxYUQ0cnFCM2wtcEg3aGlEVFVTU2w0cFZoTEVXT285NGNTQ25EWVZuOEN6NjIzV1kwUkNXakpndnNHdTkteS1sMUZ0a2FITFFkSk9aOUV6c2ZwRWNUQ25xb2FnenhlMF96M0ExM0pLeGFQdmRfQUh5d3FYWmRxYklpVWR4cFNGTEkwT1VsOW9MZmVBMWZpUnhNQy1QOWxZSUc4d05qRE5FeXVVbzZD?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb09Bckw5dGV4dDk1dEg2R2JkN0E1cFVHNVVXRVYzU3c3UTlJX2MwR3dhZWVtWkZqdGZZbGt2TndmZ2tDQUxaQmt1aFBla3h5c2E2UVo2TzhfTllsQW5XM0RTclZCTXdDU01abWFxVlRzZFBxTko3dnU4SEdiMUt4b3RCWVhCVDM2bEI0eDQwVnV0X25JQVhjTXZyV2dKNkllR2ZoTFNFak1GRXNLSWE3YkgyRdIBuAFBVV95cUxOVTRyZE01Mk5VakVxYUQ0cnFCM2wtcEg3aGlEVFVTU2w0cFZoTEVXT285NGNTQ25EWVZuOEN6NjIzV1kwUkNXakpndnNHdTkteS1sMUZ0a2FITFFkSk9aOUV6c2ZwRWNUQ25xb2FnenhlMF96M0ExM0pLeGFQdmRfQUh5d3FYWmRxYklpVWR4cFNGTEkwT1VsOW9MZmVBMWZpUnhNQy1QOWxZSUc4d05qRE5FeXVVbzZD?oc=5",
   "url_hash": "d837c6e60982b60400acaffad36dc83eb17efcd1b25c9f1bf56226b3b2b9ba4c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "e3b4b431b18be99aad70ed15d529fc6f2d0c88aafdb07579221640c31919b721",
+  "content_hash": "befb3f40c03afc2e008dd59888ffd8790f6511b8ee077f892ef2e46c3715fde8",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "1549d147-4e18-5ff3-a94d-909b1729e06f",
   "first_seen_at": "2026-12-01T12:02:51.425Z",
   "last_seen_at": "2026-12-01T12:02:51.425Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-01T23:58:26.372Z",
   "created_at": "2026-12-01T12:02:51.425Z",
-  "updated_at": "2026-12-01T12:02:51.425Z"
+  "updated_at": "2026-12-01T23:58:26.372Z"
 }

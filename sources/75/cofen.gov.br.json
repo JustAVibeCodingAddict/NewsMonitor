@@ -1,0 +1,24 @@
+{
+  "id": "dbd3f050-6703-4448-8017-bf3e53bf8996",
+  "name": "Cofen",
+  "domain": "cofen.gov.br",
+  "base_url": "https://cofen.gov.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-pt",
+    "run_id": "2f96f4d7-8ac5-582e-8a14-a399d4a744c7"
+  },
+  "created_at": "2026-12-01T23:58:26.192Z",
+  "updated_at": "2026-12-01T23:58:26.192Z"
+}

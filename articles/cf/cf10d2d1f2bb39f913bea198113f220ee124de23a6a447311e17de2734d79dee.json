@@ -1,7 +1,7 @@
 {
   "id": "78164749-9ca6-4909-84bd-18becb19cb75",
-  "title": "South Africa's economy returns to growth in third quarter",
-  "title_normalized": "south africa s economy returns to growth in third quarter",
+  "title": "South Africa's economy returns to growth in third quarter, led by finance",
+  "title_normalized": "south africa s economy returns to growth in third quarter led by finance",
   "canonical_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc1JjeVpfVmtsdXZ5VmJKYXpvMGdSUTdYX2VWMkFZMjl0am9vQm1ZekR6Ql9PRm9IRFk3OG00cTdzeHZwN1NfS0wyUVVpNTFHdHVBMDJwSG14N3hTZW9sVjA0ZWl2VW9YSVJKWXItZTRuczhtalBXU2lVV2d0eWNUek9vd1IwZzBMaGltME5JczBobHhwNm5JUXhhRWpGYVJn?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc1JjeVpfVmtsdXZ5VmJKYXpvMGdSUTdYX2VWMkFZMjl0am9vQm1ZekR6Ql9PRm9IRFk3OG00cTdzeHZwN1NfS0wyUVVpNTFHdHVBMDJwSG14N3hTZW9sVjA0ZWl2VW9YSVJKWXItZTRuczhtalBXU2lVV2d0eWNUek9vd1IwZzBMaGltME5JczBobHhwNm5JUXhhRWpGYVJn?oc=5",
   "url_hash": "cf10d2d1f2bb39f913bea198113f220ee124de23a6a447311e17de2734d79dee",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "7ced94301349b5073744a6a9f737388f56f8575f6e1cbb508415e1484b095886",
+  "content_hash": "6a319c8bd4778220e3d971e9601d8b0d09f4676bccf938ad091c5d28513bd0cb",
   "first_collector": "googleNews",
   "first_query_key": "eco-en",
   "first_run_id": "1549d147-4e18-5ff3-a94d-909b1729e06f",
   "first_seen_at": "2026-12-01T12:02:51.306Z",
   "last_seen_at": "2026-12-01T12:02:51.306Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-01T23:58:26.342Z",
   "created_at": "2026-12-01T12:02:51.306Z",
-  "updated_at": "2026-12-01T12:02:51.306Z"
+  "updated_at": "2026-12-01T23:58:26.342Z"
 }

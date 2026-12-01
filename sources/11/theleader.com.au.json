@@ -1,0 +1,24 @@
+{
+  "id": "a954aea8-5698-418b-a175-ef7015aa12ad",
+  "name": "theleader.com.au",
+  "domain": "theleader.com.au",
+  "base_url": "https://theleader.com.au/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "AU",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "tec-en",
+    "run_id": "2f96f4d7-8ac5-582e-8a14-a399d4a744c7"
+  },
+  "created_at": "2026-12-01T23:58:26.068Z",
+  "updated_at": "2026-12-01T23:58:26.068Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "d51e6afc-3b20-4bbc-b8ee-5e564537c315",
-  "title": "Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian cities – Europe live",
-  "title_normalized": "estonia closes land border with russia four dead in kyiv after attacks on ukrainian cities europe live",
+  "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
+  "title_normalized": "british ambassador s kyiv residence damaged by reckless russian attack uk pm says as it happened",
   "canonical_url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
   "original_url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
   "url_hash": "08fc895b6b70fbb6e8a1cb9e5e9f2c9f325978ab43ccefe1e965dbe335e78104",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "9b6c15f940f83206169f09d4f0235fd1efcbd64fb0d583a6007e1c4424beea98",
+  "content_hash": "085a16c7f7d20bbe94444ebc49bdcbfbb87988de4373c7c14ff21bfaedf26b6c",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "1549d147-4e18-5ff3-a94d-909b1729e06f",
   "first_seen_at": "2026-12-01T12:02:51.573Z",
   "last_seen_at": "2026-12-01T12:02:51.573Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-01T23:58:26.493Z",
   "created_at": "2026-12-01T12:02:51.573Z",
-  "updated_at": "2026-12-01T12:02:51.573Z"
+  "updated_at": "2026-12-01T23:58:26.493Z"
 }

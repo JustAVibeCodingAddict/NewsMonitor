@@ -1,7 +1,7 @@
 {
   "id": "db6d0e7a-0cbb-467e-a707-3d97e0a88724",
-  "title": "Top Economists See Bigger India Rate Hike on Growth, Inflation",
-  "title_normalized": "top economists see bigger india rate hike on growth inflation",
+  "title": "Top Economists See Bigger India Rate Hike on GDP, Inflation",
+  "title_normalized": "top economists see bigger india rate hike on gdp inflation",
   "canonical_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWUNTdHI2WTNkbzQyYVFSN2k4RV9XMDJUNWw2NGd5WlVoVXJiUDl1Z3NHRkJLWFMzZjNVVTVfN2lBQ2ZXajN0UlJkdWstcUt6dU9nR2llWEFiRnJfZ1FMc3UyYU1uTnZLUDFFT29CN1pBbW44cldhOGsxVUlUZXU4LUlsYlpncEJKVFBjc3NCTjJ3Y0pIeGpMcURpTHhEa1RSYXI1dk9RT1cwa0c3am9BQkxR?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWUNTdHI2WTNkbzQyYVFSN2k4RV9XMDJUNWw2NGd5WlVoVXJiUDl1Z3NHRkJLWFMzZjNVVTVfN2lBQ2ZXajN0UlJkdWstcUt6dU9nR2llWEFiRnJfZ1FMc3UyYU1uTnZLUDFFT29CN1pBbW44cldhOGsxVUlUZXU4LUlsYlpncEJKVFBjc3NCTjJ3Y0pIeGpMcURpTHhEa1RSYXI1dk9RT1cwa0c3am9BQkxR?oc=5",
   "url_hash": "eb32a5b349083b1c3eac2436863b90545adefd4d10a91f254eac1942051d7491",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "e4395aa16e7aa4332bddbf3fca859792e348b445f89990eb2831cc39db70bf96",
+  "content_hash": "cfac9a033b27002781668de90c1178777f341d46e17b30d76f11757893150e80",
   "first_collector": "googleNews",
   "first_query_key": "eco-en",
   "first_run_id": "1549d147-4e18-5ff3-a94d-909b1729e06f",
   "first_seen_at": "2026-12-01T12:02:51.306Z",
   "last_seen_at": "2026-12-01T12:02:51.306Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-01T23:58:26.342Z",
   "created_at": "2026-12-01T12:02:51.306Z",
-  "updated_at": "2026-12-01T12:02:51.306Z"
+  "updated_at": "2026-12-01T23:58:26.342Z"
 }

@@ -1,0 +1,24 @@
+{
+  "id": "d48ecb52-aa83-4791-ae58-8ce364d4a29d",
+  "name": "usip.org",
+  "domain": "usip.org",
+  "base_url": "https://usip.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "US",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "tec-en",
+    "run_id": "2f96f4d7-8ac5-582e-8a14-a399d4a744c7"
+  },
+  "created_at": "2026-12-01T23:58:26.066Z",
+  "updated_at": "2026-12-01T23:58:26.066Z"
+}

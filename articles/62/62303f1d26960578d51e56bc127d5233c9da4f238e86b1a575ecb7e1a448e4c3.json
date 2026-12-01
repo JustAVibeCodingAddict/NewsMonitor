@@ -1,7 +1,7 @@
 {
   "id": "04db3d87-6022-48f9-9a2f-efe2aa9912be",
-  "title": "Powerful storm threatens ‘significant flooding’ across southern California",
-  "title_normalized": "powerful storm threatens significant flooding across southern california",
+  "title": "One person missing and many others rescued as powerful storm hits southern California",
+  "title_normalized": "one person missing and many others rescued as powerful storm hits southern california",
   "canonical_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ1dUQXR6T25XbFhoMnNsNW1ITGRvT1VoaHFLWnVxeEQ2MW9COXhGalllcVcwYlpLbjJ1V1lOTUxyY3FIX0FYRDc0UHVrNEc2QTBaSEF3R1l5T01mMjVFMDZ2Q3BFOS1abjhMbko0Nk5jQzlqbFlta1lmU3ZJMTV4VTVVWmVOZ1E4Y0xxamwtOF8?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ1dUQXR6T25XbFhoMnNsNW1ITGRvT1VoaHFLWnVxeEQ2MW9COXhGalllcVcwYlpLbjJ1V1lOTUxyY3FIX0FYRDc0UHVrNEc2QTBaSEF3R1l5T01mMjVFMDZ2Q3BFOS1abjhMbko0Nk5jQzlqbFlta1lmU3ZJMTV4VTVVWmVOZ1E4Y0xxamwtOF8?oc=5",
   "url_hash": "62303f1d26960578d51e56bc127d5233c9da4f238e86b1a575ecb7e1a448e4c3",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "d0830ff0291adb86ee3cb7c19e3ed322f11eb6e982393d519d158c24ddb25d5d",
+  "content_hash": "58648f738ed7516791cb3d36c8dc3668319ca19e1f05e753da600475389e5fa1",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "1549d147-4e18-5ff3-a94d-909b1729e06f",
   "first_seen_at": "2026-12-01T12:02:51.475Z",
   "last_seen_at": "2026-12-01T12:02:51.475Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-01T23:58:26.410Z",
   "created_at": "2026-12-01T12:02:51.475Z",
-  "updated_at": "2026-12-01T12:02:51.475Z"
+  "updated_at": "2026-12-01T23:58:26.410Z"
 }

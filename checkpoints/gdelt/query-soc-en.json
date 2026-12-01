@@ -1,0 +1,14 @@
+{
+  "collector": "gdelt",
+  "scope_key": "query:soc-en",
+  "last_attempt_at": "2026-12-01T23:57:39.049Z",
+  "last_success_at": null,
+  "last_item_published_at": null,
+  "etag": null,
+  "last_modified": null,
+  "cursor": null,
+  "consecutive_failures": 1,
+  "next_eligible_at": null,
+  "last_error_code": "ERR_HTTP_429",
+  "updated_at": "2026-12-01T23:57:39.049Z"
+}
