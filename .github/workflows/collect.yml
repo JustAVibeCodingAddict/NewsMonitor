@@ -1,0 +1,145 @@
+name: Coleta
+
+# Coleta de notícias (Fase 2). Não usa nenhum Secret: os dados ficam na branch
+# `data` deste repositório (D-001, D-028). Mesmo desenho do Health Check:
+#   1. "collect" baixa o código e os dados, roda `npm run collect` e guarda as
+#      alterações num arquivo (patch). Só tem permissão de LEITURA.
+#   2. "save-data" (workflow reutilizável) confere o arquivo e o aplica na branch `data`.
+on:
+  workflow_dispatch:
+    inputs:
+      collectors:
+        description: "Coletores, separados por vírgula (vazio = todos os ligados): gdelt,googleNews,rss,officialSources"
+        type: string
+        default: ""
+      dry_run:
+        description: "Ensaio: coleta, mas não grava nada"
+        type: boolean
+        default: false
+  schedule:
+    # Implantação gradual (D-026): todos os coletores de hora em hora durante as
+    # 48 execuções de observação. A cadência final é decidida depois da medição.
+    - cron: "22 * * * *"
+
+permissions:
+  contents: read
+
+# Nunca duas coletas ao mesmo tempo: uma espera a outra terminar.
+concurrency:
+  group: news-monitor-pipeline
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  collect:
+    name: Coletar
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+    outputs:
+      has_patch: ${{ steps.patch.outputs.has_patch }}
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Configurar o Node.js (versão do arquivo .nvmrc)
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Instalar as dependências (instalação limpa)
+        run: npm ci
+
+      - name: Baixar os dados (branch data)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: data
+          path: data-store
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Atualizar o formato dos dados
+        run: npm run storage:migrate -- data-store
+
+      - name: Coletar
+        id: collect
+        # Não para aqui: o registro da execução, mesmo de uma falha, precisa ser guardado.
+        continue-on-error: true
+        env:
+          DATA_DIR: data-store
+          NODE_ENV: production
+          LOG_LEVEL: info
+          # Entradas do usuário só entram como variáveis de ambiente, nunca dentro do comando.
+          INPUT_COLLECTORS: ${{ inputs.collectors }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+          SCHEDULE_CRON: ${{ github.event.schedule }}
+        run: |
+          args=()
+          if [ -n "${INPUT_COLLECTORS:-}" ]; then args+=(--collectors "$INPUT_COLLECTORS"); fi
+          if [ "${INPUT_DRY_RUN:-false}" = "true" ]; then args+=(--dry-run); fi
+          if [ -n "${SCHEDULE_CRON:-}" ]; then args+=(--schedule-cron "$SCHEDULE_CRON"); fi
+          npm run collect -- "${args[@]}"
+
+      - name: Preparar as alterações dos dados
+        id: patch
+        run: |
+          find data-store -name '.tmp-*' -not -path 'data-store/.git/*' -delete
+          git -C data-store add -A
+          git -C data-store diff --cached > "$RUNNER_TEMP/data.patch"
+          if [ -s "$RUNNER_TEMP/data.patch" ]; then
+            echo "has_patch=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_patch=false" >> "$GITHUB_OUTPUT"
+          fi
+          echo "Arquivos alterados: $(git -C data-store diff --cached --name-only | wc -l)"
+
+      - name: Mostrar o resultado no resumo da execução
+        if: always()
+        continue-on-error: true
+        run: |
+          run_file=$(git -C data-store diff --cached --name-only | grep -E '^runs/.*\.json$' | head -n 1 || true)
+          {
+            echo "## Coleta"
+            if [ -n "$run_file" ]; then
+              jq -r '"- Estado: **\(.status)**", "- Disparo: \(.trigger_type)", "- Duração: \(.duration_ms) ms",
+                (if .summary.collect.schedule then "- Agendada para \(.summary.collect.schedule.planned_at), atraso de **\(.summary.collect.schedule.delay_minutes) min**" else empty end),
+                "", "| Coletor | Estado | Recebidos | Válidos | Inválidos | Novos | Atualizados | Fontes novas |", "| :-- | :-- | --: | --: | --: | --: | --: | --: |",
+                ((.summary.collect.collectors // {}) | to_entries[] | "| \(.key) | \(.value.status) | \(.value.documents_received) | \(.value.documents_valid) | \(.value.documents_invalid) | \(.value.articles_inserted) | \(.value.articles_updated) | \(.value.sources_created) |")' "data-store/$run_file"
+            else
+              echo "- Nenhum registro de execução foi gerado (ensaio ou falha antes do registro). Veja o log do passo \"Coletar\"."
+            fi
+            echo "- Arquivos alterados nos dados: $(git -C data-store diff --cached --name-only | wc -l)"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Guardar as alterações dos dados
+        if: steps.patch.outputs.has_patch == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: data-patch-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/data.patch
+          retention-days: 1
+          if-no-files-found: error
+
+      - name: Falhar se a coleta falhou
+        if: steps.collect.outcome == 'failure'
+        run: |
+          echo "::error title=Coleta::A coleta falhou. Veja o log do passo 'Coletar'."
+          exit 1
+
+  save-data:
+    needs: collect
+    if: ${{ !cancelled() && needs.collect.outputs.has_patch == 'true' }}
+    permissions:
+      contents: write
+    uses: ./.github/workflows/save-data.yml
+    with:
+      routine: Coleta
+      # Primeira coleta pode trazer alguns milhares de artigos (D-026: volume medido nas primeiras 48 h).
+      max_patch_bytes: 26214400

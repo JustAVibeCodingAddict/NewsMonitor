@@ -52,7 +52,7 @@ Onde ver o resultado:
 - **Logs** do passo *Rodar a verificação de saúde*: uma linha JSON por evento.
 - **Registro da execução:** um arquivo novo em `runs/AAAA/MM/DD/` na branch `data` (veja a seção 7).
 
-O workflow tem dois jobs: *Verificar a saúde* (só lê) e *Salvar os dados* (grava na branch `data`). Os dois precisam ficar verdes. Quando a verificação falha, o job *Verificar a saúde* fica vermelho, mas o *Salvar os dados* ainda roda para guardar o registro da falha. Se a falha acontece antes de existir um registro (por exemplo, a pasta de dados não foi baixada), não há o que guardar e o *Salvar os dados* é pulado.
+O workflow tem dois jobs: *Verificar a saúde* (só lê) e *Salvar os dados* (grava na branch `data`; é o workflow reutilizável `save-data.yml`, o mesmo da coleta). Os dois precisam ficar verdes. Quando a verificação falha, o job *Verificar a saúde* fica vermelho, mas o *Salvar os dados* ainda roda para guardar o registro da falha. Se a falha acontece antes de existir um registro (por exemplo, a pasta de dados não foi baixada), não há o que guardar e o *Salvar os dados* é pulado.
 
 ## 5. Execução agendada
 
@@ -132,3 +132,49 @@ Isso recria só a estrutura. Os dados antigos só voltam se alguém tiver um clo
 **Registros de teste.** O teste de fumaça grava e apaga registros marcados como teste (rotina `storage-smoke-test`, domínio `smoke-test-*.example.com` e chave `smoke-test.*`). Eles não deveriam ficar nos dados. Se por algum motivo sobrar um, pode ser apagado sem problema.
 
 **Sugestão opcional de proteção.** Em *Settings → Rules*, bloquear a exclusão e o force push da branch `data`, deixando os envios normais liberados para os workflows (D-013).
+
+## 8. Coleta de notícias (Fase 2)
+
+O workflow **Coleta** (`.github/workflows/collect.yml`) roda `npm run collect` e grava o resultado na branch `data`, do mesmo jeito que o Health Check: um job só lê e prepara as alterações, e o outro (*Salvar os dados*) confere e grava.
+
+**Rodar à mão:** aba *Actions* → *Coleta* → *Run workflow*. Os campos são:
+
+- *Coletores*: deixe vazio para todos, ou escreva, por exemplo, `rss,officialSources`;
+- *Ensaio*: marque para coletar sem gravar nada.
+
+**Agendamento:** durante a implantação (D-026), roda de hora em hora, no minuto 22 (UTC). O resumo de cada execução mostra o horário previsto e o atraso real. A cadência final será decidida depois das 48 execuções de observação.
+
+**Onde ver o resultado:**
+
+- No **resumo da execução**, há uma tabela por coletor com o estado, os documentos recebidos, válidos e inválidos, os artigos novos e atualizados e as fontes novas.
+- Na branch `data`:
+  - `runs/` guarda a execução, com `summary.collect`;
+  - `collector-runs/AAAA/MM/DD/` guarda o detalhe de cada coletor;
+  - `articles/` guarda os artigos;
+  - `checkpoints/` guarda onde cada coleta parou.
+
+**Como ler um registro de `collector-runs`:**
+
+| Campo | Significado |
+| :--- | :--- |
+| `status` | `succeeded` (tudo certo), `partial` (algum feed ou consulta falhou, ou o prazo acabou), `failed` (nada deu certo, ou a gravação falhou), `skipped` (coletor desligado) |
+| `documents_received` / `documents_valid` / `documents_invalid` | O que chegou, o que virou artigo e o que foi descartado. `metrics.invalid_by_reason` diz por quê; `metrics.out_of_window` conta os itens com mais de 7 dias, que são ignorados de propósito |
+| `articles_inserted` / `articles_updated` / `articles_changed` | Artigos novos; artigos já conhecidos que ganharam informação (no máximo 1 vez por dia); artigos cujo título ou trecho mudou |
+| `error_code` / `error_message` | A primeira falha. `metrics.failures` lista até 20 falhas, com o feed ou a consulta |
+| `metrics.stale_feeds` | Feeds que responderam, mas cujo item mais novo tem mais de 7 dias |
+| `metrics.stopped_by_rate_limit` (GDELT) | O GDELT recusou 3 vezes seguidas e parou naquela execução (D-027). As consultas restantes ficam para a próxima |
+
+**Desligar um coletor** (sem mudar o código): na branch `data`, edite `settings/collectors.<nome>.json` e troque `"enabled": true` por `"enabled": false`. Os nomes são `gdelt`, `google_news`, `rss` e `official_sources`. Pela interface do GitHub: abra o arquivo na branch `data` → lápis (*Edit*) → *Commit changes*. A próxima coleta já registra o coletor como `skipped`.
+
+**Fonte ou consulta em espera (disjuntor):** depois de 5 falhas seguidas, o escopo espera 30 min, depois 60, 120... até 24 h (`next_eligible_at` no checkpoint). Ele aparece como "em espera" (`feeds_waiting`/`queries_waiting`) e não conta como falha. Ele volta sozinho quando o prazo passa. Um sucesso zera o contador.
+
+**Reiniciar um checkpoint:** apague o arquivo `checkpoints/<coletor>/<escopo>.json` na branch `data`. Na próxima execução, aquele escopo começa do zero: o GDELT e o Google News voltam a buscar as últimas 6 horas, e o feed é baixado inteiro. Isso não duplica artigos, porque a chave é a URL.
+
+**Problemas comuns da coleta:**
+
+| Sintoma | O que verificar |
+| :--- | :--- |
+| GDELT `failed` com `ERR_HTTP_429` | Esperado de vez em quando: o GDELT recusa muitos pedidos vindos do GitHub (D-027). Só vira problema se acontecer em todas as execuções |
+| Feed com `ERR_HTTP_4XX` (404) | O endereço do feed mudou. Confira em `docs/sources.md` e corrija em `config/sources.json` (por pull request) e no arquivo da fonte em `sources/` |
+| `ERR_PARSE` num feed | O feed veio malformado ou cortado. Se repetir, a fonte entra em espera sozinha |
+| Coleta `failed` com `Falta settings/...` | Os dados não foram migrados. O workflow roda a migração sozinho. Localmente, rode `npm run storage:migrate -- <pasta>` |
