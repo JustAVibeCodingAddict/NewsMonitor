@@ -5,6 +5,9 @@
  *   runs      = system_runs      (execuções do sistema)
  *   sources   = sources          (fontes de notícias)
  *   settings  = system_settings  (configurações)
+ *   articles        = articles               (artigos coletados, Fase 2)
+ *   collector-runs  = collector_runs         (resultado de cada coletor numa execução, Fase 2)
+ *   checkpoints     = collector_checkpoints  (onde cada coleta parou, Fase 2)
  *
  * Os esquemas dos registros GUARDADOS são estritos: campos desconhecidos ou
  * faltando indicam arquivo corrompido ou de outra versão e são recusados.
@@ -14,11 +17,12 @@
 
 import { z } from "zod";
 import { findSecretLikeValues, isSecretLikeKey } from "../core/secrets.js";
+import { COLLECTOR_IDS, COLLECTOR_RUN_STATUSES } from "../core/collector-ids.js";
 import { RUN_STATUSES, TRIGGER_TYPES, isFinalStatus } from "../core/run-state.js";
-import { SETTING_KEY_REGEX, UUID_REGEX, normalizeDomain } from "./layout.js";
+import { SCOPE_KEY_REGEX, SETTING_KEY_REGEX, URL_HASH_REGEX, UUID_REGEX, normalizeDomain } from "./layout.js";
 
 /** Versão do formato dos dados. Só muda junto com uma migração documentada em docs/data-model.md. */
-export const SCHEMA_VERSION = 1;
+export const SCHEMA_VERSION = 2;
 
 export { TRIGGER_TYPES };
 export const SOURCE_TYPES = ["official", "publisher", "news_agency", "aggregator", "community", "other"] as const;
@@ -248,3 +252,105 @@ export const SettingRecordSchema = z.strictObject({
 });
 
 export type SettingRecord = z.infer<typeof SettingRecordSchema>;
+
+// ---------------------------------------------------------------------------
+// articles (Fase 2)
+// ---------------------------------------------------------------------------
+
+export const URL_KINDS = ["direct", "redirect_unresolved"] as const;
+/** Base da data de publicação, da mais forte para a mais fraca. */
+export const PUBLISHED_AT_BASES = ["source", "source_date_only", "collector_seen", "unknown"] as const;
+export const LANGUAGE_BASES = ["metadata", "heuristic", "unknown"] as const;
+
+const sha256Hex = z.string().regex(URL_HASH_REGEX, { message: "Precisa ser SHA-256 em hexadecimal minúsculo" });
+
+/**
+ * Títulos e trechos vêm de terceiros e são texto não confiável: nunca são
+ * interpretados como HTML. Eles não passam pela checagem de segredos (são
+ * notícias públicas e a checagem daria falsos positivos).
+ */
+const ArticleBaseShape = {
+  title: z.string().min(1).max(500),
+  title_normalized: z.string().min(1).max(500),
+  canonical_url: httpUrl,
+  original_url: z.url({ protocol: /^https?$/ }).max(4096),
+  url_hash: sha256Hex,
+  url_kind: z.enum(URL_KINDS),
+  source_id: uuid,
+  published_at: utcDateTime.nullable(),
+  published_at_basis: z.enum(PUBLISHED_AT_BASES),
+  updated_at_source: utcDateTime.nullable(),
+  language: z.string().regex(/^[a-z]{2}$/).nullable(),
+  language_basis: z.enum(LANGUAGE_BASES),
+  publisher_country: z.string().regex(/^[A-Z]{2}$/).nullable(),
+  excerpt: z.string().max(500).nullable(),
+  content_hash: sha256Hex,
+  first_collector: z.enum(COLLECTOR_IDS),
+  first_query_key: z.string().max(100).nullable(),
+  first_run_id: uuid.nullable(),
+};
+
+/** Artigo pronto para gravar, como sai da normalização (sem os campos de controle). */
+export const NewArticleSchema = z.strictObject(ArticleBaseShape);
+export type NewArticle = z.infer<typeof NewArticleSchema>;
+
+export const ArticleRecordSchema = z.strictObject({
+  id: uuid,
+  ...ArticleBaseShape,
+  first_seen_at: utcDateTime,
+  last_seen_at: utcDateTime,
+  seen_count: z.number().int().min(1),
+  revision_count: z.number().int().nonnegative(),
+  content_changed_at: utcDateTime.nullable(),
+  created_at: utcDateTime,
+  updated_at: utcDateTime,
+});
+export type ArticleRecord = z.infer<typeof ArticleRecordSchema>;
+
+// ---------------------------------------------------------------------------
+// collector-runs (Fase 2)
+// ---------------------------------------------------------------------------
+
+const count = z.number().int().nonnegative();
+
+export const CollectorRunRecordSchema = z.strictObject({
+  id: uuid,
+  run_id: uuid,
+  collector: z.enum(COLLECTOR_IDS),
+  status: z.enum(COLLECTOR_RUN_STATUSES),
+  started_at: utcDateTime,
+  finished_at: utcDateTime,
+  duration_ms: count,
+  http_requests: count,
+  documents_received: count,
+  documents_valid: count,
+  documents_invalid: count,
+  articles_inserted: count,
+  articles_updated: count,
+  articles_changed: count,
+  sources_created: count,
+  error_code: z.string().regex(/^[A-Z][A-Z0-9_]{0,63}$/).nullable(),
+  error_message: freeText(2000).nullable(),
+  metrics: freeJsonObject,
+});
+export type CollectorRunRecord = z.infer<typeof CollectorRunRecordSchema>;
+
+// ---------------------------------------------------------------------------
+// checkpoints (Fase 2)
+// ---------------------------------------------------------------------------
+
+export const CheckpointRecordSchema = z.strictObject({
+  collector: z.enum(COLLECTOR_IDS),
+  scope_key: z.string().regex(SCOPE_KEY_REGEX),
+  last_attempt_at: utcDateTime.nullable(),
+  last_success_at: utcDateTime.nullable(),
+  last_item_published_at: utcDateTime.nullable(),
+  etag: freeText(500).nullable(),
+  last_modified: freeText(100).nullable(),
+  cursor: freeJsonObject.nullable(),
+  consecutive_failures: count,
+  next_eligible_at: utcDateTime.nullable(),
+  last_error_code: z.string().regex(/^[A-Z][A-Z0-9_]{0,63}$/).nullable(),
+  updated_at: utcDateTime,
+});
+export type CheckpointRecord = z.infer<typeof CheckpointRecordSchema>;

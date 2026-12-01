@@ -2,7 +2,7 @@
 
 Este documento explica como o News Monitor guarda os seus dados. Ele faz o papel das "tabelas do banco de dados" da especificação (Fase 1, seção 5), porque o projeto guarda tudo no GitHub, sem Supabase (decisão D-001 em [`decisions.md`](decisions.md)).
 
-**Versão atual do formato: 1**
+**Versão atual do formato: 2**
 
 ## 1. Onde ficam os dados
 
@@ -19,9 +19,13 @@ Este documento explica como o News Monitor guarda os seus dados. Ele faz o papel
 | `system_runs` | execuções | `runs/AAAA/MM/DD/` | `<id>.json` |
 | `sources` | fontes | `sources/<xx>/` | `<domínio normalizado>.json` |
 | `system_settings` | configurações | `settings/` | `<chave>.json` |
+| `articles` (Fase 2) | artigos | `articles/<hh>/` | `<url_hash>.json` |
+| `collector_runs` (Fase 2) | execuções de coletor | `collector-runs/AAAA/MM/DD/` | `<id>.json` |
+| `collector_checkpoints` (Fase 2) | checkpoints | `checkpoints/<coletor>/` | `query-<id>.json` ou `source-<uuid>.json` |
 
 - `AAAA/MM/DD` é a data UTC em que a execução começou.
 - `<xx>` são os dois primeiros caracteres do SHA-256 do domínio normalizado. Isso espalha as fontes em até 256 subpastas.
+- `<hh>` são os dois primeiros caracteres do `url_hash` do artigo (até 256 subpastas). Com 3.000 por pasta, cabem cerca de 750 mil artigos antes de ser preciso apagar os antigos (retenção, D-026).
 - O GitHub recomenda no máximo 3.000 itens por pasta. Com esse desenho, cada pasta fica muito abaixo disso.
 
 Exemplo de como a branch `data` fica depois de alguns dias de uso:
@@ -215,6 +219,7 @@ Para mudar o formato:
 | Versão | Data | O que mudou |
 | :--- | :--- | :--- |
 | 1 | 27/11/2026 | Formato inicial da Fase 1: execuções, fontes e configurações |
+| 2 | 01/12/2026 | Fase 2: artigos, execuções de coletor, checkpoints e as configurações da coleta. Migração: `npm run storage:migrate -- <pasta>` (só acrescenta; nada é apagado) |
 
 ## 10. Limites do GitHub como armazenamento
 
@@ -226,9 +231,46 @@ Valores da documentação "repository limits" do GitHub, consultada em 27/11/202
 - no máximo cerca de 6 envios (pushes) por minuto no repositório (recomendado);
 - não há consultas rápidas nem transações como num banco de dados. Por isso as gravações são feitas uma vez por execução, em lote.
 
-Este formato foi pensado para o volume da Fase 1 (uma execução por dia e poucas fontes). As fases seguintes, que guardam notícias e acontecimentos, vão propor o formato dos seus dados no plano de cada fase, respeitando esses limites. Se um dia o dono do projeto adotar o Supabase, só a camada de repositórios precisa mudar (decisão D-001).
+O volume de artigos da Fase 2 é medido nas primeiras 48 horas de coleta, para propor um teto e uma retenção (D-026, item 3). Para não reescrever milhares de arquivos a cada hora, um artigo já guardado só muda quando há informação nova, e `last_seen_at`/`seen_count` mudam no máximo uma vez por dia (D-028). Se um dia o dono do projeto adotar o Supabase, só a camada de repositórios precisa mudar (decisão D-001).
 
 ## 11. Como olhar os dados
 
 - **No GitHub:** abra o repositório, troque a branch de `main` para `data` (menu de branches) e navegue pelas pastas.
 - **No computador:** `git clone --branch data --single-branch https://github.com/JustAVibeCodingAddict/NewsMonitor.git dados`
+
+## 12. Coleta (Fase 2)
+
+Os campos seguem as tabelas da especificação da Fase 2 (§5). As diferenças por guardar em arquivos estão na D-028 de [`decisions.md`](decisions.md).
+
+### 12.1 Artigos (`articles`)
+
+Um arquivo por URL canônica. Campos: `id`, `title` (1 a 500), `title_normalized`, `canonical_url`, `original_url`, `url_hash` (SHA-256 da URL canônica, é a chave), `url_kind` (`direct` ou `redirect_unresolved`), `source_id`, `published_at`, `published_at_basis` (`source`, `source_date_only`, `collector_seen` ou `unknown`), `updated_at_source`, `language` (ISO 639-1), `language_basis` (`metadata`, `heuristic` ou `unknown`), `publisher_country` (ISO 3166-1, país do veículo), `excerpt` (até 500, só quando os termos da fonte permitem), `content_hash`, `first_collector`, `first_query_key`, `first_run_id`, `first_seen_at`, `last_seen_at`, `seen_count`, `revision_count`, `content_changed_at`, `created_at`, `updated_at`.
+
+Regras de gravação (o papel da função `ingest_articles`):
+
+- URL nova: o artigo é criado com `seen_count` 1.
+- URL já guardada: campos vazios são preenchidos; `published_at` só é trocado por uma base mais forte (`source` > `source_date_only` > `collector_seen` > `unknown`); `last_seen_at` e `seen_count` mudam no máximo uma vez por dia (UTC).
+- Conteúdo diferente com base confiável (`source` ou `source_date_only`): título e trecho são atualizados, `revision_count` aumenta e `content_changed_at` é marcado.
+- Sem nada novo, o arquivo não é tocado. Duas execuções com os mesmos dados não criam nem mudam nada.
+
+### 12.2 Execuções de coletor (`collector-runs`)
+
+Um arquivo por coletor em cada execução: `id`, `run_id`, `collector` (`gdelt`, `googleNews`, `rss`, `officialSources`), `status` (`succeeded`, `partial`, `failed`, `skipped`), `started_at`, `finished_at`, `duration_ms`, `http_requests`, `documents_received`, `documents_valid`, `documents_invalid`, `articles_inserted`, `articles_updated`, `articles_changed`, `sources_created`, `error_code`, `error_message` (já sem segredos), `metrics` (detalhe por consulta ou feed; só falhas são detalhadas uma a uma).
+
+### 12.3 Checkpoints (`checkpoints`)
+
+Um arquivo por coletor e escopo (`query:<id>` no GDELT e no Google News; `source:<uuid>` nos feeds): `collector`, `scope_key`, `last_attempt_at`, `last_success_at`, `last_item_published_at`, `etag`, `last_modified`, `cursor`, `consecutive_failures`, `next_eligible_at` (disjuntor), `last_error_code`, `updated_at`. O checkpoint só avança junto com os artigos gravados, na mesma execução e no mesmo commit.
+
+### 12.4 Configurações da coleta
+
+Gravadas pela migração 1→2, validadas antes de cada coleta. Para desligar um coletor, mude `enabled` para `false` no arquivo dele na branch `data`.
+
+| Chave (arquivo em `settings/`) | Conteúdo |
+| :--- | :--- |
+| `collectors.global` | concorrência, tempo limite, tamanho máximo da resposta, redirecionamentos, User-Agent e prazo da execução |
+| `collectors.gdelt` | os campos da especificação e mais `min_timespan_minutes` (60), `max_queries_per_run` (8) e `stop_after_consecutive_429` (3), por causa da D-027 |
+| `collectors.google_news` | os campos da especificação |
+| `collectors.rss` e `collectors.official_sources` | os campos da especificação |
+| `collection.limits` e `collection.circuit_breaker` | os campos da especificação |
+
+Os nomes `google_news` e `official_sources` usam sublinhado, porque as chaves de configuração só aceitam minúsculas (seção 6).

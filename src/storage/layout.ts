@@ -10,12 +10,15 @@
  *   runs/AAAA/MM/DD/<id>.json      uma pasta por dia (data UTC do início)
  *   sources/<xx>/<domínio>.json    "xx" = 2 primeiros caracteres do SHA-256 do domínio
  *   settings/<chave>.json          poucas configurações, sem subpastas
+ *   articles/<xx>/<url_hash>.json  "xx" = 2 primeiros caracteres do url_hash (SHA-256 da URL canônica)
+ *   collector-runs/AAAA/MM/DD/<id>.json  uma pasta por dia (data UTC do início)
+ *   checkpoints/<coletor>/<escopo>.json  "query-<id>" ou "source-<uuid>"
  */
 
 import { createHash } from "node:crypto";
 import { domainToASCII } from "node:url";
 
-export const COLLECTIONS = ["runs", "sources", "settings"] as const;
+export const COLLECTIONS = ["runs", "sources", "settings", "articles", "collector-runs", "checkpoints"] as const;
 export type Collection = (typeof COLLECTIONS)[number];
 
 /** UUID em minúsculas, com os bits de versão (1 a 8) e de variante corretos. */
@@ -89,6 +92,15 @@ function shortText(value: string): string {
 
 /** Caminho do arquivo de uma execução. A pasta usa a data UTC de `startedAt` (ISO 8601 terminado em Z). */
 export function runPath(id: string, startedAt: string): string {
+  return datedPath("runs", id, startedAt);
+}
+
+/** Caminho do registro de um coletor numa execução (mesma regra de pastas das execuções). */
+export function collectorRunPath(id: string, startedAt: string): string {
+  return datedPath("collector-runs", id, startedAt);
+}
+
+function datedPath(collection: "runs" | "collector-runs", id: string, startedAt: string): string {
   if (!UUID_REGEX.test(id)) {
     throw new RangeError(`Identificador de execução inválido (precisa ser um UUID em minúsculas): ${shortText(id)}`);
   }
@@ -98,7 +110,7 @@ export function runPath(id: string, startedAt: string): string {
     throw new RangeError(`Data de início inválida (precisa estar em UTC, terminando em Z): ${shortText(startedAt)}`);
   }
   const [year, month, day] = date.toISOString().slice(0, 10).split("-");
-  return `runs/${year}/${month}/${day}/${id}.json`;
+  return `${collection}/${year}/${month}/${day}/${id}.json`;
 }
 
 /** Caminho do arquivo de uma fonte. Domínios que viram a mesma forma normalizada usam o mesmo arquivo. */
@@ -119,4 +131,26 @@ export function settingPath(key: string): string {
     );
   }
   return `settings/${key}.json`;
+}
+
+export const URL_HASH_REGEX = /^[0-9a-f]{64}$/;
+
+/** Caminho do arquivo de um artigo. A chave é o url_hash, então a mesma URL sempre cai no mesmo arquivo. */
+export function articlePath(urlHash: string): string {
+  if (!URL_HASH_REGEX.test(urlHash)) {
+    throw new RangeError(`url_hash inválido (precisa ser SHA-256 em hexadecimal minúsculo): ${shortText(urlHash)}`);
+  }
+  return `articles/${urlHash.slice(0, 2)}/${urlHash}.json`;
+}
+
+/** Escopo de um checkpoint: "query:<id da consulta>" ou "source:<uuid da fonte>". */
+export const SCOPE_KEY_REGEX = /^(query|source):([a-z0-9][a-z0-9-]{0,63})$/;
+
+/** Caminho do checkpoint de um coletor num escopo. O ":" vira "-" no nome do arquivo. */
+export function checkpointPath(collector: string, scopeKey: string): string {
+  const match = SCOPE_KEY_REGEX.exec(scopeKey);
+  if (match === null || !/^[a-zA-Z]{1,40}$/.test(collector)) {
+    throw new RangeError(`Checkpoint inválido: ${shortText(collector)} / ${shortText(scopeKey)}`);
+  }
+  return `checkpoints/${collector}/${match[1]}-${match[2]}.json`;
 }

@@ -1,11 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { COLLECTIONS, normalizeDomain, runPath, settingPath, sourcePath } from "../../src/storage/layout.js";
+import { COLLECTIONS, articlePath, checkpointPath, collectorRunPath, normalizeDomain, runPath, settingPath, sourcePath } from "../../src/storage/layout.js";
 
 const RUN_ID = "0192f3a4-5b6c-7d8e-9f01-23456789abcd";
 
 describe("COLLECTIONS", () => {
-  it("são as três coleções da Fase 1", () => {
-    expect([...COLLECTIONS]).toEqual(["runs", "sources", "settings"]);
+  it("são as três coleções da Fase 1 e as três da Fase 2", () => {
+    expect([...COLLECTIONS]).toEqual(["runs", "sources", "settings", "articles", "collector-runs", "checkpoints"]);
   });
 });
 
@@ -179,5 +179,32 @@ describe("settingPath", () => {
     }
     expect(message).not.toBe("");
     expect(message.length).toBeLessThan(400);
+  });
+});
+
+describe("caminhos da Fase 2", () => {
+  const hash = "ab" + "0".repeat(62);
+
+  it("artigo: pasta pelos 2 primeiros caracteres do url_hash", () => {
+    expect(articlePath(hash)).toBe(`articles/ab/${hash}.json`);
+    expect(() => articlePath("AB" + "0".repeat(62))).toThrow(RangeError);
+    expect(() => articlePath("../x")).toThrow(RangeError);
+  });
+
+  it("execução de coletor: uma pasta por dia UTC", () => {
+    expect(collectorRunPath("11111111-1111-4111-8111-111111111111", "2026-12-01T23:59:59.000Z")).toBe(
+      "collector-runs/2026/12/01/11111111-1111-4111-8111-111111111111.json",
+    );
+  });
+
+  it("checkpoint: escopo de consulta ou de fonte, sem caminhos estranhos", () => {
+    expect(checkpointPath("gdelt", "query:pol-pt")).toBe("checkpoints/gdelt/query-pol-pt.json");
+    expect(checkpointPath("rss", "source:11111111-1111-4111-8111-111111111111")).toBe(
+      "checkpoints/rss/source-11111111-1111-4111-8111-111111111111.json",
+    );
+    for (const bad of ["query:../x", "outro:abc", "query:", "query:ABC"]) {
+      expect(() => checkpointPath("gdelt", bad), bad).toThrow(RangeError);
+    }
+    expect(() => checkpointPath("../x", "query:a")).toThrow(RangeError);
   });
 });

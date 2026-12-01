@@ -12,6 +12,7 @@
     "health": "tsx scripts/health-check.ts",
     "storage:smoke": "tsx scripts/storage-smoke-test.ts",
     "storage:init": "tsx scripts/storage-init.ts",
+    "storage:migrate": "tsx scripts/storage-migrate.ts",
     "typecheck": "tsc --noEmit",
     "test": "vitest run tests/unit",
     "test:integration": "vitest run tests/integration",
