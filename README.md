@@ -51,12 +51,24 @@ cp .env.example .env                 # cria a configuração local (nunca vai pa
 npm run storage:init -- .local-data  # cria os dados iniciais numa pasta só sua
 npm run dev                          # inicia a aplicação (hoje: confere que a base está pronta)
 npm run health                       # verificação de saúde: confere tudo e registra uma execução
+npm run collect -- --dry-run         # coleta de notícias sem gravar nada (ensaio)
+npm run collect                      # coleta de notícias e grava em DATA_DIR
 npm test                             # testes rápidos (unitários)
 npm run test:integration             # testes de integração (gravam arquivos de verdade numa pasta temporária)
 npm run ci                           # typecheck + testes + build, igual à verificação automática
 ```
 
-A aplicação ainda não coleta notícias: por enquanto ela só confere que a base está pronta (configuração, armazenamento e registro de execuções). No GitHub, o workflow **Health Check** faz essa mesma verificação todo dia às 06:17 UTC e guarda o resultado na branch `data`. O guia completo está em [Operação](docs/operations.md).
+### Coleta de notícias (`npm run collect`)
+
+| Opção | O que faz |
+| :--- | :--- |
+| `--collectors gdelt,googleNews,rss,officialSources` | Roda só estes coletores. Sem a opção, roda todos os que estão ligados nas configurações |
+| `--dry-run` | Coleta e normaliza, mas **não grava nada** (nem o registro da execução) |
+| `--limit N` | No máximo N documentos por coletor |
+| `--trigger manual\|scheduled\|api` | Tipo de disparo guardado na execução. Sem a opção, é deduzido do evento do GitHub |
+| `--schedule-cron "22 * * * *"` | Horário agendado que disparou a execução, para medir o atraso (D-026) |
+
+Código de saída: `0` sucesso (ou parcial, com aviso), `1` falha, `2` configuração inválida. O guia completo, inclusive como desligar um coletor, está em [Operação](docs/operations.md).
 
 ## Documentação
 
@@ -64,7 +76,8 @@ A aplicação ainda não coleta notícias: por enquanto ela só confere que a ba
 - [Formato dos dados](docs/data-model.md): como os dados são guardados no GitHub.
 - [Operação](docs/operations.md): como rodar, verificar e diagnosticar problemas.
 - [Decisões](docs/decisions.md): o que foi decidido e por quê.
-- [Especificação da Fase 1](docs/implementation-phase-1.md): o que a fase atual precisa entregar.
+- [Fontes](docs/sources.md): as fontes lidas, a verificação de cada feed e os termos de uso.
+- Especificações: [Fase 1](docs/implementation-phase-1.md) (com o relatório de entrega) e [Fase 2](docs/implementation-phase-2.md) (fase atual).
 
 ## Tecnologias
 
