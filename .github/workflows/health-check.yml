@@ -61,6 +61,10 @@ jobs:
           fetch-depth: 1
           persist-credentials: false
 
+      # Atualiza o formato dos dados para a versão do código (só acrescenta; não faz nada se já estiver atualizado).
+      - name: Atualizar o formato dos dados
+        run: npm run storage:migrate -- data-store
+
       - name: Rodar a verificação de saúde
         id: health
         # Não para aqui: o resultado, mesmo uma falha, precisa ser guardado antes de o job falhar (último passo).

@@ -11,6 +11,7 @@ nvm use                              # se você usa o nvm; senão, instale o Nod
 npm ci                               # instalação limpa, exatamente como no package-lock.json
 cp .env.example .env                 # cria a configuração local (o .env nunca vai para o repositório)
 npm run storage:init -- .local-data  # cria os dados iniciais numa pasta só sua (também fora do repositório)
+npm run storage:migrate -- .local-data  # atualiza o formato de dados antigos para a versão do código
 npm run health                       # verificação de saúde: confere tudo e registra uma execução
 npm run storage:smoke                # só o teste de fumaça do armazenamento
 npm run ci                           # typecheck + testes + build, igual à verificação automática
@@ -92,7 +93,7 @@ Avisos e erros saem pelo canal de erros; o resto, pelo canal normal. Segredos nu
 | Código 2 ao rodar | Ler a mensagem: ela lista as variáveis erradas. Conferir o arquivo `.env` |
 | `A pasta de dados (DATA_DIR) não pode ser acessada` | A pasta não existe. Crie com `npm run storage:init -- <pasta>`, ou corrija o `DATA_DIR` |
 | `Os dados não foram inicializados` (verificação `schema_version`) | A pasta de dados não tem `settings/schema_version.json`. No computador, rode `npm run storage:init -- <pasta>`. No GitHub, veja a seção 7 (recriar a branch `data`) |
-| `A versão do formato dos dados é diferente` | Siga a seção 8 de [`data-model.md`](data-model.md) |
+| `A versão do formato dos dados é diferente` | Rode `npm run storage:migrate -- <pasta>` (no GitHub, os workflows já rodam sozinhos). Se continuar, siga a seção 8 de [`data-model.md`](data-model.md) |
 | Job *Baixar os dados* falha no Health Check | A branch `data` não existe ou está inacessível. Veja a seção 7 |
 | Job *Salvar os dados* vermelho com `Alterações recusadas` | A conferência barrou algo que não devia estar nas alterações. Não force: abra o passo e leia o motivo |
 | Job *Salvar os dados* vermelho com `Dados não salvos` | O envio para a branch `data` falhou 5 vezes seguidas. Rode o workflow de novo; se persistir, veja se a branch `data` ganhou alguma regra de proteção |

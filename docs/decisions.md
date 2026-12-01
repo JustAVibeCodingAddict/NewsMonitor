@@ -367,6 +367,24 @@ Se o envio for recusado porque outro chegou antes, o job recomeça a partir da v
 8. **`www.` no domínio:** a especificação da Fase 2 (§9.2) manda o resolvedor de fontes tirar o `www.` antes de procurar a fonte. A chave guardada continua sendo o domínio normalizado da Fase 1, e as sementes já estão sem `www.`. Isso só muda como o resolvedor procura.
 9. **RSS 1.0:** nenhuma das fontes usa. O suporte existe e é testado com um exemplo escrito à mão, marcado como tal.
 
+## D-028 — Fase 2: tabelas da coleta guardadas em arquivos (formato dos dados v2)
+
+- **Data:** 01/12/2026
+- **Decidido por:** Claude. A adaptação de F2-01/F2-02 e a atualização no máximo diária foram aprovadas pelo dono no plano da Fase 2 (30/11/2026)
+- **Estado:** vale
+
+**Contexto.** A Fase 2 pede uma migração SQL com as tabelas `articles`, `collector_runs` e `collector_checkpoints` e a função `ingest_articles` (§5). Sem Supabase (D-001), tudo fica na branch `data`.
+
+**Decisão**
+
+1. **Formato v2** (`docs/data-model.md`, seções 2 e 12): `articles/<hh>/<url_hash>.json`, `collector-runs/AAAA/MM/DD/<id>.json` e `checkpoints/<coletor>/<escopo>.json`. A chave do artigo é o `url_hash`, então a mesma URL nunca vira dois arquivos: é o "índice único".
+2. **`ingest_articles` vira `ArticleRepository.ingest`.** O comportamento é o mesmo, com uma diferença aprovada: `last_seen_at` e `seen_count` mudam **no máximo uma vez por dia**, e não a cada coleta. Sem isso, cada execução reescreveria milhares de arquivos e o histórico do Git cresceria sem necessidade.
+3. **Atomicidade:** o lote só vira definitivo no commit da branch `data`, feito no fim da execução. Os checkpoints vão no mesmo commit que os artigos. Se a gravação falhar, nada é enviado, e a próxima execução recupera os documentos pela sobreposição das janelas.
+4. **F2-01 adaptado:** "migração versionada e aplicada, com RLS e sem políticas públicas" vira: migração 1→2 versionada (`src/storage/migrations.ts`, `npm run storage:migrate`), testada e aplicada na branch `data`. Como o repositório é público, não existe acesso restrito para proteger. O que existe é: nenhum segredo nos dados (barrado antes de gravar), gravação só pelo job `save-data` e conferência dos caminhos antes de salvar.
+5. **F2-02 adaptado:** "`ingest_articles` não executável por `anon`/`authenticated`" vira: só os workflows do próprio repositório gravam na branch `data`. A `main` é protegida, e o job que grava não roda código do projeto, só aplica as alterações já conferidas (D-020).
+6. **Chaves de configuração:** `collectors.google_news` e `collectors.official_sources` (com sublinhado), porque as chaves só aceitam minúsculas (Fase 1). O GDELT ganhou três campos (D-027).
+7. **Migração automática nos workflows:** o Health Check (e a coleta, quando existir) roda `npm run storage:migrate -- data-store` antes de usar os dados. Ela é idempotente e só acrescenta: nunca apaga nem sobrescreve uma configuração já existente.
+
 ---
 
 ## Pendências de decisão

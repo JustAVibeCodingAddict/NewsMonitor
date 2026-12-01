@@ -7,6 +7,7 @@
  *   - os testes, que conferem que tudo aqui segue o formato.
  */
 
+import { COLLECTION_SETTINGS, COLLECTION_SETTING_KEYS } from "./collection-settings.js";
 import { settingPath } from "./layout.js";
 import { SCHEMA_VERSION, SettingRecordSchema, type SettingRecord } from "./records.js";
 import { serializeRecord } from "./serialize.js";
@@ -30,6 +31,9 @@ Esta branch (\`data\`) guarda os **dados** do projeto [News Monitor](https://git
 - \`runs/\`: uma pasta por dia, com um arquivo para cada execução do sistema.
 - \`sources/\`: as fontes de notícias, em subpastas.
 - \`settings/\`: configurações do sistema. O arquivo \`schema_version.json\` informa a versão do formato dos dados.
+- \`articles/\`: os artigos coletados, um arquivo por URL.
+- \`collector-runs/\`: o resultado de cada coletor em cada execução.
+- \`checkpoints/\`: onde cada coleta parou, para continuar de lá na próxima vez.
 
 Os arquivos são gravados automaticamente pelos workflows do projeto. **Não edite à mão.**
 
@@ -56,5 +60,16 @@ export function initialFiles(now: Date): InitialFile[] {
     { path: "runs/.gitkeep", content: "" },
     { path: "sources/.gitkeep", content: "" },
     { path: settingPath(SCHEMA_VERSION_KEY), content: serializeRecord(schemaVersionRecord(now)) },
+    ...COLLECTION_SETTING_KEYS.map((key) => ({
+      path: settingPath(key),
+      content: serializeRecord(
+        SettingRecordSchema.parse({
+          key,
+          value: COLLECTION_SETTINGS[key].initial,
+          description: COLLECTION_SETTINGS[key].description,
+          updated_at: now.toISOString(),
+        }),
+      ),
+    })),
   ];
 }

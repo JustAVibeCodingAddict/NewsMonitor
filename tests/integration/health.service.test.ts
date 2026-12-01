@@ -52,7 +52,7 @@ describe("verificação de saúde com o armazenamento de verdade", () => {
     const report = await health(store);
     expect(report.status).toBe("unhealthy");
     expect(report.checks["schema_version"]).toBe("failed");
-    expect(report.problems["schema_version"]).toMatch(/\(99\).*diferente.*\(1\).*docs\/data-model\.md/);
+    expect(report.problems["schema_version"]).toMatch(/\(99\).*diferente.*\(2\).*docs\/data-model\.md/);
   });
 
   it("arquivo da versão do formato corrompido: unhealthy, sem mostrar o conteúdo", async () => {

@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import { containsSecret, findSecretLikeValues } from "../../src/core/secrets.js";
+import { COLLECTION_SETTINGS, COLLECTION_SETTING_KEYS } from "../../src/storage/collection-settings.js";
 import { SCHEMA_VERSION_DESCRIPTION, initialFiles, schemaVersionRecord } from "../../src/storage/initial-data.js";
 import { SCHEMA_VERSION, SettingRecordSchema } from "../../src/storage/records.js";
 import { serializeRecord } from "../../src/storage/serialize.js";
@@ -29,13 +30,21 @@ describe("initialFiles", () => {
   const files = initialFiles(NOW);
   const byPath = new Map(files.map((file) => [file.path, file.content]));
 
-  it("cria o README, as pastas de execuções e fontes e a versão do formato", () => {
+  it("cria o README, as pastas de execuções e fontes, a versão do formato e as configurações da coleta", () => {
     expect(files.map((file) => file.path)).toEqual([
       "README.md",
       "runs/.gitkeep",
       "sources/.gitkeep",
       "settings/schema_version.json",
+      ...COLLECTION_SETTING_KEYS.map((key) => `settings/${key}.json`),
     ]);
+  });
+
+  it("as configurações da coleta são registros válidos que passam no próprio esquema", () => {
+    for (const key of COLLECTION_SETTING_KEYS) {
+      const record = SettingRecordSchema.parse(JSON.parse(byPath.get(`settings/${key}.json`) ?? ""));
+      expect(COLLECTION_SETTINGS[key].schema.safeParse(record.value).success, key).toBe(true);
+    }
   });
 
   it("o schema_version.json é um registro válido com a versão atual do formato", () => {

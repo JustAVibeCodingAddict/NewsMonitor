@@ -57,7 +57,7 @@ function finishedRun(overrides: Fields = {}): Fields {
 
 describe("constantes", () => {
   it("seguem as listas da especificação", () => {
-    expect(SCHEMA_VERSION).toBe(1);
+    expect(SCHEMA_VERSION).toBe(2);
     expect([...TRIGGER_TYPES]).toEqual(["manual", "scheduled", "api"]);
     expect([...SOURCE_TYPES]).toEqual(["official", "publisher", "news_agency", "aggregator", "community", "other"]);
     expect([...SOURCE_STATUSES]).toEqual(["candidate", "monitored", "restricted", "blocked"]);

@@ -13,8 +13,8 @@
  */
 
 import { randomUUID } from "node:crypto";
-import { link, mkdir, readFile, rename, rm, stat, unlink, writeFile } from "node:fs/promises";
-import { dirname, isAbsolute, join, resolve } from "node:path";
+import { link, mkdir, readFile, readdir, rename, rm, stat, unlink, writeFile } from "node:fs/promises";
+import { dirname, isAbsolute, join, relative, resolve, sep } from "node:path";
 import type { ZodType } from "zod";
 import { DataValidationError, DuplicateRecordError, StorageError, describeIssues } from "../core/errors.js";
 import { serializeRecord } from "./serialize.js";
@@ -125,6 +125,26 @@ export class FileStore {
     } finally {
       // Uma falha ao limpar não pode esconder o erro de verdade. Sobras .tmp-* são removidas pelo workflow.
       await rm(temporary, { force: true }).catch(() => undefined);
+    }
+  }
+
+  /**
+   * Todos os arquivos .json dentro de uma pasta (e subpastas), com caminhos
+   * relativos à raiz e "/", em ordem alfabética. Pasta que não existe = lista vazia.
+   */
+  async listJson(directory: string): Promise<string[]> {
+    const base = this.absolute(directory);
+    try {
+      const entries = await readdir(base, { recursive: true, withFileTypes: true });
+      return entries
+        .filter((entry) => entry.isFile() && entry.name.endsWith(".json") && !entry.name.startsWith("."))
+        .map((entry) => relative(this.root, join(entry.parentPath, entry.name)).split(sep).join("/"))
+        .sort();
+    } catch (error) {
+      if (errnoOf(error) === "ENOENT") {
+        return [];
+      }
+      throw storageError("listar", directory, error);
     }
   }
 
