@@ -21,11 +21,11 @@ jobs:
         with:
           node-version-file: .nvmrc
       - name: Capturar
-        run: node capture3.mjs
+        run: node capture4.mjs
       - name: Guardar na branch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add capture-out3
+          git add capture-out4
           git commit -m "Captura automática de respostas reais" || exit 0
           git push
