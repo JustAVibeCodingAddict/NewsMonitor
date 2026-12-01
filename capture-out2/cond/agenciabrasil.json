@@ -1,0 +1,34 @@
+{
+  "id": "agenciabrasil",
+  "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
+  "primeiro": {
+    "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
+    "capturado_em": "2026-12-01T04:09:00.932Z",
+    "ms_conexao": 729,
+    "ms_ate_cabecalho": 767,
+    "status": 200,
+    "bytes": 75080,
+    "ms": 770,
+    "headers": {
+      "content-type": "application/rss+xml; charset=utf-8",
+      "etag": "\"1796087943-1\"",
+      "last-modified": "Tue, 01 Dec 2026 01:19:03 GMT",
+      "cache-control": "max-age=0, no-cache, no-store",
+      "server": "nginx"
+    }
+  },
+  "enviado": {
+    "if-none-match": "\"1796087943-1\"",
+    "if-modified-since": "Tue, 01 Dec 2026 01:19:03 GMT"
+  },
+  "segundo": {
+    "status": 304,
+    "bytes": 0,
+    "headers": {
+      "content-type": "application/rss+xml; charset=utf-8",
+      "etag": "\"1796087943-1\"",
+      "last-modified": "Tue, 01 Dec 2026 01:19:03 GMT",
+      "cache-control": "max-age=0, no-cache, no-store"
+    }
+  }
+}

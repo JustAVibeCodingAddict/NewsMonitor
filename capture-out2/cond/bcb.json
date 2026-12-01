@@ -1,0 +1,30 @@
+{
+  "id": "bcb",
+  "url": "https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/noticias",
+  "primeiro": {
+    "url": "https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/noticias",
+    "capturado_em": "2026-12-01T04:09:09.764Z",
+    "ms_conexao": 146,
+    "ms_ate_cabecalho": 1165,
+    "status": 200,
+    "bytes": 54124,
+    "ms": 1166,
+    "headers": {
+      "content-type": "application/atom+xml",
+      "etag": "\"ac443b43-0590-4533-887d-b5481b0ce07d\"",
+      "cache-control": "max-age=1"
+    }
+  },
+  "enviado": {
+    "if-none-match": "\"ac443b43-0590-4533-887d-b5481b0ce07d\""
+  },
+  "segundo": {
+    "status": 200,
+    "bytes": 54124,
+    "headers": {
+      "content-type": "application/atom+xml",
+      "etag": "\"d62798b4-bb37-4112-9830-049d744451d8\"",
+      "cache-control": "max-age=1"
+    }
+  }
+}

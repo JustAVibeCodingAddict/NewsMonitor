@@ -1,0 +1,146 @@
+[
+  {
+    "id": "g1-vazio",
+    "status": 429,
+    "bytes": 444,
+    "ms": 11838,
+    "conexao": 150
+  },
+  {
+    "id": "g2-curto",
+    "status": 429,
+    "bytes": 444,
+    "ms": 11870,
+    "conexao": 59
+  },
+  {
+    "id": "g3-pequeno",
+    "status": 200,
+    "bytes": 23,
+    "ms": 12112,
+    "conexao": 165
+  },
+  {
+    "id": "g4-timespan-curto",
+    "status": 429,
+    "bytes": 444,
+    "ms": 12199,
+    "conexao": 66
+  },
+  {
+    "id": "g5-maxrecords-alto",
+    "status": 429,
+    "bytes": 444,
+    "ms": 11370,
+    "conexao": 59
+  },
+  {
+    "id": "g6-frase",
+    "status": 429,
+    "bytes": 444,
+    "ms": 17563,
+    "conexao": 111
+  },
+  {
+    "id": "cond-g1",
+    "primeiro": 200,
+    "validadores": [
+      "if-none-match"
+    ],
+    "segundo": 304,
+    "bytes2": 0
+  },
+  {
+    "id": "cond-folha",
+    "primeiro": 200,
+    "validadores": [
+      "if-none-match",
+      "if-modified-since"
+    ],
+    "segundo": 304,
+    "bytes2": 0
+  },
+  {
+    "id": "cond-uol",
+    "primeiro": 200,
+    "validadores": [
+      "if-none-match",
+      "if-modified-since"
+    ],
+    "segundo": 304,
+    "bytes2": 0
+  },
+  {
+    "id": "cond-poder360",
+    "primeiro": 200,
+    "validadores": [
+      "if-none-match",
+      "if-modified-since"
+    ],
+    "segundo": 304,
+    "bytes2": 0
+  },
+  {
+    "id": "cond-guardian",
+    "primeiro": 200,
+    "validadores": [
+      "if-none-match"
+    ],
+    "segundo": 304,
+    "bytes2": 0
+  },
+  {
+    "id": "cond-euronews",
+    "primeiro": 200,
+    "validadores": [
+      "if-none-match",
+      "if-modified-since"
+    ],
+    "segundo": 304,
+    "bytes2": 0
+  },
+  {
+    "id": "cond-agenciabrasil",
+    "primeiro": 200,
+    "validadores": [
+      "if-none-match",
+      "if-modified-since"
+    ],
+    "segundo": 304,
+    "bytes2": 0
+  },
+  {
+    "id": "cond-camara",
+    "primeiro": 200,
+    "validadores": [
+      "if-none-match"
+    ],
+    "segundo": 304,
+    "bytes2": 0
+  },
+  {
+    "id": "cond-bcb",
+    "primeiro": 200,
+    "validadores": [
+      "if-none-match"
+    ],
+    "segundo": 200,
+    "bytes2": 54124
+  },
+  {
+    "id": "cond-nasa",
+    "primeiro": 200,
+    "validadores": [
+      "if-none-match",
+      "if-modified-since"
+    ],
+    "segundo": 304,
+    "bytes2": 0
+  },
+  {
+    "id": "cond-senado",
+    "primeiro": 200,
+    "validadores": [],
+    "segundo": "sem-validador"
+  }
+]

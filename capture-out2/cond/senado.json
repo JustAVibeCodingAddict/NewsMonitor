@@ -1,0 +1,22 @@
+{
+  "id": "senado",
+  "url": "https://www12.senado.leg.br/noticias/rss",
+  "primeiro": {
+    "url": "https://www12.senado.leg.br/noticias/rss",
+    "capturado_em": "2026-12-01T04:09:18.165Z",
+    "ms_conexao": 480,
+    "ms_ate_cabecalho": 1372,
+    "status": 200,
+    "bytes": 27393,
+    "ms": 1539,
+    "headers": {
+      "content-type": "text/xml;charset=utf-8",
+      "content-length": "27393",
+      "server": "nginx"
+    }
+  },
+  "enviado": {},
+  "segundo": {
+    "status": "sem-validador"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "g6-frase",
+  "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22banco%20central%22&mode=ArtList&format=json&sort=DateDesc&maxrecords=5&timespan=60min",
+  "capturado_em": "2026-12-01T04:08:00.695Z",
+  "ms_conexao": 111,
+  "ms_ate_cabecalho": 17560,
+  "status": 429,
+  "bytes": 444,
+  "ms": 17563,
+  "headers": {
+    "server": "GDELT Server"
+  }
+}

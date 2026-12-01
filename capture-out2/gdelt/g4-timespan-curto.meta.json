@@ -1,0 +1,14 @@
+{
+  "id": "g4-timespan-curto",
+  "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(brasil%20OR%20brazil)&mode=ArtList&format=json&sort=DateDesc&maxrecords=5&timespan=10min",
+  "capturado_em": "2026-12-01T04:07:07.112Z",
+  "ms_conexao": 66,
+  "ms_ate_cabecalho": 12199,
+  "status": 429,
+  "bytes": 444,
+  "ms": 12199,
+  "headers": {
+    "content-length": "444",
+    "server": "GDELT Server"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "g1",
+  "url": "https://g1.globo.com/rss/g1/",
+  "primeiro": {
+    "url": "https://g1.globo.com/rss/g1/",
+    "capturado_em": "2026-12-01T04:08:33.266Z",
+    "ms_conexao": 1947,
+    "ms_ate_cabecalho": 2639,
+    "status": 200,
+    "bytes": 491689,
+    "ms": 3276,
+    "headers": {
+      "content-type": "application/xml; charset=UTF-8",
+      "content-length": "491689",
+      "etag": "\"9dca789ae597794b2f7723537ad5f75795e2c54f\"",
+      "cache-control": "max-age=300, public"
+    }
+  },
+  "enviado": {
+    "if-none-match": "\"9dca789ae597794b2f7723537ad5f75795e2c54f\""
+  },
+  "segundo": {
+    "status": 304,
+    "bytes": 0,
+    "headers": {
+      "content-type": "application/xml; charset=UTF-8",
+      "etag": "\"9dca789ae597794b2f7723537ad5f75795e2c54f\"",
+      "cache-control": "max-age=300, public"
+    }
+  }
+}

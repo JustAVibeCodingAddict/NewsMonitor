@@ -1,0 +1,14 @@
+{
+  "id": "g2-curto",
+  "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=a&mode=ArtList&format=json&sort=DateDesc&maxrecords=75&timespan=60min",
+  "capturado_em": "2026-12-01T04:06:13.119Z",
+  "ms_conexao": 59,
+  "ms_ate_cabecalho": 11870,
+  "status": 429,
+  "bytes": 444,
+  "ms": 11870,
+  "headers": {
+    "content-length": "444",
+    "server": "GDELT Server"
+  }
+}

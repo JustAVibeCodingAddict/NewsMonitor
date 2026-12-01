@@ -1,0 +1,30 @@
+{
+  "id": "camara",
+  "url": "https://www.camara.leg.br/noticias/rss/ultimas-noticias",
+  "primeiro": {
+    "url": "https://www.camara.leg.br/noticias/rss/ultimas-noticias",
+    "capturado_em": "2026-12-01T04:09:04.723Z",
+    "ms_conexao": 496,
+    "ms_ate_cabecalho": 849,
+    "status": 200,
+    "bytes": 77090,
+    "ms": 1184,
+    "headers": {
+      "content-type": "text/xml; charset=utf-8",
+      "content-length": "77090",
+      "etag": "W/\"12d22-TSYeYQSNh6VsIiXaq9/syAljDe4\"",
+      "server": "envoy"
+    }
+  },
+  "enviado": {
+    "if-none-match": "W/\"12d22-TSYeYQSNh6VsIiXaq9/syAljDe4\""
+  },
+  "segundo": {
+    "status": 304,
+    "bytes": 0,
+    "headers": {
+      "etag": "W/\"12d22-TSYeYQSNh6VsIiXaq9/syAljDe4\"",
+      "server": "envoy"
+    }
+  }
+}

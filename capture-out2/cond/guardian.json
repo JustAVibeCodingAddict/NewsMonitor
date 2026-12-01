@@ -1,0 +1,30 @@
+{
+  "id": "guardian",
+  "url": "https://www.theguardian.com/world/rss",
+  "primeiro": {
+    "url": "https://www.theguardian.com/world/rss",
+    "capturado_em": "2026-12-01T04:08:54.588Z",
+    "ms_conexao": 72,
+    "ms_ate_cabecalho": 97,
+    "status": 200,
+    "bytes": 145375,
+    "ms": 114,
+    "headers": {
+      "content-type": "text/xml; charset=UTF-8",
+      "content-length": "145375",
+      "etag": "W/\"hash-8370700143640443914\"",
+      "cache-control": "max-age=60, stale-while-revalidate=6, stale-if-error=864000, private"
+    }
+  },
+  "enviado": {
+    "if-none-match": "W/\"hash-8370700143640443914\""
+  },
+  "segundo": {
+    "status": 304,
+    "bytes": 0,
+    "headers": {
+      "etag": "W/\"hash-8370700143640443914\"",
+      "cache-control": "max-age=60, stale-while-revalidate=6, stale-if-error=864000, private"
+    }
+  }
+}

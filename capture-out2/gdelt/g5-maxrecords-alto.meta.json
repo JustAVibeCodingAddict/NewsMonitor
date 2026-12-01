@@ -1,0 +1,14 @@
+{
+  "id": "g5-maxrecords-alto",
+  "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(brasil%20OR%20brazil)&mode=ArtList&format=json&sort=DateDesc&maxrecords=500&timespan=15min",
+  "capturado_em": "2026-12-01T04:07:34.317Z",
+  "ms_conexao": 59,
+  "ms_ate_cabecalho": 11369,
+  "status": 429,
+  "bytes": 444,
+  "ms": 11370,
+  "headers": {
+    "content-length": "444",
+    "server": "GDELT Server"
+  }
+}

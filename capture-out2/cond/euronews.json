@@ -1,0 +1,32 @@
+{
+  "id": "euronews",
+  "url": "https://www.euronews.com/rss",
+  "primeiro": {
+    "url": "https://www.euronews.com/rss",
+    "capturado_em": "2026-12-01T04:08:57.748Z",
+    "ms_conexao": 115,
+    "ms_ate_cabecalho": 138,
+    "status": 200,
+    "bytes": 33165,
+    "ms": 143,
+    "headers": {
+      "content-type": "text/xml; charset=UTF-8",
+      "content-length": "33165",
+      "etag": "\"946e5905807a1dafd347222b0e3b4a5a\"",
+      "last-modified": "Tue, 01 Dec 2026 04:02:49 GMT",
+      "cache-control": "max-age=60, public"
+    }
+  },
+  "enviado": {
+    "if-none-match": "\"946e5905807a1dafd347222b0e3b4a5a\"",
+    "if-modified-since": "Tue, 01 Dec 2026 04:02:49 GMT"
+  },
+  "segundo": {
+    "status": 304,
+    "bytes": 0,
+    "headers": {
+      "etag": "\"946e5905807a1dafd347222b0e3b4a5a\"",
+      "cache-control": "max-age=60, public"
+    }
+  }
+}

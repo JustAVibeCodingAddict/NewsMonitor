@@ -1,0 +1,34 @@
+{
+  "id": "poder360",
+  "url": "https://www.poder360.com.br/feed/",
+  "primeiro": {
+    "url": "https://www.poder360.com.br/feed/",
+    "capturado_em": "2026-12-01T04:08:51.264Z",
+    "ms_conexao": 197,
+    "ms_ate_cabecalho": 239,
+    "status": 200,
+    "bytes": 50936,
+    "ms": 243,
+    "headers": {
+      "content-type": "application/rss+xml; charset=UTF-8",
+      "etag": "W/\"85c4bbaf555c200503a5d052fa1a7098-gzip\"",
+      "last-modified": "Tue, 01 Dec 2026 03:07:02 GMT",
+      "cache-control": "public, max-age=300",
+      "server": "cloudflare"
+    }
+  },
+  "enviado": {
+    "if-none-match": "W/\"85c4bbaf555c200503a5d052fa1a7098-gzip\"",
+    "if-modified-since": "Tue, 01 Dec 2026 03:07:02 GMT"
+  },
+  "segundo": {
+    "status": 304,
+    "bytes": 0,
+    "headers": {
+      "etag": "\"85c4bbaf555c200503a5d052fa1a7098-gzip\"",
+      "last-modified": "Tue, 01 Dec 2026 03:07:02 GMT",
+      "cache-control": "public, max-age=300",
+      "server": "cloudflare"
+    }
+  }
+}
