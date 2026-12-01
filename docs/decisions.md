@@ -398,6 +398,19 @@ Se o envio for recusado porque outro chegou antes, o job recomeça a partir da v
 5. **Compressão:** o pedido aceita só `gzip`, `deflate` e `br`. Uma resposta em outra codificação (ex.: `zstd`) vira `ERR_CONTENT_TYPE`. O limite de tamanho vale depois de descomprimir.
 6. **Limitação conhecida:** a recusa de redirecionamento de https para http está no código, mas não tem teste automático, porque exigiria um servidor HTTPS com certificado nos testes. Todo o resto da suíte SSRF roda na CI.
 
+## D-030 — Fase 2: detalhes da normalização
+
+- **Data:** 01/12/2026
+- **Decidido por:** Claude
+- **Estado:** vale
+
+1. **Data sem fuso** é lida como UTC. **Data sem hora** recebe a base `source_date_only`. A base `collector_seen` é usada quando o coletor só sabe quando viu o item (GDELT).
+2. **Dia da semana** é ignorado, em inglês ou português ("Seg,"), porque a UOL usa português. Meses também são aceitos nas duas línguas.
+3. **Título com mais de 500 caracteres** é cortado em limite de palavra, em vez de o artigo ser descartado. Título vazio (depois de tirar marcações) descarta o artigo.
+4. **Trecho:** o coletor só entrega trecho quando a fonte permite (D-027). O `content_hash` usa o trecho guardado, então uma fonte sem trecho só registra revisão quando o título muda.
+5. **`original_url`** é o link como veio (até 4.096 caracteres). A `canonical_url` (até 2.048) é a chave. Se a URL canônica passar do limite, o artigo é descartado como `invalid_url`.
+6. **Idioma:** o metadado aceita códigos (`pt-BR`, `en_US`) e nomes ("Portuguese", usado pelo GDELT). A heurística só decide entre português e inglês, com pelo menos 2 palavras funcionais e margem de 2.
+
 ---
 
 ## Pendências de decisão

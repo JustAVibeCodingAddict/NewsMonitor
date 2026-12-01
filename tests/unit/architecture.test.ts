@@ -2,7 +2,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 
 // Cada camada só usa as camadas que aparecem antes dela (docs/architecture.md, seção 3).
-const LAYERS = ["core", "config", "http", "storage", "repositories", "services"] as const;
+const LAYERS = ["core", "config", "http", "storage", "normalization", "repositories", "services"] as const;
 
 describe("camadas do código", () => {
   for (const [index, layer] of LAYERS.entries()) {
