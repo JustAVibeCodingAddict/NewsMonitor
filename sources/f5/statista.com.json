@@ -1,0 +1,24 @@
+{
+  "id": "5c5a61c2-5aee-4c3f-956c-436716551e27",
+  "name": "Statista",
+  "domain": "statista.com",
+  "base_url": "https://statista.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-en",
+    "run_id": "01490632-ddf1-5bcb-9292-8511707d3d9d"
+  },
+  "created_at": "2026-12-01T04:49:15.645Z",
+  "updated_at": "2026-12-01T04:49:15.645Z"
+}

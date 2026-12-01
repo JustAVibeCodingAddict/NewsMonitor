@@ -1,0 +1,24 @@
+{
+  "id": "ce9ef131-ae3e-43ed-8cfa-1453a30d7153",
+  "name": "ABC7 New York",
+  "domain": "abc7ny.com",
+  "base_url": "https://abc7ny.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "01490632-ddf1-5bcb-9292-8511707d3d9d"
+  },
+  "created_at": "2026-12-01T04:49:15.589Z",
+  "updated_at": "2026-12-01T04:49:15.589Z"
+}

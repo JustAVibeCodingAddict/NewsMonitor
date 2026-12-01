@@ -1,0 +1,14 @@
+{
+  "collector": "googleNews",
+  "scope_key": "query:cie-pt",
+  "last_attempt_at": "2026-12-01T04:48:54.300Z",
+  "last_success_at": "2026-12-01T04:48:54.300Z",
+  "last_item_published_at": null,
+  "etag": null,
+  "last_modified": null,
+  "cursor": null,
+  "consecutive_failures": 0,
+  "next_eligible_at": null,
+  "last_error_code": null,
+  "updated_at": "2026-12-01T04:48:54.300Z"
+}

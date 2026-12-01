@@ -1,0 +1,14 @@
+{
+  "collector": "rss",
+  "scope_key": "source:2fd8b7e9-ffa2-4545-baf1-e1546c672ee8",
+  "last_attempt_at": "2026-12-01T04:48:02.890Z",
+  "last_success_at": "2026-12-01T04:48:02.890Z",
+  "last_item_published_at": "2026-12-01T03:36:00.000Z",
+  "etag": "W/\"fb84d1-1cfca-6618a5f637a80\"",
+  "last_modified": "Tue, 01 Dec 2026 03:46:34 GMT",
+  "cursor": null,
+  "consecutive_failures": 0,
+  "next_eligible_at": null,
+  "last_error_code": null,
+  "updated_at": "2026-12-01T04:48:02.890Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "0c2be783-af03-4f99-9fef-b519daae993e",
+  "name": "Banco Central do Brasil",
+  "domain": "bcb.gov.br",
+  "base_url": "https://www.bcb.gov.br/",
+  "feed_url": "https://www.bcb.gov.br/api/feed/sitebcb/sitefeeds/noticias",
+  "source_type": "official",
+  "source_status": "monitored",
+  "assessment_status": "pending",
+  "country": "BR",
+  "language": "pt",
+  "is_primary_source": true,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": "2026-12-01T04:48:02.891Z",
+  "last_successful_fetch_at": "2026-12-01T04:48:02.891Z",
+  "metadata": {
+    "seed": true,
+    "adapter": null,
+    "excerpt_allowed": false
+  },
+  "created_at": "2026-12-01T04:48:02.867Z",
+  "updated_at": "2026-12-01T04:49:16.071Z"
+}

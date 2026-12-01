@@ -1,0 +1,24 @@
+{
+  "id": "8873929a-4588-4871-8201-d454b625731d",
+  "name": "Anadolu Ajansı",
+  "domain": "aa.com.tr",
+  "base_url": "https://aa.com.tr/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "01490632-ddf1-5bcb-9292-8511707d3d9d"
+  },
+  "created_at": "2026-12-01T04:49:15.592Z",
+  "updated_at": "2026-12-01T04:49:15.592Z"
+}

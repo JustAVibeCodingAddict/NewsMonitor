@@ -1,0 +1,24 @@
+{
+  "id": "a1cb0c59-addb-4b92-a964-64f95f8e6173",
+  "name": "G1",
+  "domain": "g1.globo.com",
+  "base_url": "https://g1.globo.com/",
+  "feed_url": "https://g1.globo.com/rss/g1/",
+  "source_type": "publisher",
+  "source_status": "monitored",
+  "assessment_status": "pending",
+  "country": "BR",
+  "language": "pt",
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": "2026-12-01T04:48:02.891Z",
+  "last_successful_fetch_at": "2026-12-01T04:48:02.891Z",
+  "metadata": {
+    "seed": true,
+    "adapter": null,
+    "excerpt_allowed": false
+  },
+  "created_at": "2026-12-01T04:48:02.867Z",
+  "updated_at": "2026-12-01T04:49:16.046Z"
+}

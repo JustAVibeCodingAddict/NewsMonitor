@@ -1,0 +1,24 @@
+{
+  "id": "4691c443-e2f2-491c-83e1-b5a70a2c35e0",
+  "name": "France 24",
+  "domain": "france24.com",
+  "base_url": "https://www.france24.com/en/",
+  "feed_url": "https://www.france24.com/en/rss",
+  "source_type": "publisher",
+  "source_status": "monitored",
+  "assessment_status": "pending",
+  "country": "FR",
+  "language": "en",
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": "2026-12-01T04:48:02.891Z",
+  "last_successful_fetch_at": "2026-12-01T04:48:02.891Z",
+  "metadata": {
+    "seed": true,
+    "adapter": null,
+    "excerpt_allowed": false
+  },
+  "created_at": "2026-12-01T04:48:02.867Z",
+  "updated_at": "2026-12-01T04:49:16.046Z"
+}
