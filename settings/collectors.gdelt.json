@@ -1,0 +1,17 @@
+{
+  "key": "collectors.gdelt",
+  "value": {
+    "enabled": true,
+    "max_records": 250,
+    "min_interval_ms": 6000,
+    "timeout_ms": 30000,
+    "overlap_minutes": 15,
+    "initial_backfill_hours": 6,
+    "max_timespan_hours": 24,
+    "min_timespan_minutes": 60,
+    "max_queries_per_run": 8,
+    "stop_after_consecutive_429": 3
+  },
+  "description": "Coletor GDELT DOC 2.0. Com enabled=false o coletor não roda.",
+  "updated_at": "2026-12-01T04:23:57.899Z"
+}

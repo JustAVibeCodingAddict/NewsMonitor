@@ -1,0 +1,10 @@
+{
+  "key": "collection.circuit_breaker",
+  "value": {
+    "failure_threshold": 5,
+    "base_backoff_minutes": 30,
+    "max_backoff_hours": 24
+  },
+  "description": "Disjuntor: depois de failure_threshold falhas seguidas, o escopo espera (backoff exponencial).",
+  "updated_at": "2026-12-01T04:23:57.899Z"
+}

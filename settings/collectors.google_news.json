@@ -1,0 +1,12 @@
+{
+  "key": "collectors.google_news",
+  "value": {
+    "enabled": true,
+    "min_interval_ms": 3000,
+    "max_items_per_query": 100,
+    "overlap_minutes": 15,
+    "initial_backfill_hours": 6
+  },
+  "description": "Coletor Google News RSS. Com enabled=false o coletor não roda.",
+  "updated_at": "2026-12-01T04:23:57.899Z"
+}

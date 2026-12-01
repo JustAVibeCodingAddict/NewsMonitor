@@ -1,0 +1,11 @@
+{
+  "key": "collection.limits",
+  "value": {
+    "max_new_candidate_sources_per_run": 200,
+    "max_documents_per_run": 5000,
+    "max_item_age_days": 7,
+    "max_future_skew_hours": 24
+  },
+  "description": "Limites por execução da coleta.",
+  "updated_at": "2026-12-01T04:23:57.899Z"
+}

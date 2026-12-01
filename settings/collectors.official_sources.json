@@ -1,0 +1,11 @@
+{
+  "key": "collectors.official_sources",
+  "value": {
+    "enabled": true,
+    "per_host_min_interval_ms": 2000,
+    "max_items_per_feed": 100,
+    "max_feeds_per_run": 150
+  },
+  "description": "Coletor de fontes oficiais. Com enabled=false o coletor não roda.",
+  "updated_at": "2026-12-01T04:23:57.899Z"
+}
