@@ -1,0 +1,48 @@
+{
+  "id": "w1-sem-acento-75",
+  "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28eleicoes+OR+congresso+OR+senado+OR+%22camara+dos+deputados%22+OR+%22supremo+tribunal+federal%22+OR+presidente%29+sourcelang%3Aportuguese&mode=ArtList&format=json&sort=DateDesc&maxrecords=75&timespan=360min",
+  "aceito": false,
+  "resultado": null,
+  "tentativas": [
+    {
+      "n": 1,
+      "em": "2026-12-01T12:34:26.190Z",
+      "status": 429,
+      "ms": 12733,
+      "tipo": null,
+      "bytes": 444
+    },
+    {
+      "n": 2,
+      "em": "2026-12-01T12:35:18.712Z",
+      "status": 429,
+      "ms": 12516,
+      "tipo": null,
+      "bytes": 444
+    },
+    {
+      "n": 3,
+      "em": "2026-12-01T12:36:10.104Z",
+      "status": 429,
+      "ms": 11388,
+      "tipo": null,
+      "bytes": 444
+    },
+    {
+      "n": 4,
+      "em": "2026-12-01T12:37:02.204Z",
+      "status": 429,
+      "ms": 12095,
+      "tipo": null,
+      "bytes": 444
+    },
+    {
+      "n": 5,
+      "em": "2026-12-01T12:37:53.935Z",
+      "status": 429,
+      "ms": 11731,
+      "tipo": null,
+      "bytes": 444
+    }
+  ]
+}

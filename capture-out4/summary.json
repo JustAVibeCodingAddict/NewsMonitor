@@ -1,0 +1,64 @@
+[
+  {
+    "id": "w1-sem-acento-75",
+    "aceito": false,
+    "artigos": null,
+    "corpo": null,
+    "status_por_tentativa": [
+      429,
+      429,
+      429,
+      429,
+      429
+    ]
+  },
+  {
+    "id": "w2-sem-palavra-acentuada-75",
+    "aceito": false,
+    "artigos": null,
+    "corpo": null,
+    "status_por_tentativa": [
+      429,
+      429,
+      429,
+      429,
+      429
+    ]
+  },
+  {
+    "id": "w3-so-acentuadas-75",
+    "aceito": false,
+    "artigos": null,
+    "corpo": null,
+    "status_por_tentativa": [
+      429,
+      429,
+      429,
+      429,
+      429
+    ]
+  },
+  {
+    "id": "w4-latin1-75",
+    "aceito": false,
+    "artigos": null,
+    "corpo": null,
+    "status_por_tentativa": [
+      429,
+      429,
+      429,
+      429,
+      429
+    ]
+  },
+  {
+    "id": "w5-sem-aspas-75",
+    "aceito": true,
+    "artigos": 0,
+    "corpo": "{}",
+    "status_por_tentativa": [
+      429,
+      200
+    ]
+  }
+]

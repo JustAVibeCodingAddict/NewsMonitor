@@ -1,0 +1,48 @@
+{
+  "id": "w4-latin1-75",
+  "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=(elei%E7%F5es%20OR%20congresso%20OR%20senado%20OR%20%22c%E2mara%20dos%20deputados%22%20OR%20%22supremo%20tribunal%20federal%22%20OR%20presidente)%20sourcelang%3Aportuguese&mode=ArtList&format=json&sort=DateDesc&maxrecords=75&timespan=360min",
+  "aceito": false,
+  "resultado": null,
+  "tentativas": [
+    {
+      "n": 1,
+      "em": "2026-12-01T12:48:10.237Z",
+      "status": 429,
+      "ms": 12376,
+      "tipo": null,
+      "bytes": 444
+    },
+    {
+      "n": 2,
+      "em": "2026-12-01T12:49:01.513Z",
+      "status": 429,
+      "ms": 11274,
+      "tipo": null,
+      "bytes": 444
+    },
+    {
+      "n": 3,
+      "em": "2026-12-01T12:49:52.618Z",
+      "status": 429,
+      "ms": 11100,
+      "tipo": null,
+      "bytes": 444
+    },
+    {
+      "n": 4,
+      "em": "2026-12-01T12:50:43.659Z",
+      "status": 429,
+      "ms": 11040,
+      "tipo": null,
+      "bytes": 444
+    },
+    {
+      "n": 5,
+      "em": "2026-12-01T12:51:35.466Z",
+      "status": 429,
+      "ms": 11804,
+      "tipo": null,
+      "bytes": 444
+    }
+  ]
+}

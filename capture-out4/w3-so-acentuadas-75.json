@@ -1,0 +1,48 @@
+{
+  "id": "w3-so-acentuadas-75",
+  "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28elei%C3%A7%C3%B5es+OR+%22c%C3%A2mara+dos+deputados%22%29+sourcelang%3Aportuguese&mode=ArtList&format=json&sort=DateDesc&maxrecords=75&timespan=360min",
+  "aceito": false,
+  "resultado": null,
+  "tentativas": [
+    {
+      "n": 1,
+      "em": "2026-12-01T12:43:33.436Z",
+      "status": 429,
+      "ms": 11834,
+      "tipo": null,
+      "bytes": 444
+    },
+    {
+      "n": 2,
+      "em": "2026-12-01T12:44:24.362Z",
+      "status": 429,
+      "ms": 10925,
+      "tipo": null,
+      "bytes": 444
+    },
+    {
+      "n": 3,
+      "em": "2026-12-01T12:45:18.118Z",
+      "status": 429,
+      "ms": 13753,
+      "tipo": null,
+      "bytes": 444
+    },
+    {
+      "n": 4,
+      "em": "2026-12-01T12:46:11.019Z",
+      "status": 429,
+      "ms": 12900,
+      "tipo": null,
+      "bytes": 444
+    },
+    {
+      "n": 5,
+      "em": "2026-12-01T12:47:02.852Z",
+      "status": 429,
+      "ms": 11827,
+      "tipo": null,
+      "bytes": 444
+    }
+  ]
+}

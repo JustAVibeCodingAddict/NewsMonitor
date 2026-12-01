@@ -1,0 +1,48 @@
+{
+  "id": "w2-sem-palavra-acentuada-75",
+  "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28congresso+OR+senado+OR+presidente+OR+%22supremo+tribunal+federal%22%29+sourcelang%3Aportuguese&mode=ArtList&format=json&sort=DateDesc&maxrecords=75&timespan=360min",
+  "aceito": false,
+  "resultado": null,
+  "tentativas": [
+    {
+      "n": 1,
+      "em": "2026-12-01T12:39:00.612Z",
+      "status": 429,
+      "ms": 11671,
+      "tipo": null,
+      "bytes": 444
+    },
+    {
+      "n": 2,
+      "em": "2026-12-01T12:39:51.633Z",
+      "status": 429,
+      "ms": 11016,
+      "tipo": null,
+      "bytes": 444
+    },
+    {
+      "n": 3,
+      "em": "2026-12-01T12:40:42.790Z",
+      "status": 429,
+      "ms": 11150,
+      "tipo": null,
+      "bytes": 444
+    },
+    {
+      "n": 4,
+      "em": "2026-12-01T12:41:34.460Z",
+      "status": 429,
+      "ms": 11668,
+      "tipo": null,
+      "bytes": 444
+    },
+    {
+      "n": 5,
+      "em": "2026-12-01T12:42:26.594Z",
+      "status": 429,
+      "ms": 12131,
+      "tipo": null,
+      "bytes": 444
+    }
+  ]
+}

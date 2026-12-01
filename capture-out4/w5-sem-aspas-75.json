@@ -1,0 +1,29 @@
+{
+  "id": "w5-sem-aspas-75",
+  "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28elei%C3%A7%C3%B5es+OR+congresso+OR+senado+OR+presidente%29+sourcelang%3Aportuguese&mode=ArtList&format=json&sort=DateDesc&maxrecords=75&timespan=360min",
+  "aceito": true,
+  "resultado": {
+    "corpo": "{}",
+    "artigos": 0
+  },
+  "tentativas": [
+    {
+      "n": 1,
+      "em": "2026-12-01T12:52:41.298Z",
+      "status": 429,
+      "ms": 10820,
+      "tipo": null,
+      "bytes": 444
+    },
+    {
+      "n": 2,
+      "em": "2026-12-01T12:53:34.968Z",
+      "status": 200,
+      "ms": 13666,
+      "tipo": "application/json; charset=utf-8",
+      "bytes": 2,
+      "corpo": "{}",
+      "artigos": 0
+    }
+  ]
+}
