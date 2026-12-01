@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+<?xml-stylesheet type="text/xsl" href="//feeds.folha.uol.com.br/rss/style.xsl" ?>
+
+<rss version="0.91">
+<channel>
+
+<title>Folha de S.Paulo - Em cima da hora - Principal</title>
+<link>https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/emcimadahora/</link>
+<description>Primeiro jornal em tempo real em língua portuguesa</description>
+<language>pt-br</language>
+<copyright>Copyright Folha de S.Paulo. Todos os direitos reservados.</copyright>
+<docs>https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/folha/conheca/arquivo_e_copyright.shtml</docs>
+<webMaster>webmaster@grupofolha.com.br (Webmaster Folha de S.Paulo)</webMaster>
+<categorySlug>emcimadahora/</categorySlug>
+
+<image>
+<title>Folha de S.Paulo - Em cima da hora - Principal</title>
+<url>https://f.i.uol.com.br/folha/furniture/5.2/images/lgo-folha_de_spaulo-167x31.gif</url>
+<link>https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/emcimadahora/</link>
+<width>88</width>
+<height>31</height>
+<description>Primeiro jornal em tempo real em língua portuguesa</description>
+</image>
+<item>
+<title>Decoração de Natal criticada em SP inspira jogo satírico sobre desvio de verba</title>
+<link>https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/11/decoracao-de-natal-criticada-em-sp-inspira-jogo-satirico-sobre-desvio-de-verba.shtml</link>
+<author></author>
+<description>
+A decoração natalina contratada pela Prefeitura de &lt;a href=&quot;https://www1.folha.uol.com.br/folha-topicos/sao-paulo/&quot;&gt;São Paulo&lt;/a&gt;,</description>
+<pubDate>30 Nov 2026 20:00:00 -0300</pubDate>
+</item>
+<item>
+<title>Mangueira anuncia Liniker como destaque para desfile na Sapucaí em 2027</title>
+<link>https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/carnaval/2026/11/mangueira-anuncia-liniker-como-destaque-para-desfile-na-sapucai-em-2027.shtml</link>
+<author></author>
+<description>
+A &lt;a href=&quot;https://www1.folha.uol.com.br/folha-topicos/mangueira/&quot;&gt;Mangueira&lt;/a&gt; anunciou neste domingo (29) que a cantora &lt;a href=&quot;https://www1.folha.uol.com.br/folha-topicos/liniker/&quot;&gt;Liniker&lt;/a&gt;, 31, será o destaque da escola durante o desfile do</description>
+<pubDate>30 Nov 2026 19:50:00 -0300</pubDate>
+</item>
+<item>
+<title>Nvidia anuncia novas medidas de conformidade em meio a pressão do Congresso dos EUA</title>
+<link>https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/nvidia-anuncia-novas-medidas-de-conformidade-em-meio-a-pressao-do-congresso-dos-eua.shtml</link>
+<author>Autor</author>
+<description>
+A &lt;a href=&quot;https://www1.folha.uol.com.br/folha-topicos/nvidia/&quot;&gt;Nvidia&lt;/a&gt; afirmou nesta segunda-feira (30) que planeja contratar um diretor de conformidade e passar a exigir que compradores de chips no exterior utilizem um software que rastreie a localização de sua</description>
+<pubDate>30 Nov 2026 19:40:00 -0300</pubDate>
+</item>
+</channel>
+</rss>

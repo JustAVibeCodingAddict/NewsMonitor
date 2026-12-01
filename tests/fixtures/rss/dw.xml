@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:georss="http://www.georss.org/georss" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Deutsche Welle</title>
+  <link>https://www.dw.com/english/?maca=en-rss-en-all-1573-xml-mrss</link>
+  <description>Deutsche Welle</description>
+  <language>en</language>
+  <copyright>2026 DW</copyright>
+  <pubDate>Mon, 30 Nov 2026 23:02:28 GMT</pubDate>
+  <lastBuildDate>Mon, 30 Nov 2026 23:02:28 GMT</lastBuildDate>
+  <atom:link href="https://rss.dw.com/xml/rss-en-all" rel="self"/>
+  <image>
+   <url>https://rss.dw.com/images/DW-L-RGB_whitebg.png</url>
+   <title>Deutsche Welle</title>
+   <link>https://www.dw.com/english/?maca=en-rss-en-all-1573-xml-mrss</link>
+   <description>News, Analysis and Service from Germany and Europe - in 30 Languages</description>
+   <width>98</width>
+   <height>64</height>
+  </image>
+  <ttl>10</ttl>
+<item>
+   <guid isPermaLink="false">80102441</guid>
+   <pubDate>Mon, 30 Nov 2026 20:54:00 GMT</pubDate>
+   <title>Estonia shuts border with Russia over alleged Russian sabotage plot</title>
+   <link>https://www.dw.com/en/estonia-shuts-border-with-russia-over-alleged-russian-sabotage-plot/a-80102441?maca=en-rss-en-all-1573-xml-mrss</link>
+   <description>Estonia said the border would be closed for 6 months and could be reopened if Russia ends its &quot;aggressive acts&quot; against European countries.</description>
+   <category>News</category>
+  </item>
+<item>
+   <guid isPermaLink="false">80100989</guid>
+   <pubDate>Mon, 30 Nov 2026 18:29:00 GMT</pubDate>
+   <title>Chess: World championship challenger Sindarov wins back-to-back games, takes pole position versus Gukesh</title>
+   <link>https://www.dw.com/en/chess-world-championship-challenger-sindarov-wins-back-to-back-games-takes-pole-position-versus-gukesh/a-80100989?maca=en-rss-en-all-1573-xml-mrss</link>
+   <description>Uzbekistan&#039;s Javokhir Sindarov has struck a pair of hammer blows on consecutive days in his bid to win chess&#039; top title. Back-to-back wins against defending champ Gukesh Dommaraju could prove an insurmountable advantage.</description>
+   <category>News</category>
+  </item>
+<item>
+   <guid isPermaLink="false">80098821</guid>
+   <pubDate>Mon, 30 Nov 2026 18:24:00 GMT</pubDate>
+   <title>Fact check: Old far-right videos falsely linked to Spain vote</title>
+   <link>https://www.dw.com/en/fact-check-old-far-right-videos-falsely-linked-to-spain-vote/a-80098821?maca=en-rss-en-all-1573-xml-mrss</link>
+   <description>Social media posts shared videos allegedly showing far-right supporters celebrating Spain&#039;s election results with Nazi salutes. But those videos were recorded before the vote and are now being circulated out of context.</description>
+   <category>World</category>
+  </item>
+</channel>
+</rss>

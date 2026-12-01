@@ -1,0 +1,338 @@
+[
+  {
+    "id": "pol-pt",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "pt",
+    "topics": [
+      "POL"
+    ],
+    "query": "(eleições OR congresso OR senado OR \"câmara dos deputados\" OR \"supremo tribunal federal\" OR presidente)",
+    "region_hint": "BR"
+  },
+  {
+    "id": "pol-en",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "en",
+    "topics": [
+      "POL"
+    ],
+    "query": "(election OR parliament OR congress OR \"supreme court\" OR \"prime minister\" OR president)",
+    "region_hint": "US"
+  },
+  {
+    "id": "eco-pt",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "pt",
+    "topics": [
+      "ECO"
+    ],
+    "query": "(economia OR inflação OR \"taxa de juros\" OR \"banco central\" OR PIB OR bolsa OR dólar)",
+    "region_hint": "BR"
+  },
+  {
+    "id": "eco-en",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "en",
+    "topics": [
+      "ECO"
+    ],
+    "query": "(economy OR inflation OR \"interest rates\" OR \"central bank\" OR GDP OR \"stock market\")",
+    "region_hint": "US"
+  },
+  {
+    "id": "geo-pt",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "pt",
+    "topics": [
+      "GEO"
+    ],
+    "query": "(diplomacia OR sanções OR \"relações internacionais\" OR cúpula OR \"acordo comercial\" OR tarifas)",
+    "region_hint": "BR"
+  },
+  {
+    "id": "geo-en",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "en",
+    "topics": [
+      "GEO"
+    ],
+    "query": "(diplomacy OR sanctions OR \"foreign policy\" OR summit OR \"trade deal\" OR tariffs)",
+    "region_hint": "US"
+  },
+  {
+    "id": "con-pt",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "pt",
+    "topics": [
+      "CON"
+    ],
+    "query": "(guerra OR ataque OR \"cessar-fogo\" OR míssil OR terrorismo OR exército)",
+    "region_hint": "BR"
+  },
+  {
+    "id": "con-en",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "en",
+    "topics": [
+      "CON"
+    ],
+    "query": "(war OR attack OR ceasefire OR missile OR terrorism OR military)",
+    "region_hint": "US"
+  },
+  {
+    "id": "tec-pt",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "pt",
+    "topics": [
+      "TEC"
+    ],
+    "query": "(\"inteligência artificial\" OR tecnologia OR cibersegurança OR semicondutores OR \"big tech\")",
+    "region_hint": "BR"
+  },
+  {
+    "id": "tec-en",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "en",
+    "topics": [
+      "TEC"
+    ],
+    "query": "(\"artificial intelligence\" OR technology OR cybersecurity OR semiconductors OR \"big tech\")",
+    "region_hint": "US"
+  },
+  {
+    "id": "soc-pt",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "pt",
+    "topics": [
+      "SOC"
+    ],
+    "query": "(sociedade OR educação OR emprego OR violência OR \"segurança pública\" OR cultura)",
+    "region_hint": "BR"
+  },
+  {
+    "id": "soc-en",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "en",
+    "topics": [
+      "SOC"
+    ],
+    "query": "(society OR education OR employment OR crime OR \"public safety\" OR culture)",
+    "region_hint": "US"
+  },
+  {
+    "id": "sau-pt",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "pt",
+    "topics": [
+      "SAU"
+    ],
+    "query": "(saúde OR vacina OR epidemia OR dengue OR hospital OR \"sistema único de saúde\")",
+    "region_hint": "BR"
+  },
+  {
+    "id": "sau-en",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "en",
+    "topics": [
+      "SAU"
+    ],
+    "query": "(health OR vaccine OR outbreak OR epidemic OR hospital OR \"World Health Organization\")",
+    "region_hint": "US"
+  },
+  {
+    "id": "amb-pt",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "pt",
+    "topics": [
+      "AMB"
+    ],
+    "query": "(\"mudança climática\" OR desmatamento OR clima OR emissões OR \"meio ambiente\" OR queimadas)",
+    "region_hint": "BR"
+  },
+  {
+    "id": "amb-en",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "en",
+    "topics": [
+      "AMB"
+    ],
+    "query": "(\"climate change\" OR deforestation OR emissions OR wildfire OR \"renewable energy\" OR environment)",
+    "region_hint": "US"
+  },
+  {
+    "id": "des-pt",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "pt",
+    "topics": [
+      "DES"
+    ],
+    "query": "(terremoto OR enchente OR inundação OR incêndio OR furacão OR tempestade OR \"defesa civil\")",
+    "region_hint": "BR"
+  },
+  {
+    "id": "des-en",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "en",
+    "topics": [
+      "DES"
+    ],
+    "query": "(earthquake OR flood OR wildfire OR hurricane OR storm OR \"natural disaster\" OR \"state of emergency\")",
+    "region_hint": "US"
+  },
+  {
+    "id": "cie-pt",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "pt",
+    "topics": [
+      "CIE"
+    ],
+    "query": "(ciência OR pesquisadores OR descoberta OR astronomia OR NASA OR \"estudo científico\")",
+    "region_hint": "BR"
+  },
+  {
+    "id": "cie-en",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "en",
+    "topics": [
+      "CIE"
+    ],
+    "query": "(science OR researchers OR discovery OR astronomy OR NASA OR \"scientific study\")",
+    "region_hint": "US"
+  },
+  {
+    "id": "pos-pt",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "pt",
+    "topics": [
+      "POS"
+    ],
+    "query": "(\"acordo de paz\" OR avanço OR \"queda da pobreza\" OR cura OR \"marco histórico\" OR conquista)",
+    "region_hint": "BR"
+  },
+  {
+    "id": "pos-en",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "en",
+    "topics": [
+      "POS"
+    ],
+    "query": "(\"peace agreement\" OR breakthrough OR \"poverty reduction\" OR cure OR milestone OR \"record low\")",
+    "region_hint": "US"
+  },
+  {
+    "id": "dir-pt",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "pt",
+    "topics": [
+      "DIR"
+    ],
+    "query": "(\"direitos humanos\" OR refugiados OR \"crise humanitária\" OR discriminação OR \"trabalho escravo\" OR \"nações unidas\")",
+    "region_hint": "BR"
+  },
+  {
+    "id": "dir-en",
+    "enabled": true,
+    "collectors": [
+      "gdelt",
+      "googleNews"
+    ],
+    "language": "en",
+    "topics": [
+      "DIR"
+    ],
+    "query": "(\"human rights\" OR refugees OR \"humanitarian crisis\" OR discrimination OR \"forced labor\" OR \"United Nations\")",
+    "region_hint": "US"
+  }
+]

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Latest News From Euronews | Euronews RSS</title>
+  <link>https://www.euronews.com</link>
+  <language>en</language>
+  <description>Latest news from Euronews</description>
+  <copyright>Euronews 2026</copyright>
+  <lastBuildDate>Mon, 30 Nov 2026 23:01:03 +0100</lastBuildDate>
+  <pubDate>Mon, 30 Nov 2026 23:01:03 +0100</pubDate>
+  <ttl>30</ttl>
+  <atom:link href="https://www.euronews.com/rss" rel="self" type="application/rss+xml"/>
+  <image>
+   <url>https://www.euronews.com/images/logos/euronews_flatblue.png</url>
+   <title>Latest News From Euronews | Euronews RSS</title>
+   <link>https://www.euronews.com</link>
+  </image>
+<item>
+   <title>Six missing and 15 injured after ship carrying gas cylinders explodes in Colombia</title>
+   <link>https://www.euronews.com/2026/11/30/six-missing-and-15-injured-after-ship-carrying-gas-cylinders-explodes-in-colombia</link>
+   <guid>https://www.euronews.com/2026/11/30/six-missing-and-15-injured-after-ship-carrying-gas-cylinders-explodes-in-colombia</guid>
+   <pubDate>Mon, 30 Nov 2026 23:01:03 +0100</pubDate>
+   <description>Video footage circulating on social media shows a large fire and thick black smoke billowing from the ship.</description>
+  </item>
+<item>
+   <title>Europe Tonight unpacks where Europe's space resilience stands </title>
+   <link>https://www.euronews.com/2026/11/30/europe-tonight-unpacks-where-europes-space-resilience-stands</link>
+   <guid>https://www.euronews.com/2026/11/30/europe-tonight-unpacks-where-europes-space-resilience-stands</guid>
+   <pubDate>Mon, 30 Nov 2026 22:23:10 +0100</pubDate>
+   <description>Euronews' evening show Europe Tonight welcomed Joshua Western, Space CEO and Co-Founder of Space Forge, to discuss where Europe stands when it comes the militarisation of space and how vulnerable the EU is at the moment.</description>
+  </item>
+<item>
+   <title>Crete faces surge of migrant arrivals as Greece considers suspending asylum applications</title>
+   <link>https://www.euronews.com/2026/11/30/crete-faces-surge-of-migrant-arrivals-as-greece-considers-suspending-asylum-applications</link>
+   <guid>https://www.euronews.com/2026/11/30/crete-faces-surge-of-migrant-arrivals-as-greece-considers-suspending-asylum-applications</guid>
+   <pubDate>Mon, 30 Nov 2026 22:19:48 +0100</pubDate>
+   <description>Greece's minister for migration, Thanos Plevris, made it clear that the government could take tougher action should arrivals remain at unmanageable levels.</description>
+  </item>
+</channel>
+</rss>

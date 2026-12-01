@@ -1,0 +1,9 @@
+{
+  "exact": [
+    "fbclid", "gclid", "gclsrc", "dclid", "msclkid", "yclid", "twclid", "ttclid", "igshid",
+    "mc_cid", "mc_eid", "mkt_tok", "li_fat_id", "_ga", "_gl", "ref_src", "ref_url",
+    "cmpid", "ocid", "ncid", "icid", "xtor", "s_cid", "sr_share", "at_medium", "at_campaign",
+    "oly_enc_id", "oly_anon_id", "vero_id", "wt_mc"
+  ],
+  "prefixes": ["utm_"]
+}

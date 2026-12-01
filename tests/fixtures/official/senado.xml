@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<?xml-stylesheet type="text/xsl" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" href="/noticias/rss.xsl" ?>
+
+<rss version="2.0" xmlns:syn="http://purl.org/rss/1.0/modules/syndication/">
+
+
+
+    
+    <channel>
+        <title>Senado Federal</title>
+        <link>https://www12.senado.leg.br/noticias</link>
+        <language>pt-br</language>
+
+        <description></description>
+        <image>
+            <url>https://www12.senado.leg.br/noticias/++plone++senado_noticias/img/logorss.gif</url>
+            <title>Portal de Notícias do Senado Federal</title>
+            <link>https://www12.senado.leg.br/noticias</link>
+        </image>
+<item>
+            <title>Eunício Oliveira: (1952-2026)</title>
+            <link>https://www12.senado.leg.br/noticias/infomaterias/2026/11/eunicio-oliveira-1952-2026</link>
+            
+            <source>Senado Federal</source>
+            <author>Autor</author>
+            <pubDate>2026-11-30T21:31:05Z</pubDate>
+            <dataFormatada>30/11/2026 18:31</dataFormatada>
+        </item>
+<item>
+            <title>Áudio: Velório de Eunício Oliveira será nesta terça no Salão Negro do Congresso</title>
+            <link>https://www12.senado.leg.br/noticias/audios/2026/11/velorio-de-eunicio-oliveira-sera-nesta-terca-no-salao-negro-do-congresso</link>
+            <description>O velório do ex-presidente do Senado Eunício Oliveira, que morreu no domingo (29), será nesta terça-feira (1º), no Salão Negro do Congresso Nacional. A cerimônia, aberta ao público, acontecerá das 10h às 13h. O sepultamento será no cemitério Campo da Esperança, na Asa Sul de Brasília.</description>
+            <source>Senado Federal</source>
+            
+            <pubDate>2026-11-30T21:21:53Z</pubDate>
+            <dataFormatada>30/11/2026 18:21</dataFormatada>
+        </item>
+<item>
+            <title>Novo marco legal para sistema de pagamentos está na pauta da CCJ</title>
+            <link>https://www12.senado.leg.br/noticias/materias/2026/11/30/novo-marco-legal-para-sistema-de-pagamentos-esta-na-pauta-da-ccj</link>
+            <description>A Comissão de Constituição e Justiça (CCJ) pode votar nesta quarta-feira (2), em reunião marcada para as 9h, o projeto que cria um novo marco legal para o Sistema de Pagamentos Brasileiro (SPB). O sistema é responsável por intermediar as operações de transferência de fundos, valores mobiliários e outros ativos financeiros.
+O objetivo do PL 2.926/20</description>
+            <source>Senado Federal</source>
+            <author>Autor</author>
+            <pubDate>2026-11-30T21:07:25Z</pubDate>
+            <dataFormatada>30/11/2026 18:07</dataFormatada>
+        </item>
+</channel>
+
+
+</rss>
