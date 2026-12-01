@@ -471,11 +471,46 @@ Se o envio for recusado porque outro chegou antes, o job recomeça a partir da v
 4. **GDELT segue sem gravar nenhuma notícia.** Nas duas coletas completas foram 8 consultas tentadas: 1 aceita (veio vazia), 6 recusadas com 429 e 1 com tempo esgotado (nas capturas anteriores: 2 de 11). **O F2-04 continua sem prova.** O combinado em D-027 vale: se nas 48 execuções ele entregar quase nada, o assunto volta para o dono.
 5. **Tamanho.** A branch `data` tem 4,3 MB em 2.979 arquivos (JSON) depois das 3 coletas, e cada coleta completa de cerca de 7 horas de notícias gravou cerca de 2 MB. O ritmo normal só se mede com execuções regulares (D-026, item 3).
 
+## D-034 — Fase 2: o GDELT só procura na tradução em inglês, e as consultas em português voltavam vazias
+
+- **Data:** 01/12/2026
+- **Registrado por:** Claude (regra: contradição entre a especificação e a realidade). A correção é técnica e fica só na configuração, então Claude decidiu, com a autorização do dono ("pode continuar o projeto e tomar as decisões recomendadas", 01/12/2026, 01:14; "Pode continuar", 08:56). O dono revisa depois
+- **Estado:** vale; falta uma coleta real gravar notícias do GDELT (F2-04)
+
+**Contexto.** O F2-04 pede notícias reais do GDELT gravadas. As 3 coletas reais e 4 rodadas de teste mostraram dois problemas separados: o GDELT **recusa** a maior parte dos pedidos (D-027 item 1, D-033 item 4) e, nos poucos que ele **aceitou** nas consultas em português, a resposta veio **vazia**, enquanto a mesma consulta em inglês trouxe 75 notícias.
+
+**O que foi testado** (pelo GitHub Actions, numa branch descartável. Na última rodada, 5 execuções em paralelo, o GDELT aceitou 21 de 91 pedidos; os outros deram 429 ou tempo esgotado). Todas as consultas abaixo usam `sourcelang:portuguese` e janela de 6 horas:
+
+| Consulta | Respostas aceitas | Resultado |
+| :-- | --: | :-- |
+| A. a consulta de política do projeto, sem acentos: `(eleicoes OR congresso OR senado OR "camara dos deputados" OR ...)` | 5 | todas vazias |
+| B. `(congresso OR senado OR presidente)` | 4 | todas vazias |
+| C. um termo com acento: `eleições` | 4 | todas vazias |
+| D. um termo sem acento: `presidente` | 4 | todas vazias |
+| E. os termos em inglês de política: `(election OR congress OR senate OR president)` | 4 | **14 notícias em português, de 7 sites, em todas as 4** |
+
+Antes disso, a consulta `pol-pt` do projeto (com acentos) já tinha voltado vazia 3 vezes (1 coleta real e 2 testes), e uma variante sem frases entre aspas também. Já a busca sem palavras, só com filtros (`sourcelang:portuguese sourcecountry:brazil`, 2 horas), trouxe 38 notícias.
+
+**Causa.** Os acentos não são o problema: "presidente", sem acento e sozinho, também volta vazio. O blog do próprio GDELT explica ("Updates To The DOC 2.0 API", 19/12/2017): a API busca nas **traduções em inglês** de tudo o que ele lê, em 65 idiomas, e a busca por palavras no idioma original ia ser desligada (99,6% das buscas já eram em inglês). O filtro `sourcelang:` só escolhe o idioma em que a notícia foi publicada. Para achar notícias em português, o termo é escrito em inglês e o filtro é `sourcelang:portuguese`.
+
+**Decisão**
+1. **O GDELT usa só termos em inglês.** Em `config/keywords.json`, as 12 consultas `-pt` passam a valer só para o Google News, que procura em português e fica como estava. O GDELT ganha 12 consultas novas `<tema>-pt-gdelt`, com os mesmos termos em inglês do tema e idioma da fonte `pt` (o coletor acrescenta `sourcelang:portuguese`). Total: 36 consultas ativas (limite de 40), 24 do GDELT (12 em inglês e 12 para fontes em português) e 24 do Google News.
+2. **Teste que trava isso.** Consulta do GDELT com letra acentuada reprova na verificação automática.
+3. **Aviso novo:** `metrics.empty` lista as consultas que o GDELT aceitou e devolveu vazias. Vazio continua sendo resultado válido (especificação, §7.2), mas agora aparece no registro da coleta. Se a mesma consulta aparecer ali em várias execuções, os termos precisam de revisão.
+4. **Sobra na branch `data`:** os 4 arquivos de checkpoint antigos do GDELT (`query-pol-pt`, `query-eco-pt`, `query-geo-pt`, `query-con-pt`) deixam de ser usados. Não fazem mal e não foram apagados.
+
+**Limites e riscos**
+- **Isso não prova o F2-04.** Ele só vale quando uma coleta real gravar notícias do GDELT. Falta rodar.
+- A cobertura em português é pequena: 14 notícias em 6 horas na consulta de política, contra 75 em inglês.
+- O 429 vem do servidor do GDELT, com a mensagem "Please limit requests to one every 5 seconds", e cada resposta demora cerca de 10 a 15 segundos. Nesta rodada foram 69 de 91 pedidos recusados (76%). O GDELT segue como "melhor esforço" (D-027); a pergunta ao dono é a pendência 2.
+- As rodadas 3, 4 e 5 de captura ficaram na branch descartável `captura/feeds-1` (pendência 5).
+
 ---
 
 ## Pendências de decisão
 
 1. **Cadência final do agendamento** (D-026, item 1). Confirmar depois das 48 horas de observação da Fase 2.
-2. **GDELT** (D-027, item 1). Se nas 48 horas ele entregar quase nada, decidir com o dono se continua.
+2. **GDELT** (D-027, item 1; D-034). Se nas 48 horas ele entregar quase nada, decidir com o dono se continua. Padrão: manter como "melhor esforço". As consultas em português foram corrigidas (D-034).
 3. **Termos não verificados** (D-027, item 4). O dono pode ler os termos das fontes marcadas como "não verificado" em `sources.md` e tirar alguma.
 4. **Agendamento do GitHub** (D-033). Vale a opção A (esperar até 04/12/2026, 01:45 em Brasília). O dono pode escolher B (relógio externo) ou C (mudar o F2-19) a qualquer momento.
+5. **Branch descartável `captura/feeds-1`** (D-027, D-034). Guarda as capturas de respostas reais. Não vai para a `main`. Padrão: apagar depois que o dono revisar a Fase 2. Só o dono consegue apagar (o ambiente do Claude não tem essa permissão).

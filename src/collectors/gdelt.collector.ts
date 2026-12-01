@@ -12,6 +12,9 @@
  * - Erros chegam com HTTP 200 e texto (ex.: "Timespan is too short."): o texto
  *   de limite vira ERR_HTTP_429; outro texto vira ERR_SCHEMA; JSON quebrado vira ERR_PARSE.
  * - `seendate` é a hora em que o GDELT VIU o artigo: base `collector_seen`.
+ * - O GDELT só procura na tradução em inglês (D-034): os termos das consultas dele são em
+ *   inglês e `sourcelang:` (vindo de `query.language`) escolhe o idioma da publicação.
+ *   Consulta aceita e vazia é válida, mas fica listada em `metrics.empty`.
  */
 
 import { z } from "zod";
