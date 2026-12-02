@@ -1,0 +1,33 @@
+{
+  "id": "aaa767c3-ecd4-5cac-b3ce-83f7506bc065",
+  "workflow_name": "health-check",
+  "trigger_type": "scheduled",
+  "status": "succeeded",
+  "started_at": "2026-12-02T02:24:18.447Z",
+  "finished_at": "2026-12-02T02:24:18.481Z",
+  "duration_ms": 34,
+  "summary": {
+    "health": {
+      "status": "healthy",
+      "checks": {
+        "configuration": "ok",
+        "storage": "ok",
+        "runs": "ok",
+        "sources": "ok",
+        "settings": "ok",
+        "schema_version": "ok"
+      },
+      "problems": {}
+    },
+    "node_version": "v26.13.1",
+    "metrics": {
+      "checks_total": 6,
+      "checks_ok": 6,
+      "checks_warning": 0,
+      "checks_failed": 0
+    }
+  },
+  "error_summary": null,
+  "external_run_id": "github-actions:46794735624:1:health-check",
+  "created_at": "2026-12-02T02:24:18.447Z"
+}
