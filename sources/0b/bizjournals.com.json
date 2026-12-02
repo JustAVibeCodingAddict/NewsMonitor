@@ -1,0 +1,24 @@
+{
+  "id": "00344740-3188-4205-8615-d3f56a8db582",
+  "name": "The Business Journals",
+  "domain": "bizjournals.com",
+  "base_url": "https://bizjournals.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-en",
+    "run_id": "d5b38a03-963b-5055-b26d-886c6566dee2"
+  },
+  "created_at": "2026-12-02T21:40:32.190Z",
+  "updated_at": "2026-12-02T21:40:32.190Z"
+}

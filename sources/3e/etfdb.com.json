@@ -1,0 +1,24 @@
+{
+  "id": "a63367cc-101e-4995-aa7a-a5c9ed285101",
+  "name": "ETF Database",
+  "domain": "etfdb.com",
+  "base_url": "https://etfdb.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-en",
+    "run_id": "d5b38a03-963b-5055-b26d-886c6566dee2"
+  },
+  "created_at": "2026-12-02T21:40:32.184Z",
+  "updated_at": "2026-12-02T21:40:32.184Z"
+}

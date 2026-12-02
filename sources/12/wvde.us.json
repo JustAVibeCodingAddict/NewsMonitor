@@ -1,0 +1,24 @@
+{
+  "id": "9358faa7-8e2e-4af4-8201-dfe1c6834b74",
+  "name": "West Virginia Department of Education",
+  "domain": "wvde.us",
+  "base_url": "https://wvde.us/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "d5b38a03-963b-5055-b26d-886c6566dee2"
+  },
+  "created_at": "2026-12-02T21:40:32.146Z",
+  "updated_at": "2026-12-02T21:40:32.146Z"
+}

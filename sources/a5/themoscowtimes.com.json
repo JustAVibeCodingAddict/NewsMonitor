@@ -1,0 +1,24 @@
+{
+  "id": "27424cb1-3bf7-4754-818e-0a9083bdcab5",
+  "name": "The Moscow Times",
+  "domain": "themoscowtimes.com",
+  "base_url": "https://themoscowtimes.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-en",
+    "run_id": "d5b38a03-963b-5055-b26d-886c6566dee2"
+  },
+  "created_at": "2026-12-02T21:40:32.188Z",
+  "updated_at": "2026-12-02T21:40:32.188Z"
+}

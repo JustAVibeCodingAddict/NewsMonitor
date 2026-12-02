@@ -1,0 +1,24 @@
+{
+  "id": "f66e7533-c984-44e6-88e6-7cf2eb5ceccf",
+  "name": "agência eixos",
+  "domain": "eixos.com.br",
+  "base_url": "https://eixos.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-pt",
+    "run_id": "d5b38a03-963b-5055-b26d-886c6566dee2"
+  },
+  "created_at": "2026-12-02T21:40:32.202Z",
+  "updated_at": "2026-12-02T21:40:32.202Z"
+}

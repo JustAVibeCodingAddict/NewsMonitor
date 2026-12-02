@@ -1,7 +1,7 @@
 {
   "id": "bfbd579e-7b1a-4fcf-8877-116c13fa1fe7",
-  "title": "Assista aos telejornais da TV Subaé",
-  "title_normalized": "assista aos telejornais da tv subae",
+  "title": "Assista ao BATV da TV Subaé",
+  "title_normalized": "assista ao batv da tv subae",
   "canonical_url": "https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml",
   "original_url": "https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml",
   "url_hash": "3e543f980afc255130bfd48ef84b05e9f78b59726b063d9bb9e15c51afdcb5ac",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "add56a12a484fd4961a8039a225d1d6937c03a0250208ed102d4dc56f48bcadb",
+  "content_hash": "d09e984fb88d2e75113d7e62117986bf3f0cb2823f71c63a51fc81f313836368",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "2f96f4d7-8ac5-582e-8a14-a399d4a744c7",
   "first_seen_at": "2026-12-01T23:58:26.527Z",
-  "last_seen_at": "2026-12-01T23:58:26.527Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-02T21:40:32.644Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-02T21:40:32.644Z",
   "created_at": "2026-12-01T23:58:26.527Z",
-  "updated_at": "2026-12-01T23:58:26.527Z"
+  "updated_at": "2026-12-02T21:40:32.644Z"
 }

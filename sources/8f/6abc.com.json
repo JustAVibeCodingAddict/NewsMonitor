@@ -1,0 +1,24 @@
+{
+  "id": "e3791b2f-a5eb-4403-899d-da1cc99af51d",
+  "name": "6abc Philadelphia",
+  "domain": "6abc.com",
+  "base_url": "https://6abc.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "d5b38a03-963b-5055-b26d-886c6566dee2"
+  },
+  "created_at": "2026-12-02T21:40:32.165Z",
+  "updated_at": "2026-12-02T21:40:32.165Z"
+}
