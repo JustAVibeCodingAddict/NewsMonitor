@@ -1,0 +1,24 @@
+{
+  "id": "78dc4a1f-995c-44f8-bb34-59e0252390e8",
+  "name": "Air & Space Forces Magazine",
+  "domain": "airandspaceforces.com",
+  "base_url": "https://airandspaceforces.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "con-en",
+    "run_id": "c953fb11-43a7-5fac-8183-1a3fd484d454"
+  },
+  "created_at": "2026-12-03T21:36:41.141Z",
+  "updated_at": "2026-12-03T21:36:41.141Z"
+}

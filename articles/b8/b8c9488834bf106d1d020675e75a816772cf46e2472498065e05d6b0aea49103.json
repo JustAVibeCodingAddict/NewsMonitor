@@ -1,7 +1,7 @@
 {
   "id": "4f9cecfd-78fc-42e9-b206-a9e01df49cdb",
-  "title": "Colorado Tries to Take the Mystery Out of Health Care Prices",
-  "title_normalized": "colorado tries to take the mystery out of health care prices",
+  "title": "Colorado Starts an Effort to Provide Health Care Cost Transparency",
+  "title_normalized": "colorado starts an effort to provide health care cost transparency",
   "canonical_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWtwaVhuMWtfODFQdThYMzFpVWlxbWtQcGxwSFY1UFlLb3hsX1B1TXBobWFxQk9YcmI3cVRDWEFYa3NlTk4zdk15bHlTTGx5WTE2R083bW9ISmowd1FpZ2R3OTUxbWt1dVh2YnZCRFplcHJ2dmxEaEhUd0F6VkZIM1U0YTV3UDR1aU56ZzB3?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWtwaVhuMWtfODFQdThYMzFpVWlxbWtQcGxwSFY1UFlLb3hsX1B1TXBobWFxQk9YcmI3cVRDWEFYa3NlTk4zdk15bHlTTGx5WTE2R083bW9ISmowd1FpZ2R3OTUxbWt1dVh2YnZCRFplcHJ2dmxEaEhUd0F6VkZIM1U0YTV3UDR1aU56ZzB3?oc=5",
   "url_hash": "b8c9488834bf106d1d020675e75a816772cf46e2472498065e05d6b0aea49103",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "eacb7636682d2223664042f675084acb2caf245c05a1f3e3ed28b41eedcd24b3",
+  "content_hash": "0c0a513c54120c94c052ea21ec3b35d427798affe4e9594acfbfe4cff56d2c65",
   "first_collector": "googleNews",
   "first_query_key": "sau-en",
   "first_run_id": "2f96f4d7-8ac5-582e-8a14-a399d4a744c7",
   "first_seen_at": "2026-12-01T23:58:26.410Z",
-  "last_seen_at": "2026-12-01T23:58:26.410Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-03T21:36:41.622Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-03T21:36:41.622Z",
   "created_at": "2026-12-01T23:58:26.410Z",
-  "updated_at": "2026-12-01T23:58:26.410Z"
+  "updated_at": "2026-12-03T21:36:41.622Z"
 }

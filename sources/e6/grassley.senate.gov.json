@@ -1,0 +1,24 @@
+{
+  "id": "1b798dfa-3b51-464b-8fa5-026d40c005af",
+  "name": "Grassley.senate.gov",
+  "domain": "grassley.senate.gov",
+  "base_url": "https://grassley.senate.gov/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "c953fb11-43a7-5fac-8183-1a3fd484d454"
+  },
+  "created_at": "2026-12-03T21:36:41.059Z",
+  "updated_at": "2026-12-03T21:36:41.059Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ed99a13a-dce7-4ac9-b9fb-389fbd029b80",
+  "name": "Long Island Business News",
+  "domain": "libn.com",
+  "base_url": "https://libn.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "c953fb11-43a7-5fac-8183-1a3fd484d454"
+  },
+  "created_at": "2026-12-03T21:36:41.120Z",
+  "updated_at": "2026-12-03T21:36:41.120Z"
+}

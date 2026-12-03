@@ -1,7 +1,7 @@
 {
   "id": "3080f792-b9a0-4781-ad52-7e449dd0f71f",
-  "title": "Russian attacks across Ukraine kill at least 17, including eight in Kyiv",
-  "title_normalized": "russian attacks across ukraine kill at least 17 including eight in kyiv",
+  "title": "Russian attacks across Ukraine kill at least 24",
+  "title_normalized": "russian attacks across ukraine kill at least 24",
   "canonical_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVdqZnRMaS03Wi01TmFwc2RqM0dhV0UzbzcyTEFiUFpYVVhzVG5EbWw5VG5Tb3c2SGs2c19nSU5zc1dWTGNsOEJ1V1FuZEx1RlJCVmRTVnM2dDBwN3NsOWxMdlpHV2RGNUd0cHVXanJHcWJoaFpCWWVfc3JhZHEzU1g5dU9jay15V193UGNDdFNmeURNWENDZ1RxbXFCcW1aSXE5ekNqMW90YTljS3ViadIBtgFBVV95cUxNOVpnckpMUGFxbEthandEejJneGJraU9RTHRzN2JZREhCdkRjTTBOeWtCY1VvY1hGR19ld2dPSHpQa28wcWlLY1drRjlodnI0eUlfR0dQMFFia3ZpSlE3X2dIV21JVGZiTnRxdlV5NnZmLThfc3RNSVRvR21nUkRYU2NwelhIUy1CUUU3SUtJV2tBRFZpbUJFdGV0UjJZMC03ZVkwRjhxUlQzMWoyMjVKRWF1OXNIUQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVdqZnRMaS03Wi01TmFwc2RqM0dhV0UzbzcyTEFiUFpYVVhzVG5EbWw5VG5Tb3c2SGs2c19nSU5zc1dWTGNsOEJ1V1FuZEx1RlJCVmRTVnM2dDBwN3NsOWxMdlpHV2RGNUd0cHVXanJHcWJoaFpCWWVfc3JhZHEzU1g5dU9jay15V193UGNDdFNmeURNWENDZ1RxbXFCcW1aSXE5ekNqMW90YTljS3ViadIBtgFBVV95cUxNOVpnckpMUGFxbEthandEejJneGJraU9RTHRzN2JZREhCdkRjTTBOeWtCY1VvY1hGR19ld2dPSHpQa28wcWlLY1drRjlodnI0eUlfR0dQMFFia3ZpSlE3X2dIV21JVGZiTnRxdlV5NnZmLThfc3RNSVRvR21nUkRYU2NwelhIUy1CUUU3SUtJV2tBRFZpbUJFdGV0UjJZMC03ZVkwRjhxUlQzMWoyMjVKRWF1OXNIUQ?oc=5",
   "url_hash": "efc03bc81199104c94ee0649f1a3b7bcf817abccda44db325265aace9aaaa796",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "4e7cf0b9d00af16f60d7546a0c0aa58d67ed08a9a7c5b3c101b6672db95f7511",
+  "content_hash": "50538367c77d0b3aeb1a7c9c969ccb27a62e01e757a5ef526c4871a67e0a7dba",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "d5b38a03-963b-5055-b26d-886c6566dee2",
   "first_seen_at": "2026-12-02T21:40:32.445Z",
-  "last_seen_at": "2026-12-02T21:40:32.445Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-03T21:36:41.489Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-03T21:36:41.489Z",
   "created_at": "2026-12-02T21:40:32.445Z",
-  "updated_at": "2026-12-02T21:40:32.445Z"
+  "updated_at": "2026-12-03T21:36:41.489Z"
 }

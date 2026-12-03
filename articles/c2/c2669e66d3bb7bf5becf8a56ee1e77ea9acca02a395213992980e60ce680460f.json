@@ -1,7 +1,7 @@
 {
   "id": "194bdd9a-616a-4fba-937e-060f42398510",
-  "title": "Southern California Storm Threatens Flooding, Prompting L.A. Evacuation Warnings",
-  "title_normalized": "southern california storm threatens flooding prompting l a evacuation warnings",
+  "title": "Unusually Strong Storm Prompts Evacuation Warnings in Southern California",
+  "title_normalized": "unusually strong storm prompts evacuation warnings in southern california",
   "canonical_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tOFpXNmw4OU9BY1BRbjIyZXd5X0lPRGNQN1BqWk1acW5KRHBkT01tM3UxT3k4TXZFNHllN3RmcGk4SWVyT3RmQXhTSDEzNUUzd1FFeHBkYTNsVlp3bEZjZEVaT2FlcFJud0ptT193V2cxY3JaU09wT19n?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tOFpXNmw4OU9BY1BRbjIyZXd5X0lPRGNQN1BqWk1acW5KRHBkT01tM3UxT3k4TXZFNHllN3RmcGk4SWVyT3RmQXhTSDEzNUUzd1FFeHBkYTNsVlp3bEZjZEVaT2FlcFJud0ptT193V2cxY3JaU09wT19n?oc=5",
   "url_hash": "c2669e66d3bb7bf5becf8a56ee1e77ea9acca02a395213992980e60ce680460f",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "45997aeffa8476f37afd9e865859cf3559024b46e1f822505546c6024989b8d5",
+  "content_hash": "9de63f6697324e09684b9d36cd38f3e5175100bdd59c0333ef114b8f0f1ed427",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "01490632-ddf1-5bcb-9292-8511707d3d9d",
   "first_seen_at": "2026-12-01T04:49:15.888Z",
-  "last_seen_at": "2026-12-01T04:49:15.888Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-03T21:36:41.758Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-03T21:36:41.758Z",
   "created_at": "2026-12-01T04:49:15.888Z",
-  "updated_at": "2026-12-01T04:49:15.888Z"
+  "updated_at": "2026-12-03T21:36:41.758Z"
 }

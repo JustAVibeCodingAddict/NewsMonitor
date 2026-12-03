@@ -1,8 +1,8 @@
 {
   "collector": "googleNews",
   "scope_key": "query:amb-en",
-  "last_attempt_at": "2026-12-02T21:40:05.266Z",
-  "last_success_at": "2026-12-02T21:40:05.266Z",
+  "last_attempt_at": "2026-12-03T21:36:13.993Z",
+  "last_success_at": "2026-12-03T21:36:13.993Z",
   "last_item_published_at": null,
   "etag": null,
   "last_modified": null,
@@ -10,5 +10,5 @@
   "consecutive_failures": 0,
   "next_eligible_at": null,
   "last_error_code": null,
-  "updated_at": "2026-12-02T21:40:05.266Z"
+  "updated_at": "2026-12-03T21:36:13.993Z"
 }

@@ -1,0 +1,24 @@
+{
+  "id": "4b8ff724-d579-4315-b07d-e4f34ea4e6dd",
+  "name": "World Nuclear News",
+  "domain": "world-nuclear-news.org",
+  "base_url": "https://world-nuclear-news.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "c953fb11-43a7-5fac-8183-1a3fd484d454"
+  },
+  "created_at": "2026-12-03T21:36:41.191Z",
+  "updated_at": "2026-12-03T21:36:41.191Z"
+}

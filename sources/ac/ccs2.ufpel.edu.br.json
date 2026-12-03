@@ -1,0 +1,24 @@
+{
+  "id": "f23c27a0-7ce5-4db9-82cc-165954230b50",
+  "name": "Universidade Federal de Pelotas",
+  "domain": "ccs2.ufpel.edu.br",
+  "base_url": "https://ccs2.ufpel.edu.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-pt",
+    "run_id": "c953fb11-43a7-5fac-8183-1a3fd484d454"
+  },
+  "created_at": "2026-12-03T21:36:41.154Z",
+  "updated_at": "2026-12-03T21:36:41.154Z"
+}

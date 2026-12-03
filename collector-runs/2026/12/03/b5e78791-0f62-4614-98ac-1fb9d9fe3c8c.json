@@ -1,0 +1,42 @@
+{
+  "id": "b5e78791-0f62-4614-98ac-1fb9d9fe3c8c",
+  "run_id": "c953fb11-43a7-5fac-8183-1a3fd484d454",
+  "collector": "officialSources",
+  "status": "partial",
+  "started_at": "2026-12-03T21:35:30.493Z",
+  "finished_at": "2026-12-03T21:35:35.330Z",
+  "duration_ms": 4837,
+  "http_requests": 5,
+  "documents_received": 50,
+  "documents_valid": 40,
+  "documents_invalid": 0,
+  "articles_inserted": 39,
+  "articles_updated": 1,
+  "articles_changed": 0,
+  "sources_created": 0,
+  "error_code": "ERR_PARSE",
+  "error_message": "1 escopo(s) com falha; primeira: XML malformado (linha 63)",
+  "metrics": {
+    "feeds_selected": 5,
+    "feeds_succeeded": 4,
+    "feeds_not_modified": 0,
+    "feeds_failed": 1,
+    "feeds_waiting": 0,
+    "feeds_not_started_deadline": 0,
+    "items_over_limit": 0,
+    "stale_feeds": [
+      "bcb.gov.br"
+    ],
+    "invalid_by_reason": {},
+    "out_of_window": 10,
+    "future_dates": 0,
+    "documents_over_run_limit": 0,
+    "failures": [
+      {
+        "scope_key": "source:f0fad9be-e8ca-4c1f-a951-b2e3882a74ab",
+        "code": "ERR_PARSE",
+        "message": "XML malformado (linha 63)"
+      }
+    ]
+  }
+}

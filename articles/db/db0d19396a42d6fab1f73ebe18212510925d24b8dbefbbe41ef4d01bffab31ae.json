@@ -1,7 +1,7 @@
 {
   "id": "728c2402-8382-4575-a4a7-2c1ecddad6e3",
-  "title": "Allegheny Health Network and St. Clair Health announce affiliation agreement",
-  "title_normalized": "allegheny health network and st clair health announce affiliation agreement",
+  "title": "The last independent hospital in the Pittsburgh area merges with AHN. What does this mean for patients?",
+  "title_normalized": "the last independent hospital in the pittsburgh area merges with ahn what does this mean for patients",
   "canonical_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNVFCZERWM04zMVZmVklZYmFFWHk3UDZEaklHX2lnc2xzOUh3MHlqUEdhbFgyaU9IN0RCbjk2MGdFLVJyQlp1eWlMWWhZYlZqRm1JV2U1ODR0VHRTQjM4c0hRaldrYzJNTjdZaWpZN0MwTF9HUmNNTUhpLXBOajFSU2Y2WnVuRFdZVHVsNmdHRFFwLVE?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNVFCZERWM04zMVZmVklZYmFFWHk3UDZEaklHX2lnc2xzOUh3MHlqUEdhbFgyaU9IN0RCbjk2MGdFLVJyQlp1eWlMWWhZYlZqRm1JV2U1ODR0VHRTQjM4c0hRaldrYzJNTjdZaWpZN0MwTF9HUmNNTUhpLXBOajFSU2Y2WnVuRFdZVHVsNmdHRFFwLVE?oc=5",
   "url_hash": "db0d19396a42d6fab1f73ebe18212510925d24b8dbefbbe41ef4d01bffab31ae",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "3020aaf3b342777f6c154b07ac72487c4dcb782f450d2b4b047277072ed4baa5",
+  "content_hash": "93e165aa95fb9904068728b97b29ef4b7394b155363c279e142b8aee0fb52dbe",
   "first_collector": "googleNews",
   "first_query_key": "sau-en",
   "first_run_id": "d5b38a03-963b-5055-b26d-886c6566dee2",
   "first_seen_at": "2026-12-02T21:40:32.492Z",
-  "last_seen_at": "2026-12-02T21:40:32.492Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-03T21:36:41.622Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-03T21:36:41.622Z",
   "created_at": "2026-12-02T21:40:32.492Z",
-  "updated_at": "2026-12-02T21:40:32.492Z"
+  "updated_at": "2026-12-03T21:36:41.622Z"
 }

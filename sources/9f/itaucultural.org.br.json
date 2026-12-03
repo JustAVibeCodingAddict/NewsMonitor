@@ -1,0 +1,24 @@
+{
+  "id": "fee9f77a-52ec-4245-b30b-b5a1f9d00c52",
+  "name": "Itaú Cultural",
+  "domain": "itaucultural.org.br",
+  "base_url": "https://itaucultural.org.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-pt",
+    "run_id": "c953fb11-43a7-5fac-8183-1a3fd484d454"
+  },
+  "created_at": "2026-12-03T21:36:41.154Z",
+  "updated_at": "2026-12-03T21:36:41.154Z"
+}

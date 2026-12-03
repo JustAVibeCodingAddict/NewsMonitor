@@ -1,0 +1,24 @@
+{
+  "id": "363f2b7b-823e-41c8-a4f7-404a4e8c97c8",
+  "name": "Oregon Public Broadcasting - OPB",
+  "domain": "opb.org",
+  "base_url": "https://opb.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "c953fb11-43a7-5fac-8183-1a3fd484d454"
+  },
+  "created_at": "2026-12-03T21:36:41.068Z",
+  "updated_at": "2026-12-03T21:36:41.068Z"
+}
