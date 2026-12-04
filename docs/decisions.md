@@ -471,6 +471,8 @@ Se o envio for recusado porque outro chegou antes, o job recomeça a partir da v
 4. **GDELT segue sem gravar nenhuma notícia.** Nas duas coletas completas foram 8 consultas tentadas: 1 aceita (veio vazia), 6 recusadas com 429 e 1 com tempo esgotado (nas capturas anteriores: 2 de 11). **O F2-04 continua sem prova.** O combinado em D-027 vale: se nas 48 execuções ele entregar quase nada, o assunto volta para o dono.
 5. **Tamanho.** A branch `data` tem 4,3 MB em 2.979 arquivos (JSON) depois das 3 coletas, e cada coleta completa de cerca de 7 horas de notícias gravou cerca de 2 MB. O ritmo normal só se mede com execuções regulares (D-026, item 3).
 
+**Resultado da opção A (fechado em 04/12/2026, 04:50 UTC).** Em 72 h (71 horários previstos), o GitHub disparou só **3 coletas agendadas** (46774476557, 46976622658 e 47208197909), uma por dia, por volta das 21h de Brasília. Todas terminaram com sucesso, sem sobreposição, com intervalos de 1.302 a 1.436 minutos. A meta do F2-19 é 48. Esperar mais não resolve: o GitHub limita os disparos agendados deste repositório. O F2-19 continua **pendente**; a escolha entre B (relógio externo) e C (mudar o critério) é do dono.
+
 ## D-034 — Fase 2: o GDELT só procura na tradução em inglês, e as consultas em português voltavam vazias
 
 - **Data:** 01/12/2026
@@ -512,5 +514,5 @@ Antes disso, a consulta `pol-pt` do projeto (com acentos) já tinha voltado vazi
 1. **Cadência final do agendamento** (D-026, item 1). Confirmar depois das 48 horas de observação da Fase 2.
 2. **GDELT** (D-027, item 1; D-034). Se nas 48 horas ele entregar quase nada, decidir com o dono se continua. Padrão: manter como "melhor esforço". As consultas em português foram corrigidas (D-034).
 3. **Termos não verificados** (D-027, item 4). O dono pode ler os termos das fontes marcadas como "não verificado" em `sources.md` e tirar alguma.
-4. **Agendamento do GitHub** (D-033). Vale a opção A (esperar até 04/12/2026, 01:45 em Brasília). O dono pode escolher B (relógio externo) ou C (mudar o F2-19) a qualquer momento.
+4. **Agendamento do GitHub** (D-033). A opção A terminou em 04/12/2026 com 3 de 48 execuções. Falta o dono escolher B (relógio externo) ou C (mudar o F2-19); sugestão: B.
 5. **Branch descartável `captura/feeds-1`** (D-027, D-034). Guarda as capturas de respostas reais. Não vai para a `main`. Padrão: apagar depois que o dono revisar a Fase 2. Só o dono consegue apagar (o ambiente do Claude não tem essa permissão).
