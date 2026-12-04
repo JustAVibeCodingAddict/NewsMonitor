@@ -1,0 +1,24 @@
+{
+  "id": "8263db12-4958-44f0-adf5-322a38c77bfb",
+  "name": "Community Impact Newspaper",
+  "domain": "communityimpact.com",
+  "base_url": "https://communityimpact.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "f136784a-2d23-59c5-b3c6-d393829c160e"
+  },
+  "created_at": "2026-12-04T19:45:29.069Z",
+  "updated_at": "2026-12-04T19:45:29.069Z"
+}

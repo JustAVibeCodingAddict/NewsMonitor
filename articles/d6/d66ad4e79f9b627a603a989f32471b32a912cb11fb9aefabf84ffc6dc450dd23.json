@@ -1,7 +1,7 @@
 {
   "id": "e7e7466c-d75e-493d-ba30-217250f794d9",
-  "title": "Verstappen heads Ferraris in Abu Dhabi practice",
-  "title_normalized": "verstappen heads ferraris in abu dhabi practice",
+  "title": "Norris heads Verstappen in Abu Dhabi practice",
+  "title_normalized": "norris heads verstappen in abu dhabi practice",
   "canonical_url": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo",
   "original_url": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
   "url_hash": "d66ad4e79f9b627a603a989f32471b32a912cb11fb9aefabf84ffc6dc450dd23",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "200612c09820073abc727912df3613fea5ab2ded2d324eccbf951ad4ec40d91f",
+  "content_hash": "7cfb54fb4230cf804bb31ab44b5adbffc24bb26a9355b466ce9bfe276646048a",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "7ebe4ea6-4c78-545b-83df-536bad2409c1",
   "first_seen_at": "2026-12-04T11:06:27.088Z",
   "last_seen_at": "2026-12-04T11:06:27.088Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-04T19:45:30.095Z",
   "created_at": "2026-12-04T11:06:27.088Z",
-  "updated_at": "2026-12-04T11:06:27.088Z"
+  "updated_at": "2026-12-04T19:45:30.095Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "f4ee23d4-913c-427e-b47e-aa119a0e256e",
-  "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-  "title_normalized": "us concerned by reported plans to extend bbc licence fee to streaming platforms",
+  "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+  "title_normalized": "bbc boss warns of real jeopardy for uk media as licence fee decision looms",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o",
   "original_url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
   "url_hash": "0cbed7bbb8e85901fd065ffad982a3d961c73158518dccffa93bf207fc5dcbcb",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "05333044e9d58c10b111a4841a4f72509e61059e1cff4907934386ed0dbc4161",
+  "content_hash": "ffc83405f5f7c2917045844107892620b73c31e39e05df9a56680de915ca14ee",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "7ebe4ea6-4c78-545b-83df-536bad2409c1",
   "first_seen_at": "2026-12-04T11:06:27.088Z",
   "last_seen_at": "2026-12-04T11:06:27.088Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-04T19:45:30.037Z",
   "created_at": "2026-12-04T11:06:27.088Z",
-  "updated_at": "2026-12-04T11:06:27.088Z"
+  "updated_at": "2026-12-04T19:45:30.037Z"
 }

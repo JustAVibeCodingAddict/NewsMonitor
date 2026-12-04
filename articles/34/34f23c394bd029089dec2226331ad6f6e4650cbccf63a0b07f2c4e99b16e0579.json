@@ -1,7 +1,7 @@
 {
   "id": "9e38eeff-6495-4cbe-8ed6-28631f6d9291",
-  "title": "France summons Russian envoy over 'crude forgery' of Macron-Burnham call",
-  "title_normalized": "france summons russian envoy over crude forgery of macron burnham call",
+  "title": "France and Britain row with Russia over 'crude forgery' of Macron-Burnham call",
+  "title_normalized": "france and britain row with russia over crude forgery of macron burnham call",
   "canonical_url": "https://www.euronews.com/2026/12/04/france-summons-russian-envoy-over-crude-forgery-of-macron-burnham-call",
   "original_url": "https://www.euronews.com/2026/12/04/france-summons-russian-envoy-over-crude-forgery-of-macron-burnham-call",
   "url_hash": "34f23c394bd029089dec2226331ad6f6e4650cbccf63a0b07f2c4e99b16e0579",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "216fc231974689d49ddd22029c5186260bdb21a0f021ed938d9b8ce53a6c0074",
+  "content_hash": "1941addae471875a8efa2af5cff441dcb89fcda45a058eaeebcbd02225767d2b",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "7ebe4ea6-4c78-545b-83df-536bad2409c1",
   "first_seen_at": "2026-12-04T11:06:27.088Z",
   "last_seen_at": "2026-12-04T11:06:27.088Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-04T19:45:30.037Z",
   "created_at": "2026-12-04T11:06:27.088Z",
-  "updated_at": "2026-12-04T11:06:27.088Z"
+  "updated_at": "2026-12-04T19:45:30.037Z"
 }

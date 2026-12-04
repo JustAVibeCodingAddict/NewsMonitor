@@ -1,7 +1,7 @@
 {
   "id": "a1c20680-ce80-4e5d-8707-c1c1dc92f981",
-  "title": "Ataque russo que atingiu Teatro Ópera de Kiev matou músico de 80 anos",
-  "title_normalized": "ataque russo que atingiu teatro opera de kiev matou musico de 80 anos",
+  "title": "Ataque russo que atingiu Teatro Ópera de Kiev matou músico de 80 anos e feriu 5 funcionários",
+  "title_normalized": "ataque russo que atingiu teatro opera de kiev matou musico de 80 anos e feriu 5 funcionarios",
   "canonical_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOU9YVGtIQWJSM0VwSFp1NWZBc2Z4Y2Nnamw2T0xKb3RreWFUYVV1dmcxckdlRW5GZjFtalhKU0dGdDY1TDRVYVRic3g4NGU1TmxOWjNhbGpYYlhtUHF6dmhUWXRqZGRlekhPTUtFcGhaeGNNNzRHSXRGOHllWEpnVU5NSWt6X01lZWRGblZlNWJMVHA1NDlMQ21pNERfVUJNZlUzZEI0ejdqaF94WnJj?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOU9YVGtIQWJSM0VwSFp1NWZBc2Z4Y2Nnamw2T0xKb3RreWFUYVV1dmcxckdlRW5GZjFtalhKU0dGdDY1TDRVYVRic3g4NGU1TmxOWjNhbGpYYlhtUHF6dmhUWXRqZGRlekhPTUtFcGhaeGNNNzRHSXRGOHllWEpnVU5NSWt6X01lZWRGblZlNWJMVHA1NDlMQ21pNERfVUJNZlUzZEI0ejdqaF94WnJj?oc=5",
   "url_hash": "945f12c4855ddf3a0cc072da4aa069680fbfacab4867a400381ed6cfafe3ccb1",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "b161768dbb4346dbba8b107c32e4eaa397dd6a75049fadbc81c545bf04d124e3",
+  "content_hash": "eacdb2c8bcc0167414f77a61279f7b73da03b4a7a6afc93c951cdc71bebd45a2",
   "first_collector": "googleNews",
   "first_query_key": "con-pt",
   "first_run_id": "7ebe4ea6-4c78-545b-83df-536bad2409c1",
   "first_seen_at": "2026-12-04T11:06:26.781Z",
   "last_seen_at": "2026-12-04T11:06:26.781Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-04T19:45:29.638Z",
   "created_at": "2026-12-04T11:06:26.781Z",
-  "updated_at": "2026-12-04T11:06:26.781Z"
+  "updated_at": "2026-12-04T19:45:29.638Z"
 }

@@ -1,0 +1,24 @@
+{
+  "id": "62a602c0-381a-4af1-8bef-573fc24df843",
+  "name": "Prefeitura de São José dos Pinhais - PR",
+  "domain": "sjp.pr.gov.br",
+  "base_url": "https://sjp.pr.gov.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-pt",
+    "run_id": "f136784a-2d23-59c5-b3c6-d393829c160e"
+  },
+  "created_at": "2026-12-04T19:45:29.080Z",
+  "updated_at": "2026-12-04T19:45:29.080Z"
+}

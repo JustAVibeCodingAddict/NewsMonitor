@@ -1,7 +1,7 @@
 {
   "id": "13ce88d3-5355-4e58-b1a4-4605a48d19e5",
-  "title": "I had chemo in a room with a picture of me on the wall, says comedian Rhod Gilbert",
-  "title_normalized": "i had chemo in a room with a picture of me on the wall says comedian rhod gilbert",
+  "title": "I had chemo in a hospital with a picture of me on the wall, says comedian Rhod Gilbert",
+  "title_normalized": "i had chemo in a hospital with a picture of me on the wall says comedian rhod gilbert",
   "canonical_url": "https://www.bbc.co.uk/news/articles/c6808154en8go",
   "original_url": "https://www.bbc.co.uk/news/articles/c6808154en8go?at_medium=RSS&at_campaign=rss",
   "url_hash": "d03085bfdff06a20b5a79a3cab40cb8bb9fab948e4d56d894ba0873f873f7399",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "f9d098cf4605c55cd2f197d2d9c77c6f0898c76dc2aa73441a865a2f093522fc",
+  "content_hash": "e9a805e12e4914f9c9f66f144aeef4f71ddbdf44da482e370767290841a84bf6",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "7ebe4ea6-4c78-545b-83df-536bad2409c1",
   "first_seen_at": "2026-12-04T11:06:27.088Z",
   "last_seen_at": "2026-12-04T11:06:27.088Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-04T19:45:30.037Z",
   "created_at": "2026-12-04T11:06:27.088Z",
-  "updated_at": "2026-12-04T11:06:27.088Z"
+  "updated_at": "2026-12-04T19:45:30.037Z"
 }
