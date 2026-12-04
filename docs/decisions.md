@@ -471,13 +471,15 @@ Se o envio for recusado porque outro chegou antes, o job recomeça a partir da v
 4. **GDELT segue sem gravar nenhuma notícia.** Nas duas coletas completas foram 8 consultas tentadas: 1 aceita (veio vazia), 6 recusadas com 429 e 1 com tempo esgotado (nas capturas anteriores: 2 de 11). **O F2-04 continua sem prova.** O combinado em D-027 vale: se nas 48 execuções ele entregar quase nada, o assunto volta para o dono.
 5. **Tamanho.** A branch `data` tem 4,3 MB em 2.979 arquivos (JSON) depois das 3 coletas, e cada coleta completa de cerca de 7 horas de notícias gravou cerca de 2 MB. O ritmo normal só se mede com execuções regulares (D-026, item 3).
 
+**Resultado da opção A (fechado em 04/12/2026, 04:50 UTC).** Em 72 h (71 horários previstos), o GitHub disparou só **3 coletas agendadas** (46774476557, 46976622658 e 47208197909), uma por dia, por volta das 21h de Brasília. Todas terminaram com sucesso, sem sobreposição, com intervalos de 1.302 a 1.436 minutos. A meta do F2-19 é 48. Esperar mais não resolve: o GitHub limita os disparos agendados deste repositório. O F2-19 continua **pendente**; a escolha entre B (relógio externo) e C (mudar o critério) é do dono.
+
 ## D-034 — Fase 2: o GDELT só procura na tradução em inglês, e as consultas em português voltavam vazias
 
 - **Data:** 01/12/2026
 - **Registrado por:** Claude (regra: contradição entre a especificação e a realidade). A correção é técnica e fica só na configuração, então Claude decidiu, com a autorização do dono ("pode continuar o projeto e tomar as decisões recomendadas", 01/12/2026, 01:14; "Pode continuar", 08:56). O dono revisa depois
 - **Estado:** vale; falta uma coleta real gravar notícias do GDELT (F2-04)
 
-**Contexto.** O F2-04 pede notícias reais do GDELT gravadas. As 3 coletas reais e 4 rodadas de teste mostraram dois problemas separados: o GDELT **recusa** a maior parte dos pedidos (D-027 item 1, D-033 item 4) e, nos poucos que ele **aceitou** nas consultas em português, a resposta veio **vazia**, enquanto a mesma consulta em inglês trouxe 75 notícias.
+**Contexto.** O F2-04 pede notícias reais do GDELT gravadas. As 3 coletas reais e as rodadas de teste 3 a 5 mostraram dois problemas separados: o GDELT **recusa** a maior parte dos pedidos (D-027 item 1, D-033 item 4) e, nos poucos que ele **aceitou** nas consultas em português, a resposta veio **vazia**, enquanto a mesma consulta em inglês trouxe 75 notícias.
 
 **O que foi testado** (pelo GitHub Actions, numa branch descartável. Na última rodada, 5 execuções em paralelo, o GDELT aceitou 21 de 91 pedidos; os outros deram 429 ou tempo esgotado). Todas as consultas abaixo usam `sourcelang:portuguese` e janela de 6 horas:
 
@@ -507,10 +509,31 @@ Antes disso, a consulta `pol-pt` do projeto (com acentos) já tinha voltado vazi
 
 ---
 
+## D-035 — Fase 2: relógio externo para as 48 coletas e retenção de 30 dias
+
+- **Data:** 04/12/2026
+- **Estado:** vale (aprovada pelo dono em 04/12/2026, 02:52 em Brasília)
+
+**Contexto.** A opção A da D-033 terminou com 3 de 48 coletas agendadas. O dono escolheu a opção B e aprovou guardar as notícias por 20 a 30 dias (D-026, item 3).
+
+**Decisão**
+1. **Relógio externo:** o cron-job.org (gratuito) faz um pedido ao GitHub de hora em hora, no **minuto 7**, para iniciar a coleta (`POST /repos/JustAVibeCodingAddict/NewsMonitor/actions/workflows/collect.yml/dispatches`, corpo `{"ref":"main"}`). O minuto 7 fica longe do agendamento do próprio GitHub (minuto 22), que continua ligado como reserva.
+2. **A chave fica só no cron-job.org.** Ela é criada pelo dono e vale só para este repositório, só com a permissão *Actions: leitura e escrita* (consegue iniciar ou cancelar fluxos, mas não muda código nem lê segredos). Ela não vai para o repositório nem para os Secrets do GitHub. É uma exceção à regra 4, aprovada pelo dono, porque o próprio GitHub não consegue disparar o horário.
+3. **Como o F2-19 é medido:** valem **48 coletas seguidas, de hora em hora, iniciadas pelo relógio** (no GitHub aparecem com o evento `workflow_dispatch`; nos dados, com o disparo `manual`), sem sobreposição. Durante a janela o Claude não inicia coletas manuais, então toda coleta `workflow_dispatch` da janela é do relógio. As coletas agendadas pelo GitHub na janela contam à parte. A janela começa na primeira coleta do relógio.
+4. **Retenção: 30 dias** (o dono aceitou de 20 a 30). Só entra depois da janela, para não mexer no fluxo durante a medição. A forma (qual data vale e como limpar também o histórico da branch `data`, sem o que o espaço não volta) vem em pull request próprio. Nada é apagado antes disso.
+
+**Limites e riscos**
+- O cron-job.org não dá garantia de funcionamento. Se ele parar, a coleta cai para o agendamento do GitHub (cerca de uma vez por dia).
+- Se a chave vazar, alguém pode iniciar ou cancelar coletas deste repositório até ela ser apagada no GitHub. Mais que isso, não.
+- A chave tem prazo de validade. Quando vencer, a coleta de hora em hora para até o dono criar outra.
+- O GitHub guarda no máximo uma coleta esperando por vez; se o relógio e o agendamento do GitHub caírem juntos com uma coleta já rodando, uma das que esperam é cancelada. Isso não causa sobreposição.
+
+---
+
 ## Pendências de decisão
 
 1. **Cadência final do agendamento** (D-026, item 1). Confirmar depois das 48 horas de observação da Fase 2.
 2. **GDELT** (D-027, item 1; D-034). Se nas 48 horas ele entregar quase nada, decidir com o dono se continua. Padrão: manter como "melhor esforço". As consultas em português foram corrigidas (D-034).
 3. **Termos não verificados** (D-027, item 4). O dono pode ler os termos das fontes marcadas como "não verificado" em `sources.md` e tirar alguma.
-4. **Agendamento do GitHub** (D-033). Vale a opção A (esperar até 04/12/2026, 01:45 em Brasília). O dono pode escolher B (relógio externo) ou C (mudar o F2-19) a qualquer momento.
+4. **Agendamento do GitHub** (D-033, D-035). O dono escolheu o relógio externo; falta ele criar a chave e o horário no cron-job.org. Retenção de 30 dias aprovada, aplicada depois da janela.
 5. **Branch descartável `captura/feeds-1`** (D-027, D-034). Guarda as capturas de respostas reais. Não vai para a `main`. Padrão: apagar depois que o dono revisar a Fase 2. Só o dono consegue apagar (o ambiente do Claude não tem essa permissão).
