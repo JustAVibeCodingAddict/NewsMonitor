@@ -509,10 +509,31 @@ Antes disso, a consulta `pol-pt` do projeto (com acentos) já tinha voltado vazi
 
 ---
 
+## D-035 — Fase 2: relógio externo para as 48 coletas e retenção de 30 dias
+
+- **Data:** 04/12/2026
+- **Estado:** vale (aprovada pelo dono em 04/12/2026, 02:52 em Brasília)
+
+**Contexto.** A opção A da D-033 terminou com 3 de 48 coletas agendadas. O dono escolheu a opção B e aprovou guardar as notícias por 20 a 30 dias (D-026, item 3).
+
+**Decisão**
+1. **Relógio externo:** o cron-job.org (gratuito) faz um pedido ao GitHub de hora em hora, no **minuto 7**, para iniciar a coleta (`POST /repos/JustAVibeCodingAddict/NewsMonitor/actions/workflows/collect.yml/dispatches`, corpo `{"ref":"main"}`). O minuto 7 fica longe do agendamento do próprio GitHub (minuto 22), que continua ligado como reserva.
+2. **A chave fica só no cron-job.org.** Ela é criada pelo dono e vale só para este repositório, só com a permissão *Actions: leitura e escrita* (consegue iniciar ou cancelar fluxos, mas não muda código nem lê segredos). Ela não vai para o repositório nem para os Secrets do GitHub. É uma exceção à regra 4, aprovada pelo dono, porque o próprio GitHub não consegue disparar o horário.
+3. **Como o F2-19 é medido:** valem **48 coletas seguidas, de hora em hora, iniciadas pelo relógio** (no GitHub aparecem com o evento `workflow_dispatch`; nos dados, com o disparo `manual`), sem sobreposição. Durante a janela o Claude não inicia coletas manuais, então toda coleta `workflow_dispatch` da janela é do relógio. As coletas agendadas pelo GitHub na janela contam à parte. A janela começa na primeira coleta do relógio.
+4. **Retenção: 30 dias** (o dono aceitou de 20 a 30). Só entra depois da janela, para não mexer no fluxo durante a medição. A forma (qual data vale e como limpar também o histórico da branch `data`, sem o que o espaço não volta) vem em pull request próprio. Nada é apagado antes disso.
+
+**Limites e riscos**
+- O cron-job.org não dá garantia de funcionamento. Se ele parar, a coleta cai para o agendamento do GitHub (cerca de uma vez por dia).
+- Se a chave vazar, alguém pode iniciar ou cancelar coletas deste repositório até ela ser apagada no GitHub. Mais que isso, não.
+- A chave tem prazo de validade. Quando vencer, a coleta de hora em hora para até o dono criar outra.
+- O GitHub guarda no máximo uma coleta esperando por vez; se o relógio e o agendamento do GitHub caírem juntos com uma coleta já rodando, uma das que esperam é cancelada. Isso não causa sobreposição.
+
+---
+
 ## Pendências de decisão
 
 1. **Cadência final do agendamento** (D-026, item 1). Confirmar depois das 48 horas de observação da Fase 2.
 2. **GDELT** (D-027, item 1; D-034). Se nas 48 horas ele entregar quase nada, decidir com o dono se continua. Padrão: manter como "melhor esforço". As consultas em português foram corrigidas (D-034).
 3. **Termos não verificados** (D-027, item 4). O dono pode ler os termos das fontes marcadas como "não verificado" em `sources.md` e tirar alguma.
-4. **Agendamento do GitHub** (D-033). A opção A terminou em 04/12/2026 com 3 de 48 execuções. Falta o dono escolher B (relógio externo) ou C (mudar o F2-19); sugestão: B.
+4. **Agendamento do GitHub** (D-033, D-035). O dono escolheu o relógio externo; falta ele criar a chave e o horário no cron-job.org. Retenção de 30 dias aprovada, aplicada depois da janela.
 5. **Branch descartável `captura/feeds-1`** (D-027, D-034). Guarda as capturas de respostas reais. Não vai para a `main`. Padrão: apagar depois que o dono revisar a Fase 2. Só o dono consegue apagar (o ambiente do Claude não tem essa permissão).

@@ -203,7 +203,7 @@ Detalhes em D-027, D-033 e D-034. Em resumo:
 
 ## 10. Problemas encontrados e pendências
 
-1. **F2-19 pendente: o GitHub disparou 3 de 48 coletas em 3 dias.** A janela da opção A terminou em 04/12 (D-033). Decisão do dono: **B** (relógio externo; exige uma chave de acesso do GitHub guardada no serviço), **C** (mudar o texto do F2-19) ou continuar esperando. Sugestão do Claude: B, contando as execuções do relógio como agendadas no F2-19 (isso também é mudar o critério, então precisa da aprovação do dono).
+1. **F2-19 pendente: o GitHub disparou 3 de 48 coletas em 3 dias.** O dono escolheu o relógio externo (D-035): 48 coletas seguidas, de hora em hora, iniciadas pelo cron-job.org. Falta ele criar a chave e o horário; a janela começa na primeira coleta do relógio.
 2. **GDELT: melhor esforço, com pouca cobertura.** O F2-04 está atendido (5 notícias reais gravadas), mas o GDELT recusou 76% dos pedidos nos testes e a cobertura em português é pequena (14 notícias em 6 horas na consulta de política). Combinado em D-027: se nas 48 execuções ele entregar quase nada, o assunto volta para o dono (padrão: manter).
 3. **Fontes candidatas em excesso.** 1.006 em 04/12 (838 do Google News e 168 do GDELT). A Fase 3 precisa estar pronta para avaliar centenas.
 4. **Termos de uso não verificados** em 10 fontes (D-027, item 4). O dono pode ler e tirar alguma.
