@@ -1,0 +1,24 @@
+{
+  "id": "9c0b7efe-6903-413a-a5a3-d8e703e914c4",
+  "name": "The White House (.gov)",
+  "domain": "whitehouse.gov",
+  "base_url": "https://whitehouse.gov/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "7ebe4ea6-4c78-545b-83df-536bad2409c1"
+  },
+  "created_at": "2026-12-04T11:06:26.440Z",
+  "updated_at": "2026-12-04T11:06:26.440Z"
+}

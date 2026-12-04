@@ -1,7 +1,7 @@
 {
   "id": "81e26682-0cb3-45ce-b43d-06c2d4532476",
-  "title": "3.7 magnitude earthquake strikes Manhattan Beach",
-  "title_normalized": "3 7 magnitude earthquake strikes manhattan beach",
+  "title": "Magnitude 4 earthquake strikes Manhattan Beach. There could be aftershocks.",
+  "title_normalized": "magnitude 4 earthquake strikes manhattan beach there could be aftershocks",
   "canonical_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRlMyWGlOWkFYSEVjLWszUFQ4dVNhbHFlWXpnT3YwSl9rTlNZb2pLUHptRVg0VDRMRVBadzMyUEIxWEpua3R6UjI3OGFvZ1RGR210VnFpVElza182WWZIU1JRQkdwc1lIYWJTQ0NuMDcwS1ZzN2JjOXFESGNUUmxyX1djU0EyMWFkbXBEVFllM0dNaHFBZm5OMWpEVXNYX1N6MUE?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRlMyWGlOWkFYSEVjLWszUFQ4dVNhbHFlWXpnT3YwSl9rTlNZb2pLUHptRVg0VDRMRVBadzMyUEIxWEpua3R6UjI3OGFvZ1RGR210VnFpVElza182WWZIU1JRQkdwc1lIYWJTQ0NuMDcwS1ZzN2JjOXFESGNUUmxyX1djU0EyMWFkbXBEVFllM0dNaHFBZm5OMWpEVXNYX1N6MUE?oc=5",
   "url_hash": "2623f3c2b6518ee98a8dec9f3bdb4d33b8b9a71bc29e8d750abfe611fa81fd91",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "b0c51c673b2446e4f71dfcb1e7e3821749492163ff9ae7a065a4a492a5e20f66",
+  "content_hash": "376510076010d6a3d0fb5348b453d4ee2be83b77af487f9da66d3d646ef8a266",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "c953fb11-43a7-5fac-8183-1a3fd484d454",
   "first_seen_at": "2026-12-03T21:36:41.758Z",
-  "last_seen_at": "2026-12-03T21:36:41.758Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-04T11:06:26.949Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-04T11:06:26.949Z",
   "created_at": "2026-12-03T21:36:41.758Z",
-  "updated_at": "2026-12-03T21:36:41.758Z"
+  "updated_at": "2026-12-04T11:06:26.949Z"
 }

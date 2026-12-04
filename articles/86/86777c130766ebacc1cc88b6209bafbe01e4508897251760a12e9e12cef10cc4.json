@@ -1,7 +1,7 @@
 {
   "id": "7029acae-e6b7-4e34-9ce2-7249d17ebbdd",
-  "title": "Vídeo: Incêndio de grandes proporções atinge supermercado em Belo Horizonte",
-  "title_normalized": "video incendio de grandes proporcoes atinge supermercado em belo horizonte",
+  "title": "Grande supermercado atacadista pega fogo em BH em área hospitalar",
+  "title_normalized": "grande supermercado atacadista pega fogo em bh em area hospitalar",
   "canonical_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQlI1V0xiblFiZUVIRVQ5a1Rld3VDRkxoMEswS2ZJZWJheGdMYUdIaTZZdmpFc3BRTW5GMW9hYVhSVC1VVm5ydmtNeElUdjQwUmZYbTV2YmNiaUdsZVJVOG9UdnFSZmdnRHRfMXkxam1ZMGpnQXlWaGd6eE13ekJXZXp3M0ZfbDE1OS0wZ19ZeUkwbXN1YnllT05mc2xVTXNkRjJzamlEaG1jN3RTTW5KbkRQU1NJSkdQbUduSi1EU1ZjUQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQlI1V0xiblFiZUVIRVQ5a1Rld3VDRkxoMEswS2ZJZWJheGdMYUdIaTZZdmpFc3BRTW5GMW9hYVhSVC1VVm5ydmtNeElUdjQwUmZYbTV2YmNiaUdsZVJVOG9UdnFSZmdnRHRfMXkxam1ZMGpnQXlWaGd6eE13ekJXZXp3M0ZfbDE1OS0wZ19ZeUkwbXN1YnllT05mc2xVTXNkRjJzamlEaG1jN3RTTW5KbkRQU1NJSkdQbUduSi1EU1ZjUQ?oc=5",
   "url_hash": "86777c130766ebacc1cc88b6209bafbe01e4508897251760a12e9e12cef10cc4",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "429e92b00f23f4714535babc6a360225ad123564b5c85dc3eafb24ceb2a346a3",
+  "content_hash": "5e8039dde9a373d4998cc8963cc0d7813a6595ed972a4cc2084cf9ccb81561d1",
   "first_collector": "googleNews",
   "first_query_key": "des-pt",
   "first_run_id": "c953fb11-43a7-5fac-8183-1a3fd484d454",
   "first_seen_at": "2026-12-03T21:36:41.758Z",
-  "last_seen_at": "2026-12-03T21:36:41.758Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-04T11:06:26.949Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-04T11:06:26.949Z",
   "created_at": "2026-12-03T21:36:41.758Z",
-  "updated_at": "2026-12-03T21:36:41.758Z"
+  "updated_at": "2026-12-04T11:06:26.949Z"
 }

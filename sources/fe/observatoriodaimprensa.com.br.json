@@ -1,0 +1,24 @@
+{
+  "id": "56113691-2722-47ef-a4d3-876fd69be0ac",
+  "name": "Observatório da Imprensa",
+  "domain": "observatoriodaimprensa.com.br",
+  "base_url": "https://observatoriodaimprensa.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-pt",
+    "run_id": "7ebe4ea6-4c78-545b-83df-536bad2409c1"
+  },
+  "created_at": "2026-12-04T11:06:26.446Z",
+  "updated_at": "2026-12-04T11:06:26.446Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "581208dc-8f07-4de6-ac67-2f3e762bb8a2",
+  "name": "TJPE",
+  "domain": "portal.tjpe.jus.br",
+  "base_url": "https://portal.tjpe.jus.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-pt",
+    "run_id": "7ebe4ea6-4c78-545b-83df-536bad2409c1"
+  },
+  "created_at": "2026-12-04T11:06:26.415Z",
+  "updated_at": "2026-12-04T11:06:26.415Z"
+}

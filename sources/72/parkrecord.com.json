@@ -1,0 +1,24 @@
+{
+  "id": "32da1c93-8381-4448-8e91-45cbc1d1a519",
+  "name": "Park Record | Park City, Utah",
+  "domain": "parkrecord.com",
+  "base_url": "https://parkrecord.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "7ebe4ea6-4c78-545b-83df-536bad2409c1"
+  },
+  "created_at": "2026-12-04T11:06:26.496Z",
+  "updated_at": "2026-12-04T11:06:26.496Z"
+}

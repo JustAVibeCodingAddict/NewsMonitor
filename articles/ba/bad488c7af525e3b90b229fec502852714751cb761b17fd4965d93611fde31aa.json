@@ -1,7 +1,7 @@
 {
   "id": "618d0c18-7ce0-4087-9e46-09307933b493",
-  "title": "Big Tech sounds encryption alarm as AI fuels cryptosecurity fears",
-  "title_normalized": "big tech sounds encryption alarm as ai fuels cryptosecurity fears",
+  "title": "NSA and Big Tech sound alarm over AI threat to encryption",
+  "title_normalized": "nsa and big tech sound alarm over ai threat to encryption",
   "canonical_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
   "url_hash": "bad488c7af525e3b90b229fec502852714751cb761b17fd4965d93611fde31aa",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "a4b0e50e54e053cb8a1ecc3113766f4c38cebc959ede5a00a65a7a2ab096fae6",
+  "content_hash": "59dcc966e59a00cd614502bac5174c5e0160b31abeb980eb1fcaad2579cfd019",
   "first_collector": "googleNews",
   "first_query_key": "tec-en",
   "first_run_id": "c953fb11-43a7-5fac-8183-1a3fd484d454",
   "first_seen_at": "2026-12-03T21:36:41.555Z",
-  "last_seen_at": "2026-12-03T21:36:41.555Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-04T11:06:26.831Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-04T11:06:26.831Z",
   "created_at": "2026-12-03T21:36:41.555Z",
-  "updated_at": "2026-12-03T21:36:41.555Z"
+  "updated_at": "2026-12-04T11:06:26.831Z"
 }

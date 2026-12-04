@@ -1,7 +1,7 @@
 {
   "id": "e8834618-bd3f-4d28-8a7a-bb116149cfa1",
-  "title": "Lula vai participar da Cúpula do Mercosul",
-  "title_normalized": "lula vai participar da cupula do mercosul",
+  "title": "Lula participa da Cúpula do Mercosul no Uruguai",
+  "title_normalized": "lula participa da cupula do mercosul no uruguai",
   "canonical_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6SmNIU3VSVktxN3Z6M3JNVVpRTU9WUHJlc3NQYkFzZGV1T3A2V1NzRW5ybi1xelR2eGhHZ3dMQzVwMHhMa0c0U1RYV1RnVmllblNkeVVwcGg4a0xsbjIwVmF5N0g2UGs?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6SmNIU3VSVktxN3Z6M3JNVVpRTU9WUHJlc3NQYkFzZGV1T3A2V1NzRW5ybi1xelR2eGhHZ3dMQzVwMHhMa0c0U1RYV1RnVmllblNkeVVwcGg4a0xsbjIwVmF5N0g2UGs?oc=5",
   "url_hash": "e0fb8ddc63fd88f9fb85a16dd6d494508e36ba23e9ae7ab8fc0ef739abbd3d71",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "6f351e20870d8f6fb17056ae23d53e83da0c0b83583fc3c7d13d859813662105",
+  "content_hash": "6a0bcb77092e2b2221e3e4a2d342bf40e08cdfc47bda19cdd4045077f6c1e0f9",
   "first_collector": "googleNews",
   "first_query_key": "geo-pt",
   "first_run_id": "1549d147-4e18-5ff3-a94d-909b1729e06f",
   "first_seen_at": "2026-12-01T12:02:51.366Z",
-  "last_seen_at": "2026-12-01T12:02:51.366Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-04T11:06:26.714Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-04T11:06:26.714Z",
   "created_at": "2026-12-01T12:02:51.366Z",
-  "updated_at": "2026-12-01T12:02:51.366Z"
+  "updated_at": "2026-12-04T11:06:26.714Z"
 }

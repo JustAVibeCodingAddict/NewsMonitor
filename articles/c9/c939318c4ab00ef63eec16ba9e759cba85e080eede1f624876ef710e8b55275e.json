@@ -1,7 +1,7 @@
 {
   "id": "02479b19-0c76-4ee3-b08c-f0b5b6fe040d",
-  "title": "Assista ao BATV",
-  "title_normalized": "assista ao batv",
+  "title": "Assista ao Jornal da Manhã",
+  "title_normalized": "assista ao jornal da manha",
   "canonical_url": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
   "original_url": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
   "url_hash": "c939318c4ab00ef63eec16ba9e759cba85e080eede1f624876ef710e8b55275e",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "1e4f9c52fac02189265df60478ce491d8108c6a1f734c04bade2ee7601ef7e89",
+  "content_hash": "b83088254cb85f5063e645ed6fa6868caa9a8501c86a6afe480d2c7a7fcaea37",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "1549d147-4e18-5ff3-a94d-909b1729e06f",
   "first_seen_at": "2026-12-01T12:02:51.608Z",
-  "last_seen_at": "2026-12-02T21:40:32.644Z",
-  "seen_count": 2,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-02T21:40:32.644Z",
+  "last_seen_at": "2026-12-04T11:06:27.210Z",
+  "seen_count": 3,
+  "revision_count": 2,
+  "content_changed_at": "2026-12-04T11:06:27.210Z",
   "created_at": "2026-12-01T12:02:51.608Z",
-  "updated_at": "2026-12-02T21:40:32.644Z"
+  "updated_at": "2026-12-04T11:06:27.210Z"
 }
