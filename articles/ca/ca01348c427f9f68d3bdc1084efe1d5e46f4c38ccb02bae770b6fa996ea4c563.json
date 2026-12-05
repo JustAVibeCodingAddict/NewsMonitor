@@ -1,7 +1,7 @@
 {
   "id": "e92e7b82-c763-4492-97da-5e05f91f47c3",
-  "title": "Huang closed-door testimony included hundreds of 'I do not recall' and 'I don't know'",
-  "title_normalized": "huang closed door testimony included hundreds of i do not recall and i don t know",
+  "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+  "title_normalized": "huang said i do not recall and i don t know more than 250 times in closed door testimony",
   "canonical_url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno",
   "original_url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
   "url_hash": "ca01348c427f9f68d3bdc1084efe1d5e46f4c38ccb02bae770b6fa996ea4c563",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "f25f54b14a1eceea12760b39e1e620571de75b835752f586fa21229e9213b281",
+  "content_hash": "ef3d95d83c0eb1cd94dde2b93478293860602e81131f41302ae1e96c764cb470",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "8a203f1f-6d2b-5a57-9892-47cdb0667f24",
   "first_seen_at": "2026-12-05T02:29:58.900Z",
   "last_seen_at": "2026-12-05T02:29:58.900Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-05T12:05:24.989Z",
   "created_at": "2026-12-05T02:29:58.900Z",
-  "updated_at": "2026-12-05T02:29:58.900Z"
+  "updated_at": "2026-12-05T12:05:24.989Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "213d7f65-0218-4a58-82b0-78db66b54769",
-  "title": "Barbie smartwatch with calorie counter sparks eating disorder fears",
-  "title_normalized": "barbie smartwatch with calorie counter sparks eating disorder fears",
+  "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
+  "title_normalized": "children s smartwatches with calorie counters spark eating disorder fears",
   "canonical_url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
   "original_url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
   "url_hash": "5b3a24e402f9e7084149a87d184e13f89dbf53acb7726b9de05bb2e6f204cb12",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "e5f7e62f4e87374e12768b6e0d8fb7da30931c6f82060054f81c912401c38697",
+  "content_hash": "494d638693ec649c34b040375c3a4011c8dd72f43989ba713d0ddea4eedbc8a9",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "2f96f4d7-8ac5-582e-8a14-a399d4a744c7",
   "first_seen_at": "2026-12-01T23:58:26.493Z",
-  "last_seen_at": "2026-12-01T23:58:26.493Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-05T12:05:24.951Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-05T12:05:24.951Z",
   "created_at": "2026-12-01T23:58:26.493Z",
-  "updated_at": "2026-12-01T23:58:26.493Z"
+  "updated_at": "2026-12-05T12:05:24.951Z"
 }

@@ -1,0 +1,24 @@
+{
+  "id": "89be7c7b-4332-4f8c-81cb-6692f07a9c63",
+  "name": "MaisTecnologia",
+  "domain": "maistecnologia.com",
+  "base_url": "https://maistecnologia.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-pt",
+    "run_id": "9a95af36-f464-5bdb-b7a7-5ff3817779e8"
+  },
+  "created_at": "2026-12-05T12:05:24.329Z",
+  "updated_at": "2026-12-05T12:05:24.329Z"
+}

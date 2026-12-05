@@ -1,0 +1,24 @@
+{
+  "id": "0229622f-99b2-4bb9-adb0-d3f6f4274d23",
+  "name": "American Council on Education",
+  "domain": "acenet.edu",
+  "base_url": "https://acenet.edu/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "9a95af36-f464-5bdb-b7a7-5ff3817779e8"
+  },
+  "created_at": "2026-12-05T12:05:24.392Z",
+  "updated_at": "2026-12-05T12:05:24.392Z"
+}

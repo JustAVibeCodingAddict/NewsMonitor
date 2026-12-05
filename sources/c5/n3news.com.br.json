@@ -1,0 +1,24 @@
+{
+  "id": "eba823d5-55d0-4836-9730-b23671959387",
+  "name": "n3news.com.br",
+  "domain": "n3news.com.br",
+  "base_url": "https://n3news.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "con-pt",
+    "run_id": "9a95af36-f464-5bdb-b7a7-5ff3817779e8"
+  },
+  "created_at": "2026-12-05T12:05:24.309Z",
+  "updated_at": "2026-12-05T12:05:24.309Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "0db343cf-8db8-480a-8c85-7a907f61c372",
+  "name": "조선일보",
+  "domain": "chosun.com",
+  "base_url": "https://chosun.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "9a95af36-f464-5bdb-b7a7-5ff3817779e8"
+  },
+  "created_at": "2026-12-05T12:05:24.292Z",
+  "updated_at": "2026-12-05T12:05:24.292Z"
+}

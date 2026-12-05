@@ -1,8 +1,8 @@
 {
   "collector": "googleNews",
   "scope_key": "query:soc-pt",
-  "last_attempt_at": "2026-12-05T02:29:15.923Z",
-  "last_success_at": "2026-12-05T02:29:15.923Z",
+  "last_attempt_at": "2026-12-05T12:04:42.263Z",
+  "last_success_at": "2026-12-05T12:04:42.263Z",
   "last_item_published_at": null,
   "etag": null,
   "last_modified": null,
@@ -10,5 +10,5 @@
   "consecutive_failures": 0,
   "next_eligible_at": null,
   "last_error_code": null,
-  "updated_at": "2026-12-05T02:29:15.923Z"
+  "updated_at": "2026-12-05T12:04:42.263Z"
 }

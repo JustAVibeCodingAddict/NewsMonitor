@@ -1,0 +1,24 @@
+{
+  "id": "2ac84066-db28-4706-93c6-9c5f73debb12",
+  "name": "Boston University",
+  "domain": "bu.edu",
+  "base_url": "https://bu.edu/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "9a95af36-f464-5bdb-b7a7-5ff3817779e8"
+  },
+  "created_at": "2026-12-05T12:05:24.404Z",
+  "updated_at": "2026-12-05T12:05:24.404Z"
+}

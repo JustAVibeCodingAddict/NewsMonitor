@@ -1,0 +1,24 @@
+{
+  "id": "c94ad79c-d1ff-4a03-8a0f-031696a4c34d",
+  "name": "Ministério Público do Espírito Santo",
+  "domain": "mpes.mp.br",
+  "base_url": "https://mpes.mp.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-pt",
+    "run_id": "9a95af36-f464-5bdb-b7a7-5ff3817779e8"
+  },
+  "created_at": "2026-12-05T12:05:24.355Z",
+  "updated_at": "2026-12-05T12:05:24.355Z"
+}
