@@ -1,7 +1,7 @@
 {
   "id": "507dc456-625d-4897-ade0-5a0d469416ba",
-  "title": "Lula ameaça romper regra do Mercosul para fazer acordo com a China",
-  "title_normalized": "lula ameaca romper regra do mercosul para fazer acordo com a china",
+  "title": "Lula ameaça negociar sozinho, mas tratado Mercosul-China continua longe",
+  "title_normalized": "lula ameaca negociar sozinho mas tratado mercosul china continua longe",
   "canonical_url": "https://www1.folha.uol.com.br/colunas/igor-patrick/2026/12/lula-ameaca-romper-regra-do-mercosul-para-fazer-acordo-com-a-china.shtml",
   "original_url": "https://www1.folha.uol.com.br/colunas/igor-patrick/2026/12/lula-ameaca-romper-regra-do-mercosul-para-fazer-acordo-com-a-china.shtml",
   "url_hash": "b10984a64a6fb01fc5a32570aae3b6b6ef87a37c8f5d36d03e305e26dfd83021",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "d93da2d6145e1f5cd7c3d72fff56ee6e34e618a8616891daf1a7c1f7e3b3271d",
+  "content_hash": "e8b11e6d46695318b7f862a8fef99d25e912a48c4ccc81d194edb8949ef6caf5",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "8a203f1f-6d2b-5a57-9892-47cdb0667f24",
   "first_seen_at": "2026-12-05T02:29:58.900Z",
   "last_seen_at": "2026-12-05T02:29:58.900Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-05T20:36:04.433Z",
   "created_at": "2026-12-05T02:29:58.900Z",
-  "updated_at": "2026-12-05T02:29:58.900Z"
+  "updated_at": "2026-12-05T20:36:04.433Z"
 }

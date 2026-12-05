@@ -1,7 +1,7 @@
 {
   "id": "2a4918f1-284b-4cb2-bf79-3177962e9f82",
-  "title": "US to execute Fort Hood shooter by military firing squad",
-  "title_normalized": "us to execute fort hood shooter by military firing squad",
+  "title": "US executes Fort Hood shooter by military firing squad",
+  "title_normalized": "us executes fort hood shooter by military firing squad",
   "canonical_url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
   "original_url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
   "url_hash": "44d4211db21aa420aeb69c8d81ee7db05661659b07a0610c94653a594ee93caa",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "4e8a148d8ebc0a65f96f9b41f67289586c4e03a8cc014694e8b69b5a4b59bae3",
+  "content_hash": "e84e50d0e904fecccd3e0655e6af3c4e4ebde802b24e28a073d46d8c23a8bf93",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "9a95af36-f464-5bdb-b7a7-5ff3817779e8",
   "first_seen_at": "2026-12-05T12:05:24.951Z",
   "last_seen_at": "2026-12-05T12:05:24.951Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-05T20:36:04.398Z",
   "created_at": "2026-12-05T12:05:24.951Z",
-  "updated_at": "2026-12-05T12:05:24.951Z"
+  "updated_at": "2026-12-05T20:36:04.398Z"
 }

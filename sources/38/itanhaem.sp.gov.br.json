@@ -1,0 +1,24 @@
+{
+  "id": "5184af59-d1df-4dee-990e-2c9f4fe9649f",
+  "name": "Prefeitura de Itanhaém",
+  "domain": "itanhaem.sp.gov.br",
+  "base_url": "https://itanhaem.sp.gov.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-pt",
+    "run_id": "f4da56be-26a3-51c4-ae7d-0fc07cade4f9"
+  },
+  "created_at": "2026-12-05T20:36:03.697Z",
+  "updated_at": "2026-12-05T20:36:03.697Z"
+}

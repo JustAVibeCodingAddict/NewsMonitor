@@ -1,8 +1,8 @@
 {
   "collector": "googleNews",
   "scope_key": "query:pol-en",
-  "last_attempt_at": "2026-12-05T12:04:12.325Z",
-  "last_success_at": "2026-12-05T12:04:12.325Z",
+  "last_attempt_at": "2026-12-05T20:34:53.309Z",
+  "last_success_at": "2026-12-05T20:34:53.309Z",
   "last_item_published_at": null,
   "etag": null,
   "last_modified": null,
@@ -10,5 +10,5 @@
   "consecutive_failures": 0,
   "next_eligible_at": null,
   "last_error_code": null,
-  "updated_at": "2026-12-05T12:04:12.325Z"
+  "updated_at": "2026-12-05T20:34:53.309Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "50dc5306-dd22-4145-8268-686621bf5ab3",
-  "title": "Girl dies after incident on small boat trying to cross Channel",
-  "title_normalized": "girl dies after incident on small boat trying to cross channel",
+  "title": "Girl, 11, dies after incident on small boat trying to cross Channel",
+  "title_normalized": "girl 11 dies after incident on small boat trying to cross channel",
   "canonical_url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
   "original_url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
   "url_hash": "ab32c7124ee061a4cf6db9fb21cef1ab747e6a7b96f96c35bf99705519d11d94",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "6b8e02166c921d4270d02817fceca582bb5be7ec3819eb99926ea4447e34b12c",
+  "content_hash": "4b53e1a8df6da23355d5488385a3f542a0cec723ba5f4504a15e4347a0db2107",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "f136784a-2d23-59c5-b3c6-d393829c160e",
   "first_seen_at": "2026-12-04T19:45:30.037Z",
   "last_seen_at": "2026-12-05T02:29:58.900Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-05T20:36:04.398Z",
   "created_at": "2026-12-04T19:45:30.037Z",
-  "updated_at": "2026-12-05T02:29:58.900Z"
+  "updated_at": "2026-12-05T20:36:04.398Z"
 }

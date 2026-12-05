@@ -1,0 +1,24 @@
+{
+  "id": "7f7af6a8-8f28-4310-88c0-2bf7e3a4de05",
+  "name": "BitKE",
+  "domain": "bitcoinke.io",
+  "base_url": "https://bitcoinke.io/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "f4da56be-26a3-51c4-ae7d-0fc07cade4f9"
+  },
+  "created_at": "2026-12-05T20:36:03.690Z",
+  "updated_at": "2026-12-05T20:36:03.690Z"
+}

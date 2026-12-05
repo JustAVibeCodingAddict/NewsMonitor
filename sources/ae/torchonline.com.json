@@ -1,0 +1,24 @@
+{
+  "id": "57f64fa2-5e28-4f5b-9bc5-720ec58fc19b",
+  "name": "Torch - St. John's University",
+  "domain": "torchonline.com",
+  "base_url": "https://torchonline.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "f4da56be-26a3-51c4-ae7d-0fc07cade4f9"
+  },
+  "created_at": "2026-12-05T20:36:03.726Z",
+  "updated_at": "2026-12-05T20:36:03.726Z"
+}

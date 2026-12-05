@@ -1,7 +1,7 @@
 {
   "id": "9c61c606-df25-4ee1-8349-59b88935c65e",
-  "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-  "title_normalized": "five killed and foreign hostages seized in militant attack on pakistan mine",
+  "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+  "title_normalized": "three foreigners among eight killed in militant attack on pakistan mine",
   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sc1FEMHN0OVJaUDlrZloxelhFUU5Rc3ZiMlJIampmRzNHbVVjSmdpZVBfY1NpaUJWdmhkd0RHYk5EdnBFemVnVlhybkRaWWlZMEd5T2kxUVRrb3M?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sc1FEMHN0OVJaUDlrZloxelhFUU5Rc3ZiMlJIampmRzNHbVVjSmdpZVBfY1NpaUJWdmhkd0RHYk5EdnBFemVnVlhybkRaWWlZMEd5T2kxUVRrb3M?oc=5",
   "url_hash": "5f35dd0220b121bef260d6073655bced8edb81c7e0978218f0c154e8272681a2",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "7e8b7e1c4677f8b651d33644231a32483273b795d801f1f1d0a287bfcb5543c6",
+  "content_hash": "91d54b505cf0edde66e8c4920da43b5da4cc79a17809059680c311ba50604558",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "9a95af36-f464-5bdb-b7a7-5ff3817779e8",
   "first_seen_at": "2026-12-05T12:05:24.650Z",
   "last_seen_at": "2026-12-05T12:05:24.650Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-05T20:36:04.008Z",
   "created_at": "2026-12-05T12:05:24.650Z",
-  "updated_at": "2026-12-05T12:05:24.650Z"
+  "updated_at": "2026-12-05T20:36:04.008Z"
 }

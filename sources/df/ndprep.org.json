@@ -1,0 +1,24 @@
+{
+  "id": "c49d310d-2fde-4d2a-a046-51b7e765cbcf",
+  "name": "ndprep.org",
+  "domain": "ndprep.org",
+  "base_url": "https://ndprep.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "f4da56be-26a3-51c4-ae7d-0fc07cade4f9"
+  },
+  "created_at": "2026-12-05T20:36:03.629Z",
+  "updated_at": "2026-12-05T20:36:03.629Z"
+}

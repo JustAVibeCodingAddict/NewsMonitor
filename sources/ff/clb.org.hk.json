@@ -1,0 +1,24 @@
+{
+  "id": "1cd90fb8-17ab-4623-9636-e1333a348c95",
+  "name": "China Labour Bulletin",
+  "domain": "clb.org.hk",
+  "base_url": "https://clb.org.hk/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "f4da56be-26a3-51c4-ae7d-0fc07cade4f9"
+  },
+  "created_at": "2026-12-05T20:36:03.689Z",
+  "updated_at": "2026-12-05T20:36:03.689Z"
+}

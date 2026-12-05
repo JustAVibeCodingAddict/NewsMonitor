@@ -1,0 +1,24 @@
+{
+  "id": "d837224d-7878-456c-940e-00f6e6037984",
+  "name": "TribLIVE.com",
+  "domain": "triblive.com",
+  "base_url": "https://triblive.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "f4da56be-26a3-51c4-ae7d-0fc07cade4f9"
+  },
+  "created_at": "2026-12-05T20:36:03.636Z",
+  "updated_at": "2026-12-05T20:36:03.636Z"
+}

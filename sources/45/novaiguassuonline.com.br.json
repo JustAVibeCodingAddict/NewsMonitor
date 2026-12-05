@@ -1,0 +1,24 @@
+{
+  "id": "fa0c8210-fb99-4778-80ce-40bd98f7016a",
+  "name": "Nova Iguassu Online",
+  "domain": "novaiguassuonline.com.br",
+  "base_url": "https://novaiguassuonline.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-pt",
+    "run_id": "f4da56be-26a3-51c4-ae7d-0fc07cade4f9"
+  },
+  "created_at": "2026-12-05T20:36:03.667Z",
+  "updated_at": "2026-12-05T20:36:03.667Z"
+}
