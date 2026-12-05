@@ -1,0 +1,24 @@
+{
+  "id": "3ce83336-b605-4a89-8031-b12cd72d0d40",
+  "name": "Conselho Federal de Psicologia",
+  "domain": "site.cfp.org.br",
+  "base_url": "https://site.cfp.org.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-pt",
+    "run_id": "8a203f1f-6d2b-5a57-9892-47cdb0667f24"
+  },
+  "created_at": "2026-12-05T02:29:57.891Z",
+  "updated_at": "2026-12-05T02:29:57.891Z"
+}

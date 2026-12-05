@@ -1,0 +1,24 @@
+{
+  "id": "8c11c2f7-5cf4-4ad2-9997-b09d932dc5ee",
+  "name": "WPLG Local 10",
+  "domain": "local10.com",
+  "base_url": "https://local10.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "8a203f1f-6d2b-5a57-9892-47cdb0667f24"
+  },
+  "created_at": "2026-12-05T02:29:57.971Z",
+  "updated_at": "2026-12-05T02:29:57.971Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "08f3b0c9-b3c0-4226-9ced-882bd2f271b2",
+  "name": "Ministério Público do Estado do Maranhão",
+  "domain": "mpma.mp.br",
+  "base_url": "https://mpma.mp.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-pt",
+    "run_id": "8a203f1f-6d2b-5a57-9892-47cdb0667f24"
+  },
+  "created_at": "2026-12-05T02:29:58.006Z",
+  "updated_at": "2026-12-05T02:29:58.006Z"
+}

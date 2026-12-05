@@ -1,0 +1,24 @@
+{
+  "id": "eed7935b-5532-42f6-85c9-57ba65e47b48",
+  "name": "The Lawrence Times",
+  "domain": "lawrencekstimes.com",
+  "base_url": "https://lawrencekstimes.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "8a203f1f-6d2b-5a57-9892-47cdb0667f24"
+  },
+  "created_at": "2026-12-05T02:29:57.923Z",
+  "updated_at": "2026-12-05T02:29:57.923Z"
+}

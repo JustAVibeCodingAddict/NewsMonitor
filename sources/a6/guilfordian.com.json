@@ -1,0 +1,24 @@
+{
+  "id": "56e2942b-bd2d-4c13-9cc7-e8e3b41a0a55",
+  "name": "The Guilfordian",
+  "domain": "guilfordian.com",
+  "base_url": "https://guilfordian.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "8a203f1f-6d2b-5a57-9892-47cdb0667f24"
+  },
+  "created_at": "2026-12-05T02:29:58.038Z",
+  "updated_at": "2026-12-05T02:29:58.038Z"
+}

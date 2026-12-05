@@ -12,13 +12,13 @@
   "is_primary_source": true,
   "enabled": true,
   "consecutive_failures": 0,
-  "last_checked_at": "2026-12-04T19:44:19.381Z",
-  "last_successful_fetch_at": "2026-12-04T19:44:19.381Z",
+  "last_checked_at": "2026-12-05T02:28:48.429Z",
+  "last_successful_fetch_at": "2026-12-05T02:28:48.429Z",
   "metadata": {
     "seed": true,
     "adapter": null,
     "excerpt_allowed": false
   },
   "created_at": "2026-12-01T04:48:02.867Z",
-  "updated_at": "2026-12-04T19:45:30.247Z"
+  "updated_at": "2026-12-05T02:29:59.149Z"
 }

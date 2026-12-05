@@ -1,14 +1,14 @@
 {
   "collector": "gdelt",
   "scope_key": "query:geo-en",
-  "last_attempt_at": "2026-12-01T12:01:52.645Z",
+  "last_attempt_at": "2026-12-05T02:28:48.428Z",
   "last_success_at": null,
   "last_item_published_at": null,
   "etag": null,
   "last_modified": null,
   "cursor": null,
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "next_eligible_at": null,
   "last_error_code": "ERR_HTTP_429",
-  "updated_at": "2026-12-01T12:01:52.645Z"
+  "updated_at": "2026-12-05T02:28:48.428Z"
 }

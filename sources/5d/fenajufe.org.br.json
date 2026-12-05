@@ -1,0 +1,24 @@
+{
+  "id": "a2425df9-787d-4ebb-b7ad-b0a0a813d97b",
+  "name": "Fenajufe",
+  "domain": "fenajufe.org.br",
+  "base_url": "https://fenajufe.org.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-pt",
+    "run_id": "8a203f1f-6d2b-5a57-9892-47cdb0667f24"
+  },
+  "created_at": "2026-12-05T02:29:57.895Z",
+  "updated_at": "2026-12-05T02:29:57.895Z"
+}

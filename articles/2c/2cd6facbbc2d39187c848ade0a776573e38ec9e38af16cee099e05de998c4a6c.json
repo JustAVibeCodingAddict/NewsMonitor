@@ -1,7 +1,7 @@
 {
   "id": "060a120f-8f9b-4d49-be6a-5571c9249235",
-  "title": "A Dead Telescope May Have Spotted a Hotly Debated Planet",
-  "title_normalized": "a dead telescope may have spotted a hotly debated planet",
+  "title": "Gaia Telescope May Have Found the Debated Planet Proxima c",
+  "title_normalized": "gaia telescope may have found the debated planet proxima c",
   "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6dXQ5UlJpWHhHYVFPcnZRQm9OQXljLXpYbFJwbTQ4VFRPME1pVHVVWVhKS0RPV0ppMzkxMVJLVWJTeGtyZEhXelZNRE5nUGhRT1lTOWFkS1JzQzFMRmFQRUVyQ1FVNlp4TGRLYTU1YmlOMUtqNEE?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6dXQ5UlJpWHhHYVFPcnZRQm9OQXljLXpYbFJwbTQ4VFRPME1pVHVVWVhKS0RPV0ppMzkxMVJLVWJTeGtyZEhXelZNRE5nUGhRT1lTOWFkS1JzQzFMRmFQRUVyQ1FVNlp4TGRLYTU1YmlOMUtqNEE?oc=5",
   "url_hash": "2cd6facbbc2d39187c848ade0a776573e38ec9e38af16cee099e05de998c4a6c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "9d40c1ece0a831abf786d05308d1f725437df3aff9b4922d9fc6cdcb60873d6c",
+  "content_hash": "7001a97ce1b02470c4cfab7b965f6fd42011b2ac2b09a771ba1c8ac3dad467a8",
   "first_collector": "googleNews",
   "first_query_key": "cie-en",
   "first_run_id": "f136784a-2d23-59c5-b3c6-d393829c160e",
   "first_seen_at": "2026-12-04T19:45:29.884Z",
-  "last_seen_at": "2026-12-04T19:45:29.884Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-05T02:29:58.779Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-05T02:29:58.779Z",
   "created_at": "2026-12-04T19:45:29.884Z",
-  "updated_at": "2026-12-04T19:45:29.884Z"
+  "updated_at": "2026-12-05T02:29:58.779Z"
 }

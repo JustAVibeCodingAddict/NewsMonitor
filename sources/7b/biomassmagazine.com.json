@@ -1,0 +1,24 @@
+{
+  "id": "db9f2cd1-f650-40b3-ac43-5b10d0a3191f",
+  "name": "Biomass Magazine",
+  "domain": "biomassmagazine.com",
+  "base_url": "https://biomassmagazine.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "8a203f1f-6d2b-5a57-9892-47cdb0667f24"
+  },
+  "created_at": "2026-12-05T02:29:58.056Z",
+  "updated_at": "2026-12-05T02:29:58.056Z"
+}
