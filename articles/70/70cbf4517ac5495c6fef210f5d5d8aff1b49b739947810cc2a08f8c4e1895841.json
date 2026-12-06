@@ -1,7 +1,7 @@
 {
   "id": "a1751e42-c09e-4ec6-b57e-906c12ddacb0",
-  "title": "Middle East live: Israel kills head of Hamas military wing in Gaza strike",
-  "title_normalized": "middle east live israel kills head of hamas military wing in gaza strike",
+  "title": "🔴 Middle East live: Riyadh landmark Faisaliah Tower struck by drone",
+  "title_normalized": "middle east live riyadh landmark faisaliah tower struck by drone",
   "canonical_url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
   "original_url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
   "url_hash": "70cbf4517ac5495c6fef210f5d5d8aff1b49b739947810cc2a08f8c4e1895841",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "1a2336e5e3ac0cd28d651a2742f4d3ff4f4db2a4adc0f3e2e036e3b0377b262c",
+  "content_hash": "721cd38ef11a2629bf1e9a9037660704111a81dafe4e11563185a40e3016545e",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "9121dc88-a704-5e7c-a221-be56c56fceb4",
   "first_seen_at": "2026-12-06T12:03:01.679Z",
   "last_seen_at": "2026-12-06T12:03:01.679Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-06T20:38:07.436Z",
   "created_at": "2026-12-06T12:03:01.679Z",
-  "updated_at": "2026-12-06T12:03:01.679Z"
+  "updated_at": "2026-12-06T20:38:07.436Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "7a4e6c22-60b7-4a73-90b5-308363b2d19a",
-  "title": "Chuck Schumer to step aside in 2028 after bid to oust him as Senate Democratic leader",
-  "title_normalized": "chuck schumer to step aside in 2028 after bid to oust him as senate democratic leader",
+  "title": "Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader",
+  "title_normalized": "chuck schumer to retire in 2028 after bid to oust him as senate democratic leader",
   "canonical_url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
   "original_url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
   "url_hash": "dbec65b0ee56bdf08e2e73fdba1ab56c29e8f283b69e97e9229e51dffa2716c0",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "e97d7cfacfdba2a9749a7d3512e9008695bbe043b0726972f0dfb584782e5c84",
+  "content_hash": "c7c0b9020222e3241bed7875ba46b84053b4954d473adc31cafb1483edd7e872",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "9121dc88-a704-5e7c-a221-be56c56fceb4",
   "first_seen_at": "2026-12-06T12:03:01.658Z",
   "last_seen_at": "2026-12-06T12:03:01.658Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-06T20:38:07.378Z",
   "created_at": "2026-12-06T12:03:01.658Z",
-  "updated_at": "2026-12-06T12:03:01.658Z"
+  "updated_at": "2026-12-06T20:38:07.378Z"
 }

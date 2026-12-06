@@ -1,0 +1,24 @@
+{
+  "id": "86feb578-50eb-4562-bb76-c134d635d474",
+  "name": "BeInCrypto",
+  "domain": "br.beincrypto.com",
+  "base_url": "https://br.beincrypto.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-pt",
+    "run_id": "61910696-631c-56e8-b7ee-7e20de7b2d75"
+  },
+  "created_at": "2026-12-06T20:38:06.614Z",
+  "updated_at": "2026-12-06T20:38:06.614Z"
+}

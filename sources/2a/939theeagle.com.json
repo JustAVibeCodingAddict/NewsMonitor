@@ -1,0 +1,24 @@
+{
+  "id": "7149b979-cc9c-44fa-897c-16ba2a60040b",
+  "name": "93.9 The Eagle",
+  "domain": "939theeagle.com",
+  "base_url": "https://939theeagle.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "con-en",
+    "run_id": "61910696-631c-56e8-b7ee-7e20de7b2d75"
+  },
+  "created_at": "2026-12-06T20:38:06.667Z",
+  "updated_at": "2026-12-06T20:38:06.667Z"
+}

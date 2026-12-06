@@ -1,7 +1,7 @@
 {
   "id": "9d788551-2db6-435e-8e21-0cb7d55899c8",
-  "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-  "title_normalized": "hamas military chief killed in overnight gaza strike says idf",
+  "title": "Hamas military chief killed in overnight Gaza strike",
+  "title_normalized": "hamas military chief killed in overnight gaza strike",
   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlQWVZZ0oxb2FjYkxtUmdzcFR5UEtPZk1xdDlKa1kzZ3RfZlpqcVZVbWpCdno5SnVPMzN1bGtPN1hwRVp6VlFiWXR3UHV5cmROSnBvZkxXeFZIb3c?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlQWVZZ0oxb2FjYkxtUmdzcFR5UEtPZk1xdDlKa1kzZ3RfZlpqcVZVbWpCdno5SnVPMzN1bGtPN1hwRVp6VlFiWXR3UHV5cmROSnBvZkxXeFZIb3c?oc=5",
   "url_hash": "fa90344be45b8d4209c6e09cac9eb78712f86fc70218607a0d54c7cc2fa1ed8d",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "e0c7077a6a0afd01287d6771eadd6d8f87c7a11f986ff1c40f8e1acf1d749f1d",
+  "content_hash": "846632c4a0210850879ef7fa9dabd18fd6f732eede50627c8d84ba37ad7b093d",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "9121dc88-a704-5e7c-a221-be56c56fceb4",
   "first_seen_at": "2026-12-06T12:03:01.426Z",
   "last_seen_at": "2026-12-06T12:03:01.426Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-06T20:38:06.950Z",
   "created_at": "2026-12-06T12:03:01.426Z",
-  "updated_at": "2026-12-06T12:03:01.426Z"
+  "updated_at": "2026-12-06T20:38:06.950Z"
 }

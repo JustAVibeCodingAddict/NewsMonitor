@@ -1,0 +1,24 @@
+{
+  "id": "40e969a9-0818-44c4-8024-9a3c5a25153c",
+  "name": "Tribuna Popular",
+  "domain": "tribunapopular.com.br",
+  "base_url": "https://tribunapopular.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-pt",
+    "run_id": "61910696-631c-56e8-b7ee-7e20de7b2d75"
+  },
+  "created_at": "2026-12-06T20:38:06.709Z",
+  "updated_at": "2026-12-06T20:38:06.709Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "9e6dbc75-35ff-4651-8af9-a7126160fbe1",
+  "name": "RO Acontece",
+  "domain": "roacontece.com.br",
+  "base_url": "https://roacontece.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-pt",
+    "run_id": "61910696-631c-56e8-b7ee-7e20de7b2d75"
+  },
+  "created_at": "2026-12-06T20:38:06.689Z",
+  "updated_at": "2026-12-06T20:38:06.689Z"
+}

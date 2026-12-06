@@ -1,0 +1,24 @@
+{
+  "id": "78e79d94-a0b4-477b-9528-572e9b49b75a",
+  "name": "Indy100",
+  "domain": "indy100.com",
+  "base_url": "https://indy100.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "61910696-631c-56e8-b7ee-7e20de7b2d75"
+  },
+  "created_at": "2026-12-06T20:38:06.644Z",
+  "updated_at": "2026-12-06T20:38:06.644Z"
+}
