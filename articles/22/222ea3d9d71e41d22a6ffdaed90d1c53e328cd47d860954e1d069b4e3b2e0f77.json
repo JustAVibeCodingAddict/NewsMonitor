@@ -1,7 +1,7 @@
 {
   "id": "da9f6942-2c7e-439e-b03f-47a10b2219bd",
-  "title": "Polícia procura deputado desaparecido em trilha na BA",
-  "title_normalized": "policia procura deputado desaparecido em trilha na ba",
+  "title": "Deputado desaparecido em trilha na BA é encontrado",
+  "title_normalized": "deputado desaparecido em trilha na ba e encontrado",
   "canonical_url": "https://www1.folha.uol.com.br/poder/2026/12/policia-procura-deputado-desaparecido-em-trilha-na-ba.shtml",
   "original_url": "https://www1.folha.uol.com.br/poder/2026/12/policia-procura-deputado-desaparecido-em-trilha-na-ba.shtml",
   "url_hash": "222ea3d9d71e41d22a6ffdaed90d1c53e328cd47d860954e1d069b4e3b2e0f77",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "22a2d80c057a1579a89a94a6843594e93e351fefa55baf018d200b862103590b",
+  "content_hash": "16d2b819a7c340d24c86260a051fa92c1674a7a00f90b6a413122e12f562c9f9",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "3fd79a41-cfd9-59a6-bfc2-df49735624dc",
   "first_seen_at": "2026-12-06T02:24:03.373Z",
   "last_seen_at": "2026-12-06T02:24:03.373Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-06T12:03:01.679Z",
   "created_at": "2026-12-06T02:24:03.373Z",
-  "updated_at": "2026-12-06T02:24:03.373Z"
+  "updated_at": "2026-12-06T12:03:01.679Z"
 }

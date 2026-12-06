@@ -1,7 +1,7 @@
 {
   "id": "8837f6cb-1c28-4571-bdd2-9145996ee77a",
-  "title": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
-  "title_normalized": "human remains found in search for missing surfer after suspected shark attack on nsw south coast",
+  "title": "Surfer in his 20s killed in suspected shark attack on NSW south coast",
+  "title_normalized": "surfer in his 20s killed in suspected shark attack on nsw south coast",
   "canonical_url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
   "original_url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
   "url_hash": "3649ba812c44ce6828164d695c37beaa2fa5d68c0b02e57d16849f00ab0c12e8",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "56ae5b84158b1d0f76e5f9afe3ead0e4af39a04c4754e6f78d78b0f824247d57",
+  "content_hash": "e45143f64189ab6d7d2de8d1d2494c5bb932ad127ab3f908c15c3aeb816aef21",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "3fd79a41-cfd9-59a6-bfc2-df49735624dc",
   "first_seen_at": "2026-12-06T02:24:03.271Z",
   "last_seen_at": "2026-12-06T02:24:03.271Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-06T12:03:01.658Z",
   "created_at": "2026-12-06T02:24:03.271Z",
-  "updated_at": "2026-12-06T02:24:03.271Z"
+  "updated_at": "2026-12-06T12:03:01.658Z"
 }

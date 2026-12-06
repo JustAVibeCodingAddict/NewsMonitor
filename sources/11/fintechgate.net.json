@@ -1,0 +1,24 @@
+{
+  "id": "5435e3bb-a64b-4bda-80ea-e14f1c8c0d2f",
+  "name": "بوابة التكنولوجيا المالية",
+  "domain": "fintechgate.net",
+  "base_url": "https://fintechgate.net/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-en",
+    "run_id": "9121dc88-a704-5e7c-a221-be56c56fceb4"
+  },
+  "created_at": "2026-12-06T12:03:01.210Z",
+  "updated_at": "2026-12-06T12:03:01.210Z"
+}

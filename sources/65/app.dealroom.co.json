@@ -1,0 +1,24 @@
+{
+  "id": "d7cc1dd9-992c-475d-a80c-2f136022ab94",
+  "name": "Dealroom",
+  "domain": "app.dealroom.co",
+  "base_url": "https://app.dealroom.co/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "9121dc88-a704-5e7c-a221-be56c56fceb4"
+  },
+  "created_at": "2026-12-06T12:03:01.229Z",
+  "updated_at": "2026-12-06T12:03:01.229Z"
+}

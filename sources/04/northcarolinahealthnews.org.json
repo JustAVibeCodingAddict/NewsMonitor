@@ -1,0 +1,24 @@
+{
+  "id": "5b5d0e90-2b3e-432f-98d8-b17f2e24cf41",
+  "name": "North Carolina Health News",
+  "domain": "northcarolinahealthnews.org",
+  "base_url": "https://northcarolinahealthnews.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "9121dc88-a704-5e7c-a221-be56c56fceb4"
+  },
+  "created_at": "2026-12-06T12:03:01.255Z",
+  "updated_at": "2026-12-06T12:03:01.255Z"
+}

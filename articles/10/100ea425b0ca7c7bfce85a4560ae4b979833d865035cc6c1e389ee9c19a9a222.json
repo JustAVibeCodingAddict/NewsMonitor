@@ -1,7 +1,7 @@
 {
   "id": "91ff1938-cf83-43e2-9f3c-f8d5c93dd9e4",
-  "title": "Hits, misses and hidden gems - the games that made 2026",
-  "title_normalized": "hits misses and hidden gems the games that made 2026",
+  "title": "The games that made 2026 and the ones you might have missed",
+  "title_normalized": "the games that made 2026 and the ones you might have missed",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro",
   "original_url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
   "url_hash": "100ea425b0ca7c7bfce85a4560ae4b979833d865035cc6c1e389ee9c19a9a222",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "e3247219309bba533f257cee0f4cbd69b381dcbc9e00d79ca88b49c4a2f7aa33",
+  "content_hash": "c1d5a85b9998d5f479aa29554155816200e59c688da65bf4e2e20e7855642b46",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "3fd79a41-cfd9-59a6-bfc2-df49735624dc",
   "first_seen_at": "2026-12-06T02:24:03.271Z",
   "last_seen_at": "2026-12-06T02:24:03.271Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-06T12:03:01.658Z",
   "created_at": "2026-12-06T02:24:03.271Z",
-  "updated_at": "2026-12-06T02:24:03.271Z"
+  "updated_at": "2026-12-06T12:03:01.658Z"
 }

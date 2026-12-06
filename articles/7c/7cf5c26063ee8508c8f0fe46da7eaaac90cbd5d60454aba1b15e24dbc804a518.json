@@ -1,7 +1,7 @@
 {
   "id": "e604b49f-8079-4bb7-80a1-ca1d444bf739",
-  "title": "Chefe militar alemão chama mísseis russos de \"ataque\"",
-  "title_normalized": "chefe militar alemao chama misseis russos de ataque",
+  "title": "Chefe militar alemão classifica mísseis russos de “ataque”",
+  "title_normalized": "chefe militar alemao classifica misseis russos de ataque",
   "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUUFMYTRoOEt1a1ZQZDZPd0pLUkJyTWRoU3pJRmNFamhFOG5rUnAteDJVZ1ROUHF2SnhEY0thb0s0V2FUVXU1SkZYaWRja2xFTTVBOXFFRmxNbXhtX2Zqd1gtSUNzenJCUjNCT1h4eDBvNGN1ZFBka1czcFBfMGxZWFVWOTNlZlNtVXg1cjVJcGRXajhmLXc?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUUFMYTRoOEt1a1ZQZDZPd0pLUkJyTWRoU3pJRmNFamhFOG5rUnAteDJVZ1ROUHF2SnhEY0thb0s0V2FUVXU1SkZYaWRja2xFTTVBOXFFRmxNbXhtX2Zqd1gtSUNzenJCUjNCT1h4eDBvNGN1ZFBka1czcFBfMGxZWFVWOTNlZlNtVXg1cjVJcGRXajhmLXc?oc=5",
   "url_hash": "7cf5c26063ee8508c8f0fe46da7eaaac90cbd5d60454aba1b15e24dbc804a518",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "314ef659d22e3260a3f84e273c4db06e07c90df604c1771dece6749030406cf0",
+  "content_hash": "0974ec05340e6b3371ce6f3cee265be9078455901453629b2297e21936ba2ffe",
   "first_collector": "googleNews",
   "first_query_key": "con-pt",
   "first_run_id": "3fd79a41-cfd9-59a6-bfc2-df49735624dc",
   "first_seen_at": "2026-12-06T02:24:02.624Z",
   "last_seen_at": "2026-12-06T02:24:02.624Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-06T12:03:01.426Z",
   "created_at": "2026-12-06T02:24:02.624Z",
-  "updated_at": "2026-12-06T02:24:02.624Z"
+  "updated_at": "2026-12-06T12:03:01.426Z"
 }

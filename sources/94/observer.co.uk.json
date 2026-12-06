@@ -1,0 +1,24 @@
+{
+  "id": "84d5cc4f-0ae0-42b6-8bb7-9d4cb08caada",
+  "name": "The Observer",
+  "domain": "observer.co.uk",
+  "base_url": "https://observer.co.uk/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "9121dc88-a704-5e7c-a221-be56c56fceb4"
+  },
+  "created_at": "2026-12-06T12:03:01.230Z",
+  "updated_at": "2026-12-06T12:03:01.230Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "91e910f5-c027-4b4f-9eb5-ec33c624cf2b",
+  "name": "KWWL",
+  "domain": "kwwl.com",
+  "base_url": "https://kwwl.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "9121dc88-a704-5e7c-a221-be56c56fceb4"
+  },
+  "created_at": "2026-12-06T12:03:01.267Z",
+  "updated_at": "2026-12-06T12:03:01.267Z"
+}

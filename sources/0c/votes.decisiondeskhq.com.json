@@ -1,0 +1,24 @@
+{
+  "id": "77dfaaf1-fabc-4910-b4a0-73d7fa245e97",
+  "name": "Decision Desk HQ",
+  "domain": "votes.decisiondeskhq.com",
+  "base_url": "https://votes.decisiondeskhq.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "9121dc88-a704-5e7c-a221-be56c56fceb4"
+  },
+  "created_at": "2026-12-06T12:03:01.181Z",
+  "updated_at": "2026-12-06T12:03:01.181Z"
+}
