@@ -1,7 +1,7 @@
 {
   "id": "3c08e06d-d6d9-4271-8408-752334587fad",
-  "title": "Americans are already buying less food, yet grocery bills could go up anyways",
-  "title_normalized": "americans are already buying less food yet grocery bills could go up anyways",
+  "title": "Americans are already buying less food, yet grocery bills could go up anyway",
+  "title_normalized": "americans are already buying less food yet grocery bills could go up anyway",
   "canonical_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VSUVYY3dBYU1qY2tvcWdMWU5yNEZlVEJrS19GTHkyYnBGeFMxXy03MkNfbV91QWNDVDRPd1VuWXo0T0VpUDVBQUFHX3Zqc0pSSTB6VkRUVkhzOE9YWWZjaWItVWRPSGs1YkF2N1VHRnhmb1RDcnpuTQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VSUVYY3dBYU1qY2tvcWdMWU5yNEZlVEJrS19GTHkyYnBGeFMxXy03MkNfbV91QWNDVDRPd1VuWXo0T0VpUDVBQUFHX3Zqc0pSSTB6VkRUVkhzOE9YWWZjaWItVWRPSGs1YkF2N1VHRnhmb1RDcnpuTQ?oc=5",
   "url_hash": "39fa4f9bfc858cc809a3b7f8cf741480e05b240954b0184bd5783824414180e2",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "4a204c2c285ae20b0ab47e3018493c35ebe0d145cc4834d5440583af7dc78201",
+  "content_hash": "41b99080414aac5dbcd353b8ce51360d8d584f4f2ec675f3d068d43ed3e2e42d",
   "first_collector": "googleNews",
   "first_query_key": "eco-en",
   "first_run_id": "f4da56be-26a3-51c4-ae7d-0fc07cade4f9",
   "first_seen_at": "2026-12-05T20:36:03.887Z",
-  "last_seen_at": "2026-12-05T20:36:03.887Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-06T02:24:02.416Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-06T02:24:02.416Z",
   "created_at": "2026-12-05T20:36:03.887Z",
-  "updated_at": "2026-12-05T20:36:03.887Z"
+  "updated_at": "2026-12-06T02:24:02.416Z"
 }

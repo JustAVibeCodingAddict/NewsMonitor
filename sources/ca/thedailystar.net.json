@@ -1,0 +1,24 @@
+{
+  "id": "53a5b222-2d91-4f52-9823-58aad6f5b6eb",
+  "name": "thedailystar.net",
+  "domain": "thedailystar.net",
+  "base_url": "https://thedailystar.net/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "BD",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "amb-en",
+    "run_id": "3fd79a41-cfd9-59a6-bfc2-df49735624dc"
+  },
+  "created_at": "2026-12-06T02:24:01.991Z",
+  "updated_at": "2026-12-06T02:24:01.991Z"
+}

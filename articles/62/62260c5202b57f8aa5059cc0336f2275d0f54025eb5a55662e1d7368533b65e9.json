@@ -1,7 +1,7 @@
 {
   "id": "2ffae619-1ed3-4347-8c18-6b38ba36d400",
-  "title": "Túnel de acesso ao Estoril fica alagado com a chuva e é interditado em Taubaté, SP",
-  "title_normalized": "tunel de acesso ao estoril fica alagado com a chuva e e interditado em taubate sp",
+  "title": "Túnel de acesso ao Estoril fica alagado com a chuva e é interditado por 3h30 em Taubaté, SP",
+  "title_normalized": "tunel de acesso ao estoril fica alagado com a chuva e e interditado por 3h30 em taubate sp",
   "canonical_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRVl6OERYNU15OEZNaGliM1NYSGU3MHZpUTNIelpNTjJvUkNoZVVFMURXMTV2elBLMTNjLXRDbHJrbWlNZ0pZU0pIQXBtdVhITHF3MWtOY0lneGxkdVVVX08zNUpIeGN4dU9UeHBteDhiczJBOTMxVkh4ZGlkN3BzM2hoNEY1R2lPY3pfd216T1BGcHUzLXE2MUMzbWRXTDItVVBaUm9jREY1WWhzal9rZnU2aEFlWDdXM0NWOXFJdVAwcTFHREprN0dyS2FXanZLb2hnTkhLVmlKZmtJeGhzcGRic21TZFQ40gH3AUFVX3lxTE5MRDN2WkRCbGtqV1hMaTFHdGNwWWp0TzFZMWdTSHo0eWk2NWs5MkVGLU10bUJkX1dwODhBNnV6a0g1M2ZiU2JkSTB0d1p4bFVhVFRaRi1YZnE3RC1HVWtOZlhDV2lQSzZmaE53ajloWFZqNUJZREJSbWFheC1fdDE4Y1VUQWk3MzdPMWV1ejQtakRmU1RHNkxtSlluUUE2NFN0UF9tWkZvbk14RHlKLWVBbWp5WFktT1kyb0NaOGNoaWtjRTdScEZmUmlxX3QyN1JPLUFGOWI2U3lob1IzMXdfUVBQWjNkNG1KZHgzSk9oOVlHXzJNRGc?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRVl6OERYNU15OEZNaGliM1NYSGU3MHZpUTNIelpNTjJvUkNoZVVFMURXMTV2elBLMTNjLXRDbHJrbWlNZ0pZU0pIQXBtdVhITHF3MWtOY0lneGxkdVVVX08zNUpIeGN4dU9UeHBteDhiczJBOTMxVkh4ZGlkN3BzM2hoNEY1R2lPY3pfd216T1BGcHUzLXE2MUMzbWRXTDItVVBaUm9jREY1WWhzal9rZnU2aEFlWDdXM0NWOXFJdVAwcTFHREprN0dyS2FXanZLb2hnTkhLVmlKZmtJeGhzcGRic21TZFQ40gH3AUFVX3lxTE5MRDN2WkRCbGtqV1hMaTFHdGNwWWp0TzFZMWdTSHo0eWk2NWs5MkVGLU10bUJkX1dwODhBNnV6a0g1M2ZiU2JkSTB0d1p4bFVhVFRaRi1YZnE3RC1HVWtOZlhDV2lQSzZmaE53ajloWFZqNUJZREJSbWFheC1fdDE4Y1VUQWk3MzdPMWV1ejQtakRmU1RHNkxtSlluUUE2NFN0UF9tWkZvbk14RHlKLWVBbWp5WFktT1kyb0NaOGNoaWtjRTdScEZmUmlxX3QyN1JPLUFGOWI2U3lob1IzMXdfUVBQWjNkNG1KZHgzSk9oOVlHXzJNRGc?oc=5",
   "url_hash": "62260c5202b57f8aa5059cc0336f2275d0f54025eb5a55662e1d7368533b65e9",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "1a775b63d22c0efea35a323f5d2fc96efe82e55536c4bdf910371896c57f3094",
+  "content_hash": "361ea29f34c19b33f01aafa0f88f51611933f7ee90c10a9f4ea1b1f68fa7e34c",
   "first_collector": "googleNews",
   "first_query_key": "des-pt",
   "first_run_id": "f4da56be-26a3-51c4-ae7d-0fc07cade4f9",
   "first_seen_at": "2026-12-05T20:36:04.259Z",
-  "last_seen_at": "2026-12-05T20:36:04.259Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-06T02:24:03.002Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-06T02:24:03.002Z",
   "created_at": "2026-12-05T20:36:04.259Z",
-  "updated_at": "2026-12-05T20:36:04.259Z"
+  "updated_at": "2026-12-06T02:24:03.002Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "1b2aa36a-32a3-47c6-8efd-3096896b5a03",
-  "title": "Live - US rescues F-16 pilot off Oman, Trump warns Iran of strikes without lasting deal",
-  "title_normalized": "live us rescues f 16 pilot off oman trump warns iran of strikes without lasting deal",
+  "title": "Live - Iran FM defends attacks on Arab states, threatens renewed crackdown at home",
+  "title_normalized": "live iran fm defends attacks on arab states threatens renewed crackdown at home",
   "canonical_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOUkhuY2R6MHFwY3hNU0pyVGRmbFU1VjF6Rk1UTjcxMnV1d0RZSDIyV3BwalA1Wmo3aGxUS1Axd3lsdEUwTUpfYmcxM1NpcUxiQWxGZE5UUzhfZVpWZ1E?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOUkhuY2R6MHFwY3hNU0pyVGRmbFU1VjF6Rk1UTjcxMnV1d0RZSDIyV3BwalA1Wmo3aGxUS1Axd3lsdEUwTUpfYmcxM1NpcUxiQWxGZE5UUzhfZVpWZ1E?oc=5",
   "url_hash": "6cef234d81024e39ed05c7f6e7501110a44f8f5775dcd2c944c4a5de8c36dd8e",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "a2b76648c4504d90053e68503ad2b84b614b61fe5a9bea9eb68bbd200647e783",
+  "content_hash": "9ddc194312965dd145689d2a9b51584bcf24f86b3512d92b45f6b804dcf82cb9",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "9a95af36-f464-5bdb-b7a7-5ff3817779e8",
   "first_seen_at": "2026-12-05T12:05:24.650Z",
-  "last_seen_at": "2026-12-05T12:05:24.650Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-06T02:24:02.624Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-06T02:24:02.624Z",
   "created_at": "2026-12-05T12:05:24.650Z",
-  "updated_at": "2026-12-05T12:05:24.650Z"
+  "updated_at": "2026-12-06T02:24:02.624Z"
 }

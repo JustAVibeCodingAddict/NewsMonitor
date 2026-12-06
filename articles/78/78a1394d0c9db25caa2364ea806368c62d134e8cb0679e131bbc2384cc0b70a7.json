@@ -1,7 +1,7 @@
 {
   "id": "33ad8857-2d34-4f6b-b078-ec022414571a",
-  "title": "Weekend storm threatens tornadoes in the South and heavy snow in the Rockies",
-  "title_normalized": "weekend storm threatens tornadoes in the south and heavy snow in the rockies",
+  "title": "Tornadoes reported in southern Plains as storm also threatens heavy snow in the Rockies",
+  "title_normalized": "tornadoes reported in southern plains as storm also threatens heavy snow in the rockies",
   "canonical_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMDMzY0xxZkktYUt3ZTlIM1dHNEVwMnNLN2tJT2NrVnIzNm9Nc0w1ZEVqRmpaSFpISnZlWUJ1NmNHZ2JXdFAxZnZEY1hWdWhkVHAtTllIcE1LRlc2WEN3MW9WOWNaUzJ5VTZ4QS1nTm5BN2h2RGw4RDM2M3lOSWVIVG83by1tOEZMZExtUzZ3NEFISHcxaFpvZVk2ajYtZWtpbmIyeXJyNGVLcjFS?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMDMzY0xxZkktYUt3ZTlIM1dHNEVwMnNLN2tJT2NrVnIzNm9Nc0w1ZEVqRmpaSFpISnZlWUJ1NmNHZ2JXdFAxZnZEY1hWdWhkVHAtTllIcE1LRlc2WEN3MW9WOWNaUzJ5VTZ4QS1nTm5BN2h2RGw4RDM2M3lOSWVIVG83by1tOEZMZExtUzZ3NEFISHcxaFpvZVk2ajYtZWtpbmIyeXJyNGVLcjFS?oc=5",
   "url_hash": "78a1394d0c9db25caa2364ea806368c62d134e8cb0679e131bbc2384cc0b70a7",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "18c2a116475a7fba2e00b3f8727ff6be1218306d697ced8cb67c25c304613cd1",
+  "content_hash": "c45a8827cb232cbe3a5e90d1a0755383cd0fc04762e6a374ae0c95699035c7f9",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "f4da56be-26a3-51c4-ae7d-0fc07cade4f9",
   "first_seen_at": "2026-12-05T20:36:04.259Z",
-  "last_seen_at": "2026-12-05T20:36:04.259Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-06T02:24:03.002Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-06T02:24:03.002Z",
   "created_at": "2026-12-05T20:36:04.259Z",
-  "updated_at": "2026-12-05T20:36:04.259Z"
+  "updated_at": "2026-12-06T02:24:03.002Z"
 }

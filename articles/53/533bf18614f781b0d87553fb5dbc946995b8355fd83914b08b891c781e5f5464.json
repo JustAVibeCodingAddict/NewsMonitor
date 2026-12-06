@@ -1,7 +1,7 @@
 {
   "id": "6de8d348-3c7f-4b30-8f9e-6cb7503fe9e8",
-  "title": "US executes Fort Hood gunman Nidal Hasan by firing squad",
-  "title_normalized": "us executes fort hood gunman nidal hasan by firing squad",
+  "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+  "title_normalized": "us army executes fort hood gunman nidal hasan by firing squad",
   "canonical_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY0UzQU02ZHpvNW52VnpvbUpnTWlyOXV6S3NKYTFEc01jVGtCZ3NzQU1oSlp5eHdsRVRuclVTRVJranQ2NXN1Yy1VejA4Y3JObTRFazRNR2tuYlJ5a3A2WHFibFZfeFI3QjdxamVhTzhiTy1oaHFKdk1uQnJGUkJBc1BYZm00US00OHd0SV96U0JmTF80TFlQamE4Z24tZ9IBowFBVV95cUxNVWlzU0xJV3hIT2JRX1AzNkhLa0wyR0VSOWhxeEVOLWl0OWxTOXpCdVhndXhlcGhLUEhud3BQWUNvM005OXR6RmpmTWdkZ1dZVnhlRWpYbm5FbnlhT1pQbHh0dEVad2szazlRM2FQLWhyZ0xXci1HQllubTJBWE84bDJVWEtid0l5R0U0WFo1NDl0X1hrUnJRTFpZWUdOdzhmaEFn?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY0UzQU02ZHpvNW52VnpvbUpnTWlyOXV6S3NKYTFEc01jVGtCZ3NzQU1oSlp5eHdsRVRuclVTRVJranQ2NXN1Yy1VejA4Y3JObTRFazRNR2tuYlJ5a3A2WHFibFZfeFI3QjdxamVhTzhiTy1oaHFKdk1uQnJGUkJBc1BYZm00US00OHd0SV96U0JmTF80TFlQamE4Z24tZ9IBowFBVV95cUxNVWlzU0xJV3hIT2JRX1AzNkhLa0wyR0VSOWhxeEVOLWl0OWxTOXpCdVhndXhlcGhLUEhud3BQWUNvM005OXR6RmpmTWdkZ1dZVnhlRWpYbm5FbnlhT1pQbHh0dEVad2szazlRM2FQLWhyZ0xXci1HQllubTJBWE84bDJVWEtid0l5R0U0WFo1NDl0X1hrUnJRTFpZWUdOdzhmaEFn?oc=5",
   "url_hash": "533bf18614f781b0d87553fb5dbc946995b8355fd83914b08b891c781e5f5464",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "381be6e13888d7ef9960ec3d53e2099e273fc838cbcdbf51257da2442bf58cb2",
+  "content_hash": "97c495cd3cc9694730cf272ee7a469389b392fe0f84fd2b0854432b61426fe6a",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "f4da56be-26a3-51c4-ae7d-0fc07cade4f9",
   "first_seen_at": "2026-12-05T20:36:04.008Z",
-  "last_seen_at": "2026-12-05T20:36:04.008Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-06T02:24:02.624Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-06T02:24:02.624Z",
   "created_at": "2026-12-05T20:36:04.008Z",
-  "updated_at": "2026-12-05T20:36:04.008Z"
+  "updated_at": "2026-12-06T02:24:02.624Z"
 }

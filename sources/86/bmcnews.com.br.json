@@ -1,0 +1,24 @@
+{
+  "id": "aa84c593-7fe2-44b3-8760-33d8a15b1326",
+  "name": "BM&C",
+  "domain": "bmcnews.com.br",
+  "base_url": "https://bmcnews.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-pt",
+    "run_id": "3fd79a41-cfd9-59a6-bfc2-df49735624dc"
+  },
+  "created_at": "2026-12-06T02:24:02.093Z",
+  "updated_at": "2026-12-06T02:24:02.093Z"
+}

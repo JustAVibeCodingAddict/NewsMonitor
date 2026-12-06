@@ -1,0 +1,24 @@
+{
+  "id": "f7ef8cda-1cbb-42f0-b78e-67d4a03a5e69",
+  "name": "National Press Club (DC)",
+  "domain": "press.org",
+  "base_url": "https://press.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "3fd79a41-cfd9-59a6-bfc2-df49735624dc"
+  },
+  "created_at": "2026-12-06T02:24:02.031Z",
+  "updated_at": "2026-12-06T02:24:02.031Z"
+}

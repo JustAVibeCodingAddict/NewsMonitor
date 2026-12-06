@@ -1,0 +1,24 @@
+{
+  "id": "5b308f7c-8a36-43f0-bf9e-9dee25eaa25c",
+  "name": "navhindtimes.in",
+  "domain": "navhindtimes.in",
+  "base_url": "https://navhindtimes.in/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "IN",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "amb-en",
+    "run_id": "3fd79a41-cfd9-59a6-bfc2-df49735624dc"
+  },
+  "created_at": "2026-12-06T02:24:01.984Z",
+  "updated_at": "2026-12-06T02:24:01.984Z"
+}

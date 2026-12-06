@@ -1,0 +1,24 @@
+{
+  "id": "b994e125-d390-42f0-90eb-984beb65df58",
+  "name": "an17.com",
+  "domain": "an17.com",
+  "base_url": "https://an17.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "3fd79a41-cfd9-59a6-bfc2-df49735624dc"
+  },
+  "created_at": "2026-12-06T02:24:02.178Z",
+  "updated_at": "2026-12-06T02:24:02.178Z"
+}

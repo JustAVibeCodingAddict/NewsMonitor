@@ -1,0 +1,24 @@
+{
+  "id": "4d66298e-4b4a-4708-b679-ec30639ce596",
+  "name": "aol.co.uk",
+  "domain": "aol.co.uk",
+  "base_url": "https://aol.co.uk/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "GB",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "amb-en",
+    "run_id": "3fd79a41-cfd9-59a6-bfc2-df49735624dc"
+  },
+  "created_at": "2026-12-06T02:24:01.986Z",
+  "updated_at": "2026-12-06T02:24:01.986Z"
+}

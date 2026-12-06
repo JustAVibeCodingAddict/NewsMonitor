@@ -1,0 +1,24 @@
+{
+  "id": "a4c1a052-4e80-4528-856b-cd9e16f31217",
+  "name": "Portal Mazé Mourão",
+  "domain": "portalmazemourao.com.br",
+  "base_url": "https://portalmazemourao.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-pt",
+    "run_id": "3fd79a41-cfd9-59a6-bfc2-df49735624dc"
+  },
+  "created_at": "2026-12-06T02:24:02.075Z",
+  "updated_at": "2026-12-06T02:24:02.075Z"
+}
