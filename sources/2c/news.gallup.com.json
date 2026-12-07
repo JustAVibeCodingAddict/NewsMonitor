@@ -1,0 +1,24 @@
+{
+  "id": "7b4a804f-098d-445f-bee9-b31a8d24ccea",
+  "name": "Gallup News",
+  "domain": "news.gallup.com",
+  "base_url": "https://news.gallup.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "con-en",
+    "run_id": "14f8b1ef-0561-5fb2-bec4-f3768453f64c"
+  },
+  "created_at": "2026-12-07T13:38:54.226Z",
+  "updated_at": "2026-12-07T13:38:54.226Z"
+}

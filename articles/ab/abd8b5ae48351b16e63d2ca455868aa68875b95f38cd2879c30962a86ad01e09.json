@@ -1,7 +1,7 @@
 {
   "id": "aa1338db-889b-4d3c-9a02-f4898ecd8b35",
-  "title": "Hospital bosses given one month to draw up plans to end corridor care",
-  "title_normalized": "hospital bosses given one month to draw up plans to end corridor care",
+  "title": "Hospitals given two years to eradicate corridor care",
+  "title_normalized": "hospitals given two years to eradicate corridor care",
   "canonical_url": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo",
   "original_url": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
   "url_hash": "abd8b5ae48351b16e63d2ca455868aa68875b95f38cd2879c30962a86ad01e09",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "742e6fe875d64c73083d06fc7cbe18f4bdae9746e045f3b62be808ceff9d8c97",
+  "content_hash": "9598b3c2906a7ee38143e388da1957cf5ebf577e792316bf9c3aca30cc1e19f6",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "e763095b-6dbc-53cd-884b-8b48775ffc68",
   "first_seen_at": "2026-12-07T02:37:12.926Z",
   "last_seen_at": "2026-12-07T02:37:12.926Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-07T13:38:55.067Z",
   "created_at": "2026-12-07T02:37:12.926Z",
-  "updated_at": "2026-12-07T02:37:12.926Z"
+  "updated_at": "2026-12-07T13:38:55.067Z"
 }

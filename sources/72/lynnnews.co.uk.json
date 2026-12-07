@@ -1,0 +1,24 @@
+{
+  "id": "96438421-d306-47c5-8634-6b14ed3f11f2",
+  "name": "lynnnews.co.uk",
+  "domain": "lynnnews.co.uk",
+  "base_url": "https://lynnnews.co.uk/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "GB",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "sau-en",
+    "run_id": "14f8b1ef-0561-5fb2-bec4-f3768453f64c"
+  },
+  "created_at": "2026-12-07T13:38:53.990Z",
+  "updated_at": "2026-12-07T13:38:53.990Z"
+}

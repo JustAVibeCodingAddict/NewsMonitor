@@ -1,0 +1,24 @@
+{
+  "id": "60da51d2-af32-446f-956a-5b156bcf1222",
+  "name": "Folha MS",
+  "domain": "folhams.com.br",
+  "base_url": "https://folhams.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-pt",
+    "run_id": "14f8b1ef-0561-5fb2-bec4-f3768453f64c"
+  },
+  "created_at": "2026-12-07T13:38:54.245Z",
+  "updated_at": "2026-12-07T13:38:54.245Z"
+}

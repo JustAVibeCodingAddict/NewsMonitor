@@ -1,0 +1,99 @@
+{
+  "id": "14f8b1ef-0561-5fb2-bec4-f3768453f64c",
+  "workflow_name": "collect",
+  "trigger_type": "scheduled",
+  "status": "partial",
+  "started_at": "2026-12-07T13:37:02.348Z",
+  "finished_at": "2026-12-07T13:38:55.258Z",
+  "duration_ms": 112910,
+  "summary": {
+    "collect": {
+      "collectors": {
+        "gdelt": {
+          "status": "partial",
+          "documents_received": 192,
+          "documents_valid": 192,
+          "documents_invalid": 0,
+          "articles_inserted": 190,
+          "articles_updated": 0,
+          "articles_changed": 0,
+          "sources_created": 82
+        },
+        "googleNews": {
+          "status": "succeeded",
+          "documents_received": 2365,
+          "documents_valid": 1742,
+          "documents_invalid": 623,
+          "articles_inserted": 1452,
+          "articles_updated": 32,
+          "articles_changed": 9,
+          "sources_created": 118
+        },
+        "rss": {
+          "status": "succeeded",
+          "documents_received": 508,
+          "documents_valid": 471,
+          "documents_invalid": 0,
+          "articles_inserted": 309,
+          "articles_updated": 7,
+          "articles_changed": 6,
+          "sources_created": 0
+        },
+        "officialSources": {
+          "status": "succeeded",
+          "documents_received": 65,
+          "documents_valid": 55,
+          "documents_invalid": 0,
+          "articles_inserted": 22,
+          "articles_updated": 0,
+          "articles_changed": 0,
+          "sources_created": 0
+        }
+      },
+      "invalid_examples": [
+        {
+          "collector": "googleNews",
+          "reason": "candidate_limit",
+          "host": "news.google.com"
+        },
+        {
+          "collector": "googleNews",
+          "reason": "candidate_limit",
+          "host": "news.google.com"
+        },
+        {
+          "collector": "googleNews",
+          "reason": "candidate_limit",
+          "host": "news.google.com"
+        },
+        {
+          "collector": "googleNews",
+          "reason": "candidate_limit",
+          "host": "news.google.com"
+        },
+        {
+          "collector": "googleNews",
+          "reason": "candidate_limit",
+          "host": "news.google.com"
+        }
+      ],
+      "dry_run": false,
+      "schedule": {
+        "cron": "22 * * * *",
+        "planned_at": "2026-12-07T13:22:00.000Z",
+        "delay_minutes": 15
+      }
+    },
+    "metrics": {
+      "collectors": 4,
+      "documents_valid": 2460,
+      "articles_inserted": 1973,
+      "sources_created": 200,
+      "seeds_created": 0,
+      "candidates_dropped_limit": 623
+    }
+  },
+  "error_summary": null,
+  "external_run_id": "github-actions:47832448974:1:collect",
+  "created_at": "2026-12-07T13:37:02.348Z"
+}

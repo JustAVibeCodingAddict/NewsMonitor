@@ -1,0 +1,24 @@
+{
+  "id": "d389e77d-22f3-4700-ad2e-e4e594169727",
+  "name": "radiocom.org.br",
+  "domain": "radiocom.org.br",
+  "base_url": "https://radiocom.org.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-pt",
+    "run_id": "14f8b1ef-0561-5fb2-bec4-f3768453f64c"
+  },
+  "created_at": "2026-12-07T13:38:54.130Z",
+  "updated_at": "2026-12-07T13:38:54.130Z"
+}

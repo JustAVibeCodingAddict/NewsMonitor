@@ -1,0 +1,24 @@
+{
+  "id": "dfba92e5-499e-416f-b8e1-18b1b6082748",
+  "name": "executivedigest.sapo.pt",
+  "domain": "executivedigest.sapo.pt",
+  "base_url": "https://executivedigest.sapo.pt/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "soc-pt-gdelt",
+    "run_id": "14f8b1ef-0561-5fb2-bec4-f3768453f64c"
+  },
+  "created_at": "2026-12-07T13:38:53.956Z",
+  "updated_at": "2026-12-07T13:38:53.956Z"
+}

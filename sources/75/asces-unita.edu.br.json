@@ -1,0 +1,24 @@
+{
+  "id": "b3d3dcea-724b-4e48-a5a3-48eb70d68c25",
+  "name": "Asces-Unita",
+  "domain": "asces-unita.edu.br",
+  "base_url": "https://asces-unita.edu.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-pt",
+    "run_id": "14f8b1ef-0561-5fb2-bec4-f3768453f64c"
+  },
+  "created_at": "2026-12-07T13:38:54.179Z",
+  "updated_at": "2026-12-07T13:38:54.179Z"
+}

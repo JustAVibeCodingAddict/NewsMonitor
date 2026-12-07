@@ -1,0 +1,24 @@
+{
+  "id": "8bbc41ba-5fae-4796-9153-a621b47fe95e",
+  "name": "DIAP - Departamento Intersindical de Assessoria Parlamentar",
+  "domain": "diap.org.br",
+  "base_url": "https://diap.org.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-pt",
+    "run_id": "14f8b1ef-0561-5fb2-bec4-f3768453f64c"
+  },
+  "created_at": "2026-12-07T13:38:54.123Z",
+  "updated_at": "2026-12-07T13:38:54.123Z"
+}

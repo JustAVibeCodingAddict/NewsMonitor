@@ -1,7 +1,7 @@
 {
   "id": "6ce84a2f-9c84-45f8-91f9-f71a4a9ea6ad",
-  "title": "Hospital bosses given one month to draw up plans to end corridor care",
-  "title_normalized": "hospital bosses given one month to draw up plans to end corridor care",
+  "title": "Hospitals given two years to eradicate 'distressing' corridor care",
+  "title_normalized": "hospitals given two years to eradicate distressing corridor care",
   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UVlp4RzRYWHpQZUVoUUYtRE41YVlleWcwMWZjZnpzcGZwVHg0b29OaURVWENBa3JZSUdULW5kN25ySkpQc1Y0dmUzclpNYnJsQlBQY1FfbXd3eVE?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UVlp4RzRYWHpQZUVoUUYtRE41YVlleWcwMWZjZnpzcGZwVHg0b29OaURVWENBa3JZSUdULW5kN25ySkpQc1Y0dmUzclpNYnJsQlBQY1FfbXd3eVE?oc=5",
   "url_hash": "41c28162559d66b586c75dab3dfe49806e84055d1813105e4c1caa291802b865",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "742e6fe875d64c73083d06fc7cbe18f4bdae9746e045f3b62be808ceff9d8c97",
+  "content_hash": "8e5751a4c75b07afb1e537f64a3095429d9e6def04aecfcda657e2c9e425f256",
   "first_collector": "googleNews",
   "first_query_key": "sau-en",
   "first_run_id": "e763095b-6dbc-53cd-884b-8b48775ffc68",
   "first_seen_at": "2026-12-07T02:37:12.633Z",
   "last_seen_at": "2026-12-07T02:37:12.633Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-07T13:38:54.775Z",
   "created_at": "2026-12-07T02:37:12.633Z",
-  "updated_at": "2026-12-07T02:37:12.633Z"
+  "updated_at": "2026-12-07T13:38:54.775Z"
 }

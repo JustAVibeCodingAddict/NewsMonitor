@@ -1,0 +1,24 @@
+{
+  "id": "34669a8b-7dfd-4e01-9862-22772f2c0dea",
+  "name": "Portal Atibaia News",
+  "domain": "portalatibaianews.com.br",
+  "base_url": "https://portalatibaianews.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-pt",
+    "run_id": "14f8b1ef-0561-5fb2-bec4-f3768453f64c"
+  },
+  "created_at": "2026-12-07T13:38:54.240Z",
+  "updated_at": "2026-12-07T13:38:54.240Z"
+}

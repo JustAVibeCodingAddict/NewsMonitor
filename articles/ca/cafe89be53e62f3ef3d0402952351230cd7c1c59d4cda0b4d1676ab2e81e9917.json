@@ -1,7 +1,7 @@
 {
   "id": "db0218c4-dbff-4d49-ac84-e2bd36b74a45",
-  "title": "Honda shares rise 2.9% after report Shikama to become president",
-  "title_normalized": "honda shares rise 2 9 after report shikama to become president",
+  "title": "Honda shares gain 2.3% after report veteran engineer Shikama to become president",
+  "title_normalized": "honda shares gain 2 3 after report veteran engineer shikama to become president",
   "canonical_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZW84M21TaDA3amJyMU5hV21vU3A1WW44aFVNcnJQNS1idzdfbEpvd2ZCUDAzZDMzdTJOTDNjdjF6RG5UQWo2LU5HRE5zNGE4XzN3cURMS0J0WHpndDYzYUhsSXFDbnh6bm15VU5WYXpfU3M5SDIxeE5lVWlRQ3ZrcUlJQ1NURzhiODRXU1ppTUtsQWFhT2xjSXlxXzZVUjJpVE9MTzllUzNlSjVqYzNfVm53Nm5SOWF5VUdnUWJFLW9aTnhVbjJBRE80Ry1ZQmM?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZW84M21TaDA3amJyMU5hV21vU3A1WW44aFVNcnJQNS1idzdfbEpvd2ZCUDAzZDMzdTJOTDNjdjF6RG5UQWo2LU5HRE5zNGE4XzN3cURMS0J0WHpndDYzYUhsSXFDbnh6bm15VU5WYXpfU3M5SDIxeE5lVWlRQ3ZrcUlJQ1NURzhiODRXU1ppTUtsQWFhT2xjSXlxXzZVUjJpVE9MTzllUzNlSjVqYzNfVm53Nm5SOWF5VUdnUWJFLW9aTnhVbjJBRE80Ry1ZQmM?oc=5",
   "url_hash": "cafe89be53e62f3ef3d0402952351230cd7c1c59d4cda0b4d1676ab2e81e9917",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "958dda063b611d3d478ab6d412e4afb741c920c248bac7846924bc949dbda608",
+  "content_hash": "0e71000f517f6f651744bf35fe60fe9ea4efbca0b61f76ba72cfc29788062e23",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "e763095b-6dbc-53cd-884b-8b48775ffc68",
   "first_seen_at": "2026-12-07T02:37:12.132Z",
   "last_seen_at": "2026-12-07T02:37:12.132Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-07T13:38:54.360Z",
   "created_at": "2026-12-07T02:37:12.132Z",
-  "updated_at": "2026-12-07T02:37:12.132Z"
+  "updated_at": "2026-12-07T13:38:54.360Z"
 }
