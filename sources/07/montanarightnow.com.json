@@ -1,0 +1,24 @@
+{
+  "id": "0f16a173-0f5a-4c74-9765-5cbf3cd8d13a",
+  "name": "Nonstop Local News Montana",
+  "domain": "montanarightnow.com",
+  "base_url": "https://montanarightnow.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "e763095b-6dbc-53cd-884b-8b48775ffc68"
+  },
+  "created_at": "2026-12-07T02:37:12.063Z",
+  "updated_at": "2026-12-07T02:37:12.063Z"
+}

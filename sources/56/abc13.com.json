@@ -1,0 +1,24 @@
+{
+  "id": "0ce6d89f-3a8b-4832-b83d-5551ce449618",
+  "name": "ABC13 Houston",
+  "domain": "abc13.com",
+  "base_url": "https://abc13.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "e763095b-6dbc-53cd-884b-8b48775ffc68"
+  },
+  "created_at": "2026-12-07T02:37:12.060Z",
+  "updated_at": "2026-12-07T02:37:12.060Z"
+}

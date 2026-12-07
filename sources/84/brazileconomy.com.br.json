@@ -1,0 +1,24 @@
+{
+  "id": "f1c6cbd4-457a-4fd3-a8f5-997f25381686",
+  "name": "brazileconomy.com.br",
+  "domain": "brazileconomy.com.br",
+  "base_url": "https://brazileconomy.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-pt",
+    "run_id": "e763095b-6dbc-53cd-884b-8b48775ffc68"
+  },
+  "created_at": "2026-12-07T02:37:11.955Z",
+  "updated_at": "2026-12-07T02:37:11.955Z"
+}

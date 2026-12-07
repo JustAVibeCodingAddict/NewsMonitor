@@ -1,0 +1,24 @@
+{
+  "id": "68b46286-63d2-4c35-b27c-544e1f6b11a7",
+  "name": "WWBT",
+  "domain": "12onyourside.com",
+  "base_url": "https://12onyourside.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "e763095b-6dbc-53cd-884b-8b48775ffc68"
+  },
+  "created_at": "2026-12-07T02:37:12.069Z",
+  "updated_at": "2026-12-07T02:37:12.069Z"
+}

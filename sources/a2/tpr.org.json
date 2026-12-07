@@ -1,0 +1,24 @@
+{
+  "id": "4d55e399-5eb5-4a55-812d-6ae67c61c3c6",
+  "name": "Texas Public Radio | TPR",
+  "domain": "tpr.org",
+  "base_url": "https://tpr.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "con-en",
+    "run_id": "e763095b-6dbc-53cd-884b-8b48775ffc68"
+  },
+  "created_at": "2026-12-07T02:37:11.995Z",
+  "updated_at": "2026-12-07T02:37:11.995Z"
+}

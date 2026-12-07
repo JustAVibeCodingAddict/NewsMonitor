@@ -1,0 +1,24 @@
+{
+  "id": "ce1c1084-7725-43a5-8263-bcbefedf8417",
+  "name": "SMH.com.au",
+  "domain": "smh.com.au",
+  "base_url": "https://smh.com.au/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "e763095b-6dbc-53cd-884b-8b48775ffc68"
+  },
+  "created_at": "2026-12-07T02:37:11.986Z",
+  "updated_at": "2026-12-07T02:37:11.986Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "bbfc44f0-4a9f-4d75-9385-b7728d6dc0b4",
-  "title": "Israeli opposition leader Gadi Eisenkot says he has formed a minority government",
-  "title_normalized": "israeli opposition leader gadi eisenkot says he has formed a minority government",
+  "title": "Israel's Gadi Eisenkot says he has formed a government as he looks to replace Netanyahu as PM",
+  "title_normalized": "israel s gadi eisenkot says he has formed a government as he looks to replace netanyahu as pm",
   "canonical_url": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
   "original_url": "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
   "url_hash": "9b296cb6c45bb659c38b800ace23d492c8fa94d1c6c2ede6a52d6920d83041b6",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "a90efdc3dac6ed9e02f95c0ca81b46055fb5bcd41a87f1dbd154fb31ac9f79e8",
+  "content_hash": "6b0b438af102f7fb860a26e1b397a9d944059e5d38129ed20a24582132944bfb",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "61910696-631c-56e8-b7ee-7e20de7b2d75",
   "first_seen_at": "2026-12-06T20:38:07.378Z",
-  "last_seen_at": "2026-12-06T20:38:07.378Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-07T02:37:12.926Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-07T02:37:12.926Z",
   "created_at": "2026-12-06T20:38:07.378Z",
-  "updated_at": "2026-12-06T20:38:07.378Z"
+  "updated_at": "2026-12-07T02:37:12.926Z"
 }

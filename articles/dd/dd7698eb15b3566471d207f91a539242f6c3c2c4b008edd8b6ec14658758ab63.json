@@ -1,7 +1,7 @@
 {
   "id": "b34ff563-a39b-4208-a043-48700e742bab",
-  "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
-  "title_normalized": "israel s eisenkot announces formation of new government to oust netanyahu latest updates",
+  "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
+  "title_normalized": "israel s eisenkot announces formation of new government to oust netanyahu as it happened",
   "canonical_url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
   "original_url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
   "url_hash": "dd7698eb15b3566471d207f91a539242f6c3c2c4b008edd8b6ec14658758ab63",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "14b52b94d01f77bbdc34f8e45df34799f9d95872a35b22101d7c868194434f9e",
+  "content_hash": "8d3f58c54780f0fc2c4dcccbcb836a0e9f889d9f53f9c065524bab1bac89277c",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "61910696-631c-56e8-b7ee-7e20de7b2d75",
   "first_seen_at": "2026-12-06T20:38:07.378Z",
-  "last_seen_at": "2026-12-06T20:38:07.378Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-07T02:37:12.926Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-07T02:37:12.926Z",
   "created_at": "2026-12-06T20:38:07.378Z",
-  "updated_at": "2026-12-06T20:38:07.378Z"
+  "updated_at": "2026-12-07T02:37:12.926Z"
 }

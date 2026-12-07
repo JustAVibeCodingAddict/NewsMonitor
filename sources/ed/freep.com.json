@@ -1,0 +1,24 @@
+{
+  "id": "d2880d0e-7a40-4210-bde9-2247c8ab12ea",
+  "name": "Detroit Free Press",
+  "domain": "freep.com",
+  "base_url": "https://freep.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "e763095b-6dbc-53cd-884b-8b48775ffc68"
+  },
+  "created_at": "2026-12-07T02:37:12.034Z",
+  "updated_at": "2026-12-07T02:37:12.034Z"
+}

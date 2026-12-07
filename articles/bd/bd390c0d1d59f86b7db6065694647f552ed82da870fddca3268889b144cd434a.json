@@ -1,7 +1,7 @@
 {
   "id": "e8532efd-7312-4f3b-8d6c-6f30b345e308",
-  "title": "Empresário impressiona ao mostrar lago durante temporal enquanto pilotava lancha: ‘Não vê mais nada’.",
-  "title_normalized": "empresario impressiona ao mostrar lago durante temporal enquanto pilotava lancha nao ve mais nada",
+  "title": "Empresário impressiona ao pilotar lancha em lago com ondas durante temporal: ‘Não vê mais nada’",
+  "title_normalized": "empresario impressiona ao pilotar lancha em lago com ondas durante temporal nao ve mais nada",
   "canonical_url": "https://g1.globo.com/go/goias/noticia/2026/12/06/empresario-impressiona-ao-mostrar-lago-durante-temporal-enquanto-pilotava-lancha-nao-ve-mais-nada.ghtml",
   "original_url": "https://g1.globo.com/go/goias/noticia/2026/12/06/empresario-impressiona-ao-mostrar-lago-durante-temporal-enquanto-pilotava-lancha-nao-ve-mais-nada.ghtml",
   "url_hash": "bd390c0d1d59f86b7db6065694647f552ed82da870fddca3268889b144cd434a",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "c7f578142b6119ea3f6f8ea7fe7d91a678151b170ced3243e300a767aac039b3",
+  "content_hash": "69dbdcb5189dba47c56582ccb921b0e7b06d7f04ea44661179992d7f50c22c41",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "61910696-631c-56e8-b7ee-7e20de7b2d75",
   "first_seen_at": "2026-12-06T20:38:07.436Z",
-  "last_seen_at": "2026-12-06T20:38:07.436Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-07T02:37:13.080Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-07T02:37:13.080Z",
   "created_at": "2026-12-06T20:38:07.436Z",
-  "updated_at": "2026-12-06T20:38:07.436Z"
+  "updated_at": "2026-12-07T02:37:13.080Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "d722f78d-e5dc-412d-af1b-7fd0e8581e7d",
-  "title": "Illinois State Police search for man who escaped from police custody in hospital",
-  "title_normalized": "illinois state police search for man who escaped from police custody in hospital",
+  "title": "Illinois State Police search for man who escaped from police custody at Stroger hospital",
+  "title_normalized": "illinois state police search for man who escaped from police custody at stroger hospital",
   "canonical_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNHJncXVTeE9Sd05fX2lseGliWjdXekxLaDQxbkdiSGdBQzlvX09XX25Oa2F2TGxyczBxd00zcDRHUUhlbTEwU25xeGxZR2s2VzZOdDJJY1c1cHpLb0NEV29hZFF4dXdHUkJ6ZDlmcTliZzQ4SEViRHMwYWFqbjRaeVpHcTNMT2hKeERYbmI4ZktxQ2ZZR0lLWGVGOGJ1RTREU2Nrag?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNHJncXVTeE9Sd05fX2lseGliWjdXekxLaDQxbkdiSGdBQzlvX09XX25Oa2F2TGxyczBxd00zcDRHUUhlbTEwU25xeGxZR2s2VzZOdDJJY1c1cHpLb0NEV29hZFF4dXdHUkJ6ZDlmcTliZzQ4SEViRHMwYWFqbjRaeVpHcTNMT2hKeERYbmI4ZktxQ2ZZR0lLWGVGOGJ1RTREU2Nrag?oc=5",
   "url_hash": "82d4f13afc8f583a38150fa9496ecf7f082e46b1bdcb0b270bcdc92df43d6a9a",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "68af044ec5a8f5995f95cd7f6975a5628e205767d5bdae352734ae979bd15a3e",
+  "content_hash": "9a7dc27375bea624ff285e20c3508af32a2b331ad7d7e885876ba45badbd36be",
   "first_collector": "googleNews",
   "first_query_key": "sau-en",
   "first_run_id": "61910696-631c-56e8-b7ee-7e20de7b2d75",
   "first_seen_at": "2026-12-06T20:38:07.182Z",
-  "last_seen_at": "2026-12-06T20:38:07.182Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-07T02:37:12.633Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-07T02:37:12.633Z",
   "created_at": "2026-12-06T20:38:07.182Z",
-  "updated_at": "2026-12-06T20:38:07.182Z"
+  "updated_at": "2026-12-07T02:37:12.633Z"
 }

@@ -1,0 +1,24 @@
+{
+  "id": "2175d08d-cee2-4f68-ade7-8178bb70072b",
+  "name": "Smartkarma",
+  "domain": "smartkarma.com",
+  "base_url": "https://smartkarma.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "e763095b-6dbc-53cd-884b-8b48775ffc68"
+  },
+  "created_at": "2026-12-07T02:37:12.017Z",
+  "updated_at": "2026-12-07T02:37:12.017Z"
+}
