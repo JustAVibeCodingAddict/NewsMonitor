@@ -1,7 +1,7 @@
 {
   "id": "7df55e6b-babb-439f-ba6b-075579dcd5e4",
-  "title": "Assista ao JAP2 desta sexta (4)",
-  "title_normalized": "assista ao jap2 desta sexta 4",
+  "title": "Assista ao JAP1 desta terça (8)",
+  "title_normalized": "assista ao jap1 desta terca 8",
   "canonical_url": "https://g1.globo.com/ap/ao-vivo/assista-ao-bom-dia-amapa-desta-sexta-4.ghtml",
   "original_url": "https://g1.globo.com/ap/ao-vivo/assista-ao-bom-dia-amapa-desta-sexta-4.ghtml",
   "url_hash": "f2b39e0f4a750db61a295e631013d43e729b3f73f20c9aceddcf6ebbe1281caf",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "c1a2faa477cbfdec6ae697b28652e372740b57ba9a12cb1bc5248ccfddbc654c",
+  "content_hash": "4719ce41ea0753a533f13008c7b4385e71705e626b0d2230e93bc8eeb7413af6",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "7ebe4ea6-4c78-545b-83df-536bad2409c1",
   "first_seen_at": "2026-12-04T11:06:27.158Z",
-  "last_seen_at": "2026-12-05T02:29:59.077Z",
-  "seen_count": 2,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-05T02:29:59.077Z",
+  "last_seen_at": "2026-12-08T15:35:19.046Z",
+  "seen_count": 3,
+  "revision_count": 2,
+  "content_changed_at": "2026-12-08T15:35:19.046Z",
   "created_at": "2026-12-04T11:06:27.158Z",
-  "updated_at": "2026-12-05T02:29:59.077Z"
+  "updated_at": "2026-12-08T15:35:19.046Z"
 }

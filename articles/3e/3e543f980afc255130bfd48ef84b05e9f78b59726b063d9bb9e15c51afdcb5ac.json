@@ -1,7 +1,7 @@
 {
   "id": "bfbd579e-7b1a-4fcf-8877-116c13fa1fe7",
-  "title": "Assista aos telejornais da TV Subaé",
-  "title_normalized": "assista aos telejornais da tv subae",
+  "title": "Assista ao Bahia Meio Dia da TV Subaé",
+  "title_normalized": "assista ao bahia meio dia da tv subae",
   "canonical_url": "https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml",
   "original_url": "https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml",
   "url_hash": "3e543f980afc255130bfd48ef84b05e9f78b59726b063d9bb9e15c51afdcb5ac",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "add56a12a484fd4961a8039a225d1d6937c03a0250208ed102d4dc56f48bcadb",
+  "content_hash": "6b3bf75c4dfe225dbbf04028951344b77afc9f3b7630b40d6e7127cd12d349dc",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "2f96f4d7-8ac5-582e-8a14-a399d4a744c7",
   "first_seen_at": "2026-12-01T23:58:26.527Z",
-  "last_seen_at": "2026-12-05T02:29:59.077Z",
-  "seen_count": 3,
-  "revision_count": 2,
-  "content_changed_at": "2026-12-05T02:29:59.077Z",
+  "last_seen_at": "2026-12-08T15:35:19.046Z",
+  "seen_count": 4,
+  "revision_count": 3,
+  "content_changed_at": "2026-12-08T15:35:19.046Z",
   "created_at": "2026-12-01T23:58:26.527Z",
-  "updated_at": "2026-12-05T02:29:59.077Z"
+  "updated_at": "2026-12-08T15:35:19.046Z"
 }

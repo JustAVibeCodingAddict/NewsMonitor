@@ -1,0 +1,24 @@
+{
+  "id": "5c3f9e64-7bcf-4ba4-a154-b8562f0fa393",
+  "name": "NovaCana",
+  "domain": "novacana.com",
+  "base_url": "https://novacana.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-pt",
+    "run_id": "11f58d3a-6942-5e54-9261-1f247d2e9ad0"
+  },
+  "created_at": "2026-12-08T15:35:17.860Z",
+  "updated_at": "2026-12-08T15:35:17.860Z"
+}

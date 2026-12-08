@@ -1,0 +1,24 @@
+{
+  "id": "dc27feff-fe0d-4c02-a546-07c802433292",
+  "name": "Observatório do Clima",
+  "domain": "oc.eco.br",
+  "base_url": "https://oc.eco.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-pt",
+    "run_id": "11f58d3a-6942-5e54-9261-1f247d2e9ad0"
+  },
+  "created_at": "2026-12-08T15:35:17.989Z",
+  "updated_at": "2026-12-08T15:35:17.989Z"
+}
