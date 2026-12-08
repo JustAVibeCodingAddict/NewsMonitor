@@ -1,0 +1,42 @@
+{
+  "id": "4109381c-b7e0-40a4-8de8-b91352bc1bc1",
+  "run_id": "01fc41c4-ddba-532b-b75a-ad81ec2d9700",
+  "collector": "officialSources",
+  "status": "partial",
+  "started_at": "2026-12-08T03:34:15.385Z",
+  "finished_at": "2026-12-08T03:34:19.571Z",
+  "duration_ms": 4186,
+  "http_requests": 5,
+  "documents_received": 55,
+  "documents_valid": 45,
+  "documents_invalid": 0,
+  "articles_inserted": 45,
+  "articles_updated": 0,
+  "articles_changed": 0,
+  "sources_created": 0,
+  "error_code": "ERR_PARSE",
+  "error_message": "1 escopo(s) com falha; primeira: Documento com DOCTYPE ou ENTITY recusado",
+  "metrics": {
+    "feeds_selected": 5,
+    "feeds_succeeded": 4,
+    "feeds_not_modified": 0,
+    "feeds_failed": 1,
+    "feeds_waiting": 0,
+    "feeds_not_started_deadline": 0,
+    "items_over_limit": 0,
+    "stale_feeds": [
+      "bcb.gov.br"
+    ],
+    "invalid_by_reason": {},
+    "out_of_window": 10,
+    "future_dates": 0,
+    "documents_over_run_limit": 0,
+    "failures": [
+      {
+        "scope_key": "source:5a7d51c7-a944-462d-971f-85f9165b5d99",
+        "code": "ERR_PARSE",
+        "message": "Documento com DOCTYPE ou ENTITY recusado"
+      }
+    ]
+  }
+}

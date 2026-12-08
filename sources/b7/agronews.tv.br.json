@@ -1,0 +1,24 @@
+{
+  "id": "d9bc7541-8c81-4d1a-8da0-5e869f505396",
+  "name": "Agronews",
+  "domain": "agronews.tv.br",
+  "base_url": "https://agronews.tv.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-pt",
+    "run_id": "01fc41c4-ddba-532b-b75a-ad81ec2d9700"
+  },
+  "created_at": "2026-12-08T03:35:24.903Z",
+  "updated_at": "2026-12-08T03:35:24.903Z"
+}

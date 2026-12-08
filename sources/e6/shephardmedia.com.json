@@ -1,0 +1,24 @@
+{
+  "id": "75dbba6f-6172-47b2-877e-7b81fc0e51ea",
+  "name": "shephardmedia.com",
+  "domain": "shephardmedia.com",
+  "base_url": "https://shephardmedia.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "GB",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "amb-en",
+    "run_id": "01fc41c4-ddba-532b-b75a-ad81ec2d9700"
+  },
+  "created_at": "2026-12-08T03:35:24.831Z",
+  "updated_at": "2026-12-08T03:35:24.831Z"
+}

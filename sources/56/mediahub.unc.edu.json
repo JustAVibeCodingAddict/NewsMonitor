@@ -1,0 +1,24 @@
+{
+  "id": "a05c17a6-a283-4340-b85a-49f361f65be5",
+  "name": "UNC Media Hub",
+  "domain": "mediahub.unc.edu",
+  "base_url": "https://mediahub.unc.edu/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-en",
+    "run_id": "01fc41c4-ddba-532b-b75a-ad81ec2d9700"
+  },
+  "created_at": "2026-12-08T03:35:24.895Z",
+  "updated_at": "2026-12-08T03:35:24.895Z"
+}

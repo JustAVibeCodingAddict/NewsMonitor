@@ -1,7 +1,7 @@
 {
   "id": "c750742c-5d00-4a6b-b8be-942157dbd07a",
-  "title": "Man Dies A Week After Subway Attack, Family Says",
-  "title_normalized": "man dies a week after subway attack family says",
+  "title": "Man Who Suffered Severe Head Injuries in Subway Attack Has Died",
+  "title_normalized": "man who suffered severe head injuries in subway attack has died",
   "canonical_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tZ0tPNHhnUkVObTA5eXoxVFBOdWtfaHcyZ2FJVC1OV19yWnZxZXFwYTM2TFBnT2Q2bnVkTnBWUUQ1b1ZsNDJzOEhObGVjR3o1V1FVcUNXLV8yeFlsUHl5VVBaYXVCSFpyM3QxaWZZZVFOZ2NaTXVF?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tZ0tPNHhnUkVObTA5eXoxVFBOdWtfaHcyZ2FJVC1OV19yWnZxZXFwYTM2TFBnT2Q2bnVkTnBWUUQ1b1ZsNDJzOEhObGVjR3o1V1FVcUNXLV8yeFlsUHl5VVBaYXVCSFpyM3QxaWZZZVFOZ2NaTXVF?oc=5",
   "url_hash": "e500f1299e401280d435d2c959fe983a8ae05092a4cf575fbc3ab1940339e9df",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "19213d4306a74bbc3f709514bd43fb2eee8f28ce151908e216e8833dbac35d75",
+  "content_hash": "a1d06b597366052d15fdb82d025c0924664b1dec5fcc55919ca071799cb67006",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "9a95af36-f464-5bdb-b7a7-5ff3817779e8",
   "first_seen_at": "2026-12-05T12:05:24.650Z",
-  "last_seen_at": "2026-12-07T02:37:12.397Z",
-  "seen_count": 3,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-08T03:35:25.262Z",
+  "seen_count": 4,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-08T03:35:25.262Z",
   "created_at": "2026-12-05T12:05:24.650Z",
-  "updated_at": "2026-12-07T02:37:12.397Z"
+  "updated_at": "2026-12-08T03:35:25.262Z"
 }
