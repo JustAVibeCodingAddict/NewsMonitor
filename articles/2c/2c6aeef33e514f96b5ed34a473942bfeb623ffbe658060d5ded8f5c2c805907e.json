@@ -1,7 +1,7 @@
 {
   "id": "35178862-8c57-40eb-a4d2-9ed523e17045",
-  "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
-  "title_normalized": "millions of people will get a 10 christmas bonus who gets it and when",
+  "title": "Are you one of the millions who will get a £10 Christmas bonus?",
+  "title_normalized": "are you one of the millions who will get a 10 christmas bonus",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo",
   "original_url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
   "url_hash": "2c6aeef33e514f96b5ed34a473942bfeb623ffbe658060d5ded8f5c2c805907e",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "8570dda05bc3d7f3a4448145debef4c6e8dd9dcf67f5b082fd358b029e0bf9b4",
+  "content_hash": "5a83df39acd09472ad7f26450dd53fead27926c3087debf690f4398fa5200a30",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "2cdb272e-6d41-5543-9e84-31b281e69347",
   "first_seen_at": "2026-12-09T01:54:58.608Z",
   "last_seen_at": "2026-12-09T01:54:58.608Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-09T14:58:41.842Z",
   "created_at": "2026-12-09T01:54:58.608Z",
-  "updated_at": "2026-12-09T01:54:58.608Z"
+  "updated_at": "2026-12-09T14:58:41.842Z"
 }

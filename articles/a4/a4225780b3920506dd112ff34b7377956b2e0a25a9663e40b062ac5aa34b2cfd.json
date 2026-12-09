@@ -1,7 +1,7 @@
 {
   "id": "9c22176c-e946-4d80-ba60-a0e8fb7093c5",
-  "title": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24",
-  "title_normalized": "afghanistan says retaliatory strikes on pakistan intelligence site killed or wounded 24",
+  "title": "Afghanistan, Pakistan say they launched strikes on each other after Barrick mine attack",
+  "title_normalized": "afghanistan pakistan say they launched strikes on each other after barrick mine attack",
   "canonical_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
   "url_hash": "a4225780b3920506dd112ff34b7377956b2e0a25a9663e40b062ac5aa34b2cfd",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "d808d9a0471375a1e2314a7157fb10924921a53a2c6c88617377a15406be35eb",
+  "content_hash": "5d706932454d538ef5e313f16ab33d71b7d27441a25aafc6198ea0a929eb7ae9",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "2cdb272e-6d41-5543-9e84-31b281e69347",
   "first_seen_at": "2026-12-09T01:54:58.065Z",
   "last_seen_at": "2026-12-09T01:54:58.065Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-09T14:58:41.292Z",
   "created_at": "2026-12-09T01:54:58.065Z",
-  "updated_at": "2026-12-09T01:54:58.065Z"
+  "updated_at": "2026-12-09T14:58:41.292Z"
 }

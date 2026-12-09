@@ -1,0 +1,24 @@
+{
+  "id": "bdb6c6bd-680f-4318-a5b6-b9afa5bee96a",
+  "name": "knoxradio",
+  "domain": "knoxradio.com",
+  "base_url": "https://knoxradio.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "7a1451aa-8553-56bf-a507-7a63d2277a36"
+  },
+  "created_at": "2026-12-09T14:58:40.925Z",
+  "updated_at": "2026-12-09T14:58:40.925Z"
+}

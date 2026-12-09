@@ -1,0 +1,24 @@
+{
+  "id": "96e03b04-4b5d-4959-9c6a-03b24be585a8",
+  "name": "UFPA – Universidade Federal do Pará",
+  "domain": "ufpa.br",
+  "base_url": "https://ufpa.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-pt",
+    "run_id": "7a1451aa-8553-56bf-a507-7a63d2277a36"
+  },
+  "created_at": "2026-12-09T14:58:40.904Z",
+  "updated_at": "2026-12-09T14:58:40.904Z"
+}

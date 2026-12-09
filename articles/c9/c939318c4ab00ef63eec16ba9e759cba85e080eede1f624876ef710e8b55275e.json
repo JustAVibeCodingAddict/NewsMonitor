@@ -1,7 +1,7 @@
 {
   "id": "02479b19-0c76-4ee3-b08c-f0b5b6fe040d",
-  "title": "Assista aos telejornais da TV Bahia",
-  "title_normalized": "assista aos telejornais da tv bahia",
+  "title": "Assista ao Bahia Meio Dia",
+  "title_normalized": "assista ao bahia meio dia",
   "canonical_url": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
   "original_url": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
   "url_hash": "c939318c4ab00ef63eec16ba9e759cba85e080eede1f624876ef710e8b55275e",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "f93543eeb1ff5b2952c7d0be4276ddecc93e55372e9959680ce314b3260881fe",
+  "content_hash": "0ac6057a9ec3ab4d0d7687be1bbec421613aa422551f0fc8790b54fa411bcf22",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "1549d147-4e18-5ff3-a94d-909b1729e06f",
   "first_seen_at": "2026-12-01T12:02:51.608Z",
   "last_seen_at": "2026-12-09T01:54:58.669Z",
   "seen_count": 7,
-  "revision_count": 5,
-  "content_changed_at": "2026-12-09T01:54:58.669Z",
+  "revision_count": 6,
+  "content_changed_at": "2026-12-09T14:58:41.900Z",
   "created_at": "2026-12-01T12:02:51.608Z",
-  "updated_at": "2026-12-09T01:54:58.669Z"
+  "updated_at": "2026-12-09T14:58:41.900Z"
 }

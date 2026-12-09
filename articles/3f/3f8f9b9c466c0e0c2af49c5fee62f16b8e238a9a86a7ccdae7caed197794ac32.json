@@ -1,7 +1,7 @@
 {
   "id": "ac9a5ae4-c470-4387-8ebf-743460f83cc0",
-  "title": "Is this really normal? More than 230 aftershocks hit L.A. area after South Bay earthquake",
-  "title_normalized": "is this really normal more than 230 aftershocks hit l a area after south bay earthquake",
+  "title": "Is this really normal? More than 230 aftershocks hit L.A. area after South Bay quake",
+  "title_normalized": "is this really normal more than 230 aftershocks hit l a area after south bay quake",
   "canonical_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSkNKWnU3dDVjUHZMSUtfRmtDSGdUaUxYdnBpdDhvaERlYVV3T0ZURVRMcnRhMXZqLWM3TnE4TmlIdC1ON1FISmtDcm83LTVqcGFybUNOWUVwMjJudFVLNEpfMzFMcjhjZ0N4VFljYWwxM29vXy1HSW1POU1kTzBJU3I0SFlQNFl0M1JTUmMzV2RubTR2OWtTTzRUaVUxbHhxN1dyandQM0lRU1EydUpyS2FhYmM1TVdEZ205dmN6alE2Zw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSkNKWnU3dDVjUHZMSUtfRmtDSGdUaUxYdnBpdDhvaERlYVV3T0ZURVRMcnRhMXZqLWM3TnE4TmlIdC1ON1FISmtDcm83LTVqcGFybUNOWUVwMjJudFVLNEpfMzFMcjhjZ0N4VFljYWwxM29vXy1HSW1POU1kTzBJU3I0SFlQNFl0M1JTUmMzV2RubTR2OWtTTzRUaVUxbHhxN1dyandQM0lRU1EydUpyS2FhYmM1TVdEZ205dmN6alE2Zw?oc=5",
   "url_hash": "3f8f9b9c466c0e0c2af49c5fee62f16b8e238a9a86a7ccdae7caed197794ac32",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "a7fc72becdc6f2af64ff90a43b558558ddbf5289e3c00d06d520ad627fabc751",
+  "content_hash": "a14e70097d9926ab3ef34d327ed0c873239c4ab77e7701b593345350c3fc6d5f",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "2cdb272e-6d41-5543-9e84-31b281e69347",
   "first_seen_at": "2026-12-09T01:54:58.320Z",
   "last_seen_at": "2026-12-09T01:54:58.320Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-09T14:58:41.628Z",
   "created_at": "2026-12-09T01:54:58.320Z",
-  "updated_at": "2026-12-09T01:54:58.320Z"
+  "updated_at": "2026-12-09T14:58:41.628Z"
 }

@@ -1,0 +1,24 @@
+{
+  "id": "54b6e607-5438-449b-858d-e02d499add1c",
+  "name": "Primeira Hora",
+  "domain": "primeirahora.com.br",
+  "base_url": "https://primeirahora.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-pt",
+    "run_id": "7a1451aa-8553-56bf-a507-7a63d2277a36"
+  },
+  "created_at": "2026-12-09T14:58:40.853Z",
+  "updated_at": "2026-12-09T14:58:40.853Z"
+}

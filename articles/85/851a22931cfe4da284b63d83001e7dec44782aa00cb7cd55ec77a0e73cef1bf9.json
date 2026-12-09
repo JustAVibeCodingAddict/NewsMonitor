@@ -1,7 +1,7 @@
 {
   "id": "3b428ed6-acd8-464c-847b-13d28da2eb6e",
-  "title": "Saudi Arabia’s iconic Kingdom Tower damaged in suspected Houthi attack",
-  "title_normalized": "saudi arabia s iconic kingdom tower damaged in suspected houthi attack",
+  "title": "Iconic Kingdom Tower skyscraper in Saudi capital damaged in Houthi attack",
+  "title_normalized": "iconic kingdom tower skyscraper in saudi capital damaged in houthi attack",
   "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHkxTGpqVU5wcEI4elBReWZjTEM1eWFaZzFiYmM3MXJWVnRUWHFGS0t6UWEwY3hmNTk4SFlURkJmWnNkbGdCSnFJNjhsSzh4Q19QTnVCaGZMOTRoNU1NWmFudTQxbG1WQVZ5NmNpdFl6OV9sYzZLcUpnYkJMT3Z4X0pkck94MkpSbDhfSWZRRDhHWUFjN3c?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHkxTGpqVU5wcEI4elBReWZjTEM1eWFaZzFiYmM3MXJWVnRUWHFGS0t6UWEwY3hmNTk4SFlURkJmWnNkbGdCSnFJNjhsSzh4Q19QTnVCaGZMOTRoNU1NWmFudTQxbG1WQVZ5NmNpdFl6OV9sYzZLcUpnYkJMT3Z4X0pkck94MkpSbDhfSWZRRDhHWUFjN3c?oc=5",
   "url_hash": "851a22931cfe4da284b63d83001e7dec44782aa00cb7cd55ec77a0e73cef1bf9",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "3716c146ccf6dd7a8ce2265c337577d9e9bb8625ba9f806b7623eff774105194",
+  "content_hash": "7b04347fde4613c92c7422d5935dd01bb8ba7fca664de72e2c29af8884929464",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "2cdb272e-6d41-5543-9e84-31b281e69347",
   "first_seen_at": "2026-12-09T01:54:58.065Z",
   "last_seen_at": "2026-12-09T01:54:58.065Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-09T14:58:41.292Z",
   "created_at": "2026-12-09T01:54:58.065Z",
-  "updated_at": "2026-12-09T01:54:58.065Z"
+  "updated_at": "2026-12-09T14:58:41.292Z"
 }

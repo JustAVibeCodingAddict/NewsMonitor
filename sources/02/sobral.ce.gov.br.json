@@ -1,0 +1,24 @@
+{
+  "id": "5af6aca6-d97e-4acd-acf7-926f6ac873d5",
+  "name": "Prefeitura de Sobral",
+  "domain": "sobral.ce.gov.br",
+  "base_url": "https://sobral.ce.gov.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-pt",
+    "run_id": "7a1451aa-8553-56bf-a507-7a63d2277a36"
+  },
+  "created_at": "2026-12-09T14:58:40.943Z",
+  "updated_at": "2026-12-09T14:58:40.943Z"
+}

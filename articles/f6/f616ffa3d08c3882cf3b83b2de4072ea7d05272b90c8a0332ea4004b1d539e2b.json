@@ -1,7 +1,7 @@
 {
   "id": "aaf2ec9f-1cc7-4076-81af-1cb78d9d608e",
-  "title": "Subway Attack Stirs a Familiar Dread Among Asian American New Yorkers",
-  "title_normalized": "subway attack stirs a familiar dread among asian american new yorkers",
+  "title": "After Subway Attack, Fear of Violence Renews Among Asian Americans",
+  "title_normalized": "after subway attack fear of violence renews among asian americans",
   "canonical_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORlNRTHBYZDJheTNVTWtjT0Z2S1YwT2x4T092c1pISzY3ZEJxekhpemdHc1dQeUR3OWlpT3VRdVNIRTdGNkNaWTdENzhIblc1M2k0eElpY3NrdDVJWnNPbFMzZ2tvS0lNTVlMRVNDLVRVcFRXQTZ4ZElVX05GYlhPWlNPZ21aajg5MlY4?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORlNRTHBYZDJheTNVTWtjT0Z2S1YwT2x4T092c1pISzY3ZEJxekhpemdHc1dQeUR3OWlpT3VRdVNIRTdGNkNaWTdENzhIblc1M2k0eElpY3NrdDVJWnNPbFMzZ2tvS0lNTVlMRVNDLVRVcFRXQTZ4ZElVX05GYlhPWlNPZ21aajg5MlY4?oc=5",
   "url_hash": "f616ffa3d08c3882cf3b83b2de4072ea7d05272b90c8a0332ea4004b1d539e2b",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "10a96b8690e1d661888e1a626aaafb7de657c13c81632452dae357619fcdaa53",
+  "content_hash": "6fb58ec5883c041c1a404a1fb0f577e7b4902a86fdfd29e5eabf3f17a5a1db0c",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "2cdb272e-6d41-5543-9e84-31b281e69347",
   "first_seen_at": "2026-12-09T01:54:58.065Z",
   "last_seen_at": "2026-12-09T01:54:58.065Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-09T14:58:41.292Z",
   "created_at": "2026-12-09T01:54:58.065Z",
-  "updated_at": "2026-12-09T01:54:58.065Z"
+  "updated_at": "2026-12-09T14:58:41.292Z"
 }

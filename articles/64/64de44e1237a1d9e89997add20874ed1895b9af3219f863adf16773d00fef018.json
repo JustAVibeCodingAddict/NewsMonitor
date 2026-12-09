@@ -1,7 +1,7 @@
 {
   "id": "96d35829-104c-43b0-93bb-04db7b402fb0",
-  "title": "Anthropic restricts new Claude AI models over hacking fears",
-  "title_normalized": "anthropic restricts new claude ai models over hacking fears",
+  "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+  "title_normalized": "anthropic tries to block claude ai from being used to crack security systems",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
   "original_url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
   "url_hash": "64de44e1237a1d9e89997add20874ed1895b9af3219f863adf16773d00fef018",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "275d8842869fef569eb363779f0122205a458c6a34ca2ecdbf3aef18b66cfe64",
+  "content_hash": "3e3682339bd70881a4dc925082335f8a60098826dfe3cfea20b9d558b4a8b752",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "2cdb272e-6d41-5543-9e84-31b281e69347",
   "first_seen_at": "2026-12-09T01:54:58.608Z",
   "last_seen_at": "2026-12-09T01:54:58.608Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-09T14:58:41.842Z",
   "created_at": "2026-12-09T01:54:58.608Z",
-  "updated_at": "2026-12-09T01:54:58.608Z"
+  "updated_at": "2026-12-09T14:58:41.842Z"
 }
