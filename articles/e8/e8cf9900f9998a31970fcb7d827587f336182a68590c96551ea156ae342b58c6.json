@@ -1,7 +1,7 @@
 {
   "id": "b19eea3d-4e25-4a8e-aca5-a1a3be6092e3",
-  "title": "Preliminary 3.0-magnitude earthquake strikes the Manhattan Beach area",
-  "title_normalized": "preliminary 3 0 magnitude earthquake strikes the manhattan beach area",
+  "title": "Preliminary 2.9-magnitude earthquake strikes the Manhattan Beach area",
+  "title_normalized": "preliminary 2 9 magnitude earthquake strikes the manhattan beach area",
   "canonical_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeFJHcmt2dVY1VjBiZmpQR3RMcThtYzJWMXlFdnlZTkVFQ25hM0Q1QkdFcV9FV25BY3VPMVhrX2UwbFhRYkh1czhZdkdReU1DdXRZdnFHTTdXazkzRlBKTmNSaTFFYnRfamR0MVcxWnM0OHU2OG9NMHRyUzRQS3ZLRDlFUUhlZkJnLUJELW40al9jYWJsQTQwS2M2RDZnUUk?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeFJHcmt2dVY1VjBiZmpQR3RMcThtYzJWMXlFdnlZTkVFQ25hM0Q1QkdFcV9FV25BY3VPMVhrX2UwbFhRYkh1czhZdkdReU1DdXRZdnFHTTdXazkzRlBKTmNSaTFFYnRfamR0MVcxWnM0OHU2OG9NMHRyUzRQS3ZLRDlFUUhlZkJnLUJELW40al9jYWJsQTQwS2M2RDZnUUk?oc=5",
   "url_hash": "e8cf9900f9998a31970fcb7d827587f336182a68590c96551ea156ae342b58c6",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "16005659b4f3c42f2012778eeca840c9947cead43ed1f0361b85c82992db0b1e",
+  "content_hash": "1f93c1334131367858cc5f1f4e839665c3d54882ff95dac1eda35b1fdff7d474",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "11f58d3a-6942-5e54-9261-1f247d2e9ad0",
   "first_seen_at": "2026-12-08T15:35:18.728Z",
-  "last_seen_at": "2026-12-08T15:35:18.728Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-09T01:54:58.320Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-09T01:54:58.320Z",
   "created_at": "2026-12-08T15:35:18.728Z",
-  "updated_at": "2026-12-08T15:35:18.728Z"
+  "updated_at": "2026-12-09T01:54:58.320Z"
 }

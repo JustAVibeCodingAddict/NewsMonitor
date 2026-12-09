@@ -1,0 +1,24 @@
+{
+  "id": "e348026e-7b61-4b7b-8cd3-b1ce2bc1b4e0",
+  "name": "CanalEnergia",
+  "domain": "canalenergia.com.br",
+  "base_url": "https://canalenergia.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-pt",
+    "run_id": "2cdb272e-6d41-5543-9e84-31b281e69347"
+  },
+  "created_at": "2026-12-09T01:54:57.685Z",
+  "updated_at": "2026-12-09T01:54:57.685Z"
+}

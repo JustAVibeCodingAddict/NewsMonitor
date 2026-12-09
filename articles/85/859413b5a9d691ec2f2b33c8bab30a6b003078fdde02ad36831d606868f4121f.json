@@ -1,7 +1,7 @@
 {
   "id": "899204ee-fba9-4b28-bf86-40d5ed9110f6",
-  "title": "Tina Brown’s Secret Society",
-  "title_normalized": "tina brown s secret society",
+  "title": "Tina Brown’s Son, and Her Secret Society of Helping Autistic Adults",
+  "title_normalized": "tina brown s son and her secret society of helping autistic adults",
   "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtTVFodFVOVWkyX0Y3eEtUNTkzNVNicG9GbkctWWZ4M1RyenlnYjNWT2RaalZQZHJkckRBTnFGMkdpeDJZSjZUakVscXp0MXVZaEwxeTdVaU9uYm1jYm9yZzdoMWxJeUtUWUZXSl9LNWREQjVxT0E?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtTVFodFVOVWkyX0Y3eEtUNTkzNVNicG9GbkctWWZ4M1RyenlnYjNWT2RaalZQZHJkckRBTnFGMkdpeDJZSjZUakVscXp0MXVZaEwxeTdVaU9uYm1jYm9yZzdoMWxJeUtUWUZXSl9LNWREQjVxT0E?oc=5",
   "url_hash": "859413b5a9d691ec2f2b33c8bab30a6b003078fdde02ad36831d606868f4121f",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "306bb1a6be37c1cd701d0c37fbc60ff0b9222cfaf0ce43c16ab5578c34e3c34b",
+  "content_hash": "7a3564a113c704d4f5b7756e91ee784695499ba353024e8202ec8417a0a56e97",
   "first_collector": "googleNews",
   "first_query_key": "soc-en",
   "first_run_id": "11f58d3a-6942-5e54-9261-1f247d2e9ad0",
   "first_seen_at": "2026-12-08T15:35:18.580Z",
-  "last_seen_at": "2026-12-08T15:35:18.580Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-09T01:54:58.204Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-09T01:54:58.204Z",
   "created_at": "2026-12-08T15:35:18.580Z",
-  "updated_at": "2026-12-08T15:35:18.580Z"
+  "updated_at": "2026-12-09T01:54:58.204Z"
 }

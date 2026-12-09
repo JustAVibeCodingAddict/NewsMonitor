@@ -1,7 +1,7 @@
 {
   "id": "cd4de3bb-a61d-4bea-833d-4e9e7454fc23",
-  "title": "US Supreme Court weighs Republican-backed Arizona voter restrictions",
-  "title_normalized": "us supreme court weighs republican backed arizona voter restrictions",
+  "title": "US Supreme Court scrutinizes Republican-backed Arizona voter restrictions",
+  "title_normalized": "us supreme court scrutinizes republican backed arizona voter restrictions",
   "canonical_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSzlqQ1Rqa3ZLSHV6UTY4UzdNSzBMUXQtaVdJZlA2N01idFVYTXRUTEl2cXVlN2ZZVjl0LTMtVDU2Yk1uM1hoM2dVWC1NSFJqWHlXd0lkVk9MaWxxMk5rRHplanZKNTIxeTd0TzJwMmZoaWdpWUw1Y01MSGxBRWFZNjF2cEZuU2VlWXNpQlJoOGFUWHhoTDVVYm5uZjdXbFN5dUJIT09lbHZyeWMyOTVHZTVYYWNoRUFuU0RCbEJ3?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSzlqQ1Rqa3ZLSHV6UTY4UzdNSzBMUXQtaVdJZlA2N01idFVYTXRUTEl2cXVlN2ZZVjl0LTMtVDU2Yk1uM1hoM2dVWC1NSFJqWHlXd0lkVk9MaWxxMk5rRHplanZKNTIxeTd0TzJwMmZoaWdpWUw1Y01MSGxBRWFZNjF2cEZuU2VlWXNpQlJoOGFUWHhoTDVVYm5uZjdXbFN5dUJIT09lbHZyeWMyOTVHZTVYYWNoRUFuU0RCbEJ3?oc=5",
   "url_hash": "71ef30052cdad01db4fcc4982a68bd78d491c1117deda808441e41dcd68bc152",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "b3b831c65b7b998460039f7427dac45eb23495230ac17a1881bdf03628f01796",
+  "content_hash": "798661f51ca8054f008673db29f9be5cc1f5496a20be0198152cec71fe5e1a93",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "11f58d3a-6942-5e54-9261-1f247d2e9ad0",
   "first_seen_at": "2026-12-08T15:35:18.172Z",
-  "last_seen_at": "2026-12-08T15:35:18.172Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-09T01:54:57.835Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-09T01:54:57.835Z",
   "created_at": "2026-12-08T15:35:18.172Z",
-  "updated_at": "2026-12-08T15:35:18.172Z"
+  "updated_at": "2026-12-09T01:54:57.835Z"
 }

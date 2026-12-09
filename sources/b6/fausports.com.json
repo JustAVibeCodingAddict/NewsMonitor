@@ -1,0 +1,24 @@
+{
+  "id": "1b67f104-b7ed-4b95-9cf3-4127775420c6",
+  "name": "Florida Atlantic University Athletics",
+  "domain": "fausports.com",
+  "base_url": "https://fausports.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "2cdb272e-6d41-5543-9e84-31b281e69347"
+  },
+  "created_at": "2026-12-09T01:54:57.768Z",
+  "updated_at": "2026-12-09T01:54:57.768Z"
+}

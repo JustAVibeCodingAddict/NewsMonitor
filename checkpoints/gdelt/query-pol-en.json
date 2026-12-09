@@ -1,14 +1,14 @@
 {
   "collector": "gdelt",
   "scope_key": "query:pol-en",
-  "last_attempt_at": "2026-12-06T12:02:48.099Z",
+  "last_attempt_at": "2026-12-09T01:53:59.892Z",
   "last_success_at": null,
   "last_item_published_at": null,
   "etag": null,
   "last_modified": null,
   "cursor": null,
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "next_eligible_at": null,
   "last_error_code": "ERR_HTTP_429",
-  "updated_at": "2026-12-06T12:02:48.099Z"
+  "updated_at": "2026-12-09T01:53:59.892Z"
 }

@@ -1,0 +1,24 @@
+{
+  "id": "8b527f3e-6001-4556-9230-1912454ebb12",
+  "name": "Prefeitura de Cabo Frio",
+  "domain": "noticias.cabofrio.rj.gov.br",
+  "base_url": "https://noticias.cabofrio.rj.gov.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-pt",
+    "run_id": "2cdb272e-6d41-5543-9e84-31b281e69347"
+  },
+  "created_at": "2026-12-09T01:54:57.755Z",
+  "updated_at": "2026-12-09T01:54:57.755Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "6dee2c09-fd33-403c-b2dc-d716f5141f56",
-  "title": "'Tenho câncer de intestino incurável aos 21 anos. Você nunca é jovem demais'",
-  "title_normalized": "tenho cancer de intestino incuravel aos 21 anos voce nunca e jovem demais",
+  "title": "'Tenho 21 anos e fui diagnosticada com um câncer incurável no intestino. Você nunca é jovem demais para ter essa doença'",
+  "title_normalized": "tenho 21 anos e fui diagnosticada com um cancer incuravel no intestino voce nunca e jovem demais para ter essa doenca",
   "canonical_url": "https://www.bbc.com/portuguese/articles/cv98xkn042e4o",
   "original_url": "https://www.bbc.com/portuguese/articles/cv98xkn042e4o?at_medium=RSS&at_campaign=rss",
   "url_hash": "9cda3c95df47ca0672663700674362091f1ef5d65fe131208d5b778b9b8401ae",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "c5a294e5816f22e8f329de34e0ac2d092db5c534fb8916b25c9de43fb08bf6e3",
+  "content_hash": "f535ef2c716c2eff8bb93b4ab4836e9790d0410f3fb1d4984f84545a6647031c",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "14f8b1ef-0561-5fb2-bec4-f3768453f64c",
   "first_seen_at": "2026-12-07T13:38:55.197Z",
-  "last_seen_at": "2026-12-08T03:35:25.780Z",
-  "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-09T01:54:58.669Z",
+  "seen_count": 3,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-09T01:54:58.669Z",
   "created_at": "2026-12-07T13:38:55.197Z",
-  "updated_at": "2026-12-08T03:35:25.780Z"
+  "updated_at": "2026-12-09T01:54:58.669Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "5c9ea5c3-6203-45e5-acbf-576a61358230",
-  "title": "‘Renting is impossible’: retirees feel the squeeze as super lags behind rent hikes",
-  "title_normalized": "renting is impossible retirees feel the squeeze as super lags behind rent hikes",
+  "title": "‘Renting is impossible’: Australian retirees feel the squeeze as super lags behind rent hikes",
+  "title_normalized": "renting is impossible australian retirees feel the squeeze as super lags behind rent hikes",
   "canonical_url": "https://www.theguardian.com/australia-news/2026/dec/09/renting-superannuation-super-rent-hikes-retirement-housing",
   "original_url": "https://www.theguardian.com/australia-news/2026/dec/09/renting-superannuation-super-rent-hikes-retirement-housing",
   "url_hash": "8013088be98a75385701ce0e01d03add42b2d5bc85965b4445de11ebacbc673d",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "24b4ba5738928e2a7b71ee0da61bf780c9ea79448b9484c7fad9764dd98bb810",
+  "content_hash": "eba32caca6ff690131215ceda89faf86cccede199de394ba39e6d7419df367e5",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "11f58d3a-6942-5e54-9261-1f247d2e9ad0",
   "first_seen_at": "2026-12-08T15:35:18.973Z",
-  "last_seen_at": "2026-12-08T15:35:18.973Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-09T01:54:58.525Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-09T01:54:58.525Z",
   "created_at": "2026-12-08T15:35:18.973Z",
-  "updated_at": "2026-12-08T15:35:18.973Z"
+  "updated_at": "2026-12-09T01:54:58.525Z"
 }

@@ -1,0 +1,24 @@
+{
+  "id": "23e8ab5e-7c45-4947-842c-ed5efc05125c",
+  "name": "The Register-Guard",
+  "domain": "registerguard.com",
+  "base_url": "https://registerguard.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "2cdb272e-6d41-5543-9e84-31b281e69347"
+  },
+  "created_at": "2026-12-09T01:54:57.704Z",
+  "updated_at": "2026-12-09T01:54:57.704Z"
+}

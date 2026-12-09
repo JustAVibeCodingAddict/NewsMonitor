@@ -1,7 +1,7 @@
 {
   "id": "66cff717-408e-43c9-99c4-740ce819618f",
-  "title": "US supreme court to weigh last-minute voter purges of suspected non-citizens",
-  "title_normalized": "us supreme court to weigh last minute voter purges of suspected non citizens",
+  "title": "US supreme court seems split on GOP voter purges of suspected non-citizens",
+  "title_normalized": "us supreme court seems split on gop voter purges of suspected non citizens",
   "canonical_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaTZ6c24zRFlXY0ZyVWpubGdnQzktQl9uWHpkdFlwSnM2MVFvV2NDckVxWWFHXzdmXzZkQW5CWVhuSnlfZ2V2N21uRXFJWkFsdm9sMGJfVEdsSG8zMDhObkhFWnNNWVVjYy1NSjBWV3lxX2o0WGwwQWlubXVaMXB2dkVhOTgyNGtFTW80anR5Mm8?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaTZ6c24zRFlXY0ZyVWpubGdnQzktQl9uWHpkdFlwSnM2MVFvV2NDckVxWWFHXzdmXzZkQW5CWVhuSnlfZ2V2N21uRXFJWkFsdm9sMGJfVEdsSG8zMDhObkhFWnNNWVVjYy1NSjBWV3lxX2o0WGwwQWlubXVaMXB2dkVhOTgyNGtFTW80anR5Mm8?oc=5",
   "url_hash": "d3d57b37341c0ec5710095d055d1b8534caee1c90731158fed7eebbab3330656",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "6d839eb0a63ccd30481a4786b48e6bca727b68d48c505eef372c4cb91b71da76",
+  "content_hash": "5c256999f73d522e032039ea4a94abe1e321ec31e7cf03eb523ec85d030278b9",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "11f58d3a-6942-5e54-9261-1f247d2e9ad0",
   "first_seen_at": "2026-12-08T15:35:18.172Z",
-  "last_seen_at": "2026-12-08T15:35:18.172Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-09T01:54:57.835Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-09T01:54:57.835Z",
   "created_at": "2026-12-08T15:35:18.172Z",
-  "updated_at": "2026-12-08T15:35:18.172Z"
+  "updated_at": "2026-12-09T01:54:57.835Z"
 }

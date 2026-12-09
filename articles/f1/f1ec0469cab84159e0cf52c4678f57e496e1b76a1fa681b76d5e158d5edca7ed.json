@@ -1,7 +1,7 @@
 {
   "id": "b9c8d330-2128-4089-a882-ac696d3020ef",
-  "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – Europe live",
-  "title_normalized": "far right takes power in german state for first time since second world war as merz warns of profound turning point europe live",
+  "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
+  "title_normalized": "far right takes power in german state for first time since second world war as merz warns of profound turning point as it happened",
   "canonical_url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
   "original_url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
   "url_hash": "f1ec0469cab84159e0cf52c4678f57e496e1b76a1fa681b76d5e158d5edca7ed",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "42655f8c6dcdf362adc5e8d5c2fd6cac6916ef77b3bc9c95fe01f1260682e5a2",
+  "content_hash": "0d425ff169d47d65853ddbab4e17453d373ad21aaed736fd51d8aa9520f32e82",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "11f58d3a-6942-5e54-9261-1f247d2e9ad0",
   "first_seen_at": "2026-12-08T15:35:18.973Z",
-  "last_seen_at": "2026-12-08T15:35:18.973Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-09T01:54:58.525Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-09T01:54:58.525Z",
   "created_at": "2026-12-08T15:35:18.973Z",
-  "updated_at": "2026-12-08T15:35:18.973Z"
+  "updated_at": "2026-12-09T01:54:58.525Z"
 }

@@ -1,0 +1,24 @@
+{
+  "id": "ef8b9613-9844-4018-80bd-3d308c34e906",
+  "name": "Associação das Emissoras de Radiodifusão do Paraná",
+  "domain": "aerp.org.br",
+  "base_url": "https://aerp.org.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-pt",
+    "run_id": "2cdb272e-6d41-5543-9e84-31b281e69347"
+  },
+  "created_at": "2026-12-09T01:54:57.735Z",
+  "updated_at": "2026-12-09T01:54:57.735Z"
+}

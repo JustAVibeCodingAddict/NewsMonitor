@@ -1,7 +1,7 @@
 {
   "id": "4efb151e-4617-42cc-84ab-fff1369a78e8",
-  "title": "Ibovespa cai pelo 6º dia seguido e dólar dispara 1,60% antes da Superquarta",
-  "title_normalized": "ibovespa cai pelo 6º dia seguido e dolar dispara 1 60 antes da superquarta",
+  "title": "Ibovespa cai pelo 6º pregão seguido e perde quase 6%; dólar fecha a R$ 5,72",
+  "title_normalized": "ibovespa cai pelo 6º pregao seguido e perde quase 6 dolar fecha a r 5 72",
   "canonical_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yeWhxQnZTR2RiSlBPSU8ybDROS00wUVd4TWRFU2J0V3RCOEpBNlFfZFVFQUp3b0tLSzZkcGhUZzRFd2otMVdSV0dwU3hfUmF5cU5rUzRVSHBuYzV3dVJzSVB1UU5nNlM4T1Vv?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yeWhxQnZTR2RiSlBPSU8ybDROS00wUVd4TWRFU2J0V3RCOEpBNlFfZFVFQUp3b0tLSzZkcGhUZzRFd2otMVdSV0dwU3hfUmF5cU5rUzRVSHBuYzV3dVJzSVB1UU5nNlM4T1Vv?oc=5",
   "url_hash": "3704d693b957598ff8db6bcf4a6cdb27b8833de33b9b240818d0af917095a4f7",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "8248a710152dc072c1e29dea9f9e5234065d7d2559ee974d86760052526ca463",
+  "content_hash": "f5df761eb102d907d6b9f2d4f4d22de31adc72b2264d08b9a9d0322199fc281c",
   "first_collector": "googleNews",
   "first_query_key": "eco-pt",
   "first_run_id": "11f58d3a-6942-5e54-9261-1f247d2e9ad0",
   "first_seen_at": "2026-12-08T15:35:18.262Z",
-  "last_seen_at": "2026-12-08T15:35:18.262Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-09T01:54:57.908Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-09T01:54:57.908Z",
   "created_at": "2026-12-08T15:35:18.262Z",
-  "updated_at": "2026-12-08T15:35:18.262Z"
+  "updated_at": "2026-12-09T01:54:57.908Z"
 }

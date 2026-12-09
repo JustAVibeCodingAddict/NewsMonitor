@@ -1,7 +1,7 @@
 {
   "id": "5f966e16-4595-407b-8e18-f785dc0ed7ce",
-  "title": "Momento Tecnologia #162: Semáforos adaptativos",
-  "title_normalized": "momento tecnologia 162 semaforos adaptativos",
+  "title": "Momento Tecnologia #163: Semáforos adaptativos",
+  "title_normalized": "momento tecnologia 163 semaforos adaptativos",
   "canonical_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORTRhWjhwRHdlM1JJRDFfaTVNMHROZ00wTjFJUUtSaWdoUU1OcVUzMFluRWtwUWtWNjVOME1mRUxFX2JaNzRVcHE5NG00YkhIZm1VNTZaMXVxT0Z2ZjFGUEplM0ptNHlVNWdxT0JjMzhfRllEQ01KT1R1SldGM2VIVA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORTRhWjhwRHdlM1JJRDFfaTVNMHROZ00wTjFJUUtSaWdoUU1OcVUzMFluRWtwUWtWNjVOME1mRUxFX2JaNzRVcHE5NG00YkhIZm1VNTZaMXVxT0Z2ZjFGUEplM0ptNHlVNWdxT0JjMzhfRllEQ01KT1R1SldGM2VIVA?oc=5",
   "url_hash": "3ccbb793b07a4a11940a3497f556a47bf00db961b7aafc0dd81b5a7053aea5be",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "a304f42a340a317f953922e7a4be10069bc051bd5760e52a35977e7e56715bce",
+  "content_hash": "d8811fccd68f8993942006595860d576b56880fdad999db7c2d13c90ef1977b5",
   "first_collector": "googleNews",
   "first_query_key": "tec-pt",
   "first_run_id": "11f58d3a-6942-5e54-9261-1f247d2e9ad0",
   "first_seen_at": "2026-12-08T15:35:18.503Z",
-  "last_seen_at": "2026-12-08T15:35:18.503Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-09T01:54:58.130Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-09T01:54:58.130Z",
   "created_at": "2026-12-08T15:35:18.503Z",
-  "updated_at": "2026-12-08T15:35:18.503Z"
+  "updated_at": "2026-12-09T01:54:58.130Z"
 }
