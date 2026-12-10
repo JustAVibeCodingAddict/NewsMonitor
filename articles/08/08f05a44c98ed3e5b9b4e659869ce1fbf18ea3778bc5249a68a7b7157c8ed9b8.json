@@ -1,7 +1,7 @@
 {
   "id": "9ead0e7c-221c-4994-b13a-f6ffade1309c",
-  "title": "Como mortes de jovens por overdose e suicídio acendem alerta de médicos sobre o uso de IA",
-  "title_normalized": "como mortes de jovens por overdose e suicidio acendem alerta de medicos sobre o uso de ia",
+  "title": "Como mortes de jovens por overdose e suicídio acendem alerta de médicos sobre a IA",
+  "title_normalized": "como mortes de jovens por overdose e suicidio acendem alerta de medicos sobre a ia",
   "canonical_url": "https://www.bbc.com/portuguese/articles/cw30g2rvyqlvo",
   "original_url": "https://www.bbc.com/portuguese/articles/cw30g2rvyqlvo?at_medium=RSS&at_campaign=rss",
   "url_hash": "08f05a44c98ed3e5b9b4e659869ce1fbf18ea3778bc5249a68a7b7157c8ed9b8",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "68a3790bed02371fa2425c3457cc9da57ee68f312d90efb9d0decf956f99a057",
+  "content_hash": "d3207b55d57daeab162c351f79ad4bc2d60be99fdd486a03b467623da1c30ff3",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "7a1451aa-8553-56bf-a507-7a63d2277a36",
   "first_seen_at": "2026-12-09T14:58:41.900Z",
   "last_seen_at": "2026-12-10T05:46:32.851Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-10T22:55:05.791Z",
   "created_at": "2026-12-09T14:58:41.900Z",
-  "updated_at": "2026-12-10T05:46:32.851Z"
+  "updated_at": "2026-12-10T22:55:05.791Z"
 }

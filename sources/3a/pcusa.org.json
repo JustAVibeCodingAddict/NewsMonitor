@@ -1,0 +1,24 @@
+{
+  "id": "05e80638-2fe7-4e74-8167-a224ae2aeca1",
+  "name": "Presbyterian Church (U.S.A.)",
+  "domain": "pcusa.org",
+  "base_url": "https://pcusa.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "d07600ee-99e4-588b-870e-d33766381671"
+  },
+  "created_at": "2026-12-10T22:55:05.044Z",
+  "updated_at": "2026-12-10T22:55:05.044Z"
+}

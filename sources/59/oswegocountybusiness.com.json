@@ -1,0 +1,24 @@
+{
+  "id": "57e50a2a-6115-4024-88a2-d1b52798e31d",
+  "name": "Oswego County Business Magazine",
+  "domain": "oswegocountybusiness.com",
+  "base_url": "https://oswegocountybusiness.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "d07600ee-99e4-588b-870e-d33766381671"
+  },
+  "created_at": "2026-12-10T22:55:05.080Z",
+  "updated_at": "2026-12-10T22:55:05.080Z"
+}

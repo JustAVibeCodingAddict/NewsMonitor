@@ -1,0 +1,24 @@
+{
+  "id": "dce1a31d-d82b-4292-9fd4-e103e51b5e42",
+  "name": "Electrek",
+  "domain": "electrek.co",
+  "base_url": "https://electrek.co/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "d07600ee-99e4-588b-870e-d33766381671"
+  },
+  "created_at": "2026-12-10T22:55:05.106Z",
+  "updated_at": "2026-12-10T22:55:05.106Z"
+}

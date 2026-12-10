@@ -1,7 +1,7 @@
 {
   "id": "62de48af-c05e-4c23-88ce-b27411093c1d",
-  "title": "I started a campaign to spot fake make-up after foundation bought online felt like burning",
-  "title_normalized": "i started a campaign to spot fake make up after foundation bought online felt like burning",
+  "title": "A £17 foundation bought online left a burning rash. Here's how to spot fake make-up",
+  "title_normalized": "a 17 foundation bought online left a burning rash here s how to spot fake make up",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo",
   "original_url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss",
   "url_hash": "bf96bc4445c1858d916e985e0dc4ce25ead17a2a0320d9ae13b99f30446f6a2f",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "e5e85dcfc6ff8c72910674c59eb3689dd5eaf7e1608aa5c307b13e8a14d9d4a7",
+  "content_hash": "dbf41ff6e1f71301c86181881ddf98a9e989a061780141ebbe915091dfa932f1",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "aa4cc848-8e50-5d23-833f-06b49b15ccea",
   "first_seen_at": "2026-12-10T05:46:32.671Z",
   "last_seen_at": "2026-12-10T05:46:32.671Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-10T22:55:05.690Z",
   "created_at": "2026-12-10T05:46:32.671Z",
-  "updated_at": "2026-12-10T05:46:32.671Z"
+  "updated_at": "2026-12-10T22:55:05.690Z"
 }

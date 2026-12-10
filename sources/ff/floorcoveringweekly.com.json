@@ -1,0 +1,24 @@
+{
+  "id": "ea6114f5-0ac6-4049-9f43-0c3ad1514d51",
+  "name": "Floor Covering Weekly",
+  "domain": "floorcoveringweekly.com",
+  "base_url": "https://floorcoveringweekly.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "d07600ee-99e4-588b-870e-d33766381671"
+  },
+  "created_at": "2026-12-10T22:55:05.085Z",
+  "updated_at": "2026-12-10T22:55:05.085Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2f05c907-e885-4a99-9c95-5a194d747177",
+  "name": "Repórter PB",
+  "domain": "reporterpb.com.br",
+  "base_url": "https://reporterpb.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-pt",
+    "run_id": "d07600ee-99e4-588b-870e-d33766381671"
+  },
+  "created_at": "2026-12-10T22:55:05.070Z",
+  "updated_at": "2026-12-10T22:55:05.070Z"
+}

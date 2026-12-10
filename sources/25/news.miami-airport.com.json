@@ -1,0 +1,24 @@
+{
+  "id": "2e2af333-4024-461f-a636-5658a20e708f",
+  "name": "Miami International Airport",
+  "domain": "news.miami-airport.com",
+  "base_url": "https://news.miami-airport.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "d07600ee-99e4-588b-870e-d33766381671"
+  },
+  "created_at": "2026-12-10T22:55:05.084Z",
+  "updated_at": "2026-12-10T22:55:05.084Z"
+}

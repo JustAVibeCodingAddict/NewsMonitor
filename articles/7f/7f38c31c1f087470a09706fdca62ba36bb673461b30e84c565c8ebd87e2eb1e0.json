@@ -1,7 +1,7 @@
 {
   "id": "fde1c85b-70d9-48d9-b428-d2e05c9015d1",
-  "title": "Lower gasoline prices likely provided some relief from US inflation in November",
-  "title_normalized": "lower gasoline prices likely provided some relief from us inflation in november",
+  "title": "US inflation remains high, but lower gasoline prices offer some relief",
+  "title_normalized": "us inflation remains high but lower gasoline prices offer some relief",
   "canonical_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5",
   "url_hash": "7f38c31c1f087470a09706fdca62ba36bb673461b30e84c565c8ebd87e2eb1e0",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "c6ee6d82a9c50b75d48453f403360843bda21d7f39965fd202416cc2786d3678",
+  "content_hash": "f8dd2ac0ce882ad3aa932a8dcf6a8095d34541b45e1a867ef94f6e20610d91a5",
   "first_collector": "googleNews",
   "first_query_key": "eco-en",
   "first_run_id": "aa4cc848-8e50-5d23-833f-06b49b15ccea",
   "first_seen_at": "2026-12-10T05:46:31.765Z",
   "last_seen_at": "2026-12-10T05:46:31.765Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-10T22:55:05.258Z",
   "created_at": "2026-12-10T05:46:31.765Z",
-  "updated_at": "2026-12-10T05:46:31.765Z"
+  "updated_at": "2026-12-10T22:55:05.258Z"
 }

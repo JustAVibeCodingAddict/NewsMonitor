@@ -1,7 +1,7 @@
 {
   "id": "e9fbcc27-af9b-4978-af06-3d7c87ee970d",
-  "title": "'Quase enlouqueci': o impacto oculto do barulho feito pelos vizinhos — de festas a sons de sexo",
-  "title_normalized": "quase enlouqueci o impacto oculto do barulho feito pelos vizinhos de festas a sons de sexo",
+  "title": "'Quase enlouqueci': o impacto oculto do barulho de vizinhos — de festas a sons de sexo",
+  "title_normalized": "quase enlouqueci o impacto oculto do barulho de vizinhos de festas a sons de sexo",
   "canonical_url": "https://www.bbc.com/portuguese/articles/ck4gn8el3x02o",
   "original_url": "https://www.bbc.com/portuguese/articles/ck4gn8el3x02o?at_medium=RSS&at_campaign=rss",
   "url_hash": "c1b374efdb4cd513eaa9a5f9d4030eabb51726fcdf464dff4d5526b39c545657",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "109fe5862236b51b8ffd36977456b55f026bd0b977f97f65a4a58d945bc99ead",
+  "content_hash": "2535e1d20af28fe304c793c3ccd79b5c366639752fc82fe30f52a7ba0e5efdb8",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "7a1451aa-8553-56bf-a507-7a63d2277a36",
   "first_seen_at": "2026-12-09T14:58:41.900Z",
   "last_seen_at": "2026-12-10T05:46:32.851Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-10T22:55:05.791Z",
   "created_at": "2026-12-09T14:58:41.900Z",
-  "updated_at": "2026-12-10T05:46:32.851Z"
+  "updated_at": "2026-12-10T22:55:05.791Z"
 }

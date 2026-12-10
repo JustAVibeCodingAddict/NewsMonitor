@@ -1,0 +1,24 @@
+{
+  "id": "5192e51c-07bc-4d70-9b7b-96c7b10e138c",
+  "name": "AEM | Association of Equipment Manufacturers",
+  "domain": "aem.org",
+  "base_url": "https://aem.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "d07600ee-99e4-588b-870e-d33766381671"
+  },
+  "created_at": "2026-12-10T22:55:05.109Z",
+  "updated_at": "2026-12-10T22:55:05.109Z"
+}
