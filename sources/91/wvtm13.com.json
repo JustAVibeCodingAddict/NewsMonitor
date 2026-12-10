@@ -1,0 +1,24 @@
+{
+  "id": "ab751f7c-f84c-45ad-b211-ec7219a654d8",
+  "name": "wvtm",
+  "domain": "wvtm13.com",
+  "base_url": "https://wvtm13.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "aa4cc848-8e50-5d23-833f-06b49b15ccea"
+  },
+  "created_at": "2026-12-10T05:46:31.417Z",
+  "updated_at": "2026-12-10T05:46:31.417Z"
+}

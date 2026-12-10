@@ -1,7 +1,7 @@
 {
   "id": "20f70a97-3603-49e1-9532-594db8bb8558",
-  "title": "Guia Pedágio: tarifas, Free Flow e TAGs num só lugar",
-  "title_normalized": "guia pedagio tarifas free flow e tags num so lugar",
+  "title": "Guia Pedágio reúne tarifas, Free Flow e TAGs para planejar viagens de carro",
+  "title_normalized": "guia pedagio reune tarifas free flow e tags para planejar viagens de carro",
   "canonical_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMTRyYVFhUkozZ08wbkVoRUQ2LXJDX0hVcDJ4VTc1VXhwTjdfODFuU0VkakE0Rll1T1pHdW9pdmx2UFFxazFTdzZ5dXVZYndpMkt2UllMMW5ydlZsVzBDYVdjNllOMWV0Y0VxeUl2ajBzN24xUlFrQ1h2SlRpSkQyMFZFX3RIRENkdzdfYVZLRXB3OEFHdVB1dXVYNG16Vl9zUU1fSk82NF9XNkZydXUyWU1B?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMTRyYVFhUkozZ08wbkVoRUQ2LXJDX0hVcDJ4VTc1VXhwTjdfODFuU0VkakE0Rll1T1pHdW9pdmx2UFFxazFTdzZ5dXVZYndpMkt2UllMMW5ydlZsVzBDYVdjNllOMWV0Y0VxeUl2ajBzN24xUlFrQ1h2SlRpSkQyMFZFX3RIRENkdzdfYVZLRXB3OEFHdVB1dXVYNG16Vl9zUU1fSk82NF9XNkZydXUyWU1B?oc=5",
   "url_hash": "8d232bc30be776ac4f2e7aec9c695e99f5924ce43b80cd894a6bfb93948ea7d6",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "09a59af961fc9c611bc3dbe272127f58f84acae0d67348ca4b4b007f47e54eec",
+  "content_hash": "1f60a09ffd9c35d6e4ecabc8fad2b0951fb63ef57a14a7609eaaa66f825cc63e",
   "first_collector": "googleNews",
   "first_query_key": "geo-pt",
   "first_run_id": "7a1451aa-8553-56bf-a507-7a63d2277a36",
   "first_seen_at": "2026-12-09T14:58:41.220Z",
-  "last_seen_at": "2026-12-09T14:58:41.220Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-10T05:46:31.867Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-10T05:46:31.867Z",
   "created_at": "2026-12-09T14:58:41.220Z",
-  "updated_at": "2026-12-09T14:58:41.220Z"
+  "updated_at": "2026-12-10T05:46:31.867Z"
 }

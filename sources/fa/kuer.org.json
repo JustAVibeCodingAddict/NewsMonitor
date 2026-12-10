@@ -1,0 +1,24 @@
+{
+  "id": "f01c1a98-2dc9-49b5-ba45-ad3b428a6fc4",
+  "name": "NPR Utah | KUER",
+  "domain": "kuer.org",
+  "base_url": "https://kuer.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "aa4cc848-8e50-5d23-833f-06b49b15ccea"
+  },
+  "created_at": "2026-12-10T05:46:31.366Z",
+  "updated_at": "2026-12-10T05:46:31.366Z"
+}

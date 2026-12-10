@@ -1,7 +1,7 @@
 {
   "id": "57cbc827-344d-4ae6-873c-9cd45951f482",
-  "title": "The Federal Reserve is poised to hike interest rates for the second time this year",
-  "title_normalized": "the federal reserve is poised to hike interest rates for the second time this year",
+  "title": "The Fed is poised to hike interest rates as Trump ramps up pressure for a cut",
+  "title_normalized": "the fed is poised to hike interest rates as trump ramps up pressure for a cut",
   "canonical_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQi16NEhEbktQSjFHNmcwRVdPOVUzTUpaMzRKcE9JY1hTX1pfZUpIODVNdWJQWURYaDRzTFZXenNtQWNTeWM3QXplT3Jrdlo1RE5MQnNqN0xEY1VJYTRlU1pwaDNvZXpLMURqdS0tTzgwQl9rVUFLYzI1ckEyVXQyVzRwY2tzcXRXYjZiSzRndHdWdVFQa3FuV2pVUC0tdk0?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQi16NEhEbktQSjFHNmcwRVdPOVUzTUpaMzRKcE9JY1hTX1pfZUpIODVNdWJQWURYaDRzTFZXenNtQWNTeWM3QXplT3Jrdlo1RE5MQnNqN0xEY1VJYTRlU1pwaDNvZXpLMURqdS0tTzgwQl9rVUFLYzI1ckEyVXQyVzRwY2tzcXRXYjZiSzRndHdWdVFQa3FuV2pVUC0tdk0?oc=5",
   "url_hash": "fc4bc8baf5f102c8c4d667b2235b50b6b05c2b8594f8f9d32e76262ae717a725",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "9aa2aeb704005e777a4e360a7a4e8e0cfb6cc8ad81f231e5624f593295a5c0ad",
+  "content_hash": "85cd456dc3f7f7f5463cd6b4d346cdedd00107ae14ee3caeb6c2b4165a52df12",
   "first_collector": "googleNews",
   "first_query_key": "eco-en",
   "first_run_id": "2cdb272e-6d41-5543-9e84-31b281e69347",
   "first_seen_at": "2026-12-09T01:54:57.908Z",
-  "last_seen_at": "2026-12-09T01:54:57.908Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-10T05:46:31.765Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-10T05:46:31.765Z",
   "created_at": "2026-12-09T01:54:57.908Z",
-  "updated_at": "2026-12-09T01:54:57.908Z"
+  "updated_at": "2026-12-10T05:46:31.765Z"
 }

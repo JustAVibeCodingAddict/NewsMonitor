@@ -1,0 +1,24 @@
+{
+  "id": "f2ae27e4-7185-4a26-a883-1b8838ad9f8c",
+  "name": "WEEK | 25 News Now",
+  "domain": "25newsnow.com",
+  "base_url": "https://25newsnow.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "aa4cc848-8e50-5d23-833f-06b49b15ccea"
+  },
+  "created_at": "2026-12-10T05:46:31.480Z",
+  "updated_at": "2026-12-10T05:46:31.480Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "365ef0ff-cf2d-482b-a456-8c185bb27820",
+  "name": "Vision of Humanity",
+  "domain": "visionofhumanity.org",
+  "base_url": "https://visionofhumanity.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "con-en",
+    "run_id": "aa4cc848-8e50-5d23-833f-06b49b15ccea"
+  },
+  "created_at": "2026-12-10T05:46:31.452Z",
+  "updated_at": "2026-12-10T05:46:31.452Z"
+}

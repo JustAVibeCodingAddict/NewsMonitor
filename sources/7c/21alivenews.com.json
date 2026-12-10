@@ -1,0 +1,24 @@
+{
+  "id": "5b7b0b2e-6886-485e-ba1b-dad114d8caa7",
+  "name": "WPTA | 21Alive | Fort Wayne, IN",
+  "domain": "21alivenews.com",
+  "base_url": "https://21alivenews.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "aa4cc848-8e50-5d23-833f-06b49b15ccea"
+  },
+  "created_at": "2026-12-10T05:46:31.513Z",
+  "updated_at": "2026-12-10T05:46:31.513Z"
+}

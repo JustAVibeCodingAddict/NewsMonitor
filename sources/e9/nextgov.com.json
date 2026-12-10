@@ -1,0 +1,24 @@
+{
+  "id": "15d4c183-176d-44da-b2bd-254f16051821",
+  "name": "Nextgov/FCW",
+  "domain": "nextgov.com",
+  "base_url": "https://nextgov.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "aa4cc848-8e50-5d23-833f-06b49b15ccea"
+  },
+  "created_at": "2026-12-10T05:46:31.477Z",
+  "updated_at": "2026-12-10T05:46:31.477Z"
+}
