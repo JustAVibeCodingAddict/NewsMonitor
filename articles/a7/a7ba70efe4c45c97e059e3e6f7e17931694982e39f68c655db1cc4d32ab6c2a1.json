@@ -1,7 +1,7 @@
 {
   "id": "589aec5f-feef-4a78-9850-add3e52dad22",
-  "title": "Trump signs order calling on states to partner with feds to reduce violent crime",
-  "title_normalized": "trump signs order calling on states to partner with feds to reduce violent crime",
+  "title": "Trump signs executive order calling on states to partner with federal gov­ernment to reduce violent crime",
+  "title_normalized": "trump signs executive order calling on states to partner with federal gov­ernment to reduce violent crime",
   "canonical_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV1RaM3FEXzIzb0RWVEgxSlFYZEZsM2dvV2o2aHotc1RodWJ3cnBlQVQ2UndOSE5NQVJnMENKdkZqOUtSdEM0c1lyNDB6TGRZNm9DZ0EtbFFRSkRPMEZiNzF5TDhybFp4dUthdTItY05acElBYmo5bm5heW5xSEd0djk3SWtvU3lwbFVCeUR6N1NERngtQS0tdzNkWEJCam1EeXNqQWgxWkFNTmtaNzNYM0c0VkFyU2tWTkF4Q01DTQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV1RaM3FEXzIzb0RWVEgxSlFYZEZsM2dvV2o2aHotc1RodWJ3cnBlQVQ2UndOSE5NQVJnMENKdkZqOUtSdEM0c1lyNDB6TGRZNm9DZ0EtbFFRSkRPMEZiNzF5TDhybFp4dUthdTItY05acElBYmo5bm5heW5xSEd0djk3SWtvU3lwbFVCeUR6N1NERngtQS0tdzNkWEJCam1EeXNqQWgxWkFNTmtaNzNYM0c0VkFyU2tWTkF4Q01DTQ?oc=5",
   "url_hash": "a7ba70efe4c45c97e059e3e6f7e17931694982e39f68c655db1cc4d32ab6c2a1",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "8a840c73f61d406365d1913e3f9c4c1c21249d52d3d6d4a2ca1f2c0d23957f7d",
+  "content_hash": "ba34ffa9032bafc50839cabf01fba81a5ce51a783c9e76dcc7285df7b103c593",
   "first_collector": "googleNews",
   "first_query_key": "soc-en",
   "first_run_id": "d07600ee-99e4-588b-870e-d33766381671",
   "first_seen_at": "2026-12-10T22:55:05.452Z",
-  "last_seen_at": "2026-12-10T22:55:05.452Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-11T12:05:58.749Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-11T12:05:58.749Z",
   "created_at": "2026-12-10T22:55:05.452Z",
-  "updated_at": "2026-12-10T22:55:05.452Z"
+  "updated_at": "2026-12-11T12:05:58.749Z"
 }

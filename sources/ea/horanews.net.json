@@ -1,0 +1,24 @@
+{
+  "id": "c830bd6e-bb20-4ffd-9b78-c5264d37c28e",
+  "name": "Hora News",
+  "domain": "horanews.net",
+  "base_url": "https://horanews.net/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-pt",
+    "run_id": "17e136e5-7f15-5f21-bc8e-f86327da293d"
+  },
+  "created_at": "2026-12-11T12:05:58.311Z",
+  "updated_at": "2026-12-11T12:05:58.311Z"
+}

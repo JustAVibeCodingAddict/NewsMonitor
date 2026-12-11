@@ -1,7 +1,7 @@
 {
   "id": "4b8038f8-3f8f-42c5-b2d0-5868d8f3d11f",
-  "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-  "title_normalized": "netanyahu ousted as israel s pm after gadi eisenkot wins confidence vote",
+  "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+  "title_normalized": "trump congratulates new israeli pm eisenkot as netanyahu vows to fight on",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
   "original_url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
   "url_hash": "e0092551a2d6208eda0054e37a9355992151bd241575867d21ff304b296b4ca0",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "6597ecf04bb28bc08618bad239828e3acec1daaa158c2a4b8fd94946414f67f4",
+  "content_hash": "6bc1293366c84c1c5aeff301f6baa084c9e1c84e43522d4e20c2aadcf7f3fee5",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "d07600ee-99e4-588b-870e-d33766381671",
   "first_seen_at": "2026-12-10T22:55:05.690Z",
-  "last_seen_at": "2026-12-10T22:55:05.690Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-11T12:05:59.084Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-11T12:05:59.084Z",
   "created_at": "2026-12-10T22:55:05.690Z",
-  "updated_at": "2026-12-10T22:55:05.690Z"
+  "updated_at": "2026-12-11T12:05:59.084Z"
 }

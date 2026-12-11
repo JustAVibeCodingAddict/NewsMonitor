@@ -1,0 +1,24 @@
+{
+  "id": "2ce67724-eafe-42c6-b30b-0aa4ba6a38ed",
+  "name": "PlayStation.Blog",
+  "domain": "blog.playstation.com",
+  "base_url": "https://blog.playstation.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "con-en",
+    "run_id": "17e136e5-7f15-5f21-bc8e-f86327da293d"
+  },
+  "created_at": "2026-12-11T12:05:58.335Z",
+  "updated_at": "2026-12-11T12:05:58.335Z"
+}

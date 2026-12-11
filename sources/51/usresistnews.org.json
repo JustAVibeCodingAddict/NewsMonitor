@@ -1,0 +1,24 @@
+{
+  "id": "3a9dcd3c-2c43-4285-aa7f-d6435c58136b",
+  "name": "USRESIST NEWS",
+  "domain": "usresistnews.org",
+  "base_url": "https://usresistnews.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-en",
+    "run_id": "17e136e5-7f15-5f21-bc8e-f86327da293d"
+  },
+  "created_at": "2026-12-11T12:05:58.414Z",
+  "updated_at": "2026-12-11T12:05:58.414Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "f6ad6b11-ea58-4d6a-b7a7-7ceeeba31737",
+  "name": "Repórter Nordeste",
+  "domain": "reporternordeste.com.br",
+  "base_url": "https://reporternordeste.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "con-pt",
+    "run_id": "17e136e5-7f15-5f21-bc8e-f86327da293d"
+  },
+  "created_at": "2026-12-11T12:05:58.332Z",
+  "updated_at": "2026-12-11T12:05:58.332Z"
+}

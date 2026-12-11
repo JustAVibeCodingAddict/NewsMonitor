@@ -1,0 +1,24 @@
+{
+  "id": "2128560f-1017-43e7-86b3-bb769b8d26d5",
+  "name": "KCRA",
+  "domain": "kcra.com",
+  "base_url": "https://kcra.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "17e136e5-7f15-5f21-bc8e-f86327da293d"
+  },
+  "created_at": "2026-12-11T12:05:58.396Z",
+  "updated_at": "2026-12-11T12:05:58.396Z"
+}

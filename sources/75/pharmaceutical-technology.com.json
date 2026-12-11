@@ -1,0 +1,24 @@
+{
+  "id": "2b514691-dba6-4155-9561-0c13ca0af5f7",
+  "name": "Pharmaceutical Technology",
+  "domain": "pharmaceutical-technology.com",
+  "base_url": "https://pharmaceutical-technology.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "17e136e5-7f15-5f21-bc8e-f86327da293d"
+  },
+  "created_at": "2026-12-11T12:05:58.356Z",
+  "updated_at": "2026-12-11T12:05:58.356Z"
+}

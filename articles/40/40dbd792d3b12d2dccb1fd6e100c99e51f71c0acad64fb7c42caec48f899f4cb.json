@@ -1,7 +1,7 @@
 {
   "id": "4ae7c9a0-9e58-4afe-9903-bc34945f46de",
-  "title": "Fed Meeting Live Updates: Officials Raise Interest Rates Again, Defying Trump",
-  "title_normalized": "fed meeting live updates officials raise interest rates again defying trump",
+  "title": "Fed Raises Rates Again and Plans for More",
+  "title_normalized": "fed raises rates again and plans for more",
   "canonical_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1o2akRJTUU4Z2lSZFNPczRjdi1JWXZSTDBUWE1UUlgzdnRJd1h3S0s4OWIteWY3R2V6b3BaRGRxX3RCa1FMenVweTdMSFFXd09XbmtFTUZGRTA0Ynh5cEw3TG9DQmg3SmY0UXNVMUpDVmU2U0NwSUtTWDIycmpLSA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1o2akRJTUU4Z2lSZFNPczRjdi1JWXZSTDBUWE1UUlgzdnRJd1h3S0s4OWIteWY3R2V6b3BaRGRxX3RCa1FMenVweTdMSFFXd09XbmtFTUZGRTA0Ynh5cEw3TG9DQmg3SmY0UXNVMUpDVmU2U0NwSUtTWDIycmpLSA?oc=5",
   "url_hash": "40dbd792d3b12d2dccb1fd6e100c99e51f71c0acad64fb7c42caec48f899f4cb",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "7f0b9d2bebc7c079abe2195d070e099aa616425d0cd06ded424d46950bc1e9fc",
+  "content_hash": "4e971f8a16d8be7ee1ad8195a7b8c05b7eec549e00f4fced42ec5510e986f6dc",
   "first_collector": "googleNews",
   "first_query_key": "eco-en",
   "first_run_id": "aa4cc848-8e50-5d23-833f-06b49b15ccea",
   "first_seen_at": "2026-12-10T05:46:31.765Z",
-  "last_seen_at": "2026-12-10T05:46:31.765Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-11T12:05:58.521Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-11T12:05:58.521Z",
   "created_at": "2026-12-10T05:46:31.765Z",
-  "updated_at": "2026-12-10T05:46:31.765Z"
+  "updated_at": "2026-12-11T12:05:58.521Z"
 }

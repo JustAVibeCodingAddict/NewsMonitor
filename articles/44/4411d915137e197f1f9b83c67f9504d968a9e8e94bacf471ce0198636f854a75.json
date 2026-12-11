@@ -1,7 +1,7 @@
 {
   "id": "2d72b83f-3d5c-4ad5-98e1-e6ff37aff7b3",
-  "title": "Izalci exalta trabalha dos auditores independentes em sessão especial",
-  "title_normalized": "izalci exalta trabalha dos auditores independentes em sessao especial",
+  "title": "Izalci exalta trabalho dos auditores independentes em sessão especial",
+  "title_normalized": "izalci exalta trabalho dos auditores independentes em sessao especial",
   "canonical_url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/izalci-exalta-trabalha-dos-auditores-independentes-em-sessao-especial",
   "original_url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/izalci-exalta-trabalha-dos-auditores-independentes-em-sessao-especial",
   "url_hash": "4411d915137e197f1f9b83c67f9504d968a9e8e94bacf471ce0198636f854a75",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": "Os desafios da contabilidade diante da inteligência artificial, da transformação digital, das exigências de sustentabilidade e da reforma tributária marcaram a sessão especial do Senado desta quinta-feira (10), que celebrou os 55 anos do Instituto de Auditoria Independente do Brasil (Ibracon) e os 80 anos do Conselho Federal de Contabilidade (CFC). Os participantes ressaltaram o papel da atividade na transparência das informações financeiras, na governança das empresas e na segurança de",
-  "content_hash": "ae0b05e7dc8222af2dbeaa5f34431e28fe40c4f4c1307c3fed676f3b78ccc2ee",
+  "content_hash": "c52f04484159e06e2bcb6421afcc896af18a081ef05267468db8350f766111ec",
   "first_collector": "officialSources",
   "first_query_key": null,
   "first_run_id": "d07600ee-99e4-588b-870e-d33766381671",
   "first_seen_at": "2026-12-10T22:55:05.818Z",
-  "last_seen_at": "2026-12-10T22:55:05.818Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-11T12:05:59.209Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-11T12:05:59.209Z",
   "created_at": "2026-12-10T22:55:05.818Z",
-  "updated_at": "2026-12-10T22:55:05.818Z"
+  "updated_at": "2026-12-11T12:05:59.209Z"
 }

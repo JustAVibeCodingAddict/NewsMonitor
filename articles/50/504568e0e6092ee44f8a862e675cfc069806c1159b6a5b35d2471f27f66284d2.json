@@ -1,7 +1,7 @@
 {
   "id": "5f321ccf-68b2-4efe-aec1-2b57d37076ec",
-  "title": "Dólar sobe 1,69% e fecha aos R$ 5,782 com PEC fiscal e pós-Copom",
-  "title_normalized": "dolar sobe 1 69 e fecha aos r 5 782 com pec fiscal e pos copom",
+  "title": "Dólar sobe 1,69% e Bolsa cai 1,51% com PEC fiscal e pós-Copom",
+  "title_normalized": "dolar sobe 1 69 e bolsa cai 1 51 com pec fiscal e pos copom",
   "canonical_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQanpNM2lSeDRRLU5HcU9jWkt6MWx5X0IxQVZSUDVjLWI3elVjU08xLXl4dnA1b241aVgyNVFpZ0RHZEFRZU9DYVUtMEdnZ0JLY1V4dDZETXkxS0EtYURTdXdtcllXM3VUOUxudEF6ckZuV2Y2T3dFYkZ2TDI4X3F0dlFjaTZiVjFpVFM0UTB4ZTVvZ05LRjl3LW9QQktfbzZqTDdUVkc2OA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQanpNM2lSeDRRLU5HcU9jWkt6MWx5X0IxQVZSUDVjLWI3elVjU08xLXl4dnA1b241aVgyNVFpZ0RHZEFRZU9DYVUtMEdnZ0JLY1V4dDZETXkxS0EtYURTdXdtcllXM3VUOUxudEF6ckZuV2Y2T3dFYkZ2TDI4X3F0dlFjaTZiVjFpVFM0UTB4ZTVvZ05LRjl3LW9QQktfbzZqTDdUVkc2OA?oc=5",
   "url_hash": "504568e0e6092ee44f8a862e675cfc069806c1159b6a5b35d2471f27f66284d2",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "a9e0357b6cf544226118dbb430a9b1adb5ad605c8fdc3e8adbb62fced1e3513a",
+  "content_hash": "607cf917d6914fff0d66bf086620d0237fbf79dd2435d724e63200c0ed40b2d8",
   "first_collector": "googleNews",
   "first_query_key": "eco-pt",
   "first_run_id": "d07600ee-99e4-588b-870e-d33766381671",
   "first_seen_at": "2026-12-10T22:55:05.258Z",
-  "last_seen_at": "2026-12-10T22:55:05.258Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-11T12:05:58.521Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-11T12:05:58.521Z",
   "created_at": "2026-12-10T22:55:05.258Z",
-  "updated_at": "2026-12-10T22:55:05.258Z"
+  "updated_at": "2026-12-11T12:05:58.521Z"
 }
