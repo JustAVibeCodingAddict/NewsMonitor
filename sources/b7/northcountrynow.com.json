@@ -1,0 +1,24 @@
+{
+  "id": "cab53ecc-8e8b-4816-b09a-46d1120b6ee4",
+  "name": "North Country Now",
+  "domain": "northcountrynow.com",
+  "base_url": "https://northcountrynow.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "c8f5eafd-4b77-55e1-9cb3-a26f48ed344e"
+  },
+  "created_at": "2026-12-12T22:19:28.280Z",
+  "updated_at": "2026-12-12T22:19:28.280Z"
+}

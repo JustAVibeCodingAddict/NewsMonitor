@@ -1,0 +1,24 @@
+{
+  "id": "15060d4e-d668-483f-af9b-c4f50c981109",
+  "name": "KFF Health News",
+  "domain": "kffhealthnews.org",
+  "base_url": "https://kffhealthnews.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "c8f5eafd-4b77-55e1-9cb3-a26f48ed344e"
+  },
+  "created_at": "2026-12-12T22:19:28.323Z",
+  "updated_at": "2026-12-12T22:19:28.323Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "8c63ffb3-8cb8-4a8e-b6ff-ed4a9b00b007",
+  "name": "Prefeitura Municipal de Coxim",
+  "domain": "coxim.ms.gov.br",
+  "base_url": "https://coxim.ms.gov.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-pt",
+    "run_id": "c8f5eafd-4b77-55e1-9cb3-a26f48ed344e"
+  },
+  "created_at": "2026-12-12T22:19:28.270Z",
+  "updated_at": "2026-12-12T22:19:28.270Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "28f4e65e-f911-470d-8566-4fc5f135b60e",
+  "name": "The Urbanist",
+  "domain": "theurbanist.org",
+  "base_url": "https://theurbanist.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "c8f5eafd-4b77-55e1-9cb3-a26f48ed344e"
+  },
+  "created_at": "2026-12-12T22:19:28.148Z",
+  "updated_at": "2026-12-12T22:19:28.148Z"
+}

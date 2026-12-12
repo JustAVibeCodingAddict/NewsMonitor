@@ -1,0 +1,24 @@
+{
+  "id": "c53bdc33-7314-48e7-a9de-eec1ee25cf1b",
+  "name": "NBAA - National Business Aviation Association",
+  "domain": "nbaa.org",
+  "base_url": "https://nbaa.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "c8f5eafd-4b77-55e1-9cb3-a26f48ed344e"
+  },
+  "created_at": "2026-12-12T22:19:28.145Z",
+  "updated_at": "2026-12-12T22:19:28.145Z"
+}

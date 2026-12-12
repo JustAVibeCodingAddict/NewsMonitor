@@ -1,0 +1,24 @@
+{
+  "id": "c6ba43c7-afc2-4128-890a-51b7521e68b3",
+  "name": "Deccan Herald",
+  "domain": "deccanherald.com",
+  "base_url": "https://deccanherald.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "c8f5eafd-4b77-55e1-9cb3-a26f48ed344e"
+  },
+  "created_at": "2026-12-12T22:19:28.207Z",
+  "updated_at": "2026-12-12T22:19:28.207Z"
+}

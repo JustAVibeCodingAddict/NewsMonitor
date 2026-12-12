@@ -1,0 +1,24 @@
+{
+  "id": "7b3d2e7a-29e6-4529-90dc-b9755794e28a",
+  "name": "General Aviation News",
+  "domain": "generalaviationnews.com",
+  "base_url": "https://generalaviationnews.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "c8f5eafd-4b77-55e1-9cb3-a26f48ed344e"
+  },
+  "created_at": "2026-12-12T22:19:28.197Z",
+  "updated_at": "2026-12-12T22:19:28.197Z"
+}

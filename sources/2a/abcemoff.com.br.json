@@ -1,0 +1,24 @@
+{
+  "id": "36ff4df9-b6de-462b-8564-159b6bb595f1",
+  "name": "ABC em OFF",
+  "domain": "abcemoff.com.br",
+  "base_url": "https://abcemoff.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-pt",
+    "run_id": "c8f5eafd-4b77-55e1-9cb3-a26f48ed344e"
+  },
+  "created_at": "2026-12-12T22:19:28.183Z",
+  "updated_at": "2026-12-12T22:19:28.183Z"
+}
