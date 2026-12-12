@@ -1,0 +1,24 @@
+{
+  "id": "6960e4e7-9689-4ea3-a2c7-2ff64d0f0ef8",
+  "name": "Ministério Publico de Pernambuco",
+  "domain": "portal.mppe.mp.br",
+  "base_url": "https://portal.mppe.mp.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-pt",
+    "run_id": "da3eafdf-0c28-57d2-8ca3-337a65a3265e"
+  },
+  "created_at": "2026-12-12T05:56:10.445Z",
+  "updated_at": "2026-12-12T05:56:10.445Z"
+}

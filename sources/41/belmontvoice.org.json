@@ -1,0 +1,24 @@
+{
+  "id": "e11f642b-4c69-4143-aef3-3d6e9e19ec2d",
+  "name": "The Belmont Voice",
+  "domain": "belmontvoice.org",
+  "base_url": "https://belmontvoice.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "da3eafdf-0c28-57d2-8ca3-337a65a3265e"
+  },
+  "created_at": "2026-12-12T05:56:10.466Z",
+  "updated_at": "2026-12-12T05:56:10.466Z"
+}

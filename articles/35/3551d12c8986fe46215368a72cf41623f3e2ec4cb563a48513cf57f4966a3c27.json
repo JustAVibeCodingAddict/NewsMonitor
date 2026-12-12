@@ -1,7 +1,7 @@
 {
   "id": "8b7d7662-6c52-4dc8-ac24-e883760819a6",
-  "title": "U.K. Economy Stalled in October",
-  "title_normalized": "u k economy stalled in october",
+  "title": "U.K. Economy Stalls Despite AI Momentum",
+  "title_normalized": "u k economy stalls despite ai momentum",
   "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HdkFLV2NSUFpNeV9USjNPYmRwSENyaTVzN1UzczF3akw3TlZzZ1dEWlhCam0ydXRRbk5tX3ZzUzQwMExOc3ZReHdyRXk2Zmk5cUpoaktlRjVaQmYzZ0RqenZSaWRqRHU2SWF6ZE5DNEpzbXo5dkE?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HdkFLV2NSUFpNeV9USjNPYmRwSENyaTVzN1UzczF3akw3TlZzZ1dEWlhCam0ydXRRbk5tX3ZzUzQwMExOc3ZReHdyRXk2Zmk5cUpoaktlRjVaQmYzZ0RqenZSaWRqRHU2SWF6ZE5DNEpzbXo5dkE?oc=5",
   "url_hash": "3551d12c8986fe46215368a72cf41623f3e2ec4cb563a48513cf57f4966a3c27",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "96b01356fc0e8c7035e8f30ff08a25ee1379ca3f317d5f311dc7785a085b57a2",
+  "content_hash": "0a4aae15c4efc60fbb62413921eb824fd974e85bf2806cd77f82138fd17d865b",
   "first_collector": "googleNews",
   "first_query_key": "eco-en",
   "first_run_id": "17e136e5-7f15-5f21-bc8e-f86327da293d",
   "first_seen_at": "2026-12-11T12:05:58.521Z",
-  "last_seen_at": "2026-12-11T12:05:58.521Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-12T05:56:10.615Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-12T05:56:10.615Z",
   "created_at": "2026-12-11T12:05:58.521Z",
-  "updated_at": "2026-12-11T12:05:58.521Z"
+  "updated_at": "2026-12-12T05:56:10.615Z"
 }

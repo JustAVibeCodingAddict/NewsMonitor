@@ -1,0 +1,24 @@
+{
+  "id": "808a63d4-6d05-47f0-8122-fe0198cdb32d",
+  "name": "Federal Reserve (.gov)",
+  "domain": "federalreserve.gov",
+  "base_url": "https://federalreserve.gov/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-en",
+    "run_id": "da3eafdf-0c28-57d2-8ca3-337a65a3265e"
+  },
+  "created_at": "2026-12-12T05:56:10.382Z",
+  "updated_at": "2026-12-12T05:56:10.382Z"
+}

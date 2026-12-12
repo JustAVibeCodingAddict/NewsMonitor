@@ -1,7 +1,7 @@
 {
   "id": "ca5178c6-46d2-40a6-9b91-5d19cbdbd7f3",
-  "title": "Senate races to pass funding bill ahead of government shutdown deadline – US politics live",
-  "title_normalized": "senate races to pass funding bill ahead of government shutdown deadline us politics live",
+  "title": "Senate passes short-term spending bill to avert government shutdown – as it happened",
+  "title_normalized": "senate passes short term spending bill to avert government shutdown as it happened",
   "canonical_url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
   "original_url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
   "url_hash": "16da76ba0cacd2cdd94d362ce4edc4d5598eb1609ca4ba7d9ea466e3bb4c94de",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "ab08ce0171f492e29141442a0b05a4ed07edb0f79f9b953a8830d928ebf0dec4",
+  "content_hash": "e7baa351f4e8eec78c976e86603ff5e326f1811f1ad6a05c4d1d50e6bafceffd",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "17e136e5-7f15-5f21-bc8e-f86327da293d",
   "first_seen_at": "2026-12-11T12:05:59.084Z",
-  "last_seen_at": "2026-12-11T12:05:59.084Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-12T05:56:11.208Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-12T05:56:11.208Z",
   "created_at": "2026-12-11T12:05:59.084Z",
-  "updated_at": "2026-12-11T12:05:59.084Z"
+  "updated_at": "2026-12-12T05:56:11.208Z"
 }

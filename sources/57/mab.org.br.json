@@ -1,0 +1,24 @@
+{
+  "id": "ac137b61-f246-4376-a2d6-601d0b8a3899",
+  "name": "MAB - Movimento dos Atingidos por Barragens",
+  "domain": "mab.org.br",
+  "base_url": "https://mab.org.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-pt",
+    "run_id": "da3eafdf-0c28-57d2-8ca3-337a65a3265e"
+  },
+  "created_at": "2026-12-12T05:56:10.377Z",
+  "updated_at": "2026-12-12T05:56:10.377Z"
+}

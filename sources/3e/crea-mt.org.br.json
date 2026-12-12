@@ -1,0 +1,24 @@
+{
+  "id": "bd16fbab-47ac-42dd-a8fa-2f6036376eae",
+  "name": "Crea-MT",
+  "domain": "crea-mt.org.br",
+  "base_url": "https://crea-mt.org.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-pt",
+    "run_id": "da3eafdf-0c28-57d2-8ca3-337a65a3265e"
+  },
+  "created_at": "2026-12-12T05:56:10.363Z",
+  "updated_at": "2026-12-12T05:56:10.363Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "b430290b-7227-4bb7-b612-bcbd418558aa",
+  "name": "Durham Herald Sun",
+  "domain": "heraldsun.com",
+  "base_url": "https://heraldsun.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-en",
+    "run_id": "da3eafdf-0c28-57d2-8ca3-337a65a3265e"
+  },
+  "created_at": "2026-12-12T05:56:10.388Z",
+  "updated_at": "2026-12-12T05:56:10.388Z"
+}

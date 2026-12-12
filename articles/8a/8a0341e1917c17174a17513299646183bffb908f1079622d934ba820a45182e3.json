@@ -1,7 +1,7 @@
 {
   "id": "c3a98f08-d6dc-431e-b9d3-91e39a718da9",
-  "title": "Trump administration turns to AI to screen civil rights complaints",
-  "title_normalized": "trump administration turns to ai to screen civil rights complaints",
+  "title": "After cutting staff, Ed Department will use AI to screen civil rights cases",
+  "title_normalized": "after cutting staff ed department will use ai to screen civil rights cases",
   "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMlRlR1RycnZoamhOWUZiOUZpbTR2aVRBT01uWjEyc1V2cGVQMDh2X0QtWGVGbU9pYmRQQnlibkdFTUpMSERSSTI3S0VaNzJmX0t5M1VMdUtZd2RjS3pYMUNlaHJGS0NzMmdzRkd3OVAzcDl1V2RQUENEeVZYX2tjNnJHMmpndTZlRDdfZnZPcHdKZFhnclE?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMlRlR1RycnZoamhOWUZiOUZpbTR2aVRBT01uWjEyc1V2cGVQMDh2X0QtWGVGbU9pYmRQQnlibkdFTUpMSERSSTI3S0VaNzJmX0t5M1VMdUtZd2RjS3pYMUNlaHJGS0NzMmdzRkd3OVAzcDl1V2RQUENEeVZYX2tjNnJHMmpndTZlRDdfZnZPcHdKZFhnclE?oc=5",
   "url_hash": "8a0341e1917c17174a17513299646183bffb908f1079622d934ba820a45182e3",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "5a1ab608893c082dc831d8d8017a6107f608ad849584806c8df30cac25f2b6f5",
+  "content_hash": "dac1f6f07f5dd934a741d1028b42fe632a9d99116e6d699c05fc20b7c109b183",
   "first_collector": "googleNews",
   "first_query_key": "soc-en",
   "first_run_id": "17e136e5-7f15-5f21-bc8e-f86327da293d",
   "first_seen_at": "2026-12-11T12:05:58.749Z",
-  "last_seen_at": "2026-12-11T12:05:58.749Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-12T05:56:10.852Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-12T05:56:10.852Z",
   "created_at": "2026-12-11T12:05:58.749Z",
-  "updated_at": "2026-12-11T12:05:58.749Z"
+  "updated_at": "2026-12-12T05:56:10.852Z"
 }

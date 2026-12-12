@@ -1,7 +1,7 @@
 {
   "id": "d9916ed8-6fd2-4ebe-ba43-0e491e26d2d8",
-  "title": "UC Health system update impacting MyChart messaging",
-  "title_normalized": "uc health system update impacting mychart messaging",
+  "title": "UC Health MyChart outage disrupts access to medical records, pharmacy services",
+  "title_normalized": "uc health mychart outage disrupts access to medical records pharmacy services",
   "canonical_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ2RmU0FCTlJzM1A0dFBrV2NBOHMzUnlJbWRoRzhvY3dMcXdVQjVQZWk1TGtnNDVGRUdaYTBqcmNBT2pGWUhjZjd0UENFUXVzUjRBWjBIbHNqVkhoUV9rU0d4Wi1hNFAtSWVicG91MlNHa2tPck9NeU9uVkFBdFlqQUtuS2g1QnppQzlhLUVqTG1TbXc?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ2RmU0FCTlJzM1A0dFBrV2NBOHMzUnlJbWRoRzhvY3dMcXdVQjVQZWk1TGtnNDVGRUdaYTBqcmNBT2pGWUhjZjd0UENFUXVzUjRBWjBIbHNqVkhoUV9rU0d4Wi1hNFAtSWVicG91MlNHa2tPck9NeU9uVkFBdFlqQUtuS2g1QnppQzlhLUVqTG1TbXc?oc=5",
   "url_hash": "2fdd491bbfc30560ca4b776a574270b2c6c28c4cb3ff3e7f83bffeebf1a6bd49",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "04442a937846b3bda97f2d4511de45eac2bbe5d90d9bf1867781749fff5c5486",
+  "content_hash": "0680ae41aaabaca96dbc040c73c46b257211887e3f616053ec9f5335d5195b77",
   "first_collector": "googleNews",
   "first_query_key": "sau-en",
   "first_run_id": "17e136e5-7f15-5f21-bc8e-f86327da293d",
   "first_seen_at": "2026-12-11T12:05:58.803Z",
-  "last_seen_at": "2026-12-11T12:05:58.803Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-12T05:56:10.903Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-12T05:56:10.903Z",
   "created_at": "2026-12-11T12:05:58.803Z",
-  "updated_at": "2026-12-11T12:05:58.803Z"
+  "updated_at": "2026-12-12T05:56:10.903Z"
 }

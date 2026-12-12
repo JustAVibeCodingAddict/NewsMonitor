@@ -1,0 +1,24 @@
+{
+  "id": "7ad158b3-a4d6-4738-9810-4bab6c5f7117",
+  "name": "Texas Public Policy Foundation",
+  "domain": "texaspolicy.com",
+  "base_url": "https://texaspolicy.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "da3eafdf-0c28-57d2-8ca3-337a65a3265e"
+  },
+  "created_at": "2026-12-12T05:56:10.463Z",
+  "updated_at": "2026-12-12T05:56:10.463Z"
+}

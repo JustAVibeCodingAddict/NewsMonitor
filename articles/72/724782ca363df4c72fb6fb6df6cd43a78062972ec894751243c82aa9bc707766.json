@@ -1,7 +1,7 @@
 {
   "id": "c1e8b552-f6f4-4fe6-a304-3b49ea67f4d4",
-  "title": "Explosion in central Kyiv provisionally classified as terrorist act – Europe live",
-  "title_normalized": "explosion in central kyiv provisionally classified as terrorist act europe live",
+  "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
+  "title_normalized": "russian strikes on zaporizhzhia buses kill 25 as ukrainian general killed in kyiv as it happened",
   "canonical_url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
   "original_url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
   "url_hash": "724782ca363df4c72fb6fb6df6cd43a78062972ec894751243c82aa9bc707766",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "471ec492708c27b1035f6fbbb45ce7cc01ddd39480f68bf2fd5497923e30213c",
+  "content_hash": "4347d41e4161e41d6989cc67869f1d957f4b06684f6d1ccff689bcaf9c790dab",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "17e136e5-7f15-5f21-bc8e-f86327da293d",
   "first_seen_at": "2026-12-11T12:05:59.084Z",
-  "last_seen_at": "2026-12-11T12:05:59.084Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-12T05:56:11.208Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-12T05:56:11.208Z",
   "created_at": "2026-12-11T12:05:59.084Z",
-  "updated_at": "2026-12-11T12:05:59.084Z"
+  "updated_at": "2026-12-12T05:56:11.208Z"
 }

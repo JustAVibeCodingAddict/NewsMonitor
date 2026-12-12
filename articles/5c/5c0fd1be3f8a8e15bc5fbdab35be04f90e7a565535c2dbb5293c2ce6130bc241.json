@@ -1,7 +1,7 @@
 {
   "id": "67cc27de-5d5e-466a-8193-3f5030b813f0",
-  "title": "Ibovespa hoje acompanha IPCA, prévia do PIB e discursos do Fed nesta sexta, 11",
-  "title_normalized": "ibovespa hoje acompanha ipca previa do pib e discursos do fed nesta sexta 11",
+  "title": "Ibovespa cai mais de 3% pela 2º semana seguida e dólar recua para R$ 5,75",
+  "title_normalized": "ibovespa cai mais de 3 pela 2º semana seguida e dolar recua para r 5 75",
   "canonical_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvaEZld2FVVjhnUmlBM2lySTRSQ3JBLUNzWXhpd3lrb1pCaTZjVDJoMDlvUDdvTHpCSk5nOUVqNi1Wcy1scWpORE9OcmpLeThleHpxMXFRemFoLUlJNTVpaFdmc1padkpyREZn?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvaEZld2FVVjhnUmlBM2lySTRSQ3JBLUNzWXhpd3lrb1pCaTZjVDJoMDlvUDdvTHpCSk5nOUVqNi1Wcy1scWpORE9OcmpLeThleHpxMXFRemFoLUlJNTVpaFdmc1padkpyREZn?oc=5",
   "url_hash": "5c0fd1be3f8a8e15bc5fbdab35be04f90e7a565535c2dbb5293c2ce6130bc241",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "57e1b69ec5a04d10f1bbec936abf94d8f1a7a0c0ab31b268e306af85e4c25397",
+  "content_hash": "a6ca0f9d7ccf52ba508860cb2841c0513ba187158f8f69255d57a3ef18c84dec",
   "first_collector": "googleNews",
   "first_query_key": "eco-pt",
   "first_run_id": "17e136e5-7f15-5f21-bc8e-f86327da293d",
   "first_seen_at": "2026-12-11T12:05:58.521Z",
-  "last_seen_at": "2026-12-11T12:05:58.521Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-12T05:56:10.615Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-12T05:56:10.615Z",
   "created_at": "2026-12-11T12:05:58.521Z",
-  "updated_at": "2026-12-11T12:05:58.521Z"
+  "updated_at": "2026-12-12T05:56:10.615Z"
 }

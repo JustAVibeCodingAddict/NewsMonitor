@@ -1,0 +1,24 @@
+{
+  "id": "206f1a45-47bd-4a79-9067-395cebe44605",
+  "name": "Instituto do Homem e Meio Ambiente da Amazônia",
+  "domain": "imazon.org.br",
+  "base_url": "https://imazon.org.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-pt",
+    "run_id": "da3eafdf-0c28-57d2-8ca3-337a65a3265e"
+  },
+  "created_at": "2026-12-12T05:56:10.493Z",
+  "updated_at": "2026-12-12T05:56:10.493Z"
+}

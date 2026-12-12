@@ -1,0 +1,24 @@
+{
+  "id": "141776ca-7c85-40e4-946c-59ae6f4c2a73",
+  "name": "THV11",
+  "domain": "thv11.com",
+  "base_url": "https://thv11.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "da3eafdf-0c28-57d2-8ca3-337a65a3265e"
+  },
+  "created_at": "2026-12-12T05:56:10.487Z",
+  "updated_at": "2026-12-12T05:56:10.487Z"
+}

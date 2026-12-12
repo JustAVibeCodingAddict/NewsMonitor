@@ -1,0 +1,24 @@
+{
+  "id": "4a121dd7-8e4c-46f2-8276-de1a1deac806",
+  "name": "CEPI",
+  "domain": "cepi.net",
+  "base_url": "https://cepi.net/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "da3eafdf-0c28-57d2-8ca3-337a65a3265e"
+  },
+  "created_at": "2026-12-12T05:56:10.488Z",
+  "updated_at": "2026-12-12T05:56:10.488Z"
+}

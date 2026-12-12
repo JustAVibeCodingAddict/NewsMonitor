@@ -1,7 +1,7 @@
 {
   "id": "9f6a7ca3-bfe3-49aa-a5bd-1d0421cfd85f",
-  "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster",
-  "title_normalized": "oil falls 5 after us house vote to curb iran war netanyahu ouster",
+  "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
+  "title_normalized": "oil falls on us house vote to curb iran war netanyahu departure",
   "canonical_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
   "url_hash": "b69cbde6f6055de0feb948db4fba58226bd19c131d19ad07f2d72f6aae0cbe7c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "6470dbf23be9b5091d017c70774eb8dd8c6d9e598f60b31e56553cd51107a2de",
+  "content_hash": "154ecb9b09389b6f04ef9f38b4ad0da947f5cb05baa4adb5644eb03f31e13f25",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "17e136e5-7f15-5f21-bc8e-f86327da293d",
   "first_seen_at": "2026-12-11T12:05:58.633Z",
-  "last_seen_at": "2026-12-11T12:05:58.633Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-12T05:56:10.742Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-12T05:56:10.742Z",
   "created_at": "2026-12-11T12:05:58.633Z",
-  "updated_at": "2026-12-11T12:05:58.633Z"
+  "updated_at": "2026-12-12T05:56:10.742Z"
 }

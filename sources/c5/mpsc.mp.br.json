@@ -1,0 +1,24 @@
+{
+  "id": "49c2d746-bdc9-4247-ac67-27e87dc21606",
+  "name": "Ministério Público de Santa Catarina",
+  "domain": "mpsc.mp.br",
+  "base_url": "https://mpsc.mp.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "con-pt",
+    "run_id": "da3eafdf-0c28-57d2-8ca3-337a65a3265e"
+  },
+  "created_at": "2026-12-12T05:56:10.412Z",
+  "updated_at": "2026-12-12T05:56:10.412Z"
+}
