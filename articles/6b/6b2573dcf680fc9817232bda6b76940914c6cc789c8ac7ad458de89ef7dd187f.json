@@ -1,7 +1,7 @@
 {
   "id": "865d4a38-059b-4673-be7a-9861f5f1ca13",
-  "title": "Santarém tem 2ª morte causada por intoxicação causada por queimadas",
-  "title_normalized": "santarem tem 2ª morte causada por intoxicacao causada por queimadas",
+  "title": "Santarém tem segunda morte por intoxicação causada por queimadas",
+  "title_normalized": "santarem tem segunda morte por intoxicacao causada por queimadas",
   "canonical_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbnZGam5hdXR3SUs5WGRGTnVuRllUalg3OFVybmh6ZDVOd2g0S1YzTWs5WmtaUndxR0xQRzhNNUtveWd5RlIxZVMxVDdaVUc5Vk5UeDJqRHVQdjFRZThqT1dhcFctMU52eFdzS25IOUplVml1TXJQNGdFWEpINFphMlJoNzVuNDVQYXc2OFlMUDhGZWxhaTJhT2hqeXpqWC1JbXM4ODBPMGpEMW9YRWtTUmx6bkZGVFhSa29NeVh0QQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbnZGam5hdXR3SUs5WGRGTnVuRllUalg3OFVybmh6ZDVOd2g0S1YzTWs5WmtaUndxR0xQRzhNNUtveWd5RlIxZVMxVDdaVUc5Vk5UeDJqRHVQdjFRZThqT1dhcFctMU52eFdzS25IOUplVml1TXJQNGdFWEpINFphMlJoNzVuNDVQYXc2OFlMUDhGZWxhaTJhT2hqeXpqWC1JbXM4ODBPMGpEMW9YRWtTUmx6bkZGVFhSa29NeVh0QQ?oc=5",
   "url_hash": "6b2573dcf680fc9817232bda6b76940914c6cc789c8ac7ad458de89ef7dd187f",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "0977d0b8e20bfcc008c9af69bbc3a782399acdc0861d4817fc2173165b4c81c2",
+  "content_hash": "402fef8cf3eb1b5e1d4acc0d94b999a2f11ca1ec70cdca9da46aaece12e234a6",
   "first_collector": "googleNews",
   "first_query_key": "sau-pt",
   "first_run_id": "c8f5eafd-4b77-55e1-9cb3-a26f48ed344e",
   "first_seen_at": "2026-12-12T22:19:28.901Z",
-  "last_seen_at": "2026-12-12T22:19:28.901Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-13T09:43:08.993Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-13T09:43:08.993Z",
   "created_at": "2026-12-12T22:19:28.901Z",
-  "updated_at": "2026-12-12T22:19:28.901Z"
+  "updated_at": "2026-12-13T09:43:08.993Z"
 }

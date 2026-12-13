@@ -1,0 +1,24 @@
+{
+  "id": "2dda79cc-5b9d-4896-a0c1-43089ad78131",
+  "name": "The Sports Examiner",
+  "domain": "thesportsexaminer.com",
+  "base_url": "https://thesportsexaminer.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "c9bf79ab-24dc-5fcf-8ded-8df905259954"
+  },
+  "created_at": "2026-12-13T09:43:08.508Z",
+  "updated_at": "2026-12-13T09:43:08.508Z"
+}

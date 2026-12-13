@@ -1,0 +1,24 @@
+{
+  "id": "3a021224-ba68-426e-ba2d-356676d51d85",
+  "name": "Mount Sinai",
+  "domain": "mountsinai.org",
+  "base_url": "https://mountsinai.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "c9bf79ab-24dc-5fcf-8ded-8df905259954"
+  },
+  "created_at": "2026-12-13T09:43:08.551Z",
+  "updated_at": "2026-12-13T09:43:08.551Z"
+}

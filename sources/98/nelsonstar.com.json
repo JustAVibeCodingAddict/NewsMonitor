@@ -1,0 +1,24 @@
+{
+  "id": "a871fe71-7620-4a30-892f-83ec92352e6f",
+  "name": "Nelson Star",
+  "domain": "nelsonstar.com",
+  "base_url": "https://nelsonstar.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-en",
+    "run_id": "c9bf79ab-24dc-5fcf-8ded-8df905259954"
+  },
+  "created_at": "2026-12-13T09:43:08.562Z",
+  "updated_at": "2026-12-13T09:43:08.562Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "26d50e02-2c2c-49ea-bcb1-2063efbf5beb",
+  "name": "deltanews.tv",
+  "domain": "deltanews.tv",
+  "base_url": "https://deltanews.tv/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "c9bf79ab-24dc-5fcf-8ded-8df905259954"
+  },
+  "created_at": "2026-12-13T09:43:08.538Z",
+  "updated_at": "2026-12-13T09:43:08.538Z"
+}
