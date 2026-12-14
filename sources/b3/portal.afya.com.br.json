@@ -1,0 +1,24 @@
+{
+  "id": "a800f063-4c4b-4466-ac8c-66b64d0a99b5",
+  "name": "Afya | Home",
+  "domain": "portal.afya.com.br",
+  "base_url": "https://portal.afya.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-pt",
+    "run_id": "3472f3c0-580e-5955-92be-113854b1df44"
+  },
+  "created_at": "2026-12-14T17:33:05.941Z",
+  "updated_at": "2026-12-14T17:33:05.941Z"
+}

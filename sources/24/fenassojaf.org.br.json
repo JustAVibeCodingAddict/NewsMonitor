@@ -1,0 +1,24 @@
+{
+  "id": "5efe5e97-5e0b-4132-9982-35db88d758bd",
+  "name": "Fenassojaf",
+  "domain": "fenassojaf.org.br",
+  "base_url": "https://fenassojaf.org.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-pt",
+    "run_id": "3472f3c0-580e-5955-92be-113854b1df44"
+  },
+  "created_at": "2026-12-14T17:33:05.849Z",
+  "updated_at": "2026-12-14T17:33:05.849Z"
+}

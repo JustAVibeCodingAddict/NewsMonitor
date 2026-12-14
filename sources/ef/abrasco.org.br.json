@@ -1,0 +1,24 @@
+{
+  "id": "60c563db-669e-4bff-88f1-385b7a926798",
+  "name": "Abrasco – Associação Brasileira de Saúde Coletiva",
+  "domain": "abrasco.org.br",
+  "base_url": "https://abrasco.org.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-pt",
+    "run_id": "3472f3c0-580e-5955-92be-113854b1df44"
+  },
+  "created_at": "2026-12-14T17:33:06.034Z",
+  "updated_at": "2026-12-14T17:33:06.034Z"
+}

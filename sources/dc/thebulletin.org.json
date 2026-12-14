@@ -1,0 +1,24 @@
+{
+  "id": "86c88cd9-b7a6-4a73-8dcc-27948057526c",
+  "name": "Bulletin of the Atomic Scientists",
+  "domain": "thebulletin.org",
+  "base_url": "https://thebulletin.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "3472f3c0-580e-5955-92be-113854b1df44"
+  },
+  "created_at": "2026-12-14T17:33:05.958Z",
+  "updated_at": "2026-12-14T17:33:05.958Z"
+}

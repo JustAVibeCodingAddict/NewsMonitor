@@ -1,0 +1,24 @@
+{
+  "id": "2c6e422a-f35a-420e-9541-656bb4126425",
+  "name": "Ministério Público do Estado de São Paulo",
+  "domain": "mpsp.mp.br",
+  "base_url": "https://mpsp.mp.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-pt",
+    "run_id": "3472f3c0-580e-5955-92be-113854b1df44"
+  },
+  "created_at": "2026-12-14T17:33:06.043Z",
+  "updated_at": "2026-12-14T17:33:06.043Z"
+}

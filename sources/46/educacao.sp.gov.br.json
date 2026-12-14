@@ -1,0 +1,24 @@
+{
+  "id": "35f552ed-e3e7-43b5-be78-be9c4a128784",
+  "name": "Secretaria da Educação do Estado de São Paulo",
+  "domain": "educacao.sp.gov.br",
+  "base_url": "https://educacao.sp.gov.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-pt",
+    "run_id": "3472f3c0-580e-5955-92be-113854b1df44"
+  },
+  "created_at": "2026-12-14T17:33:05.989Z",
+  "updated_at": "2026-12-14T17:33:05.989Z"
+}

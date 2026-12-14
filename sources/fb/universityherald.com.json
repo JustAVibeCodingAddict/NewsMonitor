@@ -1,0 +1,24 @@
+{
+  "id": "0aaa4bc6-3a25-40a1-9341-38904b96036f",
+  "name": "University Herald",
+  "domain": "universityherald.com",
+  "base_url": "https://universityherald.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "3472f3c0-580e-5955-92be-113854b1df44"
+  },
+  "created_at": "2026-12-14T17:33:06.015Z",
+  "updated_at": "2026-12-14T17:33:06.015Z"
+}

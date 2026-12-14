@@ -1,0 +1,24 @@
+{
+  "id": "d0963f7f-65b3-4eb5-9cd0-1488a2aa3b16",
+  "name": "Wolters Kluwer",
+  "domain": "wolterskluwer.com",
+  "base_url": "https://wolterskluwer.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "3472f3c0-580e-5955-92be-113854b1df44"
+  },
+  "created_at": "2026-12-14T17:33:06.012Z",
+  "updated_at": "2026-12-14T17:33:06.012Z"
+}
