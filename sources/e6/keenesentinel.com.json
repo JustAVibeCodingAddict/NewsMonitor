@@ -1,0 +1,24 @@
+{
+  "id": "14ab527a-6f74-455f-9220-b684e3d8e30b",
+  "name": "The Keene Sentinel",
+  "domain": "keenesentinel.com",
+  "base_url": "https://keenesentinel.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-en",
+    "run_id": "0ad44cab-9ce5-5a69-b3f2-954344aad10e"
+  },
+  "created_at": "2026-12-14T01:58:59.517Z",
+  "updated_at": "2026-12-14T01:58:59.517Z"
+}

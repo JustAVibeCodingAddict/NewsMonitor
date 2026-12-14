@@ -1,0 +1,24 @@
+{
+  "id": "be65e264-4efc-4619-a878-0965e77d7c29",
+  "name": "Minas Informa",
+  "domain": "minasinforma.com",
+  "base_url": "https://minasinforma.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "des-pt",
+    "run_id": "0ad44cab-9ce5-5a69-b3f2-954344aad10e"
+  },
+  "created_at": "2026-12-14T01:58:59.566Z",
+  "updated_at": "2026-12-14T01:58:59.566Z"
+}

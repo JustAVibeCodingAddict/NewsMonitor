@@ -1,0 +1,24 @@
+{
+  "id": "fe1c65f1-2b8c-4a16-9af7-cabe6498a751",
+  "name": "The Temple News",
+  "domain": "temple-news.com",
+  "base_url": "https://temple-news.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "des-en",
+    "run_id": "0ad44cab-9ce5-5a69-b3f2-954344aad10e"
+  },
+  "created_at": "2026-12-14T01:58:59.568Z",
+  "updated_at": "2026-12-14T01:58:59.568Z"
+}

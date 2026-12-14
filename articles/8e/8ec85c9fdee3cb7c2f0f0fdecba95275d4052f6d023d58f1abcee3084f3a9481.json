@@ -1,7 +1,7 @@
 {
   "id": "2f562b71-d9ba-4301-b58a-f45f1005665e",
-  "title": "Europe plans €10 billion programme for autonomous lunar and space capacity",
-  "title_normalized": "europe plans 10 billion programme for autonomous lunar and space capacity",
+  "title": "Europe is betting €10 billion on space autonomy and its lunar ambitions",
+  "title_normalized": "europe is betting 10 billion on space autonomy and its lunar ambitions",
   "canonical_url": "https://www.euronews.com/2026/12/13/europe-plans-10-billion-programme-for-autonomous-lunar-and-space-capacity",
   "original_url": "https://www.euronews.com/2026/12/13/europe-plans-10-billion-programme-for-autonomous-lunar-and-space-capacity",
   "url_hash": "8ec85c9fdee3cb7c2f0f0fdecba95275d4052f6d023d58f1abcee3084f3a9481",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "82c6efcf76e80ea344c142bf66306df97ee9eb067a164dcc3dbe180f1944a24a",
+  "content_hash": "55d91f115cd6cdeea6b16e8141405367334c03060a5c7696e98d1f8cf267d4b7",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "c9bf79ab-24dc-5fcf-8ded-8df905259954",
   "first_seen_at": "2026-12-13T09:43:09.309Z",
-  "last_seen_at": "2026-12-13T09:43:09.309Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-14T01:59:00.644Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-14T01:59:00.644Z",
   "created_at": "2026-12-13T09:43:09.309Z",
-  "updated_at": "2026-12-13T09:43:09.309Z"
+  "updated_at": "2026-12-14T01:59:00.644Z"
 }

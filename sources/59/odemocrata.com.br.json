@@ -1,0 +1,24 @@
+{
+  "id": "0ef7ecc2-46b9-4515-803e-c4816b4b195a",
+  "name": "Jornal O Democrata",
+  "domain": "odemocrata.com.br",
+  "base_url": "https://odemocrata.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "con-pt",
+    "run_id": "0ad44cab-9ce5-5a69-b3f2-954344aad10e"
+  },
+  "created_at": "2026-12-14T01:58:59.398Z",
+  "updated_at": "2026-12-14T01:58:59.398Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2df29cc2-1569-4be8-ab22-86d5d3c1396d",
+  "name": "BBC Wildlife Magazine",
+  "domain": "discoverwildlife.com",
+  "base_url": "https://discoverwildlife.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-en",
+    "run_id": "0ad44cab-9ce5-5a69-b3f2-954344aad10e"
+  },
+  "created_at": "2026-12-14T01:58:59.525Z",
+  "updated_at": "2026-12-14T01:58:59.525Z"
+}

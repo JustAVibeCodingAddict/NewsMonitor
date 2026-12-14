@@ -1,0 +1,24 @@
+{
+  "id": "ce6a834d-3b82-4760-8614-f7e02ac97f2b",
+  "name": "Geneva Environment Network",
+  "domain": "genevaenvironmentnetwork.org",
+  "base_url": "https://genevaenvironmentnetwork.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "0ad44cab-9ce5-5a69-b3f2-954344aad10e"
+  },
+  "created_at": "2026-12-14T01:58:59.422Z",
+  "updated_at": "2026-12-14T01:58:59.422Z"
+}

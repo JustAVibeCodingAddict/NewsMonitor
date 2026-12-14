@@ -1,7 +1,7 @@
 {
   "id": "7e831c24-f4d5-470b-8304-9e0ac389863c",
-  "title": "Next storm to soak South, East this weekend into Monday",
-  "title_normalized": "next storm to soak south east this weekend into monday",
+  "title": "December storm to soak South, East this weekend into Monday",
+  "title_normalized": "december storm to soak south east this weekend into monday",
   "canonical_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGVmek5KdHROclUyZVdPam16ai1ib2dqN3RHVS1BUHh2Q25kQ010YlU3U2Z2VW91WFZFOWN4XzA0QlhtUmZxYk0zQy1zbS1rNVQtR2RtRmtWTUExRU94SE9tMUtsVmhOSzZzSExDM3Q5dDB6Qk41YUtVNlBiRUswNEc0RjBKSVZTbVVPQ0t1WjZ2Tzd5d3Y4QTZ4cGtGQVU?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGVmek5KdHROclUyZVdPam16ai1ib2dqN3RHVS1BUHh2Q25kQ010YlU3U2Z2VW91WFZFOWN4XzA0QlhtUmZxYk0zQy1zbS1rNVQtR2RtRmtWTUExRU94SE9tMUtsVmhOSzZzSExDM3Q5dDB6Qk41YUtVNlBiRUswNEc0RjBKSVZTbVVPQ0t1WjZ2Tzd5d3Y4QTZ4cGtGQVU?oc=5",
   "url_hash": "6d4bf06d3d215972993848b0f9cbdf69cd682a2ae53c3f39b34fd15e488de779",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "fb66348d95cb1b20a3eb57fb2288e2435d35dcb656f2441de56dea4f751cf4fe",
+  "content_hash": "c9c2ac185b3962f2b57434f36fe572c753b4f7e00f7c01688cc148106a0a4526",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "c9bf79ab-24dc-5fcf-8ded-8df905259954",
   "first_seen_at": "2026-12-13T09:43:09.118Z",
-  "last_seen_at": "2026-12-13T09:43:09.118Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-14T01:59:00.350Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-14T01:59:00.350Z",
   "created_at": "2026-12-13T09:43:09.118Z",
-  "updated_at": "2026-12-13T09:43:09.118Z"
+  "updated_at": "2026-12-14T01:59:00.350Z"
 }
