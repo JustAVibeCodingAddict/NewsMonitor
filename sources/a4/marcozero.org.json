@@ -1,0 +1,24 @@
+{
+  "id": "ff0953c6-adc9-4f9c-88a6-f22b237ebf7f",
+  "name": "Marco Zero Conteúdo",
+  "domain": "marcozero.org",
+  "base_url": "https://marcozero.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-pt",
+    "run_id": "0c23ec5a-e90c-506c-8c83-8414ecd7186f"
+  },
+  "created_at": "2026-12-15T14:01:37.819Z",
+  "updated_at": "2026-12-15T14:01:37.819Z"
+}

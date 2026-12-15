@@ -1,7 +1,7 @@
 {
   "id": "b871925f-2d74-497f-965d-3258e90e8b4d",
-  "title": "Do ecoturismo ao 'egoturismo': a 'tempestade perfeita' que levou paraíso mexicano de Tulum ao colapso",
-  "title_normalized": "do ecoturismo ao egoturismo a tempestade perfeita que levou paraiso mexicano de tulum ao colapso",
+  "title": "Do ecoturismo ao 'egoturismo': o que levou paraíso mexicano ao colapso",
+  "title_normalized": "do ecoturismo ao egoturismo o que levou paraiso mexicano ao colapso",
   "canonical_url": "https://www.bbc.com/portuguese/articles/cmwy807639zlo",
   "original_url": "https://www.bbc.com/portuguese/articles/cmwy807639zlo?at_medium=RSS&at_campaign=rss",
   "url_hash": "ea3f3f5be49662a71f08672901ff8cd2d5b1b7ab45044871919e3d148e980de6",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "f89ea804165c06063bb7efd48082ee170e7653025b261b1fe3d0972246214840",
+  "content_hash": "2b3fa477881b3c24d26e29865a16fbaad0c4fb02d27aca4cdca5feb66cfae385",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "0ad44cab-9ce5-5a69-b3f2-954344aad10e",
   "first_seen_at": "2026-12-14T01:59:00.831Z",
-  "last_seen_at": "2026-12-14T01:59:00.831Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-15T14:01:39.099Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-15T14:01:39.099Z",
   "created_at": "2026-12-14T01:59:00.831Z",
-  "updated_at": "2026-12-14T01:59:00.831Z"
+  "updated_at": "2026-12-15T14:01:39.099Z"
 }

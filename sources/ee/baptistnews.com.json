@@ -1,0 +1,24 @@
+{
+  "id": "85063d15-f0b4-44c1-a46b-f921227f0919",
+  "name": "Baptist News Global",
+  "domain": "baptistnews.com",
+  "base_url": "https://baptistnews.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-en",
+    "run_id": "0c23ec5a-e90c-506c-8c83-8414ecd7186f"
+  },
+  "created_at": "2026-12-15T14:01:37.845Z",
+  "updated_at": "2026-12-15T14:01:37.845Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "0e09edcb-3b4f-4b07-b02d-7bfbe7223cb6",
-  "title": "Tampa Bay under flood watch as rounds of rain continue",
-  "title_normalized": "tampa bay under flood watch as rounds of rain continue",
+  "title": "Tampa Bay weather: Flood watch, flight delays, schools letting out early",
+  "title_normalized": "tampa bay weather flood watch flight delays schools letting out early",
   "canonical_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYml1bmg3ZEt4MXltdm4ybV9nNy1WRldXalFQaGJtX0JmOTFKY2VPNUpCdnFZX1RlYjJ2bjlnd3h5bjl5RWR6M290TktscE5XME1DekNNc3RpbTgybzd4MjFweHBDYUFHSGI0b2dib3M0b1FycG13SjBvUkZoVWlNUjY3Y0FnM0xXakxPcUgwcEtzaktObFJSb21rY1RlZw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYml1bmg3ZEt4MXltdm4ybV9nNy1WRldXalFQaGJtX0JmOTFKY2VPNUpCdnFZX1RlYjJ2bjlnd3h5bjl5RWR6M290TktscE5XME1DekNNc3RpbTgybzd4MjFweHBDYUFHSGI0b2dib3M0b1FycG13SjBvUkZoVWlNUjY3Y0FnM0xXakxPcUgwcEtzaktObFJSb21rY1RlZw?oc=5",
   "url_hash": "aea61e9d3e3b878cbb93b0a64345bf10d6d4a372786d1192b06185b5986d4db0",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "895acbde45b957ba8335f0be1614e01c09b704150656d3c3fe7648cbbe5eb09f",
+  "content_hash": "0ab04d4cae2270637b05badf43ab20d68d804de9c483a18afcffa27a01e415f3",
   "first_collector": "googleNews",
   "first_query_key": "amb-en",
   "first_run_id": "3472f3c0-580e-5955-92be-113854b1df44",
   "first_seen_at": "2026-12-14T17:33:06.790Z",
-  "last_seen_at": "2026-12-14T17:33:06.790Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-15T14:01:38.632Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-15T14:01:38.632Z",
   "created_at": "2026-12-14T17:33:06.790Z",
-  "updated_at": "2026-12-14T17:33:06.790Z"
+  "updated_at": "2026-12-15T14:01:38.632Z"
 }

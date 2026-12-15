@@ -1,0 +1,24 @@
+{
+  "id": "0e46c76a-0e55-4155-914d-4620821ad578",
+  "name": "MedCity News",
+  "domain": "medcitynews.com",
+  "base_url": "https://medcitynews.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "0c23ec5a-e90c-506c-8c83-8414ecd7186f"
+  },
+  "created_at": "2026-12-15T14:01:37.805Z",
+  "updated_at": "2026-12-15T14:01:37.805Z"
+}

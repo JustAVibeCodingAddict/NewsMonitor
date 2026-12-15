@@ -1,7 +1,7 @@
 {
   "id": "aa68dba8-bc9a-49d4-a797-1db1c35edf2b",
-  "title": "Cidadania espanhola ficará mais distante para brasileiros com novo governo de direita?",
-  "title_normalized": "cidadania espanhola ficara mais distante para brasileiros com novo governo de direita",
+  "title": "Cidadania espanhola ficará mais distante para brasileiros com novo governo?",
+  "title_normalized": "cidadania espanhola ficara mais distante para brasileiros com novo governo",
   "canonical_url": "https://www.bbc.com/portuguese/articles/cq80894gvkyko",
   "original_url": "https://www.bbc.com/portuguese/articles/cq80894gvkyko?at_medium=RSS&at_campaign=rss",
   "url_hash": "5248c12ce59d828ab31d7cf4bbe37732d2437bb2a42c86ca29410cf75b31b24c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "5c11e588885bda1fac6792268af794818dd40c45609c6992f7df883c7b7fe7ae",
+  "content_hash": "e6ff326de76e958a902d0827aef8c2f2df844f4bb92b3bfc30bf837be56bef99",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "17e136e5-7f15-5f21-bc8e-f86327da293d",
   "first_seen_at": "2026-12-11T12:05:59.180Z",
-  "last_seen_at": "2026-12-14T01:59:00.831Z",
-  "seen_count": 4,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-15T14:01:39.099Z",
+  "seen_count": 5,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-15T14:01:39.099Z",
   "created_at": "2026-12-11T12:05:59.180Z",
-  "updated_at": "2026-12-14T01:59:00.831Z"
+  "updated_at": "2026-12-15T14:01:39.099Z"
 }

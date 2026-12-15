@@ -1,0 +1,24 @@
+{
+  "id": "e42b1f2b-b26f-4779-b1e4-9dea7a735098",
+  "name": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+  "domain": "dallascowboys.com",
+  "base_url": "https://dallascowboys.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "0c23ec5a-e90c-506c-8c83-8414ecd7186f"
+  },
+  "created_at": "2026-12-15T14:01:37.811Z",
+  "updated_at": "2026-12-15T14:01:37.811Z"
+}

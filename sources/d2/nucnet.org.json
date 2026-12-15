@@ -1,0 +1,24 @@
+{
+  "id": "23528d8e-328f-4f7e-a6d8-d8db02e933e7",
+  "name": "NucNet",
+  "domain": "nucnet.org",
+  "base_url": "https://nucnet.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "0c23ec5a-e90c-506c-8c83-8414ecd7186f"
+  },
+  "created_at": "2026-12-15T14:01:37.766Z",
+  "updated_at": "2026-12-15T14:01:37.766Z"
+}

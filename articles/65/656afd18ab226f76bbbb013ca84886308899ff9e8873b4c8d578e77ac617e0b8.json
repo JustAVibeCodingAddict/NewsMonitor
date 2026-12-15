@@ -1,7 +1,7 @@
 {
   "id": "46b59ec6-086b-4883-bb36-984d976d60d4",
-  "title": "'Gigantesco', 'monstruoso' e 'turbinado': Como o Super El Niño faz cientistas terem novas perguntas sobre as mudanças climáticas",
-  "title_normalized": "gigantesco monstruoso e turbinado como o super el nino faz cientistas terem novas perguntas sobre as mudancas climaticas",
+  "title": "Como o Super El Niño faz cientistas terem novas perguntas sobre mudanças climáticas",
+  "title_normalized": "como o super el nino faz cientistas terem novas perguntas sobre mudancas climaticas",
   "canonical_url": "https://www.bbc.com/portuguese/articles/cxp80rydl174o",
   "original_url": "https://www.bbc.com/portuguese/articles/cxp80rydl174o?at_medium=RSS&at_campaign=rss",
   "url_hash": "656afd18ab226f76bbbb013ca84886308899ff9e8873b4c8d578e77ac617e0b8",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "e1d1cf3073a4418a43c348aa7f285f44bd0c1076ffcbd1402b1e5c4c26a793da",
+  "content_hash": "e44f1429d2bc459f5b843ba50d5880c60235fc692eaf1f650d1cbc44cbd122cd",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "0ad44cab-9ce5-5a69-b3f2-954344aad10e",
   "first_seen_at": "2026-12-14T01:59:00.831Z",
-  "last_seen_at": "2026-12-14T01:59:00.831Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-15T14:01:39.099Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-15T14:01:39.099Z",
   "created_at": "2026-12-14T01:59:00.831Z",
-  "updated_at": "2026-12-14T01:59:00.831Z"
+  "updated_at": "2026-12-15T14:01:39.099Z"
 }
