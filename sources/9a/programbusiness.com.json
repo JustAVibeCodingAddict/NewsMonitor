@@ -1,0 +1,24 @@
+{
+  "id": "3cc4f292-4fe0-44c2-add4-d824cb65f11b",
+  "name": "Program Business",
+  "domain": "programbusiness.com",
+  "base_url": "https://programbusiness.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "des-en",
+    "run_id": "f1883e95-1dff-5408-9aee-3f9323bbbb04"
+  },
+  "created_at": "2026-12-16T18:01:16.139Z",
+  "updated_at": "2026-12-16T18:01:16.139Z"
+}

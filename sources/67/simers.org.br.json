@@ -1,0 +1,24 @@
+{
+  "id": "a596f5fc-fdc4-4c62-afe1-3879ed3b95af",
+  "name": "Sindicato Médico do Rio Grande do Sul - Simers",
+  "domain": "simers.org.br",
+  "base_url": "https://simers.org.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-pt",
+    "run_id": "f1883e95-1dff-5408-9aee-3f9323bbbb04"
+  },
+  "created_at": "2026-12-16T18:01:16.081Z",
+  "updated_at": "2026-12-16T18:01:16.081Z"
+}

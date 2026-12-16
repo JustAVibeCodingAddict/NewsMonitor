@@ -1,7 +1,7 @@
 {
   "id": "2e77023e-fdd9-42ac-9fba-99e3d8e147d1",
-  "title": "Qual o segredo dos sobreviventes da Chapecoense? Livro investiga mistérios da tragédia",
-  "title_normalized": "qual o segredo dos sobreviventes da chapecoense livro investiga misterios da tragedia",
+  "title": "Qual o segredo dos sobreviventes da Chapecoense? Livro investiga tragédia",
+  "title_normalized": "qual o segredo dos sobreviventes da chapecoense livro investiga tragedia",
   "canonical_url": "https://www.bbc.com/portuguese/articles/cmge3r3g314zo",
   "original_url": "https://www.bbc.com/portuguese/articles/cmge3r3g314zo?at_medium=RSS&at_campaign=rss",
   "url_hash": "516907bb222823057f1a0ec0289beece51bbc2e88289e1472fb69eb2571136dc",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "373b064236903b23bd182e362c3f7286c33e9d681d7d200afd5a4753dde2e959",
+  "content_hash": "2052c0dc3f79e4691b1399c98a57115b52604298dcba0a68ff6bd58a8d5f4cd6",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "0c23ec5a-e90c-506c-8c83-8414ecd7186f",
   "first_seen_at": "2026-12-15T14:01:39.099Z",
   "last_seen_at": "2026-12-16T07:00:31.430Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-16T18:01:16.916Z",
   "created_at": "2026-12-15T14:01:39.099Z",
-  "updated_at": "2026-12-16T07:00:31.430Z"
+  "updated_at": "2026-12-16T18:01:16.916Z"
 }

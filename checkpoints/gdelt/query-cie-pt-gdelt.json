@@ -1,14 +1,14 @@
 {
   "collector": "gdelt",
   "scope_key": "query:cie-pt-gdelt",
-  "last_attempt_at": "2026-12-12T22:18:18.401Z",
+  "last_attempt_at": "2026-12-16T17:59:59.078Z",
   "last_success_at": null,
   "last_item_published_at": null,
   "etag": null,
   "last_modified": null,
   "cursor": null,
-  "consecutive_failures": 4,
-  "next_eligible_at": null,
+  "consecutive_failures": 5,
+  "next_eligible_at": "2026-12-16T18:30:09.938Z",
   "last_error_code": "ERR_HTTP_429",
-  "updated_at": "2026-12-12T22:18:18.401Z"
+  "updated_at": "2026-12-16T17:59:59.078Z"
 }

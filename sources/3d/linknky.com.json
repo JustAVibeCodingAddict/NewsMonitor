@@ -1,0 +1,24 @@
+{
+  "id": "8d4b53f7-8326-4b5c-978f-fc1932062419",
+  "name": "LINK nky",
+  "domain": "linknky.com",
+  "base_url": "https://linknky.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "f1883e95-1dff-5408-9aee-3f9323bbbb04"
+  },
+  "created_at": "2026-12-16T18:01:15.979Z",
+  "updated_at": "2026-12-16T18:01:15.979Z"
+}

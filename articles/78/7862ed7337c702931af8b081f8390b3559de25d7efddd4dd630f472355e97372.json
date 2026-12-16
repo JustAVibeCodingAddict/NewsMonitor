@@ -1,7 +1,7 @@
 {
   "id": "abd78239-47c7-446f-8ec5-2291240f77ab",
-  "title": "EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war",
-  "title_normalized": "exclusive zelenskiy says he would be willing to step down if russia ends the war",
+  "title": "EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war",
+  "title_normalized": "exclusive zelenskiy says he would step down if it meant russia would end the war",
   "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5",
   "url_hash": "7862ed7337c702931af8b081f8390b3559de25d7efddd4dd630f472355e97372",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "9fccb790798a4d519fd02e940ca9f34a3a5bf7665501824c94944f0d45f9cc78",
+  "content_hash": "7848dd2c4be942ec9a5093b7521272091002b83f49952243a74e33200120b0f8",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "63121a88-6324-56d7-b7c7-a7265d871840",
   "first_seen_at": "2026-12-16T07:00:30.248Z",
   "last_seen_at": "2026-12-16T07:00:30.248Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-16T18:01:16.374Z",
   "created_at": "2026-12-16T07:00:30.248Z",
-  "updated_at": "2026-12-16T07:00:30.248Z"
+  "updated_at": "2026-12-16T18:01:16.374Z"
 }

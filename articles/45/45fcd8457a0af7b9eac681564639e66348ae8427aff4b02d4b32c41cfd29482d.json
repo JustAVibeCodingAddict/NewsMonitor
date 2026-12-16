@@ -1,7 +1,7 @@
 {
   "id": "7593067c-25d7-4e10-98d9-b111ce853d1b",
-  "title": "US proposes $6 billion military sale to Libya, sparking ‘deep concerns’ over misuse",
-  "title_normalized": "us proposes 6 billion military sale to libya sparking deep concerns over misuse",
+  "title": "Trump is proposing a military aircraft sale to Libya. Russian troops on the ground raise red flags, congressional sources say",
+  "title_normalized": "trump is proposing a military aircraft sale to libya russian troops on the ground raise red flags congressional sources say",
   "canonical_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmJCMU5jN2xWaVJXbG1TbVNVc0FhaEh3Ti1PVFpOMVVwNG1hODdoX1lnWnNnZ01IcHBPN1NsSmYwQ0FuUFEwbVN5bE4zUTlsTUZIbnQtYTNYYTdyVEtETmEyZ1R1U3c3Q0RjdC1xUmFhV0JyRHNPR25KSEFIY1RwLXhkWXBzMlk?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmJCMU5jN2xWaVJXbG1TbVNVc0FhaEh3Ti1PVFpOMVVwNG1hODdoX1lnWnNnZ01IcHBPN1NsSmYwQ0FuUFEwbVN5bE4zUTlsTUZIbnQtYTNYYTdyVEtETmEyZ1R1U3c3Q0RjdC1xUmFhV0JyRHNPR25KSEFIY1RwLXhkWXBzMlk?oc=5",
   "url_hash": "45fcd8457a0af7b9eac681564639e66348ae8427aff4b02d4b32c41cfd29482d",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "932a6b2070aec6b03900beaaf15ff4b3afcc36cd654fa8476d95b31a24f8e45c",
+  "content_hash": "a93f679114a0ac4b86b7b69d0b678ecf2e9030d3a2b2b813cd4a5bda46c5714b",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "63121a88-6324-56d7-b7c7-a7265d871840",
   "first_seen_at": "2026-12-16T07:00:30.541Z",
   "last_seen_at": "2026-12-16T07:00:30.541Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-16T18:01:16.374Z",
   "created_at": "2026-12-16T07:00:30.541Z",
-  "updated_at": "2026-12-16T07:00:30.541Z"
+  "updated_at": "2026-12-16T18:01:16.374Z"
 }

@@ -1,0 +1,24 @@
+{
+  "id": "c9ba2e54-abcd-4f11-b303-2f5e8caab00c",
+  "name": "Portal Comunique-se",
+  "domain": "portal.comunique-se.com.br",
+  "base_url": "https://portal.comunique-se.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-pt",
+    "run_id": "f1883e95-1dff-5408-9aee-3f9323bbbb04"
+  },
+  "created_at": "2026-12-16T18:01:16.102Z",
+  "updated_at": "2026-12-16T18:01:16.102Z"
+}

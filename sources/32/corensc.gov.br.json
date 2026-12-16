@@ -1,0 +1,24 @@
+{
+  "id": "c6cc6fa5-07f1-4703-8a54-c33d1dbc9842",
+  "name": "Coren-SC",
+  "domain": "corensc.gov.br",
+  "base_url": "https://corensc.gov.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-pt",
+    "run_id": "f1883e95-1dff-5408-9aee-3f9323bbbb04"
+  },
+  "created_at": "2026-12-16T18:01:16.080Z",
+  "updated_at": "2026-12-16T18:01:16.080Z"
+}
