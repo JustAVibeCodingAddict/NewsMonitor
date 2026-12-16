@@ -1,0 +1,24 @@
+{
+  "id": "5d621083-2c4c-42ad-9759-9a59ef64db3c",
+  "name": "Representative Laura Friedman | (.gov)",
+  "domain": "friedman.house.gov",
+  "base_url": "https://friedman.house.gov/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "63121a88-6324-56d7-b7c7-a7265d871840"
+  },
+  "created_at": "2026-12-16T07:00:29.979Z",
+  "updated_at": "2026-12-16T07:00:29.979Z"
+}

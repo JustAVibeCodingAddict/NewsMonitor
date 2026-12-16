@@ -1,7 +1,7 @@
 {
   "id": "f0c0ea13-b5d7-4fa5-859a-d4a700fd5ce7",
-  "title": "Trump to host day two of G20 after saying he does not like or respect some of his fellow leaders – US politics live",
-  "title_normalized": "trump to host day two of g20 after saying he does not like or respect some of his fellow leaders us politics live",
+  "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – as it happened",
+  "title_normalized": "trump says he thinks putin not zelenskyy wants a deal to end russia ukraine war us china to discuss possible ai guardrails as it happened",
   "canonical_url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
   "original_url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
   "url_hash": "8cf7a84e34bd35442997935bcfb740fac91645bed8e5b867be63f8761bd9c6a2",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "4aa4930e228d874294d84ec034aa95e23e047a48f4c2c486716cc5f1e856fe0c",
+  "content_hash": "8ce690fd9a4aae4b13f848f5646a05c1b21e25adc52d9d522326ef3655890cd4",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "0c23ec5a-e90c-506c-8c83-8414ecd7186f",
   "first_seen_at": "2026-12-15T14:01:38.927Z",
-  "last_seen_at": "2026-12-15T14:01:38.927Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-16T07:00:31.250Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-16T07:00:31.250Z",
   "created_at": "2026-12-15T14:01:38.927Z",
-  "updated_at": "2026-12-15T14:01:38.927Z"
+  "updated_at": "2026-12-16T07:00:31.250Z"
 }

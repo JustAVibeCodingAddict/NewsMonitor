@@ -1,0 +1,24 @@
+{
+  "id": "4115473a-818f-40a2-8f5d-a2e4255e7d70",
+  "name": "COUNTY OF LOS ANGELES (.gov)",
+  "domain": "kathrynbarger.lacounty.gov",
+  "base_url": "https://kathrynbarger.lacounty.gov/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-en",
+    "run_id": "63121a88-6324-56d7-b7c7-a7265d871840"
+  },
+  "created_at": "2026-12-16T07:00:30.158Z",
+  "updated_at": "2026-12-16T07:00:30.158Z"
+}

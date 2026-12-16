@@ -1,7 +1,7 @@
 {
   "id": "08b475af-5375-4ced-98e7-9c838dba0d3c",
-  "title": "Incêndio é registrado no Instituto de Criminalística do Amazonas",
-  "title_normalized": "incendio e registrado no instituto de criminalistica do amazonas",
+  "title": "Incêndio é registrado em unidade do Instituto de Criminalística do Amazonas",
+  "title_normalized": "incendio e registrado em unidade do instituto de criminalistica do amazonas",
   "canonical_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOazE3T1dudzNoQkVqVHJVc2lfMEVwWEQyckxEcDZCSEwzWFdRdHNoMmIzTkVGR3Y0YzNjV0l1TnFMSVFpTExJMEpqanBkRXBWeDdEZUh0NV9TVnBucWdFYWJYTmw2M21MNC12Q0paSWpGTnRyMWQtZkpCaTk0RWhpOGJpaGFRTk9wSkZ1a1MxaE5mM3BXS0FjYlF5Z2QzSU1BLTkwTmRYb0tVczJpSDJodXZnU3ptMXF5RHN1dWRvd9IBzgFBVV95cUxQcEtrZkkxTjhDQ1RpbEw3WWFCRVJOd1ZUekR2SVlralRWa3ltc0ZHWkF2ank1cm9yRHY0RExNT18yOXRWOHFpS1QtaWhpVmk5ZGtXWFNwbnNtQ2pEeWRGR2lBSW9tYjdSSGtFZzQ1UmV6dVkxUnUtZnVyVmNYNk9acE9mLXBxX3RNQnBEUThleV9ldzFFXzFYcDF4N3NBbUp3VkN2QzNicnNVOW9xZG43dFZPdzkzcFoxY1pqMnZIYVlYVUtHc05Qb2ZxLUl6dw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOazE3T1dudzNoQkVqVHJVc2lfMEVwWEQyckxEcDZCSEwzWFdRdHNoMmIzTkVGR3Y0YzNjV0l1TnFMSVFpTExJMEpqanBkRXBWeDdEZUh0NV9TVnBucWdFYWJYTmw2M21MNC12Q0paSWpGTnRyMWQtZkpCaTk0RWhpOGJpaGFRTk9wSkZ1a1MxaE5mM3BXS0FjYlF5Z2QzSU1BLTkwTmRYb0tVczJpSDJodXZnU3ptMXF5RHN1dWRvd9IBzgFBVV95cUxQcEtrZkkxTjhDQ1RpbEw3WWFCRVJOd1ZUekR2SVlralRWa3ltc0ZHWkF2ank1cm9yRHY0RExNT18yOXRWOHFpS1QtaWhpVmk5ZGtXWFNwbnNtQ2pEeWRGR2lBSW9tYjdSSGtFZzQ1UmV6dVkxUnUtZnVyVmNYNk9acE9mLXBxX3RNQnBEUThleV9ldzFFXzFYcDF4N3NBbUp3VkN2QzNicnNVOW9xZG43dFZPdzkzcFoxY1pqMnZIYVlYVUtHc05Qb2ZxLUl6dw?oc=5",
   "url_hash": "0b4f16246c21ffd278de07959406bc001292d9b6431fa0017eb670a703521519",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "4546fd5476e00052372b1f872474048d7d7275c0a3398a4cb866ef84574e32f6",
+  "content_hash": "de0dd81875546f7cbd3f80e3977461200a6aad2595811db582174d0485766a5d",
   "first_collector": "googleNews",
   "first_query_key": "des-pt",
   "first_run_id": "0c23ec5a-e90c-506c-8c83-8414ecd7186f",
   "first_seen_at": "2026-12-15T14:01:38.632Z",
-  "last_seen_at": "2026-12-15T14:01:38.632Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-16T07:00:30.951Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-16T07:00:30.951Z",
   "created_at": "2026-12-15T14:01:38.632Z",
-  "updated_at": "2026-12-15T14:01:38.632Z"
+  "updated_at": "2026-12-16T07:00:30.951Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "ae1bf6b6-d4e4-4e0e-8d37-bad7dce39232",
-  "title": "U.S. Futures Rise Ahead of Inflation Data",
-  "title_normalized": "u s futures rise ahead of inflation data",
+  "title": "U.S. Stocks Fall Despite Oracle Rally",
+  "title_normalized": "u s stocks fall despite oracle rally",
   "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLXNmeWtDQmlxaE1aSnN3eUN4UTBPZ3hGUlZfcmFlWmQ4TjNNdS1GLWRiM1plUDJyeHJfYlh4cXpBdkdvWEVwdE1NYl9ORHhuZVRNQ2tSRjBFck5abjFlbTByNHpodFRiaUZBLXhRZlJwTkE4MVB6c3JqZVhJTHMzd3NIN2tSbGY0eHZ0cA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLXNmeWtDQmlxaE1aSnN3eUN4UTBPZ3hGUlZfcmFlWmQ4TjNNdS1GLWRiM1plUDJyeHJfYlh4cXpBdkdvWEVwdE1NYl9ORHhuZVRNQ2tSRjBFck5abjFlbTByNHpodFRiaUZBLXhRZlJwTkE4MVB6c3JqZVhJTHMzd3NIN2tSbGY0eHZ0cA?oc=5",
   "url_hash": "c95cdd65076537c962dfe7ebb4e37980a3733c4565e4483d06085c208a4e0e46",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "7f483f7e581c4c39d688882c782381be641094ee52cc926cdd43c3d1e3ca8e01",
+  "content_hash": "51940bc560c5dc0d95ceebfe15ac0e2601830dc992ac4075d45a648101db45f8",
   "first_collector": "googleNews",
   "first_query_key": "eco-en",
   "first_run_id": "0c23ec5a-e90c-506c-8c83-8414ecd7186f",
   "first_seen_at": "2026-12-15T14:01:38.016Z",
-  "last_seen_at": "2026-12-15T14:01:38.016Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-16T07:00:30.352Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-16T07:00:30.352Z",
   "created_at": "2026-12-15T14:01:38.016Z",
-  "updated_at": "2026-12-15T14:01:38.016Z"
+  "updated_at": "2026-12-16T07:00:30.352Z"
 }

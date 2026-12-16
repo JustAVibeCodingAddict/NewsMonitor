@@ -1,0 +1,24 @@
+{
+  "id": "99269ce6-8570-491d-b9bb-d2e927e9a7b0",
+  "name": "WDET 101.9 FM",
+  "domain": "wdet.org",
+  "base_url": "https://wdet.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-en",
+    "run_id": "63121a88-6324-56d7-b7c7-a7265d871840"
+  },
+  "created_at": "2026-12-16T07:00:30.171Z",
+  "updated_at": "2026-12-16T07:00:30.171Z"
+}

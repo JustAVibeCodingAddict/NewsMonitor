@@ -1,7 +1,7 @@
 {
   "id": "8c1566f2-3358-41df-8ee6-09c7c4bb2d0a",
-  "title": "New Israeli foreign minister says settler violence in West Bank ‘brings shame on us’",
-  "title_normalized": "new israeli foreign minister says settler violence in west bank brings shame on us",
+  "title": "New Israeli foreign minister promises to crack down on settler violence",
+  "title_normalized": "new israeli foreign minister promises to crack down on settler violence",
   "canonical_url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
   "original_url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
   "url_hash": "8ca6e10c42a2c2c3ceb97ef6f1bd8d7ff95e5e65b3a5d3d361c1fa608ab1d972",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "c3a07db4b76b5bd90fd7b46b9854711014dd4106aa00bbe1b60acefac8786cfb",
+  "content_hash": "c9da7570447a08b2ac4ea63abdc43493977d76acf988b13f7dbcb77f907db914",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "0c23ec5a-e90c-506c-8c83-8414ecd7186f",
   "first_seen_at": "2026-12-15T14:01:38.927Z",
-  "last_seen_at": "2026-12-15T14:01:38.927Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-16T07:00:31.250Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-16T07:00:31.250Z",
   "created_at": "2026-12-15T14:01:38.927Z",
-  "updated_at": "2026-12-15T14:01:38.927Z"
+  "updated_at": "2026-12-16T07:00:31.250Z"
 }

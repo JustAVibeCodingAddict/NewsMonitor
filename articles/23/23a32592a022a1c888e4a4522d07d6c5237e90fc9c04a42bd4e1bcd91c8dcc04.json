@@ -1,7 +1,7 @@
 {
   "id": "b19ee289-df6a-4fe4-a735-1b18781237f7",
-  "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
-  "title_normalized": "venezuela announces presidential pardon for over 1 000 political prisoners",
+  "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
+  "title_normalized": "venezuela announces presidential pardon for more than 1 000 political prisoners",
   "canonical_url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
   "original_url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
   "url_hash": "23a32592a022a1c888e4a4522d07d6c5237e90fc9c04a42bd4e1bcd91c8dcc04",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "ba0b91d005449ffb767c77f3129d0334c8e0791d8f4d64fabbaff45a5a7c3c06",
+  "content_hash": "cb872c2170e2afe2ce3940b5fe989e0bcf646957620721fc12e30410ae7b7a80",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "0c23ec5a-e90c-506c-8c83-8414ecd7186f",
   "first_seen_at": "2026-12-15T14:01:38.927Z",
-  "last_seen_at": "2026-12-15T14:01:38.927Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-16T07:00:31.250Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-16T07:00:31.250Z",
   "created_at": "2026-12-15T14:01:38.927Z",
-  "updated_at": "2026-12-15T14:01:38.927Z"
+  "updated_at": "2026-12-16T07:00:31.250Z"
 }
