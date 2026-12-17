@@ -1,7 +1,7 @@
 {
   "id": "d9a1dffd-50ab-4067-95f1-8b5634734379",
-  "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – Europe live",
-  "title_normalized": "eu formalises 22nd sanctions package against russia as zelenskyy visits brussels europe live",
+  "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
+  "title_normalized": "eu formalises 22nd sanctions package against russia as zelenskyy visits brussels as it happened",
   "canonical_url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
   "original_url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
   "url_hash": "0f0eb1532d2c25e5f242a247c608ee520467978b3da03857509917f87fff7685",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "5802ac67a34a9dfa303f642576b6220099514f0f434176bdbb7df1ad07dc41e1",
+  "content_hash": "7ae96284433eccf03d6d9a411c3e16a6cc38576e22ecf01b3cd2d9ffc9ac86a8",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "011ae515-bd39-54a2-81d6-53c006c05b9b",
   "first_seen_at": "2026-12-17T13:15:23.076Z",
   "last_seen_at": "2026-12-17T13:15:23.076Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T18:29:56.194Z",
   "created_at": "2026-12-17T13:15:23.076Z",
-  "updated_at": "2026-12-17T13:15:23.076Z"
+  "updated_at": "2026-12-17T18:29:56.194Z"
 }

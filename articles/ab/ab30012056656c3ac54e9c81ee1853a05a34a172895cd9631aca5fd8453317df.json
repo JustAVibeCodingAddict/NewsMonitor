@@ -1,7 +1,7 @@
 {
   "id": "f68230f2-f00a-4dbd-8568-87640efcb1cf",
-  "title": "Interest rate vote on knife-edge ahead of decision",
-  "title_normalized": "interest rate vote on knife edge ahead of decision",
+  "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+  "title_normalized": "interest rates held at 4 in knife edge vote but february rise possible",
   "canonical_url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
   "original_url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
   "url_hash": "ab30012056656c3ac54e9c81ee1853a05a34a172895cd9631aca5fd8453317df",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "94d57bbccde25b66a3e11a7d78ce2b3fcb5383ae3179cb0d0f8f43deef443352",
+  "content_hash": "11aa51964697a28c9f5462683f99cccf81ac5b10b8fad6a07f347a6f02a2cff9",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "0d9f3fb1-22f0-520c-a58d-51abef99f328",
   "first_seen_at": "2026-12-17T05:59:16.112Z",
   "last_seen_at": "2026-12-17T05:59:16.112Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T18:29:56.194Z",
   "created_at": "2026-12-17T05:59:16.112Z",
-  "updated_at": "2026-12-17T05:59:16.112Z"
+  "updated_at": "2026-12-17T18:29:56.194Z"
 }

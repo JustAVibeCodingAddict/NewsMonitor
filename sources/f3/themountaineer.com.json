@@ -1,0 +1,24 @@
+{
+  "id": "b2f3b828-e7ef-4281-8e81-a72b2de85879",
+  "name": "The Mountaineer",
+  "domain": "themountaineer.com",
+  "base_url": "https://themountaineer.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "81682e88-70f8-58be-b372-6643e51315e1"
+  },
+  "created_at": "2026-12-17T18:29:55.214Z",
+  "updated_at": "2026-12-17T18:29:55.214Z"
+}

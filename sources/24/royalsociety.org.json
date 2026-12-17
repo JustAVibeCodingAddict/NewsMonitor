@@ -1,0 +1,24 @@
+{
+  "id": "689ceaea-b755-4362-9c3f-8de343a5b00e",
+  "name": "Royal Society",
+  "domain": "royalsociety.org",
+  "base_url": "https://royalsociety.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "81682e88-70f8-58be-b372-6643e51315e1"
+  },
+  "created_at": "2026-12-17T18:29:55.242Z",
+  "updated_at": "2026-12-17T18:29:55.242Z"
+}

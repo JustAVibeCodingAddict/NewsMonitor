@@ -1,7 +1,7 @@
 {
   "id": "12a75103-ebde-4893-b5a5-9ee9f3703629",
-  "title": "Trump vetoes second Epstein transparency bill",
-  "title_normalized": "trump vetoes second epstein transparency bill",
+  "title": "House overrides Trump's veto of Epstein transparency bill, setting up Senate vote",
+  "title_normalized": "house overrides trump s veto of epstein transparency bill setting up senate vote",
   "canonical_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaE9UWEFXZEVXaXRsRFh1SVllTDBodGdfaWlQREJIX1JfVEhZRnZTUXdOOXpTdlFCQm84eGl4MXV3al9zWTRBdS1JTzBKVXRLQlBMc2NBQnhwcV9KNTI1WWJ6X29meDkwTXFvRmlLQVBCc19tYTlrTmV0N1dFR2ZOYkdBTUY?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaE9UWEFXZEVXaXRsRFh1SVllTDBodGdfaWlQREJIX1JfVEhZRnZTUXdOOXpTdlFCQm84eGl4MXV3al9zWTRBdS1JTzBKVXRLQlBMc2NBQnhwcV9KNTI1WWJ6X29meDkwTXFvRmlLQVBCc19tYTlrTmV0N1dFR2ZOYkdBTUY?oc=5",
   "url_hash": "d5015661c3f5d71b5d27ad7ceda26427ce6f0a4fd30388d244f76a929380fcd7",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "684bbac0ef94c02dd785c89072addee090c22463781c70e7d63bd9d5a8f54971",
+  "content_hash": "d4fdbab984fd135b45737cad544cfcad8ff7587d1a76bfeee31a24ba06668004",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "0d9f3fb1-22f0-520c-a58d-51abef99f328",
   "first_seen_at": "2026-12-17T05:59:15.629Z",
   "last_seen_at": "2026-12-17T05:59:15.629Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T18:29:55.360Z",
   "created_at": "2026-12-17T05:59:15.629Z",
-  "updated_at": "2026-12-17T05:59:15.629Z"
+  "updated_at": "2026-12-17T18:29:55.360Z"
 }

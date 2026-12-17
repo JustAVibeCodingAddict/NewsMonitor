@@ -1,0 +1,24 @@
+{
+  "id": "9b1e99fb-21ba-4079-a469-521a54182924",
+  "name": "CES-MG",
+  "domain": "ces.saude.mg.gov.br",
+  "base_url": "https://ces.saude.mg.gov.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-pt",
+    "run_id": "81682e88-70f8-58be-b372-6643e51315e1"
+  },
+  "created_at": "2026-12-17T18:29:55.258Z",
+  "updated_at": "2026-12-17T18:29:55.258Z"
+}

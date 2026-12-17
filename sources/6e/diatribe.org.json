@@ -1,0 +1,24 @@
+{
+  "id": "d9d8c766-daf7-4819-af97-a7e7c7954606",
+  "name": "Making Sense of Diabetes",
+  "domain": "diatribe.org",
+  "base_url": "https://diatribe.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "81682e88-70f8-58be-b372-6643e51315e1"
+  },
+  "created_at": "2026-12-17T18:29:55.282Z",
+  "updated_at": "2026-12-17T18:29:55.282Z"
+}

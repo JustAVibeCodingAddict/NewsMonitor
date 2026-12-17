@@ -1,7 +1,7 @@
 {
   "id": "e6be63ab-13b2-47fd-9a4a-68908f61736d",
-  "title": "Banco Central decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC",
-  "title_normalized": "banco central decreta liquidacao do bk bank fintech investigada por suspeita de lavagem de dinheiro para o pcc",
+  "title": "BC decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC",
+  "title_normalized": "bc decreta liquidacao do bk bank fintech investigada por suspeita de lavagem de dinheiro para o pcc",
   "canonical_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbEcySnprYVoxSXRqMFV6dXpFWUNfN3NTYkIxSVR6YkRDa2hCemdxRTJlMDE1OHBYYWxuaThMd2xXMUlrdHpUUC0xcUFCcEkxYXlPYWVYbTFoaWxqZmN3VC1aVnMtN29SS0lXSTNZZUtyU2hKSU1wZm9iNTBsazJtZVJpNnREVGtucVdGS00wUEpaWVpQa3RFVXNiOVFMRTNWU3BVRGNXWm5zU0pTbl9IcHVPTk9CeHZiMnfSAcgBQVVfeXFMT19hV2lyZkRIVTNnRkJQWVRwVy1wa0hRVTZyU1dtTjRTcW9NbC1KUlhIN0JKTWg2Y1ZWRnJvby1aZzI5MTNLSWJjWUFDZk5walFFMl80UnJlT0FxT0NrdWFKa3JGRlhRMXdBUnN3WjVNZ2otR2o4Vl9DelJ3UEhiYUo3cC1pOUdxSGh3aFVBQ1JOSndXeWJISFZLeWROcEFJTkphVGNZOFlRNDJrT3loN3JsdkdEWG9RbHlJZVo4ZTVLXzVhZ1JwZWU?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbEcySnprYVoxSXRqMFV6dXpFWUNfN3NTYkIxSVR6YkRDa2hCemdxRTJlMDE1OHBYYWxuaThMd2xXMUlrdHpUUC0xcUFCcEkxYXlPYWVYbTFoaWxqZmN3VC1aVnMtN29SS0lXSTNZZUtyU2hKSU1wZm9iNTBsazJtZVJpNnREVGtucVdGS00wUEpaWVpQa3RFVXNiOVFMRTNWU3BVRGNXWm5zU0pTbl9IcHVPTk9CeHZiMnfSAcgBQVVfeXFMT19hV2lyZkRIVTNnRkJQWVRwVy1wa0hRVTZyU1dtTjRTcW9NbC1KUlhIN0JKTWg2Y1ZWRnJvby1aZzI5MTNLSWJjWUFDZk5walFFMl80UnJlT0FxT0NrdWFKa3JGRlhRMXdBUnN3WjVNZ2otR2o4Vl9DelJ3UEhiYUo3cC1pOUdxSGh3aFVBQ1JOSndXeWJISFZLeWROcEFJTkphVGNZOFlRNDJrT3loN3JsdkdEWG9RbHlJZVo4ZTVLXzVhZ1JwZWU?oc=5",
   "url_hash": "a04c3e9e2572642126d7b2ebe9e3d954155a88c86183e000b9000ac27fd1ced6",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "f69766fa4aca9a12fc01c870b604e5925ec295fab54f13978eaca9090222403f",
+  "content_hash": "4e0fbdf47b09e90b09dfbce057af1158269dd995dfd34eef409e68e70ac7b22b",
   "first_collector": "googleNews",
   "first_query_key": "eco-pt",
   "first_run_id": "011ae515-bd39-54a2-81d6-53c006c05b9b",
   "first_seen_at": "2026-12-17T13:15:22.575Z",
   "last_seen_at": "2026-12-17T13:15:22.575Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T18:29:55.450Z",
   "created_at": "2026-12-17T13:15:22.575Z",
-  "updated_at": "2026-12-17T13:15:22.575Z"
+  "updated_at": "2026-12-17T18:29:55.450Z"
 }

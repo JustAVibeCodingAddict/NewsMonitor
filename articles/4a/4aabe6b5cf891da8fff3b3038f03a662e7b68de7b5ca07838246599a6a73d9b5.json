@@ -1,7 +1,7 @@
 {
   "id": "06668999-b10e-4efe-8dd7-b4a6207c8b53",
-  "title": "US commerce secretary to face Senate questions over family ties to former firm with $1bn in Nvidia stock",
-  "title_normalized": "us commerce secretary to face senate questions over family ties to former firm with 1bn in nvidia stock",
+  "title": "Suspected Chinese spy expected to be indicted over Nvidia scandal, Lutnick says",
+  "title_normalized": "suspected chinese spy expected to be indicted over nvidia scandal lutnick says",
   "canonical_url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
   "original_url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
   "url_hash": "4aabe6b5cf891da8fff3b3038f03a662e7b68de7b5ca07838246599a6a73d9b5",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "db17ee6eccbd282525cf34cbf43b9b189997515e13017f8e1530c492842cc643",
+  "content_hash": "326b8c2a28e7f4b82a7c11ca5866e6f928695b248698ee1c0171760e291170d9",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "011ae515-bd39-54a2-81d6-53c006c05b9b",
   "first_seen_at": "2026-12-17T13:15:23.076Z",
   "last_seen_at": "2026-12-17T13:15:23.076Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T18:29:56.194Z",
   "created_at": "2026-12-17T13:15:23.076Z",
-  "updated_at": "2026-12-17T13:15:23.076Z"
+  "updated_at": "2026-12-17T18:29:56.194Z"
 }

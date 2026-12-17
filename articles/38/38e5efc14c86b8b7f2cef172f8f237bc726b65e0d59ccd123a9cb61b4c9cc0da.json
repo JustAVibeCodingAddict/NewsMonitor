@@ -1,7 +1,7 @@
 {
   "id": "d33e3e4f-891c-4f0a-a9af-cfc742bef488",
-  "title": "EU adopts 22nd package of sanctions against Russia",
-  "title_normalized": "eu adopts 22nd package of sanctions against russia",
+  "title": "EU adopts new Russia sanctions package targeting athletes and crypto",
+  "title_normalized": "eu adopts new russia sanctions package targeting athletes and crypto",
   "canonical_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc?oc=5",
   "url_hash": "38e5efc14c86b8b7f2cef172f8f237bc726b65e0d59ccd123a9cb61b4c9cc0da",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "a625a97343ad6349abbfb02feb4628b90d2bb89eca2eb33c5efbb1cd1bdbb10e",
+  "content_hash": "72f5087bd5644269ac01eb8ce40a6881f114cb8779d698cd321a18eb8f61b092",
   "first_collector": "googleNews",
   "first_query_key": "geo-en",
   "first_run_id": "011ae515-bd39-54a2-81d6-53c006c05b9b",
   "first_seen_at": "2026-12-17T13:15:22.634Z",
   "last_seen_at": "2026-12-17T13:15:22.634Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T18:29:55.529Z",
   "created_at": "2026-12-17T13:15:22.634Z",
-  "updated_at": "2026-12-17T13:15:22.634Z"
+  "updated_at": "2026-12-17T18:29:55.529Z"
 }

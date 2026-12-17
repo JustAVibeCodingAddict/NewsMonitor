@@ -1,0 +1,24 @@
+{
+  "id": "fc68bd6b-9f4d-4a66-8e62-4b1c925ebe66",
+  "name": "Cultura e Mercado",
+  "domain": "culturaemercado.com.br",
+  "base_url": "https://culturaemercado.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-pt",
+    "run_id": "81682e88-70f8-58be-b372-6643e51315e1"
+  },
+  "created_at": "2026-12-17T18:29:55.223Z",
+  "updated_at": "2026-12-17T18:29:55.223Z"
+}

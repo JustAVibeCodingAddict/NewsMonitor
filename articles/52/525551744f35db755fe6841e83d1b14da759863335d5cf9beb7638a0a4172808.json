@@ -1,7 +1,7 @@
 {
   "id": "f78233d4-bd9e-4ce6-b266-ca9b52c0e6ce",
-  "title": "UK PM Burnham sets out plan to abolish upper chamber of parliament",
-  "title_normalized": "uk pm burnham sets out plan to abolish upper chamber of parliament",
+  "title": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate",
+  "title_normalized": "uk pm burnham sets out plan to replace house of lords with an elected senate",
   "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs?oc=5",
   "url_hash": "525551744f35db755fe6841e83d1b14da759863335d5cf9beb7638a0a4172808",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "e9b2508ae4e291358499458df0aa61c0aab2916a651007676ec38d00526c6f81",
+  "content_hash": "ce49eba97fa50ad70c37b72051b4276a51071902622a9bf29fe4b4586cfc8994",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "011ae515-bd39-54a2-81d6-53c006c05b9b",
   "first_seen_at": "2026-12-17T13:15:22.538Z",
   "last_seen_at": "2026-12-17T13:15:22.538Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T18:29:55.360Z",
   "created_at": "2026-12-17T13:15:22.538Z",
-  "updated_at": "2026-12-17T13:15:22.538Z"
+  "updated_at": "2026-12-17T18:29:55.360Z"
 }

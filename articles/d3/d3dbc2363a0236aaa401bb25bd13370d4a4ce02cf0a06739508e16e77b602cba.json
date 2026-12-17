@@ -1,7 +1,7 @@
 {
   "id": "fc16b051-56a7-4552-a0b8-3ef40e403253",
-  "title": "Dólar abre em queda, acompanhando movimento no exterior",
-  "title_normalized": "dolar abre em queda acompanhando movimento no exterior",
+  "title": "Dólar opera em queda, em linha com exterior; Bolsa avança com ganhos de bancos, Vale e Petrobras",
+  "title_normalized": "dolar opera em queda em linha com exterior bolsa avanca com ganhos de bancos vale e petrobras",
   "canonical_url": "https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-acompanhando-movimento-no-exterior.shtml",
   "original_url": "https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-queda-acompanhando-movimento-no-exterior.shtml",
   "url_hash": "d3dbc2363a0236aaa401bb25bd13370d4a4ce02cf0a06739508e16e77b602cba",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "d1774de7e2f3b7664c9cdef1a01cd1acb93138c6ff1502949f88011eb62d0f50",
+  "content_hash": "c410141cb0c96cd40feb58fe0be08cb203c55e14c5a2e10148b47fe302352d19",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "011ae515-bd39-54a2-81d6-53c006c05b9b",
   "first_seen_at": "2026-12-17T13:15:23.076Z",
   "last_seen_at": "2026-12-17T13:15:23.076Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T18:29:56.259Z",
   "created_at": "2026-12-17T13:15:23.076Z",
-  "updated_at": "2026-12-17T13:15:23.076Z"
+  "updated_at": "2026-12-17T18:29:56.259Z"
 }

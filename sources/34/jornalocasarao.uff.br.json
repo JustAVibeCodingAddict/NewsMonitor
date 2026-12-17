@@ -1,0 +1,24 @@
+{
+  "id": "f504b2cc-3c00-472e-81aa-4ce8e0b6e994",
+  "name": "Universidade Federal Fluminense",
+  "domain": "jornalocasarao.uff.br",
+  "base_url": "https://jornalocasarao.uff.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-pt",
+    "run_id": "81682e88-70f8-58be-b372-6643e51315e1"
+  },
+  "created_at": "2026-12-17T18:29:55.284Z",
+  "updated_at": "2026-12-17T18:29:55.284Z"
+}

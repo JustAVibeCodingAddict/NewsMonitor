@@ -1,7 +1,7 @@
 {
   "id": "004f9bfe-cfaa-469b-9d82-cebaa2efc3e6",
-  "title": "House moves to override Trump’s last-minute veto of Epstein bill – live",
-  "title_normalized": "house moves to override trump s last minute veto of epstein bill live",
+  "title": "Senate to vote on overriding Trump’s veto of Epstein bill after House measure passes – live",
+  "title_normalized": "senate to vote on overriding trump s veto of epstein bill after house measure passes live",
   "canonical_url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
   "original_url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
   "url_hash": "eb38ff5dabed82afadff759379a910ffb38854ad8daaf54af75ab98115786fca",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "d15c7d9fee54b9b015816da0d176afc27c915799dd5eda4dcf15774558eec667",
+  "content_hash": "8f3acbe154840b58329595473c26eacc61b72c9338367d2dad37697817493ff0",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "011ae515-bd39-54a2-81d6-53c006c05b9b",
   "first_seen_at": "2026-12-17T13:15:23.076Z",
   "last_seen_at": "2026-12-17T13:15:23.076Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T18:29:56.194Z",
   "created_at": "2026-12-17T13:15:23.076Z",
-  "updated_at": "2026-12-17T13:15:23.076Z"
+  "updated_at": "2026-12-17T18:29:56.194Z"
 }

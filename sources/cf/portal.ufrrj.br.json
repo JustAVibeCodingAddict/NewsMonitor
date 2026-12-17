@@ -1,0 +1,24 @@
+{
+  "id": "5345751c-da58-49fe-96f2-50610addbd8e",
+  "name": "Portal UFRRJ",
+  "domain": "portal.ufrrj.br",
+  "base_url": "https://portal.ufrrj.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-pt",
+    "run_id": "81682e88-70f8-58be-b372-6643e51315e1"
+  },
+  "created_at": "2026-12-17T18:29:55.111Z",
+  "updated_at": "2026-12-17T18:29:55.111Z"
+}
