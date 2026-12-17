@@ -1,7 +1,7 @@
 {
   "id": "080a5caa-53e5-4dd2-8e66-c82217b162d0",
-  "title": "'Vingadores: Doutor Destino': superprodução 'preguiçosa' da Marvel entrega aos fãs o que eles querem, diz crítica da BBC",
-  "title_normalized": "vingadores doutor destino superproducao preguicosa da marvel entrega aos fas o que eles querem diz critica da bbc",
+  "title": "'Vingadores: Doutor Destino': superprodução 'preguiçosa' entrega aos fãs o que eles querem, diz crítica da BBC",
+  "title_normalized": "vingadores doutor destino superproducao preguicosa entrega aos fas o que eles querem diz critica da bbc",
   "canonical_url": "https://www.bbc.com/portuguese/articles/c6q8lnlp9xzko",
   "original_url": "https://www.bbc.com/portuguese/articles/c6q8lnlp9xzko?at_medium=RSS&at_campaign=rss",
   "url_hash": "5b4ca7f0b60f7ab6c9f51d7f8e9b1f32d03b1f3c60ab3a923a741e3b3c9a2d35",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "129dd2412897c470888fe868fa815b500b99073e1ff4052bff0e9c2e9cf202f1",
+  "content_hash": "f8caf8e5bda739f3928eb7644b9ce0bc4c47dc5ff97b7beba165e6339aa64ab6",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "b8f70863-4f63-5b0d-9650-df92cf6bac87",
   "first_seen_at": "2026-12-17T00:11:52.033Z",
   "last_seen_at": "2026-12-17T00:11:52.033Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T05:59:16.112Z",
   "created_at": "2026-12-17T00:11:52.033Z",
-  "updated_at": "2026-12-17T00:11:52.033Z"
+  "updated_at": "2026-12-17T05:59:16.112Z"
 }

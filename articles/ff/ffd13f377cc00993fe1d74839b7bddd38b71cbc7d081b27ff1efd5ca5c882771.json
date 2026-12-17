@@ -1,7 +1,7 @@
 {
   "id": "17e150e7-b272-4ccb-a04c-77274e599aa6",
-  "title": "A história do casal que encontrou seu bebê no metrô e inspirou curta que pode representar o Brasil no Oscar 2027",
-  "title_normalized": "a historia do casal que encontrou seu bebe no metro e inspirou curta que pode representar o brasil no oscar 2027",
+  "title": "Oscar 2027: A história do casal que encontrou seu bebê no metrô e inspirou curta que pode representar o Brasil",
+  "title_normalized": "oscar 2027 a historia do casal que encontrou seu bebe no metro e inspirou curta que pode representar o brasil",
   "canonical_url": "https://www.bbc.com/portuguese/articles/c60qjkkd7lpvo",
   "original_url": "https://www.bbc.com/portuguese/articles/c60qjkkd7lpvo?at_medium=RSS&at_campaign=rss",
   "url_hash": "ffd13f377cc00993fe1d74839b7bddd38b71cbc7d081b27ff1efd5ca5c882771",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "c9f091a5ad4f4cc831b1830eb442455a0db92685965eab7ec5dde76bcaa4d4de",
+  "content_hash": "9225a78ee72af0f41bf7a964410b5b0c73bada7c29bd9d53c2b9c598b0e9684d",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "b8f70863-4f63-5b0d-9650-df92cf6bac87",
   "first_seen_at": "2026-12-17T00:11:52.033Z",
   "last_seen_at": "2026-12-17T00:11:52.033Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T05:59:16.112Z",
   "created_at": "2026-12-17T00:11:52.033Z",
-  "updated_at": "2026-12-17T00:11:52.033Z"
+  "updated_at": "2026-12-17T05:59:16.112Z"
 }

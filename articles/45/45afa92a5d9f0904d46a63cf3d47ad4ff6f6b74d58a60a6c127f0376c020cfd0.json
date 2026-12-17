@@ -1,7 +1,7 @@
 {
   "id": "e9e47d24-0fb9-4267-99fd-2b5517e94796",
-  "title": "New Zealand Economy Grew Less Than Forecast on Soft Spending",
-  "title_normalized": "new zealand economy grew less than forecast on soft spending",
+  "title": "New Zealand’s Sluggish Expansion Suggests Gradual RBNZ Hikes",
+  "title_normalized": "new zealand s sluggish expansion suggests gradual rbnz hikes",
   "canonical_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT0lNWjVaWUg3Zkk5aEl4SGtXcmdpYWtkT1dJbzY1SVFuekdScFRiVXgtREllMkpTWEZ2NVo1RC01YjNWTTJKYWlsTUZSdmZ0NEprdDZoS3RTMWNXZlNTVjdjVndad1U4dUZBV2lNVGxET1ZDOExXc3YzMlViNTNSZWVkWHc3OHBOMjMwaTZMU093anJxcXJ4cnNicWg0bWZ4M2RvN2ZJMVZ6UnZYekItNA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT0lNWjVaWUg3Zkk5aEl4SGtXcmdpYWtkT1dJbzY1SVFuekdScFRiVXgtREllMkpTWEZ2NVo1RC01YjNWTTJKYWlsTUZSdmZ0NEprdDZoS3RTMWNXZlNTVjdjVndad1U4dUZBV2lNVGxET1ZDOExXc3YzMlViNTNSZWVkWHc3OHBOMjMwaTZMU093anJxcXJ4cnNicWg0bWZ4M2RvN2ZJMVZ6UnZYekItNA?oc=5",
   "url_hash": "45afa92a5d9f0904d46a63cf3d47ad4ff6f6b74d58a60a6c127f0376c020cfd0",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "00ae0a0a02a96c7cfa6523b9388f1aba76c22cf8d49d1aec9b67187148400d4c",
+  "content_hash": "d0ef129296bb0edf9ca37c3ef01419545efc4e85a6c4910348b2674cff1840a8",
   "first_collector": "googleNews",
   "first_query_key": "eco-en",
   "first_run_id": "b8f70863-4f63-5b0d-9650-df92cf6bac87",
   "first_seen_at": "2026-12-17T00:11:50.896Z",
   "last_seen_at": "2026-12-17T00:11:50.896Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T05:59:15.678Z",
   "created_at": "2026-12-17T00:11:50.896Z",
-  "updated_at": "2026-12-17T00:11:50.896Z"
+  "updated_at": "2026-12-17T05:59:15.678Z"
 }

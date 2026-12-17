@@ -1,0 +1,24 @@
+{
+  "id": "17debd84-d8cd-427e-948a-d70af91373fa",
+  "name": "Wounded Warrior Project",
+  "domain": "woundedwarriorproject.org",
+  "base_url": "https://woundedwarriorproject.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "0d9f3fb1-22f0-520c-a58d-51abef99f328"
+  },
+  "created_at": "2026-12-17T05:59:15.461Z",
+  "updated_at": "2026-12-17T05:59:15.461Z"
+}

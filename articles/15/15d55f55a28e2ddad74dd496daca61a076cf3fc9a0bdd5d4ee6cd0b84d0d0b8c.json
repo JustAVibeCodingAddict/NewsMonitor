@@ -1,7 +1,7 @@
 {
   "id": "ed61a0fd-680f-4f0c-8a81-e582a28fd93d",
-  "title": "Federal charges to be filed in 2 violent subway cases, including Midtown hammer attack",
-  "title_normalized": "federal charges to be filed in 2 violent subway cases including midtown hammer attack",
+  "title": "Federal charges filed in 2 violent NYC subway cases, including Midtown hammer attack",
+  "title_normalized": "federal charges filed in 2 violent nyc subway cases including midtown hammer attack",
   "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVFNHVXR3dVMzSi1YTG5jV19naXFkSWhaZGZNUFZTMkc3NnZZQjVuWnNBdGtmSHhpXzU3MTV2cUZ3SUtZTHMxVWF6Y00xaUZLaXJoeDRsSXRrOVNGd0FrVUY3djNqblB0ajUwc0MyUUJGV0hSZ05FbER4d2o3VXliRWNLNlBNTnB2bkRLcmNMTlZ5YVkwbXlqSTQzbXJlZ0pUZy1V?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVFNHVXR3dVMzSi1YTG5jV19naXFkSWhaZGZNUFZTMkc3NnZZQjVuWnNBdGtmSHhpXzU3MTV2cUZ3SUtZTHMxVWF6Y00xaUZLaXJoeDRsSXRrOVNGd0FrVUY3djNqblB0ajUwc0MyUUJGV0hSZ05FbER4d2o3VXliRWNLNlBNTnB2bkRLcmNMTlZ5YVkwbXlqSTQzbXJlZ0pUZy1V?oc=5",
   "url_hash": "15d55f55a28e2ddad74dd496daca61a076cf3fc9a0bdd5d4ee6cd0b84d0d0b8c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "36f979c8b9c4a63e25620cc9473a26123ed8b0a164e892625e4040c12e86cc25",
+  "content_hash": "b5c02df634e965dca6aea635fd0706145a32a91f61cd77bf0ef852ce5d1fbb43",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "f1883e95-1dff-5408-9aee-3f9323bbbb04",
   "first_seen_at": "2026-12-16T18:01:16.374Z",
   "last_seen_at": "2026-12-17T00:11:51.095Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T05:59:15.752Z",
   "created_at": "2026-12-16T18:01:16.374Z",
-  "updated_at": "2026-12-17T00:11:51.095Z"
+  "updated_at": "2026-12-17T05:59:15.752Z"
 }

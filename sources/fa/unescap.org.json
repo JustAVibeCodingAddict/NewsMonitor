@@ -1,0 +1,24 @@
+{
+  "id": "51aaca94-e143-4d9d-9425-9c5fa4ccd4eb",
+  "name": "ESCAP",
+  "domain": "unescap.org",
+  "base_url": "https://unescap.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-en",
+    "run_id": "0d9f3fb1-22f0-520c-a58d-51abef99f328"
+  },
+  "created_at": "2026-12-17T05:59:15.543Z",
+  "updated_at": "2026-12-17T05:59:15.543Z"
+}

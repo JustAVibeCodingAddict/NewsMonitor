@@ -1,7 +1,7 @@
 {
   "id": "3d1abd70-4882-4b80-acaf-7d034385922b",
-  "title": "TSE marca julgamento sobre Deltan após novo conflito de decisões no STF",
-  "title_normalized": "tse marca julgamento sobre deltan apos novo conflito de decisoes no stf",
+  "title": "TSE julgará caso Deltan após novo conflito de decisões no STF",
+  "title_normalized": "tse julgara caso deltan apos novo conflito de decisoes no stf",
   "canonical_url": "https://www1.folha.uol.com.br/poder/2026/12/tse-marca-julgamento-sobre-deltan-apos-novo-conflito-de-decisoes-no-stf.shtml",
   "original_url": "https://www1.folha.uol.com.br/poder/2026/12/tse-marca-julgamento-sobre-deltan-apos-novo-conflito-de-decisoes-no-stf.shtml",
   "url_hash": "0fa9fb0b2ace5c45cef815a4209cd2b574756000fd1e6bb411e53e9bb20be841",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "4f94242134627b6c9bffa27a4d040e5dac51f88d0c92b89d536813fcb85fda0b",
+  "content_hash": "1a63ccf907188fb1c43f892231ad37ad911f3717b275bfeb65489f45a8e95f86",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "b8f70863-4f63-5b0d-9650-df92cf6bac87",
   "first_seen_at": "2026-12-17T00:11:51.951Z",
   "last_seen_at": "2026-12-17T00:11:51.951Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T05:59:16.085Z",
   "created_at": "2026-12-17T00:11:51.951Z",
-  "updated_at": "2026-12-17T00:11:51.951Z"
+  "updated_at": "2026-12-17T05:59:16.085Z"
 }

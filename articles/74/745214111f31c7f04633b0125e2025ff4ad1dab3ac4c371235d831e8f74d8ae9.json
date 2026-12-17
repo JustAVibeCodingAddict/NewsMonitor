@@ -1,7 +1,7 @@
 {
   "id": "0babb8c0-aeef-4469-ba42-eb7d68bdb57b",
-  "title": "Força Aérea dos EUA estima custo do míssil nuclear Sentinel em até US$ 185 bilhões",
-  "title_normalized": "forca aerea dos eua estima custo do missil nuclear sentinel em ate us 185 bilhoes",
+  "title": "Força Aérea dos EUA estima que o custo do míssil nuclear Sentinel chegue a US$ 185 bilhões",
+  "title_normalized": "forca aerea dos eua estima que o custo do missil nuclear sentinel chegue a us 185 bilhoes",
   "canonical_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NUFJUNl9TVEJfdDMyMDlmcEpZNkZtUVVvTHR1MkU2a0FPMHB1WFZPYm5QSm1MaUhXZks0LUZaTlBTUjZpVmVKdmhKU1M4Q0dUOUxrb2VvZWlIZDR5MEZsN0JYdTFPV1kycnhycUgwaFVnZGNkWWNJ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NUFJUNl9TVEJfdDMyMDlmcEpZNkZtUVVvTHR1MkU2a0FPMHB1WFZPYm5QSm1MaUhXZks0LUZaTlBTUjZpVmVKdmhKU1M4Q0dUOUxrb2VvZWlIZDR5MEZsN0JYdTFPV1kycnhycUgwaFVnZGNkWWNJ?oc=5",
   "url_hash": "745214111f31c7f04633b0125e2025ff4ad1dab3ac4c371235d831e8f74d8ae9",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "f557e8795ce1c4dc41b54c73f56844bbbf35756c30fc3826e636cc37bfdd9605",
+  "content_hash": "8fb5f34a02b8f22cc5b849c1079df8b31f2692abbe0422d0ddb65b184f941414",
   "first_collector": "googleNews",
   "first_query_key": "con-pt",
   "first_run_id": "b8f70863-4f63-5b0d-9650-df92cf6bac87",
   "first_seen_at": "2026-12-17T00:11:51.095Z",
   "last_seen_at": "2026-12-17T00:11:51.095Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T05:59:15.752Z",
   "created_at": "2026-12-17T00:11:51.095Z",
-  "updated_at": "2026-12-17T00:11:51.095Z"
+  "updated_at": "2026-12-17T05:59:15.752Z"
 }

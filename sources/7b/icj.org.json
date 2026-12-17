@@ -1,0 +1,24 @@
+{
+  "id": "5e69541a-939e-4ce9-86fb-d0f32803ea83",
+  "name": "The International Commission of Jurists - ICJ",
+  "domain": "icj.org",
+  "base_url": "https://icj.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "dir-en",
+    "run_id": "0d9f3fb1-22f0-520c-a58d-51abef99f328"
+  },
+  "created_at": "2026-12-17T05:59:15.620Z",
+  "updated_at": "2026-12-17T05:59:15.620Z"
+}

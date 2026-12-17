@@ -1,7 +1,7 @@
 {
   "id": "c6642b3e-e00e-4c60-840a-5243b12523f9",
-  "title": "Dólar à vista fecha em alta de 0,07%, a R$5,7773 na venda",
-  "title_normalized": "dolar a vista fecha em alta de 0 07 a r 5 7773 na venda",
+  "title": "Dólar oscila em margens estreitas e fecha perto da estabilidade ante o real",
+  "title_normalized": "dolar oscila em margens estreitas e fecha perto da estabilidade ante o real",
   "canonical_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbnFDX2o4eTBqaVBWc0R2RmR3SGVyS3N4N0V6c2RnZUllRjJJTVAybzNsR01xMDdVUkY3NExFbU55OU5uVFhxRHgzd29Ocm5ybDVydTYycDQ1M29CaEYxWUtHWHE3U0pjVWljaDl0N0Z0dW40RWRya1ItQlBDeVFua0hDQ2l4TVV5MEZTLVQ2eXVfV1R4WENvVTh6YkVGOFRhazlYZmNHZG1nczVJMmhicERB?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbnFDX2o4eTBqaVBWc0R2RmR3SGVyS3N4N0V6c2RnZUllRjJJTVAybzNsR01xMDdVUkY3NExFbU55OU5uVFhxRHgzd29Ocm5ybDVydTYycDQ1M29CaEYxWUtHWHE3U0pjVWljaDl0N0Z0dW40RWRya1ItQlBDeVFua0hDQ2l4TVV5MEZTLVQ2eXVfV1R4WENvVTh6YkVGOFRhazlYZmNHZG1nczVJMmhicERB?oc=5",
   "url_hash": "89769ca3431a222dece709df046122e55861f298a2730824495df763dbfc703f",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "451b67ceddd9b6df965a7fb6713a634c8a4999ecc848f44da42e4c05c08e6266",
+  "content_hash": "8893e3c044f44ed10302231fe4d8490843d104ba5594644b0240fc45c209ad3e",
   "first_collector": "googleNews",
   "first_query_key": "eco-pt",
   "first_run_id": "b8f70863-4f63-5b0d-9650-df92cf6bac87",
   "first_seen_at": "2026-12-17T00:11:50.896Z",
   "last_seen_at": "2026-12-17T00:11:50.896Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T05:59:15.678Z",
   "created_at": "2026-12-17T00:11:50.896Z",
-  "updated_at": "2026-12-17T00:11:50.896Z"
+  "updated_at": "2026-12-17T05:59:15.678Z"
 }
