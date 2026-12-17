@@ -1,7 +1,7 @@
 {
   "id": "2f7fbf50-f839-481d-a6a5-fd321057a8d5",
-  "title": "TSE tem maioria para impedir posse de Deltan Dallagnol no Senado, mas Mendonça suspende julgamento com pedido de vista",
-  "title_normalized": "tse tem maioria para impedir posse de deltan dallagnol no senado mas mendonca suspende julgamento com pedido de vista",
+  "title": "TSE tem maioria para impedir posse de Deltan Dallagnol como senador, mas Mendonça suspende julgamento e parlamentar é diplomado",
+  "title_normalized": "tse tem maioria para impedir posse de deltan dallagnol como senador mas mendonca suspende julgamento e parlamentar e diplomado",
   "canonical_url": "https://www.bbc.com/portuguese/articles/ckeq447389weo",
   "original_url": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss",
   "url_hash": "14c6fac3521d83738391b0bc17e15182a979f87dc6035692f8b5e8674943793b",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "eb82531c77b8547f4d3c9876fddff188dc3c930f9a91c5fbf8603bb0831f9996",
+  "content_hash": "c6d2ac6ffdc49e982b6cd2922faebaaa4ae8de7f861b1abd708d3f6e4e787093",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "81682e88-70f8-58be-b372-6643e51315e1",
   "first_seen_at": "2026-12-17T18:29:56.318Z",
   "last_seen_at": "2026-12-17T18:29:56.318Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T22:51:48.265Z",
   "created_at": "2026-12-17T18:29:56.318Z",
-  "updated_at": "2026-12-17T18:29:56.318Z"
+  "updated_at": "2026-12-17T22:51:48.265Z"
 }

@@ -1,0 +1,24 @@
+{
+  "id": "10a1ecf5-b227-4e66-aa67-b684d76d8050",
+  "name": "TMZ",
+  "domain": "tmz.com",
+  "base_url": "https://tmz.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "con-en",
+    "run_id": "d62f7c14-69e8-5d69-9043-8ff01ab1add3"
+  },
+  "created_at": "2026-12-17T22:51:47.664Z",
+  "updated_at": "2026-12-17T22:51:47.664Z"
+}

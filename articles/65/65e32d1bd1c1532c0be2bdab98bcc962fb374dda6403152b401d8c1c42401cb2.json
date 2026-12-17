@@ -1,7 +1,7 @@
 {
   "id": "3728f8b0-6e2a-4985-96d7-00818b36cd62",
-  "title": "What's in the prime minister's 10-year plan?",
-  "title_normalized": "what s in the prime minister s 10 year plan",
+  "title": "What's in the prime minister's plan?",
+  "title_normalized": "what s in the prime minister s plan",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o",
   "original_url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
   "url_hash": "65e32d1bd1c1532c0be2bdab98bcc962fb374dda6403152b401d8c1c42401cb2",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "55d9450083d3e9c8516a0ce94154729226f9402a37daaddee9b0626b82e3773c",
+  "content_hash": "6b66eb12eb96f420c4d010d33c099026085abeaebf2f263d4991b853ec0d9b0d",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "011ae515-bd39-54a2-81d6-53c006c05b9b",
   "first_seen_at": "2026-12-17T13:15:23.076Z",
   "last_seen_at": "2026-12-17T13:15:23.076Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T22:51:48.213Z",
   "created_at": "2026-12-17T13:15:23.076Z",
-  "updated_at": "2026-12-17T13:15:23.076Z"
+  "updated_at": "2026-12-17T22:51:48.213Z"
 }

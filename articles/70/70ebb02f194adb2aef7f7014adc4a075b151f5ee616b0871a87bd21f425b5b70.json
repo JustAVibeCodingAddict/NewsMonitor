@@ -1,7 +1,7 @@
 {
   "id": "5439b8c8-38e8-4466-920a-617d005d31bf",
-  "title": "US House votes overwhelmingly to override Trump veto of Epstein bill",
-  "title_normalized": "us house votes overwhelmingly to override trump veto of epstein bill",
+  "title": "Trump says he has nothing to hide as Congress overrides veto of Epstein bill",
+  "title_normalized": "trump says he has nothing to hide as congress overrides veto of epstein bill",
   "canonical_url": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill",
   "original_url": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill",
   "url_hash": "70ebb02f194adb2aef7f7014adc4a075b151f5ee616b0871a87bd21f425b5b70",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "b749b725a51c42d0b1ff2a40405f626ac0bbda6ba3deba70419616bc7c2a6fa4",
+  "content_hash": "fd708e00fd25cf034c641095d23dd680d0d74af569d95539581b80ff18bfd888",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "81682e88-70f8-58be-b372-6643e51315e1",
   "first_seen_at": "2026-12-17T18:29:56.318Z",
   "last_seen_at": "2026-12-17T18:29:56.318Z",
   "seen_count": 1,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-17T18:29:56.318Z",
+  "revision_count": 4,
+  "content_changed_at": "2026-12-17T22:51:48.265Z",
   "created_at": "2026-12-17T18:29:56.318Z",
-  "updated_at": "2026-12-17T18:29:56.318Z"
+  "updated_at": "2026-12-17T22:51:48.265Z"
 }

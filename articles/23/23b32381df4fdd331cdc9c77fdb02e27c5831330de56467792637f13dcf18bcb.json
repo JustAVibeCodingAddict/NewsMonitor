@@ -1,7 +1,7 @@
 {
   "id": "5d23ebb3-fd0d-4c9d-81a7-f0b7976b63da",
-  "title": "Trump veta projeto de lei sobre arquivos de Epstein minutos antes de entrar em vigor",
-  "title_normalized": "trump veta projeto de lei sobre arquivos de epstein minutos antes de entrar em vigor",
+  "title": "Fúria com veto de Trump à divulgação de novos documentos de Epstein une republicanos e democratas para derrotá-lo no Congresso",
+  "title_normalized": "furia com veto de trump a divulgacao de novos documentos de epstein une republicanos e democratas para derrota lo no congresso",
   "canonical_url": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo",
   "original_url": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&at_campaign=rss",
   "url_hash": "23b32381df4fdd331cdc9c77fdb02e27c5831330de56467792637f13dcf18bcb",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "4ec1aa9058d5d4b39c8fd12e293782ca6e24f5c53dbf38649e32c0e5efb6fa02",
+  "content_hash": "bf0046f3e78f43d727b9da1a89c0b86a703fa661b4d2034632b405ec7ecc738b",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "011ae515-bd39-54a2-81d6-53c006c05b9b",
   "first_seen_at": "2026-12-17T13:15:23.132Z",
   "last_seen_at": "2026-12-17T13:15:23.132Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T22:51:48.265Z",
   "created_at": "2026-12-17T13:15:23.132Z",
-  "updated_at": "2026-12-17T13:15:23.132Z"
+  "updated_at": "2026-12-17T22:51:48.265Z"
 }

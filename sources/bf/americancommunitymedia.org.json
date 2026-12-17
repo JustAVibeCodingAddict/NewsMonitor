@@ -1,0 +1,24 @@
+{
+  "id": "38ed3b74-2dca-4050-98f8-d473c9a15f29",
+  "name": "American Community Media",
+  "domain": "americancommunitymedia.org",
+  "base_url": "https://americancommunitymedia.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "d62f7c14-69e8-5d69-9043-8ff01ab1add3"
+  },
+  "created_at": "2026-12-17T22:51:47.705Z",
+  "updated_at": "2026-12-17T22:51:47.705Z"
+}

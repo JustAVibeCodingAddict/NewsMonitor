@@ -1,7 +1,7 @@
 {
   "id": "573a0a9b-24bd-4e76-ac7a-01bbdf975674",
-  "title": "Trump's Epstein veto overridden by House",
-  "title_normalized": "trump s epstein veto overridden by house",
+  "title": "Congress overrides Trump's Epstein veto",
+  "title_normalized": "congress overrides trump s epstein veto",
   "canonical_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd1ZSWjhGV1FkLTBwZGJnaHI5czlYdmRoY2hyVy04TG5qaXB1cURmbGlnWTRTdXprMWtnOEZZTUdoc0FtNzl1d1JlUS1nRHpTWkx3aEpYV3Nob3ZNYWFzMWlMMGVwdnFNYUZ3QXc1UXB5MTBObXlwcXk3MjJSdzBSZg?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd1ZSWjhGV1FkLTBwZGJnaHI5czlYdmRoY2hyVy04TG5qaXB1cURmbGlnWTRTdXprMWtnOEZZTUdoc0FtNzl1d1JlUS1nRHpTWkx3aEpYV3Nob3ZNYWFzMWlMMGVwdnFNYUZ3QXc1UXB5MTBObXlwcXk3MjJSdzBSZg?oc=5",
   "url_hash": "0683aab90dac46bf04b2df73ac2306df44e9c6aeef48cadc2c2d1e53a9372b56",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "30ddd5f371907915b142f02a090ba99373e825b83ac19db6ae132a7bd3996526",
+  "content_hash": "84e485c85b02f6b3bac180006a5697f28a50bb196f1a5190dd68a1ef4d7bfa5a",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "81682e88-70f8-58be-b372-6643e51315e1",
   "first_seen_at": "2026-12-17T18:29:55.360Z",
   "last_seen_at": "2026-12-17T18:29:55.360Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T22:51:47.743Z",
   "created_at": "2026-12-17T18:29:55.360Z",
-  "updated_at": "2026-12-17T18:29:55.360Z"
+  "updated_at": "2026-12-17T22:51:47.743Z"
 }
