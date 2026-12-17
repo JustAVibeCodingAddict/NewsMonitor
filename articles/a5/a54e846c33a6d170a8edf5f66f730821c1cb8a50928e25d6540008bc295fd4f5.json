@@ -1,7 +1,7 @@
 {
   "id": "4937b07c-03fd-4400-8d7f-c26a8b237e1a",
-  "title": "Jornal espanhol diz que Lula ofereceu aos EUA abrigar cúpula da ditadura cubana",
-  "title_normalized": "jornal espanhol diz que lula ofereceu aos eua abrigar cupula da ditadura cubana",
+  "title": "Jornal espanhol: Lula ofereceu EUA abrigar ditadura cubana",
+  "title_normalized": "jornal espanhol lula ofereceu eua abrigar ditadura cubana",
   "canonical_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lMV8tVkxRbGtURXlsd200Sml4MFBZUHViXzNvTjhWb0JKV1U2eHVuTjlORjc3cldfQUZhV3NsRnhKdFlxdXdTTmhRdS0tQUkwOFdlb3hvM3p2dUt4c1l0WmE1V0FDUlpaZU00SkJDajc2eEZSeDdqSg?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lMV8tVkxRbGtURXlsd200Sml4MFBZUHViXzNvTjhWb0JKV1U2eHVuTjlORjc3cldfQUZhV3NsRnhKdFlxdXdTTmhRdS0tQUkwOFdlb3hvM3p2dUt4c1l0WmE1V0FDUlpaZU00SkJDajc2eEZSeDdqSg?oc=5",
   "url_hash": "a54e846c33a6d170a8edf5f66f730821c1cb8a50928e25d6540008bc295fd4f5",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "6112d9b78951d15b69d82e1748e39e0ea5cc708ab92127b33f98dd8356287fc1",
+  "content_hash": "2b9315f5960c24313d3ecde22c3704d7645baf5b46037e5d620fdca85094dbd3",
   "first_collector": "googleNews",
   "first_query_key": "geo-pt",
   "first_run_id": "0d9f3fb1-22f0-520c-a58d-51abef99f328",
   "first_seen_at": "2026-12-17T05:59:15.714Z",
   "last_seen_at": "2026-12-17T05:59:15.714Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T13:15:22.634Z",
   "created_at": "2026-12-17T05:59:15.714Z",
-  "updated_at": "2026-12-17T05:59:15.714Z"
+  "updated_at": "2026-12-17T13:15:22.634Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "527f4e6a-4092-4d45-8f1a-3f2fc8eab437",
-  "title": "'Como o homem acusado de me estuprar pode afirmar que consenti com o sexo se eu tinha 14 anos?'",
-  "title_normalized": "como o homem acusado de me estuprar pode afirmar que consenti com o sexo se eu tinha 14 anos",
+  "title": "'Como o acusado de me estuprar diz que consenti se eu tinha 14 anos?'",
+  "title_normalized": "como o acusado de me estuprar diz que consenti se eu tinha 14 anos",
   "canonical_url": "https://www.bbc.com/portuguese/articles/cmy492klj29go",
   "original_url": "https://www.bbc.com/portuguese/articles/cmy492klj29go?at_medium=RSS&at_campaign=rss",
   "url_hash": "2f1a07450865ffd792fcbfaddf5e743ae8cf0a2ebbfd3cae5f61302e92709843",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "70607f7fad6112b63a8cdb64acb217f5e639d38f8e777cd665731ef8ecf932d1",
+  "content_hash": "007c869815742eff7c220f2879c234b733d4c79aa8fc77f0ecf6f16bc1e74780",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "f1883e95-1dff-5408-9aee-3f9323bbbb04",
   "first_seen_at": "2026-12-16T18:01:16.916Z",
   "last_seen_at": "2026-12-17T00:11:52.033Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T13:15:23.132Z",
   "created_at": "2026-12-16T18:01:16.916Z",
-  "updated_at": "2026-12-17T00:11:52.033Z"
+  "updated_at": "2026-12-17T13:15:23.132Z"
 }

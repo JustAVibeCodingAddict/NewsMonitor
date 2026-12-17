@@ -1,0 +1,24 @@
+{
+  "id": "3c2277cd-263b-4cc5-9f70-39f3570d6860",
+  "name": "Landstuhl Regional Medical Center (.mil)",
+  "domain": "landstuhl.tricare.mil",
+  "base_url": "https://landstuhl.tricare.mil/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "011ae515-bd39-54a2-81d6-53c006c05b9b"
+  },
+  "created_at": "2026-12-17T13:15:22.456Z",
+  "updated_at": "2026-12-17T13:15:22.456Z"
+}

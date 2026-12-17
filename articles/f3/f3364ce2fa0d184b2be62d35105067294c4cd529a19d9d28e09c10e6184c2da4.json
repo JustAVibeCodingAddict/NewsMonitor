@@ -1,7 +1,7 @@
 {
   "id": "4577b897-fa5a-478d-be8f-8cc768c3b913",
-  "title": "How Trump's tariffs are reshaping the Irish whiskey sales market",
-  "title_normalized": "how trump s tariffs are reshaping the irish whiskey sales market",
+  "title": "How Trump's tariffs are reshaping Irish whiskey sales",
+  "title_normalized": "how trump s tariffs are reshaping irish whiskey sales",
   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WMDFlX3VwbDZDWXRZOFBhLU05Skp5em5KbzlQZlhLMUJOSmd6X0VKYTdxM3hGNFV2OVlKVlpaNDdQem1fa19PMHBiSW52RUxKOGJQU1FLOF9wdGc?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WMDFlX3VwbDZDWXRZOFBhLU05Skp5em5KbzlQZlhLMUJOSmd6X0VKYTdxM3hGNFV2OVlKVlpaNDdQem1fa19PMHBiSW52RUxKOGJQU1FLOF9wdGc?oc=5",
   "url_hash": "f3364ce2fa0d184b2be62d35105067294c4cd529a19d9d28e09c10e6184c2da4",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "243f8baa8e816d29b3367ea9ed89774c1056cd4aeccd7aff765fa496982c3da5",
+  "content_hash": "d75a7aa44112ab1574821839b5f7522567c6b10c7e8759a484f36072160c2605",
   "first_collector": "googleNews",
   "first_query_key": "geo-en",
   "first_run_id": "0d9f3fb1-22f0-520c-a58d-51abef99f328",
   "first_seen_at": "2026-12-17T05:59:15.714Z",
   "last_seen_at": "2026-12-17T05:59:15.714Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T13:15:22.634Z",
   "created_at": "2026-12-17T05:59:15.714Z",
-  "updated_at": "2026-12-17T05:59:15.714Z"
+  "updated_at": "2026-12-17T13:15:22.634Z"
 }

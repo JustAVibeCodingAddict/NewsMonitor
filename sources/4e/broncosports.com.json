@@ -1,0 +1,24 @@
+{
+  "id": "935e15d5-0e03-464e-8a47-c9ad118f1776",
+  "name": "Boise State University Athletics",
+  "domain": "broncosports.com",
+  "base_url": "https://broncosports.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "011ae515-bd39-54a2-81d6-53c006c05b9b"
+  },
+  "created_at": "2026-12-17T13:15:22.438Z",
+  "updated_at": "2026-12-17T13:15:22.438Z"
+}

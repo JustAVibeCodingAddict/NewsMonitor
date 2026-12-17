@@ -1,7 +1,7 @@
 {
   "id": "28a43101-a3e4-4007-8898-096dacc61a3c",
-  "title": "Cyber-attack live updates: Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages",
-  "title_normalized": "cyber attack live updates australians urged to only buy what you need and resist panic buying amid challenging shortages",
+  "title": "Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages – as it happened",
+  "title_normalized": "australians urged to only buy what you need and resist panic buying amid challenging shortages as it happened",
   "canonical_url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
   "original_url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
   "url_hash": "f60684537abbcc68d1822044e4ae273d3f3bb320f5620dd281e91f0b0a2b603a",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "26026f204968decbcde2d8cbf64a251be772f6d1ecd624132911b002d1f55193",
+  "content_hash": "8e6f97b2163076d4362424e11069265f9faad4f2348262a8e774ef8854859757",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "b8f70863-4f63-5b0d-9650-df92cf6bac87",
   "first_seen_at": "2026-12-17T00:11:51.837Z",
   "last_seen_at": "2026-12-17T00:11:51.837Z",
   "seen_count": 1,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-17T05:59:16.085Z",
+  "revision_count": 2,
+  "content_changed_at": "2026-12-17T13:15:23.076Z",
   "created_at": "2026-12-17T00:11:51.837Z",
-  "updated_at": "2026-12-17T05:59:16.085Z"
+  "updated_at": "2026-12-17T13:15:23.076Z"
 }

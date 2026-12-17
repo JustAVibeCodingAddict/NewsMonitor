@@ -1,7 +1,7 @@
 {
   "id": "98a6744f-a0dd-4423-9adc-ebf5dc6888c7",
-  "title": "Trump vetoes Epstein files bill minutes before deadline",
-  "title_normalized": "trump vetoes epstein files bill minutes before deadline",
+  "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+  "title_normalized": "congress to vote on overriding trump after he vetoes new epstein bill",
   "canonical_url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
   "original_url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
   "url_hash": "a351ab1693a24de4c2b670bb7744592ffdeeede3afb21c521a646f67f736cbfa",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "5607d22d227a14f7b966ad2ff1123576a1ae7a6ca6b9dcaf7121222dd5c82ce7",
+  "content_hash": "7b099c136e3d3f485e2cd528e8a30770c9cef35f537658cc6cf25cf6b486a69b",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "0d9f3fb1-22f0-520c-a58d-51abef99f328",
   "first_seen_at": "2026-12-17T05:59:16.112Z",
   "last_seen_at": "2026-12-17T05:59:16.112Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T13:15:23.076Z",
   "created_at": "2026-12-17T05:59:16.112Z",
-  "updated_at": "2026-12-17T05:59:16.112Z"
+  "updated_at": "2026-12-17T13:15:23.076Z"
 }

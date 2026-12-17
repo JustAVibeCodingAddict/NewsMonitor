@@ -1,7 +1,7 @@
 {
   "id": "7b097dc9-6e7e-40ae-9da6-7dd948862fcd",
-  "title": "Why can't the US military win?",
-  "title_normalized": "why can t the us military win",
+  "title": "Why can't the US military win its wars?",
+  "title_normalized": "why can t the us military win its wars",
   "canonical_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWR29SU1R1ZHhEYXlHaTJUa3BSc3dWZE5YQWluUWo2R1dOekFzYW1DZ3FDRVNaM2E0OUxOUEJPRTJRTFNpVDI3VmF6RHphWnhVcEFYbU56ZUdJMjVzZ0loSHlxd0xTZw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWR29SU1R1ZHhEYXlHaTJUa3BSc3dWZE5YQWluUWo2R1dOekFzYW1DZ3FDRVNaM2E0OUxOUEJPRTJRTFNpVDI3VmF6RHphWnhVcEFYbU56ZUdJMjVzZ0loSHlxd0xTZw?oc=5",
   "url_hash": "699b92f08090e24d3b50e308388d7dd1b18595002672b9b77c6d00dcf446ed3e",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "ce1272c848f4f51a83eb989b5dba0e31bbf8103d269679a7f193cb9147f72613",
+  "content_hash": "46e7d3965a20ab9f335562b5ebec9f70eccc4c72654b8877383049e980ff25e0",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "0d9f3fb1-22f0-520c-a58d-51abef99f328",
   "first_seen_at": "2026-12-17T05:59:15.752Z",
   "last_seen_at": "2026-12-17T05:59:15.752Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T13:15:22.682Z",
   "created_at": "2026-12-17T05:59:15.752Z",
-  "updated_at": "2026-12-17T05:59:15.752Z"
+  "updated_at": "2026-12-17T13:15:22.682Z"
 }

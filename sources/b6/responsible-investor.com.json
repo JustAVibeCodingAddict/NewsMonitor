@@ -1,0 +1,24 @@
+{
+  "id": "49c1d50f-a20d-40f6-a36c-ee8386ecc5ee",
+  "name": "Responsible Investor",
+  "domain": "responsible-investor.com",
+  "base_url": "https://responsible-investor.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-en",
+    "run_id": "011ae515-bd39-54a2-81d6-53c006c05b9b"
+  },
+  "created_at": "2026-12-17T13:15:22.387Z",
+  "updated_at": "2026-12-17T13:15:22.387Z"
+}
