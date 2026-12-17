@@ -1,7 +1,7 @@
 {
   "id": "1a4e1fe8-56ff-4217-8f55-1f36965c29df",
-  "title": "Dec. 16: Earthquake of 2.7 magnitude reported close to Manhattan Beach, CA",
-  "title_normalized": "dec 16 earthquake of 2 7 magnitude reported close to manhattan beach ca",
+  "title": "Update: 2.4 magnitude earthquake reported near Manhattan Beach, CA on Dec. 16",
+  "title_normalized": "update 2 4 magnitude earthquake reported near manhattan beach ca on dec 16",
   "canonical_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBObkRJYzBGTXVzWEFRTHk1YWlRQWVTeXR0cUx3TkNrV2dvYlpTQXFLSDNxSzNqMGJXemI3RVlGQkU1M0J5QWNTVkFWMlpoQ0gwVmRCdEdvQVFhY21rN1JsZEt1OU8xelEwMlpkVE14TEp6YW5PbGlPdkYxODM?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBObkRJYzBGTXVzWEFRTHk1YWlRQWVTeXR0cUx3TkNrV2dvYlpTQXFLSDNxSzNqMGJXemI3RVlGQkU1M0J5QWNTVkFWMlpoQ0gwVmRCdEdvQVFhY21rN1JsZEt1OU8xelEwMlpkVE14TEp6YW5PbGlPdkYxODM?oc=5",
   "url_hash": "a6b739f8bfcdfe8b990dcdcd516678094d66ed1b8a7d62326d0080ea4387f0e5",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "5a5d4cb8f75e7d10692de156aa08e6581beb930df8de402123f0b678a8533c7f",
+  "content_hash": "4aab50ec9bd01718436d6f5ef8caa20c07ee086bc22101bbdcd6c792fad78c8d",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "f1883e95-1dff-5408-9aee-3f9323bbbb04",
   "first_seen_at": "2026-12-16T18:01:16.681Z",
-  "last_seen_at": "2026-12-16T18:01:16.681Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-17T00:11:51.532Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T00:11:51.532Z",
   "created_at": "2026-12-16T18:01:16.681Z",
-  "updated_at": "2026-12-16T18:01:16.681Z"
+  "updated_at": "2026-12-17T00:11:51.532Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "1db03cbd-160c-4bc1-810d-371f095eec21",
-  "title": "Supreme Court to decide constitutionality of large-capacity magazines",
-  "title_normalized": "supreme court to decide constitutionality of large capacity magazines",
+  "title": "Supreme Court to decide constitutionality of large-capacity magazine bans",
+  "title_normalized": "supreme court to decide constitutionality of large capacity magazine bans",
   "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSHhDaFdfZlNaUktYOFZQQXRfN3BwZmVBYmhLZFc1WGdnbklQRFA1X3N2M1FkdVVyamJNM1VLb3FSbV9yY1lPTmhTS2dCU0NEQlVQY1puRngxYmxpQXp4YnU0X0laVENmcWtuWE81bzI4djcyZFJPdlUyTDBvMlhDU1FQSWNvMGI2ZVVraHJDcE5HVklRMmNleFFZOU1XOEtMSnFlWmZ5LTg?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSHhDaFdfZlNaUktYOFZQQXRfN3BwZmVBYmhLZFc1WGdnbklQRFA1X3N2M1FkdVVyamJNM1VLb3FSbV9yY1lPTmhTS2dCU0NEQlVQY1puRngxYmxpQXp4YnU0X0laVENmcWtuWE81bzI4djcyZFJPdlUyTDBvMlhDU1FQSWNvMGI2ZVVraHJDcE5HVklRMmNleFFZOU1XOEtMSnFlWmZ5LTg?oc=5",
   "url_hash": "ee8d3f4bd51293e8336520aee37f1d527cbdc6acdf094e5b66cb08ffcfc99784",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "3a3829e78c54051005a8808c36016e383e1317c028fac419b844ae7dbc646a3c",
+  "content_hash": "cb98406985ee6a4690f41c69f907a6408367d9899fef1594c8fa50313f86021e",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "f1883e95-1dff-5408-9aee-3f9323bbbb04",
   "first_seen_at": "2026-12-16T18:01:16.178Z",
-  "last_seen_at": "2026-12-16T18:01:16.178Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-17T00:11:50.791Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T00:11:50.791Z",
   "created_at": "2026-12-16T18:01:16.178Z",
-  "updated_at": "2026-12-16T18:01:16.178Z"
+  "updated_at": "2026-12-17T00:11:50.791Z"
 }

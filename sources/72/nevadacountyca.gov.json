@@ -1,0 +1,24 @@
+{
+  "id": "2a7d4834-f148-4a45-a2d4-882abef8d3b2",
+  "name": "Nevada County (.gov)",
+  "domain": "nevadacountyca.gov",
+  "base_url": "https://nevadacountyca.gov/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "b8f70863-4f63-5b0d-9650-df92cf6bac87"
+  },
+  "created_at": "2026-12-17T00:11:50.705Z",
+  "updated_at": "2026-12-17T00:11:50.705Z"
+}

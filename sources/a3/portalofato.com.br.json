@@ -1,0 +1,24 @@
+{
+  "id": "88fc9216-c7b9-4163-9513-37ee37eda08c",
+  "name": "portalofato.com.br",
+  "domain": "portalofato.com.br",
+  "base_url": "https://portalofato.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-pt",
+    "run_id": "b8f70863-4f63-5b0d-9650-df92cf6bac87"
+  },
+  "created_at": "2026-12-17T00:11:50.720Z",
+  "updated_at": "2026-12-17T00:11:50.720Z"
+}

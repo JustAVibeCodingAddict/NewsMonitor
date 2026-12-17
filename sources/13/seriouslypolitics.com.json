@@ -1,0 +1,24 @@
+{
+  "id": "87f74c1d-df8f-41e5-b9e3-4c3102e55e5c",
+  "name": "seriouslypolitics.com",
+  "domain": "seriouslypolitics.com",
+  "base_url": "https://seriouslypolitics.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "US",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "pos-en",
+    "run_id": "b8f70863-4f63-5b0d-9650-df92cf6bac87"
+  },
+  "created_at": "2026-12-17T00:11:50.441Z",
+  "updated_at": "2026-12-17T00:11:50.441Z"
+}

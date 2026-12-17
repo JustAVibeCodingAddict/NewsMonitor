@@ -1,7 +1,7 @@
 {
   "id": "b6ef45f0-49aa-42f0-91d6-49bee766c741",
-  "title": "Câmara decide votar mudança no Simples, e governo Lula cobra compensação por perda de receita",
-  "title_normalized": "camara decide votar mudanca no simples e governo lula cobra compensacao por perda de receita",
+  "title": "Governo Lula e Câmara têm impasse com votação do Simples sem compensação financeira",
+  "title_normalized": "governo lula e camara tem impasse com votacao do simples sem compensacao financeira",
   "canonical_url": "https://www1.folha.uol.com.br/mercado/2026/12/camara-decide-votar-mudanca-no-simples-e-governo-lula-cobra-compensacao-por-perda-de-receita.shtml",
   "original_url": "https://www1.folha.uol.com.br/mercado/2026/12/camara-decide-votar-mudanca-no-simples-e-governo-lula-cobra-compensacao-por-perda-de-receita.shtml",
   "url_hash": "5dc26955741690c1281ac774d892212aca11db04d3136b337aa559b10cc50d56",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "1e6ac3334ca71d5010d3ae65cfec41473f31555a949b246fdd78c66d9e725497",
+  "content_hash": "01ba97b2381d897fd3183ebd6fef22720315c5e9f3aa68e52dc6d92c86e7278b",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "f1883e95-1dff-5408-9aee-3f9323bbbb04",
   "first_seen_at": "2026-12-16T18:01:16.872Z",
-  "last_seen_at": "2026-12-16T18:01:16.872Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-17T00:11:51.951Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T00:11:51.951Z",
   "created_at": "2026-12-16T18:01:16.872Z",
-  "updated_at": "2026-12-16T18:01:16.872Z"
+  "updated_at": "2026-12-17T00:11:51.951Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "be420f55-3072-44eb-b68d-6c7b023b6835",
-  "title": "Saxony-Anhalt parliament backs AfD move to quit public broadcasting treaties",
-  "title_normalized": "saxony anhalt parliament backs afd move to quit public broadcasting treaties",
+  "title": "Saxony-Anhalt initiates withdrawal from interstate broadcasting treaties",
+  "title_normalized": "saxony anhalt initiates withdrawal from interstate broadcasting treaties",
   "canonical_url": "https://www.euronews.com/2026/12/16/saxony-anhalt-parliament-backs-afd-move-to-quit-public-broadcasting-treaties",
   "original_url": "https://www.euronews.com/2026/12/16/saxony-anhalt-parliament-backs-afd-move-to-quit-public-broadcasting-treaties",
   "url_hash": "77fc482728fb221750ebb61709173e3cef497ac223411d594ee80c907e37bcc1",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "b1b24e7a23061b91929a5cc41d8c977ded576b5284e309fb22079066cd3f6402",
+  "content_hash": "41c797a189ad943228144af02b9841d3c8bc908672ca5de37fce6ec979ebae31",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "f1883e95-1dff-5408-9aee-3f9323bbbb04",
   "first_seen_at": "2026-12-16T18:01:16.872Z",
-  "last_seen_at": "2026-12-16T18:01:16.872Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-17T00:11:51.837Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T00:11:51.837Z",
   "created_at": "2026-12-16T18:01:16.872Z",
-  "updated_at": "2026-12-16T18:01:16.872Z"
+  "updated_at": "2026-12-17T00:11:51.837Z"
 }

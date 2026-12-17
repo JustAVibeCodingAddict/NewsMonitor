@@ -1,0 +1,24 @@
+{
+  "id": "d289edd8-47a6-4626-9186-361ee6693787",
+  "name": "United States Studies Centre",
+  "domain": "ussc.edu.au",
+  "base_url": "https://ussc.edu.au/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "b8f70863-4f63-5b0d-9650-df92cf6bac87"
+  },
+  "created_at": "2026-12-17T00:11:50.609Z",
+  "updated_at": "2026-12-17T00:11:50.609Z"
+}

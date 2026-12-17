@@ -1,7 +1,7 @@
 {
   "id": "17096a49-f9bc-4220-9f8c-20aa9181ace9",
-  "title": "Burnham to bring in laws to shine light on lobbying after Mandelson scandal",
-  "title_normalized": "burnham to bring in laws to shine light on lobbying after mandelson scandal",
+  "title": "Burnham to bring in laws for openness about lobbying after Mandelson scandal",
+  "title_normalized": "burnham to bring in laws for openness about lobbying after mandelson scandal",
   "canonical_url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
   "original_url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
   "url_hash": "e945817c762e20ac78e388a0a10bf064a77ab80fcfa2bec8fc3ed698c60203bc",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "23fd31287ddbaf64b33b000964e6b238d7f929bbf50b63b5cd0da813bb71bb73",
+  "content_hash": "b2c5b7ed41adadc27600f5f2cb65869a1596692d2878e8717cd3796e6130e0f6",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "f1883e95-1dff-5408-9aee-3f9323bbbb04",
   "first_seen_at": "2026-12-16T18:01:16.872Z",
-  "last_seen_at": "2026-12-16T18:01:16.872Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-17T00:11:51.837Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-17T00:11:51.837Z",
   "created_at": "2026-12-16T18:01:16.872Z",
-  "updated_at": "2026-12-16T18:01:16.872Z"
+  "updated_at": "2026-12-17T00:11:51.837Z"
 }
