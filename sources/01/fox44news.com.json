@@ -1,0 +1,24 @@
+{
+  "id": "734cfafb-d580-4860-a380-63d5ed111963",
+  "name": "KWKT - FOX 44",
+  "domain": "fox44news.com",
+  "base_url": "https://fox44news.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "9acac6b9-9a7c-562e-b5fd-f9b42fc5b7b7"
+  },
+  "created_at": "2026-12-18T02:25:25.828Z",
+  "updated_at": "2026-12-18T02:25:25.828Z"
+}

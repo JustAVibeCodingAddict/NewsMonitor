@@ -1,0 +1,24 @@
+{
+  "id": "cd9cb2c8-3346-47b5-9386-1aec96dac16f",
+  "name": "HHMI",
+  "domain": "hhmi.org",
+  "base_url": "https://hhmi.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-en",
+    "run_id": "9acac6b9-9a7c-562e-b5fd-f9b42fc5b7b7"
+  },
+  "created_at": "2026-12-18T02:25:25.935Z",
+  "updated_at": "2026-12-18T02:25:25.935Z"
+}

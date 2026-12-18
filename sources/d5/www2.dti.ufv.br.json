@@ -1,0 +1,24 @@
+{
+  "id": "2cb32720-05d8-47e6-bdc3-656e61570c00",
+  "name": "UFV – Universidade Federal de Viçosa",
+  "domain": "www2.dti.ufv.br",
+  "base_url": "https://www2.dti.ufv.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-pt",
+    "run_id": "9acac6b9-9a7c-562e-b5fd-f9b42fc5b7b7"
+  },
+  "created_at": "2026-12-18T02:25:25.918Z",
+  "updated_at": "2026-12-18T02:25:25.918Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "7adb65b1-9a9c-4a2a-9b51-4102dcc03809",
-  "title": "Congress overwhelmingly rejects President Trump's veto of Epstein files bill",
-  "title_normalized": "congress overwhelmingly rejects president trump s veto of epstein files bill",
+  "title": "Epstein files bill becomes law after Congress overrides Trump's veto",
+  "title_normalized": "epstein files bill becomes law after congress overrides trump s veto",
   "canonical_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVlFPUks4a1UtVXJXN2hlRUZwTkR6ZU5OS2xNdFN5dms0T21xdVptWHAtT0dUa0luamdEbnk1QzUzd1E2MlFHNkFsTERCUXluVUxFby1MeFdjTUZCZDAwRzJIYUE5Um5jQldzdXZtSjdGc0ppQ3FBaWVHNGp6dEF6bnRINjM4NXhBcExGSnFIMzVxeFlKRDVBWkFTLURXaUZoRHp2R1oyaXEwQndkWlV4QnBoeXV5RlhERnpnVjF4WEZxYURH?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVlFPUks4a1UtVXJXN2hlRUZwTkR6ZU5OS2xNdFN5dms0T21xdVptWHAtT0dUa0luamdEbnk1QzUzd1E2MlFHNkFsTERCUXluVUxFby1MeFdjTUZCZDAwRzJIYUE5Um5jQldzdXZtSjdGc0ppQ3FBaWVHNGp6dEF6bnRINjM4NXhBcExGSnFIMzVxeFlKRDVBWkFTLURXaUZoRHp2R1oyaXEwQndkWlV4QnBoeXV5RlhERnpnVjF4WEZxYURH?oc=5",
   "url_hash": "8706a36a1bf75f6ad14e76ff3ad1870fdbf7cf4fc90c2f986391c1aeac26d5ed",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "40aee96500bc04d28ad26a5f091c8c6f93d476594c1c82133fe213b37fac6664",
+  "content_hash": "5ad8f8d534ffba983744a526390fde99964ed17c74c689f464d8393c2fb85183",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "d62f7c14-69e8-5d69-9043-8ff01ab1add3",
   "first_seen_at": "2026-12-17T22:51:47.743Z",
-  "last_seen_at": "2026-12-17T22:51:47.743Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-18T02:25:25.979Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-18T02:25:25.979Z",
   "created_at": "2026-12-17T22:51:47.743Z",
-  "updated_at": "2026-12-17T22:51:47.743Z"
+  "updated_at": "2026-12-18T02:25:25.979Z"
 }

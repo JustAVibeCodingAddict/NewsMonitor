@@ -1,0 +1,24 @@
+{
+  "id": "cf0e9152-2341-4789-a103-b976345e18f2",
+  "name": "Crikey",
+  "domain": "crikey.com.au",
+  "base_url": "https://crikey.com.au/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-en",
+    "run_id": "9acac6b9-9a7c-562e-b5fd-f9b42fc5b7b7"
+  },
+  "created_at": "2026-12-18T02:25:25.878Z",
+  "updated_at": "2026-12-18T02:25:25.878Z"
+}

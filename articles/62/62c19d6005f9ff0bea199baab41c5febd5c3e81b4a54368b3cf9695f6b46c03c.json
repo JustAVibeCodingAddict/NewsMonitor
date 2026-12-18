@@ -1,7 +1,7 @@
 {
   "id": "c3198dbf-c257-4e32-b38e-ea5abd4b6a4f",
-  "title": "Police investigate bomb threat at Nemours Children's Hospital",
-  "title_normalized": "police investigate bomb threat at nemours children s hospital",
+  "title": "Parts of Nemours Children's Hospital evacuated due to bomb threat",
+  "title_normalized": "parts of nemours children s hospital evacuated due to bomb threat",
   "canonical_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb1dyc3luUDNfRVJxQXZXbTVmQUxZMkxSVXZGM1Yyb1pJelgyN0VDVkk3ZmJkVU9KVFd5U0k1a1lUUHJiTEpHdExuMGdmOHVJNmlZWlJtSEhZNVNsTTlvOGxUc0JKdXpFenQtR1dtUFpGcGVESy1US0U1QWlNZnF4cV9RS3BiTDd2aEo1Z3UxMnpGaW9VbVdaLVl3ZVpBNWF3SDBCLU9hZnNobU00Qi1BWWx2MGZlcFhxT3NkZ0ozSEF6eDVFekVfUw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb1dyc3luUDNfRVJxQXZXbTVmQUxZMkxSVXZGM1Yyb1pJelgyN0VDVkk3ZmJkVU9KVFd5U0k1a1lUUHJiTEpHdExuMGdmOHVJNmlZWlJtSEhZNVNsTTlvOGxUc0JKdXpFenQtR1dtUFpGcGVESy1US0U1QWlNZnF4cV9RS3BiTDd2aEo1Z3UxMnpGaW9VbVdaLVl3ZVpBNWF3SDBCLU9hZnNobU00Qi1BWWx2MGZlcFhxT3NkZ0ozSEF6eDVFekVfUw?oc=5",
   "url_hash": "62c19d6005f9ff0bea199baab41c5febd5c3e81b4a54368b3cf9695f6b46c03c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "a035a67e00fc4623d3a4f886af7288c059870313052be71d04322db0f3e03225",
+  "content_hash": "5ca6e8968e98e534d0403e948cf4e15e57d4a4403f11578a7266017349e05bf9",
   "first_collector": "googleNews",
   "first_query_key": "sau-en",
   "first_run_id": "d62f7c14-69e8-5d69-9043-8ff01ab1add3",
   "first_seen_at": "2026-12-17T22:51:48.007Z",
-  "last_seen_at": "2026-12-17T22:51:48.007Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-18T02:25:26.604Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-18T02:25:26.604Z",
   "created_at": "2026-12-17T22:51:48.007Z",
-  "updated_at": "2026-12-17T22:51:48.007Z"
+  "updated_at": "2026-12-18T02:25:26.604Z"
 }

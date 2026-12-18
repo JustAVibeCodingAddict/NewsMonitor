@@ -1,0 +1,24 @@
+{
+  "id": "ad90dfcd-1e63-4ee0-8be6-8ca4b0e20bc6",
+  "name": "Point Park Globe",
+  "domain": "ppuglobe.com",
+  "base_url": "https://ppuglobe.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "des-en",
+    "run_id": "9acac6b9-9a7c-562e-b5fd-f9b42fc5b7b7"
+  },
+  "created_at": "2026-12-18T02:25:25.908Z",
+  "updated_at": "2026-12-18T02:25:25.908Z"
+}

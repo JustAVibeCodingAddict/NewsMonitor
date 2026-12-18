@@ -1,0 +1,24 @@
+{
+  "id": "287032e1-70ac-4bd9-9ee3-1751faec03b7",
+  "name": "Bleeding Cool News",
+  "domain": "bleedingcool.com",
+  "base_url": "https://bleedingcool.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "9acac6b9-9a7c-562e-b5fd-f9b42fc5b7b7"
+  },
+  "created_at": "2026-12-18T02:25:25.745Z",
+  "updated_at": "2026-12-18T02:25:25.745Z"
+}

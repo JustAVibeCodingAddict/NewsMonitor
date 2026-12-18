@@ -1,0 +1,24 @@
+{
+  "id": "d9e36739-6f22-480f-afe7-b22a8ce756dd",
+  "name": "Vertentes das Gerais",
+  "domain": "vertentesdasgerais.com.br",
+  "base_url": "https://vertentesdasgerais.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "des-pt",
+    "run_id": "9acac6b9-9a7c-562e-b5fd-f9b42fc5b7b7"
+  },
+  "created_at": "2026-12-18T02:25:25.895Z",
+  "updated_at": "2026-12-18T02:25:25.895Z"
+}

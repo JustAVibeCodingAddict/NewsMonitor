@@ -1,0 +1,24 @@
+{
+  "id": "8d5289f6-fd7a-4ec0-b73b-b8163edab398",
+  "name": "Itamaraju Notícias",
+  "domain": "itamarajunoticias.com.br",
+  "base_url": "https://itamarajunoticias.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-pt",
+    "run_id": "9acac6b9-9a7c-562e-b5fd-f9b42fc5b7b7"
+  },
+  "created_at": "2026-12-18T02:25:25.740Z",
+  "updated_at": "2026-12-18T02:25:25.740Z"
+}

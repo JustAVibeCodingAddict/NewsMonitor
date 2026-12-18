@@ -1,0 +1,24 @@
+{
+  "id": "9527e205-1f90-4022-8ca4-5d7cc37fdd54",
+  "name": "Bossier Press-Tribune",
+  "domain": "bossierpress.com",
+  "base_url": "https://bossierpress.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "con-en",
+    "run_id": "9acac6b9-9a7c-562e-b5fd-f9b42fc5b7b7"
+  },
+  "created_at": "2026-12-18T02:25:25.784Z",
+  "updated_at": "2026-12-18T02:25:25.784Z"
+}
