@@ -1,0 +1,24 @@
+{
+  "id": "e27e2042-63aa-4fdd-a1c4-6b8d8147e0b7",
+  "name": "University of Pennsylvania",
+  "domain": "engineering.upenn.edu",
+  "base_url": "https://engineering.upenn.edu/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "4a9b5942-6735-5255-aa69-42fa5c4dbdc8"
+  },
+  "created_at": "2026-12-18T20:35:37.262Z",
+  "updated_at": "2026-12-18T20:35:37.262Z"
+}

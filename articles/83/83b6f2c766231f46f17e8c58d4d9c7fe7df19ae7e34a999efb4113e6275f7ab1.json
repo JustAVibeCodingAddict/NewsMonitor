@@ -1,7 +1,7 @@
 {
   "id": "9488db11-5f78-4d1a-bfcf-f2db22ebb829",
-  "title": "German states appoint working group to examine banning the AfD",
-  "title_normalized": "german states appoint working group to examine banning the afd",
+  "title": "German states appoint working group to examine possible AfD ban",
+  "title_normalized": "german states appoint working group to examine possible afd ban",
   "canonical_url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
   "original_url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
   "url_hash": "83b6f2c766231f46f17e8c58d4d9c7fe7df19ae7e34a999efb4113e6275f7ab1",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "3991bc285b95f6b9e7559767f6854ce812aff8f86e08f89cf914157b50998e62",
+  "content_hash": "15797cd4d87bd8285608c28c035330fc15d0bd0347b839130f3999811730dff7",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "f13f6632-63cc-5d86-b551-9e2f91b9d92e",
   "first_seen_at": "2026-12-18T16:18:49.468Z",
   "last_seen_at": "2026-12-18T16:18:49.468Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-18T20:35:37.983Z",
   "created_at": "2026-12-18T16:18:49.468Z",
-  "updated_at": "2026-12-18T16:18:49.468Z"
+  "updated_at": "2026-12-18T20:35:37.983Z"
 }

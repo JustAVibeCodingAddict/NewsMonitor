@@ -1,0 +1,24 @@
+{
+  "id": "800235fa-a33e-4b0a-a580-b6633f57faa6",
+  "name": "Florida International University",
+  "domain": "news.fiu.edu",
+  "base_url": "https://news.fiu.edu/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "4a9b5942-6735-5255-aa69-42fa5c4dbdc8"
+  },
+  "created_at": "2026-12-18T20:35:37.204Z",
+  "updated_at": "2026-12-18T20:35:37.204Z"
+}

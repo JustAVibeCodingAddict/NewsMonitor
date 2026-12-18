@@ -1,0 +1,24 @@
+{
+  "id": "6bd0386d-9441-4c3c-8f12-2fd74b5beda1",
+  "name": "Hortonews",
+  "domain": "hortonews.com.br",
+  "base_url": "https://hortonews.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-pt",
+    "run_id": "4a9b5942-6735-5255-aa69-42fa5c4dbdc8"
+  },
+  "created_at": "2026-12-18T20:35:37.319Z",
+  "updated_at": "2026-12-18T20:35:37.319Z"
+}

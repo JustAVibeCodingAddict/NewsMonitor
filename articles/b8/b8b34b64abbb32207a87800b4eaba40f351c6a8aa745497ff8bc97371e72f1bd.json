@@ -1,7 +1,7 @@
 {
   "id": "b45d2af9-f49f-4fcc-9878-0cd5a3e6bc24",
-  "title": "Dólar sobe ante o real com aprovação do Orçamento de 2027 no radar",
-  "title_normalized": "dolar sobe ante o real com aprovacao do orcamento de 2027 no radar",
+  "title": "Ibovespa cai com revisão do PIB e Orçamento de 2027 no radar; dólar sobe",
+  "title_normalized": "ibovespa cai com revisao do pib e orcamento de 2027 no radar dolar sobe",
   "canonical_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMmQ5X3F6YlpwaFYzMkJDUWppNmFuaWRaQS01R2g0aWIxWU5qVW5seWU0NzFuSHZZX2RBUkxpWGx3Mkotemlna0JlOUhGTDI5Nm96bmJ1OGwyb0xfa2w0ZnNMQVFJNlZETTJpNEJXdlFzUkxNOWRRd3RaRkNBb1d2YXNYRDdSaWNoZ0lNajdFZ0JJMUVxendKeFNNY0JjNmtGOWhoR25R?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMmQ5X3F6YlpwaFYzMkJDUWppNmFuaWRaQS01R2g0aWIxWU5qVW5seWU0NzFuSHZZX2RBUkxpWGx3Mkotemlna0JlOUhGTDI5Nm96bmJ1OGwyb0xfa2w0ZnNMQVFJNlZETTJpNEJXdlFzUkxNOWRRd3RaRkNBb1d2YXNYRDdSaWNoZ0lNajdFZ0JJMUVxendKeFNNY0JjNmtGOWhoR25R?oc=5",
   "url_hash": "b8b34b64abbb32207a87800b4eaba40f351c6a8aa745497ff8bc97371e72f1bd",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "0006f329459eae905bdc1f7590c91097df7b8942c7ae8bf8f64a00f46a91718c",
+  "content_hash": "8ba08435b152b87d478ce233f6e5e7b7521773112ebfea642abecaf3251db868",
   "first_collector": "googleNews",
   "first_query_key": "eco-pt",
   "first_run_id": "f13f6632-63cc-5d86-b551-9e2f91b9d92e",
   "first_seen_at": "2026-12-18T16:18:48.566Z",
   "last_seen_at": "2026-12-18T16:18:48.566Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-18T20:35:37.413Z",
   "created_at": "2026-12-18T16:18:48.566Z",
-  "updated_at": "2026-12-18T16:18:48.566Z"
+  "updated_at": "2026-12-18T20:35:37.413Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "b7a2d65e-58ad-45a1-ba43-3b1b30fd5673",
-  "title": "PT discute levar sobrinho de Dilma a Conselho de Ética por declarações contra criminosos",
-  "title_normalized": "pt discute levar sobrinho de dilma a conselho de etica por declaracoes contra criminosos",
+  "title": "PT discute levar sobrinho de Dilma a Conselho de Ética por declarações contra direitos humanos",
+  "title_normalized": "pt discute levar sobrinho de dilma a conselho de etica por declaracoes contra direitos humanos",
   "canonical_url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/pt-discute-levar-sobrinho-de-dilma-a-conselho-de-etica-por-declaracoes-contra-criminosos.shtml",
   "original_url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/pt-discute-levar-sobrinho-de-dilma-a-conselho-de-etica-por-declaracoes-contra-criminosos.shtml",
   "url_hash": "572b5925ed373c0939790bbabcc2b3f060a0dc39c3dc50f9651ef0f9db0a1ddb",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "608b783de5a6c32e529346467e43771c9d90d54e91cd1994a03cc450141abad4",
+  "content_hash": "cbdfa1dd711eaee3a6a1f414afeec0ce1071da1bd10c521d8816aa3bd5f057f0",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "f13f6632-63cc-5d86-b551-9e2f91b9d92e",
   "first_seen_at": "2026-12-18T16:18:49.408Z",
   "last_seen_at": "2026-12-18T16:18:49.408Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-18T20:35:37.983Z",
   "created_at": "2026-12-18T16:18:49.408Z",
-  "updated_at": "2026-12-18T16:18:49.408Z"
+  "updated_at": "2026-12-18T20:35:37.983Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "2009bc2f-7f2d-4315-8620-36410e869294",
-  "title": "‘I sent 10-year plan to the king in advance,’ says Burnham – UK politics live",
-  "title_normalized": "i sent 10 year plan to the king in advance says burnham uk politics live",
+  "title": "UK politics: ‘I sent 10-year plan to the king in advance,’ says Burnham – as it happened",
+  "title_normalized": "uk politics i sent 10 year plan to the king in advance says burnham as it happened",
   "canonical_url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
   "original_url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
   "url_hash": "740d8e5249a5eab36f27a299043213e5d93d4ab0cb4cd76a633a235f865fea0a",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "acce7d7a905a33096c1ef1e0b9f732d2970829111b5ef3038612f3f3fdfb35af",
+  "content_hash": "9bb3a1f13fa8b0b28043bf6b35eae8fa0e8471f935bfc75d6311951cd4e28e5d",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "3e6a86d5-0930-5518-821d-ebf123ab6ea5",
   "first_seen_at": "2026-12-18T09:43:53.351Z",
   "last_seen_at": "2026-12-18T09:43:53.351Z",
   "seen_count": 1,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-18T16:18:49.468Z",
+  "revision_count": 2,
+  "content_changed_at": "2026-12-18T20:35:38.015Z",
   "created_at": "2026-12-18T09:43:53.351Z",
-  "updated_at": "2026-12-18T16:18:49.468Z"
+  "updated_at": "2026-12-18T20:35:38.015Z"
 }

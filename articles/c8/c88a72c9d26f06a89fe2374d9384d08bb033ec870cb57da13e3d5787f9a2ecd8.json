@@ -1,7 +1,7 @@
 {
   "id": "bbc3551e-d37f-4f13-8126-8ff4a5a5c0e9",
-  "title": "Douglas Ruas é diplomado governador eleito do RJ após STF rejeitar ação sobre 2ª turno",
-  "title_normalized": "douglas ruas e diplomado governador eleito do rj apos stf rejeitar acao sobre 2ª turno",
+  "title": "Douglas Ruas é diplomado governador eleito do Rio após STF rejeitar ação sobre 2ª turno",
+  "title_normalized": "douglas ruas e diplomado governador eleito do rio apos stf rejeitar acao sobre 2ª turno",
   "canonical_url": "https://www1.folha.uol.com.br/poder/2026/12/douglas-ruas-e-diplomado-governador-eleito-do-rj-apos-stf-rejeitar-acao-sobre-2a-turno.shtml",
   "original_url": "https://www1.folha.uol.com.br/poder/2026/12/douglas-ruas-e-diplomado-governador-eleito-do-rj-apos-stf-rejeitar-acao-sobre-2a-turno.shtml",
   "url_hash": "c88a72c9d26f06a89fe2374d9384d08bb033ec870cb57da13e3d5787f9a2ecd8",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "bc4ee211d59487acc6011c75b2ca92db42313838132ea78cfb4d4b2bddf1bab2",
+  "content_hash": "bfdcf325effff22b67db255b30ac1723ef589337a7590d332df15a56ee878dcd",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "f13f6632-63cc-5d86-b551-9e2f91b9d92e",
   "first_seen_at": "2026-12-18T16:18:49.408Z",
   "last_seen_at": "2026-12-18T16:18:49.408Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-18T20:35:37.983Z",
   "created_at": "2026-12-18T16:18:49.408Z",
-  "updated_at": "2026-12-18T16:18:49.408Z"
+  "updated_at": "2026-12-18T20:35:37.983Z"
 }

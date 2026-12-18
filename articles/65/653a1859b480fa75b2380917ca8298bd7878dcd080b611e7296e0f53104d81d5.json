@@ -1,7 +1,7 @@
 {
   "id": "13f0f5a0-ddd8-42e2-a6a9-5de90fd73587",
-  "title": "He sought refuge in the US after fighting for Afghan human rights. Then ICE arrested him",
-  "title_normalized": "he sought refuge in the us after fighting for afghan human rights then ice arrested him",
+  "title": "He sought refuge in the US after reporting on Afghan human rights. Then ICE detained him",
+  "title_normalized": "he sought refuge in the us after reporting on afghan human rights then ice detained him",
   "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZjRxeGVETk14VjhnU3JUR01jank0dXN4dzBEa093T21pLXl0bnNwR1NxTWpHalE2REpvQTBLQWRTRW1lQ2hIdkpQSXd0SEI1YTYzckFIY0JaMElaRTY3N0std3NXNlctakFxYlJTTUFVTU1PeFp6MlNDb2JFbmx6VEtiU0RKaFNONVpsYzZRWEFKajdrc2c?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZjRxeGVETk14VjhnU3JUR01jank0dXN4dzBEa093T21pLXl0bnNwR1NxTWpHalE2REpvQTBLQWRTRW1lQ2hIdkpQSXd0SEI1YTYzckFIY0JaMElaRTY3N0std3NXNlctakFxYlJTTUFVTU1PeFp6MlNDb2JFbmx6VEtiU0RKaFNONVpsYzZRWEFKajdrc2c?oc=5",
   "url_hash": "653a1859b480fa75b2380917ca8298bd7878dcd080b611e7296e0f53104d81d5",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "29ab771c8598e964307ee8b454365c2aaecd36e8b236def3ffea4892df77e18a",
+  "content_hash": "8423542f7cdfd34299e130bdc4487675dae2b7607fac6b40c50e3683ff71ded6",
   "first_collector": "googleNews",
   "first_query_key": "dir-en",
   "first_run_id": "f13f6632-63cc-5d86-b551-9e2f91b9d92e",
   "first_seen_at": "2026-12-18T16:18:49.328Z",
   "last_seen_at": "2026-12-18T16:18:49.328Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-18T20:35:37.909Z",
   "created_at": "2026-12-18T16:18:49.328Z",
-  "updated_at": "2026-12-18T16:18:49.328Z"
+  "updated_at": "2026-12-18T20:35:37.909Z"
 }

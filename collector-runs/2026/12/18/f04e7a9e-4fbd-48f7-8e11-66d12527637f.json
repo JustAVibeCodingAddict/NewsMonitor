@@ -1,0 +1,52 @@
+{
+  "id": "f04e7a9e-4fbd-48f7-8e11-66d12527637f",
+  "run_id": "4a9b5942-6735-5255-aa69-42fa5c4dbdc8",
+  "collector": "gdelt",
+  "status": "failed",
+  "started_at": "2026-12-18T20:34:26.411Z",
+  "finished_at": "2026-12-18T20:35:02.092Z",
+  "duration_ms": 35681,
+  "http_requests": 3,
+  "documents_received": 0,
+  "documents_valid": 0,
+  "documents_invalid": 0,
+  "articles_inserted": 0,
+  "articles_updated": 0,
+  "articles_changed": 0,
+  "sources_created": 0,
+  "error_code": "ERR_HTTP_429",
+  "error_message": "3 escopo(s) com falha; primeira: HTTP 429 em api.gdeltproject.org",
+  "metrics": {
+    "queries_available": 24,
+    "queries_selected": 8,
+    "queries_succeeded": 0,
+    "queries_failed": 3,
+    "queries_waiting": 0,
+    "queries_left_for_next_run": 21,
+    "stopped_by_rate_limit": true,
+    "saturated": [],
+    "empty": [],
+    "unknown_countries": [],
+    "invalid_by_reason": {},
+    "out_of_window": 0,
+    "future_dates": 0,
+    "documents_over_run_limit": 0,
+    "failures": [
+      {
+        "scope_key": "query:pol-pt-gdelt",
+        "code": "ERR_HTTP_429",
+        "message": "HTTP 429 em api.gdeltproject.org"
+      },
+      {
+        "scope_key": "query:eco-pt-gdelt",
+        "code": "ERR_HTTP_429",
+        "message": "HTTP 429 em api.gdeltproject.org"
+      },
+      {
+        "scope_key": "query:geo-pt-gdelt",
+        "code": "ERR_HTTP_429",
+        "message": "HTTP 429 em api.gdeltproject.org"
+      }
+    ]
+  }
+}

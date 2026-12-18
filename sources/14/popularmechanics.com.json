@@ -1,0 +1,24 @@
+{
+  "id": "be5a4398-2b97-4d4e-92f1-f21748117921",
+  "name": "Popular Mechanics",
+  "domain": "popularmechanics.com",
+  "base_url": "https://popularmechanics.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "des-en",
+    "run_id": "4a9b5942-6735-5255-aa69-42fa5c4dbdc8"
+  },
+  "created_at": "2026-12-18T20:35:37.314Z",
+  "updated_at": "2026-12-18T20:35:37.314Z"
+}

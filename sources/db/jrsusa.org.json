@@ -1,0 +1,24 @@
+{
+  "id": "b66201a0-e8ff-4721-a10b-9f9c73a66ad0",
+  "name": "Jesuit Refugee Service USA",
+  "domain": "jrsusa.org",
+  "base_url": "https://jrsusa.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "4a9b5942-6735-5255-aa69-42fa5c4dbdc8"
+  },
+  "created_at": "2026-12-18T20:35:37.253Z",
+  "updated_at": "2026-12-18T20:35:37.253Z"
+}
