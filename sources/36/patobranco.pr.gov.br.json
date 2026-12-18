@@ -1,0 +1,24 @@
+{
+  "id": "22e6a478-eb19-4e10-86f0-59089731d590",
+  "name": "Município de Pato Branco",
+  "domain": "patobranco.pr.gov.br",
+  "base_url": "https://patobranco.pr.gov.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-pt",
+    "run_id": "f13f6632-63cc-5d86-b551-9e2f91b9d92e"
+  },
+  "created_at": "2026-12-18T16:18:48.300Z",
+  "updated_at": "2026-12-18T16:18:48.300Z"
+}

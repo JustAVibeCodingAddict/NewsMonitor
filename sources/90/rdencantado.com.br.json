@@ -1,0 +1,24 @@
+{
+  "id": "fa5a6819-cfd8-4d56-87c8-56d4be711746",
+  "name": "Rádio Encantado",
+  "domain": "rdencantado.com.br",
+  "base_url": "https://rdencantado.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-pt",
+    "run_id": "f13f6632-63cc-5d86-b551-9e2f91b9d92e"
+  },
+  "created_at": "2026-12-18T16:18:48.404Z",
+  "updated_at": "2026-12-18T16:18:48.404Z"
+}

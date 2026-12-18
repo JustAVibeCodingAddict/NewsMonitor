@@ -1,0 +1,24 @@
+{
+  "id": "39033bc0-fa6d-4edb-b4dc-4230f6c3a09e",
+  "name": "Inside The Rink",
+  "domain": "insidetherink.com",
+  "base_url": "https://insidetherink.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-en",
+    "run_id": "f13f6632-63cc-5d86-b551-9e2f91b9d92e"
+  },
+  "created_at": "2026-12-18T16:18:48.466Z",
+  "updated_at": "2026-12-18T16:18:48.466Z"
+}

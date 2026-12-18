@@ -1,0 +1,24 @@
+{
+  "id": "4e49a140-c97d-40dc-8816-472123f6fc70",
+  "name": "89 A Rádio Rock",
+  "domain": "radiorock.com.br",
+  "base_url": "https://radiorock.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "des-pt",
+    "run_id": "f13f6632-63cc-5d86-b551-9e2f91b9d92e"
+  },
+  "created_at": "2026-12-18T16:18:48.386Z",
+  "updated_at": "2026-12-18T16:18:48.386Z"
+}

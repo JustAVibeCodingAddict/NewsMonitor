@@ -1,0 +1,24 @@
+{
+  "id": "1ab88c87-b168-4e08-8e36-aa9b2d2a4f0b",
+  "name": "The Soufan Center",
+  "domain": "thesoufancenter.org",
+  "base_url": "https://thesoufancenter.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "con-en",
+    "run_id": "f13f6632-63cc-5d86-b551-9e2f91b9d92e"
+  },
+  "created_at": "2026-12-18T16:18:48.264Z",
+  "updated_at": "2026-12-18T16:18:48.264Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "bd61d1b8-91a9-45d6-88be-e0fdc1d19aa2",
-  "title": "Sturgis continues to seeking replacement health care voids left by hospital closure",
-  "title_normalized": "sturgis continues to seeking replacement health care voids left by hospital closure",
+  "title": "Sturgis continues to seek replacement for health care void left by hospital closure",
+  "title_normalized": "sturgis continues to seek replacement for health care void left by hospital closure",
   "canonical_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkZ3RTN0Z3SkMtbFloRGVsZTJ3SmUtM0p1Q1AzUlJ5RkNyWjZ4NzZOdXFNdlFnQWdEakN5NENCWUdmNXpSeEh4LXRBdzZ1bDA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkZ3RTN0Z3SkMtbFloRGVsZTJ3SmUtM0p1Q1AzUlJ5RkNyWjZ4NzZOdXFNdlFnQWdEakN5NENCWUdmNXpSeEh4LXRBdzZ1bDA?oc=5",
   "url_hash": "045d8f47a6a2aa44223f845ad397d5911bd682fc07fa05a11a8880280dd2bdd3",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "US",
   "excerpt": null,
-  "content_hash": "b31353257379af39282eec9af704006b2fae8fbe4effcda26bc94d80e2cb7ca5",
+  "content_hash": "3b3a771233ce31cbe9c1867f055c50c847fae09123918e1811c35ad833395b70",
   "first_collector": "googleNews",
   "first_query_key": "sau-en",
   "first_run_id": "3e6a86d5-0930-5518-821d-ebf123ab6ea5",
   "first_seen_at": "2026-12-18T09:43:53.021Z",
   "last_seen_at": "2026-12-18T09:43:53.021Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-18T16:18:48.968Z",
   "created_at": "2026-12-18T09:43:53.021Z",
-  "updated_at": "2026-12-18T09:43:53.021Z"
+  "updated_at": "2026-12-18T16:18:48.968Z"
 }

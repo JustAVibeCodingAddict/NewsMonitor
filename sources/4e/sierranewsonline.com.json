@@ -1,0 +1,24 @@
+{
+  "id": "e01040e9-c8c5-4b08-8d4a-422220a46275",
+  "name": "Sierra News Online",
+  "domain": "sierranewsonline.com",
+  "base_url": "https://sierranewsonline.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "des-en",
+    "run_id": "f13f6632-63cc-5d86-b551-9e2f91b9d92e"
+  },
+  "created_at": "2026-12-18T16:18:48.395Z",
+  "updated_at": "2026-12-18T16:18:48.395Z"
+}

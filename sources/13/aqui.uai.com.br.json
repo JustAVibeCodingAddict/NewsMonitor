@@ -1,0 +1,24 @@
+{
+  "id": "a3d9118a-6e0b-4d59-8d4b-6b93981df998",
+  "name": "Portal UAI",
+  "domain": "aqui.uai.com.br",
+  "base_url": "https://aqui.uai.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-pt",
+    "run_id": "f13f6632-63cc-5d86-b551-9e2f91b9d92e"
+  },
+  "created_at": "2026-12-18T16:18:48.284Z",
+  "updated_at": "2026-12-18T16:18:48.284Z"
+}

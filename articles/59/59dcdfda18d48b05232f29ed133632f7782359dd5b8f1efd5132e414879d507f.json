@@ -1,7 +1,7 @@
 {
   "id": "5ca3a505-d6e7-4282-afb8-de2947e8ec80",
-  "title": "Monitoramento Meteorológico DC/SC 18/12 06:05",
-  "title_normalized": "monitoramento meteorologico dc sc 18 12 06 05",
+  "title": "Monitoramento Meteorológico SDC/SC 18/12 06:05",
+  "title_normalized": "monitoramento meteorologico sdc sc 18 12 06 05",
   "canonical_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX0ttMXdUMUpQbVNGdVd2d01KQVV2VnFwWENmSDVJQXRiNVhSMkxjRDZDQmJYOEpXbFFqbW1XdTF1bDNQZS1udjkwc0FaMU5CMlNQTFZJb0RTbU9pN043U1B0cHNYOVVFMW5hRnh0ejhIaDd4ZHdJSDdYNko5NGJPTA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX0ttMXdUMUpQbVNGdVd2d01KQVV2VnFwWENmSDVJQXRiNVhSMkxjRDZDQmJYOEpXbFFqbW1XdTF1bDNQZS1udjkwc0FaMU5CMlNQTFZJb0RTbU9pN043U1B0cHNYOVVFMW5hRnh0ejhIaDd4ZHdJSDdYNko5NGJPTA?oc=5",
   "url_hash": "59dcdfda18d48b05232f29ed133632f7782359dd5b8f1efd5132e414879d507f",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "62901b3f85abc4ced0528d2f84db71524fc2d6076534b46a27db84a0434afe83",
+  "content_hash": "ebff8bf10757b8dd5e04e9fd0d51f6a0c4b8da52ab8794869d573714fe58d2c1",
   "first_collector": "googleNews",
   "first_query_key": "des-pt",
   "first_run_id": "3e6a86d5-0930-5518-821d-ebf123ab6ea5",
   "first_seen_at": "2026-12-18T09:43:53.133Z",
   "last_seen_at": "2026-12-18T09:43:53.133Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-18T16:18:49.115Z",
   "created_at": "2026-12-18T09:43:53.133Z",
-  "updated_at": "2026-12-18T09:43:53.133Z"
+  "updated_at": "2026-12-18T16:18:49.115Z"
 }

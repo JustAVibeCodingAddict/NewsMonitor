@@ -1,0 +1,24 @@
+{
+  "id": "13d2a22f-d47e-41f0-8b6b-d0791e3e144f",
+  "name": "MacDailyNews",
+  "domain": "macdailynews.com",
+  "base_url": "https://macdailynews.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "f13f6632-63cc-5d86-b551-9e2f91b9d92e"
+  },
+  "created_at": "2026-12-18T16:18:48.290Z",
+  "updated_at": "2026-12-18T16:18:48.290Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "1f50a592-68a6-49fd-98d2-12c504fb5b54",
+  "name": "1A | Speak Freely",
+  "domain": "the1a.org",
+  "base_url": "https://the1a.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "f13f6632-63cc-5d86-b551-9e2f91b9d92e"
+  },
+  "created_at": "2026-12-18T16:18:48.340Z",
+  "updated_at": "2026-12-18T16:18:48.340Z"
+}

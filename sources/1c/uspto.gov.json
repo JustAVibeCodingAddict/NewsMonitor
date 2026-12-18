@@ -1,0 +1,24 @@
+{
+  "id": "de67b135-86c6-43a0-920c-2e98370d15ef",
+  "name": "United States Patent and Trademark Office (.gov)",
+  "domain": "uspto.gov",
+  "base_url": "https://uspto.gov/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-en",
+    "run_id": "f13f6632-63cc-5d86-b551-9e2f91b9d92e"
+  },
+  "created_at": "2026-12-18T16:18:48.411Z",
+  "updated_at": "2026-12-18T16:18:48.411Z"
+}

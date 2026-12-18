@@ -1,7 +1,7 @@
 {
   "id": "f119365c-925b-4e65-b18b-5d9ebb15d393",
-  "title": "Veja o que o Muse faz no WhatsApp e a quais dados a IA da Meta tem acesso",
-  "title_normalized": "veja o que o muse faz no whatsapp e a quais dados a ia da meta tem acesso",
+  "title": "Veja o que o Muse faz no WhatsApp e a quais dados a IA da Meta tem acesso; saiba como desativar",
+  "title_normalized": "veja o que o muse faz no whatsapp e a quais dados a ia da meta tem acesso saiba como desativar",
   "canonical_url": "https://c-level.folha.uol.com.br/ia/2026/12/veja-o-que-o-muse-faz-no-whatsapp-e-a-quais-dados-a-ia-da-meta-tem-acesso.shtml",
   "original_url": "https://c-level.folha.uol.com.br/ia/2026/12/veja-o-que-o-muse-faz-no-whatsapp-e-a-quais-dados-a-ia-da-meta-tem-acesso.shtml",
   "url_hash": "4d5ef616188be403abc50d033762ed3592d2c633581d02948e4a8c46d121283c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "251d1136b135f74fbcdd22c3031b133f3bdd27dc1fd29096e820be4b7df59130",
+  "content_hash": "92f4b26e0f58c67925d80bc07f85604de2a21f9468b7e04f7d234dc74f7c8a7d",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "3e6a86d5-0930-5518-821d-ebf123ab6ea5",
   "first_seen_at": "2026-12-18T09:43:53.351Z",
   "last_seen_at": "2026-12-18T09:43:53.351Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-18T16:18:49.468Z",
   "created_at": "2026-12-18T09:43:53.351Z",
-  "updated_at": "2026-12-18T09:43:53.351Z"
+  "updated_at": "2026-12-18T16:18:49.468Z"
 }

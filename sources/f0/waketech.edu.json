@@ -1,0 +1,24 @@
+{
+  "id": "219547e0-55ae-4d44-9204-3a486beb7d3d",
+  "name": "Wake Tech",
+  "domain": "waketech.edu",
+  "base_url": "https://waketech.edu/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "f13f6632-63cc-5d86-b551-9e2f91b9d92e"
+  },
+  "created_at": "2026-12-18T16:18:48.286Z",
+  "updated_at": "2026-12-18T16:18:48.286Z"
+}

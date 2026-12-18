@@ -1,7 +1,7 @@
 {
   "id": "c80ce1b7-fc19-4b8f-b3f7-4acf24a8b737",
-  "title": "S. Chen publishes Article in Language, Culture and Society",
-  "title_normalized": "s chen publishes article in language culture and society",
+  "title": "News - S. Chen publishes Article in Language, Culture and Society",
+  "title_normalized": "news s chen publishes article in language culture and society",
   "canonical_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ2JBLS1TV09Wc2M1bzZ6M1JnNHl1bHZ1X041ZVp2YVNzYUxxZjYzYUtscFR5X2FZaS16dTcyRjlrUm5PU1N6SWZENTRTWTVIRGFjNHhyR0V3VUc0QVVKTHpBckFkTFc5QXJvMUhWUVFZaTF0ZGJHb1FZMkFnQWNPNnBWb3JJZGVkQWtNczdhSDBYNDVZX0U4?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ2JBLS1TV09Wc2M1bzZ6M1JnNHl1bHZ1X041ZVp2YVNzYUxxZjYzYUtscFR5X2FZaS16dTcyRjlrUm5PU1N6SWZENTRTWTVIRGFjNHhyR0V3VUc0QVVKTHpBckFkTFc5QXJvMUhWUVFZaTF0ZGJHb1FZMkFnQWNPNnBWb3JJZGVkQWtNczdhSDBYNDVZX0U4?oc=5",
   "url_hash": "4d3f322df86f2f2a489bb3c346e67854b2207167387f566982e2daf14ab565aa",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "3030181c5cedcc9e190b8f87c4a52c5d77fcda209b4a8fb1cae4d79747e0a1dd",
+  "content_hash": "6d6bb1b1832a9ba7f077b4d80471eb0f42868947ed7b1b71799ec521a4110745",
   "first_collector": "googleNews",
   "first_query_key": "soc-en",
   "first_run_id": "3e6a86d5-0930-5518-821d-ebf123ab6ea5",
   "first_seen_at": "2026-12-18T09:43:52.972Z",
   "last_seen_at": "2026-12-18T09:43:52.972Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-18T16:18:48.888Z",
   "created_at": "2026-12-18T09:43:52.972Z",
-  "updated_at": "2026-12-18T09:43:52.972Z"
+  "updated_at": "2026-12-18T16:18:48.888Z"
 }

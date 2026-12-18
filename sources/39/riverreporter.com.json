@@ -1,0 +1,24 @@
+{
+  "id": "ba3259ed-323c-46d4-8fd8-06ca9a91c40e",
+  "name": "The River Reporter",
+  "domain": "riverreporter.com",
+  "base_url": "https://riverreporter.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "f13f6632-63cc-5d86-b551-9e2f91b9d92e"
+  },
+  "created_at": "2026-12-18T16:18:48.310Z",
+  "updated_at": "2026-12-18T16:18:48.310Z"
+}

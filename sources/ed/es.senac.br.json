@@ -1,0 +1,24 @@
+{
+  "id": "f32eca53-4d3e-4810-9fd6-bf8c69f4f87e",
+  "name": "Senac-ES",
+  "domain": "es.senac.br",
+  "base_url": "https://es.senac.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-pt",
+    "run_id": "f13f6632-63cc-5d86-b551-9e2f91b9d92e"
+  },
+  "created_at": "2026-12-18T16:18:48.272Z",
+  "updated_at": "2026-12-18T16:18:48.272Z"
+}
