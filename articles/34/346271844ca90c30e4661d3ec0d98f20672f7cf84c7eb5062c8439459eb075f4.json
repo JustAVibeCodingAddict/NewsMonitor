@@ -1,7 +1,7 @@
 {
   "id": "e91780b6-b1e6-422f-bcae-1b0dcc706355",
-  "title": "Fiocruz Amazônia e Censipam discutem parceria no fornecimento de dados sobre clima e ambiente na Amazônia – ILMD",
-  "title_normalized": "fiocruz amazonia e censipam discutem parceria no fornecimento de dados sobre clima e ambiente na amazonia ilmd",
+  "title": "Fiocruz Amazônia e Censipam discutem parceria no fornecimento de dados sobre clima e ambiente na Amazônia",
+  "title_normalized": "fiocruz amazonia e censipam discutem parceria no fornecimento de dados sobre clima e ambiente na amazonia",
   "canonical_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FWEpqelJGNXFNQ2FMR2ZhVEdNYkV3ZW1JR2ZEcE1pUWk1T21uVjY1bl9JLWhvU3Iwb256dkhEUmlLcW9NN0VIZEx2aw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FWEpqelJGNXFNQ2FMR2ZhVEdNYkV3ZW1JR2ZEcE1pUWk1T21uVjY1bl9JLWhvU3Iwb256dkhEUmlLcW9NN0VIZEx2aw?oc=5",
   "url_hash": "346271844ca90c30e4661d3ec0d98f20672f7cf84c7eb5062c8439459eb075f4",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "398e522e24533f3af5cb9577f78fd3a3a86690aaca7af64a2780a0f05670836e",
+  "content_hash": "9e747dade0b917b4f7587f84e1db5fbb3d0edd8ff7d419a8b2cbfd956afdc72a",
   "first_collector": "googleNews",
   "first_query_key": "amb-pt",
   "first_run_id": "81682e88-70f8-58be-b372-6643e51315e1",
   "first_seen_at": "2026-12-17T18:29:55.904Z",
-  "last_seen_at": "2026-12-17T18:29:55.904Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-18T09:43:53.076Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-18T09:43:53.076Z",
   "created_at": "2026-12-17T18:29:55.904Z",
-  "updated_at": "2026-12-17T18:29:55.904Z"
+  "updated_at": "2026-12-18T09:43:53.076Z"
 }

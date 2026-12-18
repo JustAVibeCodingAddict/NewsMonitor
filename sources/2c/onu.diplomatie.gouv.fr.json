@@ -1,0 +1,24 @@
+{
+  "id": "8b49b238-26d3-4f61-b0dd-6ab17dc865fd",
+  "name": "La France à l'ONU",
+  "domain": "onu.diplomatie.gouv.fr",
+  "base_url": "https://onu.diplomatie.gouv.fr/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "dir-en",
+    "run_id": "3e6a86d5-0930-5518-821d-ebf123ab6ea5"
+  },
+  "created_at": "2026-12-18T09:43:52.657Z",
+  "updated_at": "2026-12-18T09:43:52.657Z"
+}

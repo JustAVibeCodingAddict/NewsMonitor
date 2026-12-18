@@ -1,0 +1,24 @@
+{
+  "id": "87559509-360f-4788-a4ca-03aed8cad582",
+  "name": "Center for Free Cuba",
+  "domain": "cubacenter.org",
+  "base_url": "https://cubacenter.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "dir-en",
+    "run_id": "3e6a86d5-0930-5518-821d-ebf123ab6ea5"
+  },
+  "created_at": "2026-12-18T09:43:52.664Z",
+  "updated_at": "2026-12-18T09:43:52.664Z"
+}

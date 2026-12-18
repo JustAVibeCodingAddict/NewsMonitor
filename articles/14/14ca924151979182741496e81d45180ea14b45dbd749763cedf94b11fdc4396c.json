@@ -1,7 +1,7 @@
 {
   "id": "5f8b2e4c-c564-4d23-9173-fd48a7925839",
-  "title": "Acompanhe ao vivo: sessão deliberativa ordinária – 17/12/26",
-  "title_normalized": "acompanhe ao vivo sessao deliberativa ordinaria 17 12 26",
+  "title": "Sessão deliberativa ordinária – 17/12/26",
+  "title_normalized": "sessao deliberativa ordinaria 17 12 26",
   "canonical_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcjlsdlNWck94Z1J6UDJoelpvVnNDeGFwTkZpWXM4WnV5cU9nUDdDVU5aWjdBY3NzQy1tWk5NNHhuSXpma1AtcEJyV3c3dG4xRlBKR3R2SERfY3dsTjZOaEFJYVo5emlNNlc1bjNzOTM5QTJEYkRwZ1FZdWtTaFZoMmhGWGpOUi1IbHF6Nzk1NnBxNHFEdUQ2OURNWFJ1M241bU9SYzhfQnVvWkxFcUdVaWdsYw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcjlsdlNWck94Z1J6UDJoelpvVnNDeGFwTkZpWXM4WnV5cU9nUDdDVU5aWjdBY3NzQy1tWk5NNHhuSXpma1AtcEJyV3c3dG4xRlBKR3R2SERfY3dsTjZOaEFJYVo5emlNNlc1bjNzOTM5QTJEYkRwZ1FZdWtTaFZoMmhGWGpOUi1IbHF6Nzk1NnBxNHFEdUQ2OURNWFJ1M241bU9SYzhfQnVvWkxFcUdVaWdsYw?oc=5",
   "url_hash": "14ca924151979182741496e81d45180ea14b45dbd749763cedf94b11fdc4396c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "eb46ae5160f2911aeb186a4efeddc20c9568cd253c39b84f41dfa151133251d1",
+  "content_hash": "770318c6d987383dff1e737b74e62bd589e3634aeade389b494a0c59fb065ff9",
   "first_collector": "googleNews",
   "first_query_key": "pol-pt",
   "first_run_id": "011ae515-bd39-54a2-81d6-53c006c05b9b",
   "first_seen_at": "2026-12-17T13:15:22.538Z",
-  "last_seen_at": "2026-12-17T13:15:22.538Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-18T09:43:52.665Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-18T09:43:52.665Z",
   "created_at": "2026-12-17T13:15:22.538Z",
-  "updated_at": "2026-12-17T13:15:22.538Z"
+  "updated_at": "2026-12-18T09:43:52.665Z"
 }

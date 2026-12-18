@@ -1,7 +1,7 @@
 {
   "id": "5439b8c8-38e8-4466-920a-617d005d31bf",
-  "title": "🔴US House has enough votes to override Trump veto of Epstein bill",
-  "title_normalized": "us house has enough votes to override trump veto of epstein bill",
+  "title": "🔴 US Senate and House defy Trump with vote to override veto of Epstein transparency bill",
+  "title_normalized": "us senate and house defy trump with vote to override veto of epstein transparency bill",
   "canonical_url": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill",
   "original_url": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill",
   "url_hash": "70ebb02f194adb2aef7f7014adc4a075b151f5ee616b0871a87bd21f425b5b70",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "3c81083cfaa727e1f8b988958d8baa34249f01462c24cab303580a08a89e2766",
+  "content_hash": "bcd0f2ae36d7987f287ee84a9410224b11b8f2b94f1376d83431bfc724346a2d",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "81682e88-70f8-58be-b372-6643e51315e1",
   "first_seen_at": "2026-12-17T18:29:56.318Z",
   "last_seen_at": "2026-12-18T02:25:27.155Z",
   "seen_count": 2,
-  "revision_count": 6,
-  "content_changed_at": "2026-12-18T02:25:27.155Z",
+  "revision_count": 7,
+  "content_changed_at": "2026-12-18T09:43:53.387Z",
   "created_at": "2026-12-17T18:29:56.318Z",
-  "updated_at": "2026-12-18T02:25:27.155Z"
+  "updated_at": "2026-12-18T09:43:53.387Z"
 }

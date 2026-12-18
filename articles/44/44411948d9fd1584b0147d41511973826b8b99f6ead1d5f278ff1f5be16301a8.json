@@ -1,7 +1,7 @@
 {
   "id": "1f90a38e-2a37-4839-9873-0bd943a24605",
-  "title": "US says Trump quote on Taiwan attributed to him by China is inaccurate",
-  "title_normalized": "us says trump quote on taiwan attributed to him by china is inaccurate",
+  "title": "US says China inaccurately quoted Trump on Taiwan",
+  "title_normalized": "us says china inaccurately quoted trump on taiwan",
   "canonical_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5",
   "url_hash": "44411948d9fd1584b0147d41511973826b8b99f6ead1d5f278ff1f5be16301a8",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "6a5732049bf6813398a4921f99fba8d9df5aba94dcb1413cd2712de5be9cce65",
+  "content_hash": "6b53e9080291c3bbe02f7bf92ced436c51907dcc1c762f8bcccba39ced41a815",
   "first_collector": "googleNews",
   "first_query_key": "geo-en",
   "first_run_id": "9acac6b9-9a7c-562e-b5fd-f9b42fc5b7b7",
   "first_seen_at": "2026-12-18T02:25:26.228Z",
   "last_seen_at": "2026-12-18T02:25:26.228Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-18T09:43:52.787Z",
   "created_at": "2026-12-18T02:25:26.228Z",
-  "updated_at": "2026-12-18T02:25:26.228Z"
+  "updated_at": "2026-12-18T09:43:52.787Z"
 }

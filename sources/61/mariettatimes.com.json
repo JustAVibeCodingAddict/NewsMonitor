@@ -1,0 +1,24 @@
+{
+  "id": "b1c987d4-bf98-4ba7-beba-0946f217f10f",
+  "name": "Marietta Times",
+  "domain": "mariettatimes.com",
+  "base_url": "https://mariettatimes.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "3e6a86d5-0930-5518-821d-ebf123ab6ea5"
+  },
+  "created_at": "2026-12-18T09:43:52.549Z",
+  "updated_at": "2026-12-18T09:43:52.549Z"
+}

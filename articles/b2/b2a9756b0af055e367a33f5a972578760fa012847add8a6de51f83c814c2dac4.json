@@ -1,7 +1,7 @@
 {
   "id": "2fb70f11-9a46-4d16-b510-e4d8438fb561",
-  "title": "Educadores e estudantes são reconhecidos pelo uso de tecnologia na educação",
-  "title_normalized": "educadores e estudantes sao reconhecidos pelo uso de tecnologia na educacao",
+  "title": "Educadores e estudantes reconhecidos: tecnologia na educação",
+  "title_normalized": "educadores e estudantes reconhecidos tecnologia na educacao",
   "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbHlDallyelA3Y2ZNdlpDLVRkVzlhZTdKeFhWSUlucVIxbHpRMEhVQmVWeWtINkpGMTEzRTlPRFZZdmZ5cFFfMkJMRXhXdHJJTGk0NUpDMGR5UVUyQ2dDeWx0Rkd0QVNDTkNfY0JjTVZfeWFYMnVlLWcyeS0wUFROOE9vWW4xOWRZU1Z6aA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbHlDallyelA3Y2ZNdlpDLVRkVzlhZTdKeFhWSUlucVIxbHpRMEhVQmVWeWtINkpGMTEzRTlPRFZZdmZ5cFFfMkJMRXhXdHJJTGk0NUpDMGR5UVUyQ2dDeWx0Rkd0QVNDTkNfY0JjTVZfeWFYMnVlLWcyeS0wUFROOE9vWW4xOWRZU1Z6aA?oc=5",
   "url_hash": "b2a9756b0af055e367a33f5a972578760fa012847add8a6de51f83c814c2dac4",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "81f4c51435083d856249fc7436adddd110cdf96931c6e270f3bda0a09ba07aaf",
+  "content_hash": "2ac80014f9242455bcb976c43c97447b3aef6718bd7fdec233e22ea55a7f6b29",
   "first_collector": "googleNews",
   "first_query_key": "tec-pt",
   "first_run_id": "d62f7c14-69e8-5d69-9043-8ff01ab1add3",
   "first_seen_at": "2026-12-17T22:51:47.919Z",
-  "last_seen_at": "2026-12-17T22:51:47.919Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-18T09:43:52.916Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-18T09:43:52.916Z",
   "created_at": "2026-12-17T22:51:47.919Z",
-  "updated_at": "2026-12-17T22:51:47.919Z"
+  "updated_at": "2026-12-18T09:43:52.916Z"
 }

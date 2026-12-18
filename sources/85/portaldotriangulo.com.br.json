@@ -1,0 +1,24 @@
+{
+  "id": "576db625-f1a0-43d5-8097-a77c8ad1987b",
+  "name": "Portal do Triângulo",
+  "domain": "portaldotriangulo.com.br",
+  "base_url": "https://portaldotriangulo.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-pt",
+    "run_id": "3e6a86d5-0930-5518-821d-ebf123ab6ea5"
+  },
+  "created_at": "2026-12-18T09:43:52.569Z",
+  "updated_at": "2026-12-18T09:43:52.569Z"
+}

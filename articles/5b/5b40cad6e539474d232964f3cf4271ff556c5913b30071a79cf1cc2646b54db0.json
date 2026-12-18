@@ -1,7 +1,7 @@
 {
   "id": "31893fef-cda4-456b-bbf2-9bada81086db",
-  "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-  "title_normalized": "charles schwab says thinkorswim outage caused by suspicious activity found during cybersecurity review",
+  "title": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
+  "title_normalized": "schwab begins restoring thinkorswim access after two day outage but cause remains unclear",
   "canonical_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYTVTY1o2cTFDb2tpLWVzZndxdWx5b2liNDVQU0d2YkIyc0N1eTZOaHhqZ05maUwycUY3NUVsazNRcUQzN19GbUNLMXBJd2ktZlNKVkNnTS1aS2JkQmFXaWFMdzloeXVoTXdNX25kaUxZbWtLdDZfVDBleXlyVlN4YklTVm5Fa3U5Ni1oekZqVDUtZmRTQnZWNmEtWWR2YkJNdFBnNWpfZkpCcnpDcDhUNHNSRXZKc3JtV2lmUEJqNzNmYjFwUGF3V0VHQdIB0AFBVV95cUxOZzZqTHpnWDVvX3hTLXJCYmNnNDFRdXV3dE9XczIwU3ZCVTJQWklmdWFyVFJnM1BPN0VGQnRULWdKX2lEZDVId19VaHI0Q0VIUnJMVGI2YmJDaHBpV2pBbkdSX2N6LXNYT1gwTS16MnE5VU9DLU9WUVRsSDYxczk5aEg0NFNLakVKY1BHMmRCN1NkR3JlNzZfNE4tNXBVdnZERE14aElPZHdSeFlMdGZtVTRaWFRjemU2aXg1YjhSWk43dm9NcjQ2MERmRUlFWExI?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYTVTY1o2cTFDb2tpLWVzZndxdWx5b2liNDVQU0d2YkIyc0N1eTZOaHhqZ05maUwycUY3NUVsazNRcUQzN19GbUNLMXBJd2ktZlNKVkNnTS1aS2JkQmFXaWFMdzloeXVoTXdNX25kaUxZbWtLdDZfVDBleXlyVlN4YklTVm5Fa3U5Ni1oekZqVDUtZmRTQnZWNmEtWWR2YkJNdFBnNWpfZkpCcnpDcDhUNHNSRXZKc3JtV2lmUEJqNzNmYjFwUGF3V0VHQdIB0AFBVV95cUxOZzZqTHpnWDVvX3hTLXJCYmNnNDFRdXV3dE9XczIwU3ZCVTJQWklmdWFyVFJnM1BPN0VGQnRULWdKX2lEZDVId19VaHI0Q0VIUnJMVGI2YmJDaHBpV2pBbkdSX2N6LXNYT1gwTS16MnE5VU9DLU9WUVRsSDYxczk5aEg0NFNLakVKY1BHMmRCN1NkR3JlNzZfNE4tNXBVdnZERE14aElPZHdSeFlMdGZtVTRaWFRjemU2aXg1YjhSWk43dm9NcjQ2MERmRUlFWExI?oc=5",
   "url_hash": "5b40cad6e539474d232964f3cf4271ff556c5913b30071a79cf1cc2646b54db0",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "ca00cff021fee00a3e8eaa5ecba88b1bd9143c0fb6488f0c2a32e2cb3bc48544",
+  "content_hash": "81e94a6bee8b0ddfe1abaab26306084b87e9786e6639ebd3e60215c710fa03b5",
   "first_collector": "googleNews",
   "first_query_key": "tec-en",
   "first_run_id": "81682e88-70f8-58be-b372-6643e51315e1",
   "first_seen_at": "2026-12-17T18:29:55.677Z",
-  "last_seen_at": "2026-12-17T18:29:55.677Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-18T09:43:52.916Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-18T09:43:52.916Z",
   "created_at": "2026-12-17T18:29:55.677Z",
-  "updated_at": "2026-12-17T18:29:55.677Z"
+  "updated_at": "2026-12-18T09:43:52.916Z"
 }

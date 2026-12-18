@@ -1,0 +1,24 @@
+{
+  "id": "d9ac3649-4100-4896-9f22-f2fb0d26fee7",
+  "name": "ETV News",
+  "domain": "etvnews.com",
+  "base_url": "https://etvnews.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-en",
+    "run_id": "3e6a86d5-0930-5518-821d-ebf123ab6ea5"
+  },
+  "created_at": "2026-12-18T09:43:52.626Z",
+  "updated_at": "2026-12-18T09:43:52.626Z"
+}

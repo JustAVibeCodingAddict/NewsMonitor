@@ -1,7 +1,7 @@
 {
   "id": "5bdbadf0-8ea9-41e3-8330-ed13fff32112",
-  "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
-  "title_normalized": "can the avengers assemble more job opportunities in the uk s film industry",
+  "title": "As films like Avengers supercharge the UK economy, the industry's jobs market still needs a hero",
+  "title_normalized": "as films like avengers supercharge the uk economy the industry s jobs market still needs a hero",
   "canonical_url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o",
   "original_url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
   "url_hash": "885e8ca9cdd3d00a3d8ff01d61da4e31035a12a05fc5c1b763b572ebf5b6207a",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "a06b39f539a58e5577504ace9cc116cc463a672b0aecac64704a1006152a9035",
+  "content_hash": "3de23447e6959727d5e46bb5fded4079288c98c58c0f03447bf3d3c4ccef357f",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "9acac6b9-9a7c-562e-b5fd-f9b42fc5b7b7",
   "first_seen_at": "2026-12-18T02:25:27.063Z",
   "last_seen_at": "2026-12-18T02:25:27.063Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-18T09:43:53.387Z",
   "created_at": "2026-12-18T02:25:27.063Z",
-  "updated_at": "2026-12-18T02:25:27.063Z"
+  "updated_at": "2026-12-18T09:43:53.387Z"
 }

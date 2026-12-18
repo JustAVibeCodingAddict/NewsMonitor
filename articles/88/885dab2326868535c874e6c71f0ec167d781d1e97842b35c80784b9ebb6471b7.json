@@ -1,7 +1,7 @@
 {
   "id": "5b50eb7f-197c-4e51-b75d-443071ed02dc",
-  "title": "With one week to go will it be a white Christmas?",
-  "title_normalized": "with one week to go will it be a white christmas",
+  "title": "With one week to go will there be snow this Christmas?",
+  "title_normalized": "with one week to go will there be snow this christmas",
   "canonical_url": "https://www.bbc.co.uk/weather/articles/cq4gnne4p849o",
   "original_url": "https://www.bbc.co.uk/weather/articles/cq4gnne4p849o?at_medium=RSS&at_campaign=rss",
   "url_hash": "885dab2326868535c874e6c71f0ec167d781d1e97842b35c80784b9ebb6471b7",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "733de86578077efac0a5d76f3b639f766525f1d5237d1b296d25710f8594b751",
+  "content_hash": "1f6f80b907715d5810e64caa6647f77184494c1fb15ece3de734a38dc600c31c",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "9acac6b9-9a7c-562e-b5fd-f9b42fc5b7b7",
   "first_seen_at": "2026-12-18T02:25:27.063Z",
   "last_seen_at": "2026-12-18T02:25:27.063Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-18T09:43:53.387Z",
   "created_at": "2026-12-18T02:25:27.063Z",
-  "updated_at": "2026-12-18T02:25:27.063Z"
+  "updated_at": "2026-12-18T09:43:53.387Z"
 }

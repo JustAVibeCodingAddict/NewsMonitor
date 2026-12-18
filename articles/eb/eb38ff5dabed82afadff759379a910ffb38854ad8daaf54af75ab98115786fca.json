@@ -1,7 +1,7 @@
 {
   "id": "004f9bfe-cfaa-469b-9d82-cebaa2efc3e6",
-  "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
-  "title_normalized": "epstein survivors sue doj and todd blanche as bill becomes law trump doubles down on decision to veto live",
+  "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – as it happened",
+  "title_normalized": "epstein survivors sue doj and todd blanche as bill becomes law trump doubles down on decision to veto as it happened",
   "canonical_url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
   "original_url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
   "url_hash": "eb38ff5dabed82afadff759379a910ffb38854ad8daaf54af75ab98115786fca",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "0200fe43971f929c9b03aa96a168e5eaeae3601d7d942c177393411132e0f4a3",
+  "content_hash": "221c03d68615a62a6057e5b6745436f26faa9ad29269a022a5c81254799c31dd",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "011ae515-bd39-54a2-81d6-53c006c05b9b",
   "first_seen_at": "2026-12-17T13:15:23.076Z",
   "last_seen_at": "2026-12-18T02:25:27.063Z",
   "seen_count": 2,
-  "revision_count": 2,
-  "content_changed_at": "2026-12-17T22:51:48.213Z",
+  "revision_count": 3,
+  "content_changed_at": "2026-12-18T09:43:53.351Z",
   "created_at": "2026-12-17T13:15:23.076Z",
-  "updated_at": "2026-12-18T02:25:27.063Z"
+  "updated_at": "2026-12-18T09:43:53.351Z"
 }

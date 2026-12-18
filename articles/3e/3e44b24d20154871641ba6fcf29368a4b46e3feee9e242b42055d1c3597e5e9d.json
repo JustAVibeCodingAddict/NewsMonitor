@@ -1,7 +1,7 @@
 {
   "id": "0a52b4f3-2262-447a-83b5-75981afb9be4",
-  "title": "Winter storm watch issued for Northeastern Interior Humboldt from Sunday to Tuesday",
-  "title_normalized": "winter storm watch issued for northeastern interior humboldt from sunday to tuesday",
+  "title": "UPDATE: Winter storm watch for Northeastern Interior Humboldt from Sunday to Tuesday",
+  "title_normalized": "update winter storm watch for northeastern interior humboldt from sunday to tuesday",
   "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NaWNJLTQ1TUNHazNxQlV4UHJ4eDF6WXdWQWZGUVNvSUhudkdjUTZ2cVE3SE5ZWkZNc0JtX2JEVFNrYzVIMndWXzk1RTJNQ0d6RWlQRWtMZElzWXp5UE1jaXhheTJJM1RyMVFpVTN2dw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NaWNJLTQ1TUNHazNxQlV4UHJ4eDF6WXdWQWZGUVNvSUhudkdjUTZ2cVE3SE5ZWkZNc0JtX2JEVFNrYzVIMndWXzk1RTJNQ0d6RWlQRWtMZElzWXp5UE1jaXhheTJJM1RyMVFpVTN2dw?oc=5",
   "url_hash": "3e44b24d20154871641ba6fcf29368a4b46e3feee9e242b42055d1c3597e5e9d",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "86b0955f0c1ee53d87ed6fb1be0f1f2baa2f61ea6208624c4543f94bb5bbfa8d",
+  "content_hash": "f53e1e4df9c9518dceedf0afb38129bfb2da6c68cfdf267e9e4d3db7a570832f",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "9acac6b9-9a7c-562e-b5fd-f9b42fc5b7b7",
   "first_seen_at": "2026-12-18T02:25:26.791Z",
   "last_seen_at": "2026-12-18T02:25:26.791Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-18T09:43:53.133Z",
   "created_at": "2026-12-18T02:25:26.791Z",
-  "updated_at": "2026-12-18T02:25:26.791Z"
+  "updated_at": "2026-12-18T09:43:53.133Z"
 }

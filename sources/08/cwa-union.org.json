@@ -1,0 +1,24 @@
+{
+  "id": "2e2a3f44-e37d-41c3-8fd5-9b10a309a80d",
+  "name": "Communications Workers of America Union (CWA)",
+  "domain": "cwa-union.org",
+  "base_url": "https://cwa-union.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "dir-en",
+    "run_id": "3e6a86d5-0930-5518-821d-ebf123ab6ea5"
+  },
+  "created_at": "2026-12-18T09:43:52.655Z",
+  "updated_at": "2026-12-18T09:43:52.655Z"
+}

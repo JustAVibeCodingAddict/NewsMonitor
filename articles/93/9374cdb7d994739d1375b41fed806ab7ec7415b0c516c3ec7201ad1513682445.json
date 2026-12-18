@@ -1,7 +1,7 @@
 {
   "id": "3e5c93fa-3f80-4281-9571-450eb161ac75",
-  "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-  "title_normalized": "new epstein files bill becomes law after us congress overrides trump veto",
+  "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+  "title_normalized": "trump says he has nothing to hide after congress overrides epstein files veto",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
   "original_url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
   "url_hash": "9374cdb7d994739d1375b41fed806ab7ec7415b0c516c3ec7201ad1513682445",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "ee2be13b9cf8d4aa2f7cc9e3c7550fd4cfe715265e45712b177a531336686bbe",
+  "content_hash": "d310e194e94a9a2dc3c6b92ca04923ee06482bd28b5f4f8e4f2908034b5f83db",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "d62f7c14-69e8-5d69-9043-8ff01ab1add3",
   "first_seen_at": "2026-12-17T22:51:48.213Z",
   "last_seen_at": "2026-12-18T02:25:27.063Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-18T09:43:53.387Z",
   "created_at": "2026-12-17T22:51:48.213Z",
-  "updated_at": "2026-12-18T02:25:27.063Z"
+  "updated_at": "2026-12-18T09:43:53.387Z"
 }

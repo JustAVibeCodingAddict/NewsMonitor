@@ -1,7 +1,7 @@
 {
   "id": "5d23ebb3-fd0d-4c9d-81a7-f0b7976b63da",
-  "title": "Fúria com veto de Trump à divulgação de novos documentos de Epstein une republicanos e democratas para derrotá-lo no Congresso",
-  "title_normalized": "furia com veto de trump a divulgacao de novos documentos de epstein une republicanos e democratas para derrota lo no congresso",
+  "title": "Fúria com veto de Trump à divulgação de novos documentos de Epstein une republicanos e democratas",
+  "title_normalized": "furia com veto de trump a divulgacao de novos documentos de epstein une republicanos e democratas",
   "canonical_url": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo",
   "original_url": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&at_campaign=rss",
   "url_hash": "23b32381df4fdd331cdc9c77fdb02e27c5831330de56467792637f13dcf18bcb",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "bf0046f3e78f43d727b9da1a89c0b86a703fa661b4d2034632b405ec7ecc738b",
+  "content_hash": "a9d7b8c5e3b8b45079a55650077dd472a3d1a7b078d88f7d9bd2bb83c6fbbb43",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "011ae515-bd39-54a2-81d6-53c006c05b9b",
   "first_seen_at": "2026-12-17T13:15:23.132Z",
   "last_seen_at": "2026-12-18T02:25:27.155Z",
   "seen_count": 2,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-17T22:51:48.265Z",
+  "revision_count": 2,
+  "content_changed_at": "2026-12-18T09:43:53.387Z",
   "created_at": "2026-12-17T13:15:23.132Z",
-  "updated_at": "2026-12-18T02:25:27.155Z"
+  "updated_at": "2026-12-18T09:43:53.387Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "55989aa2-beb7-4cdb-9cb6-28ae9d8de52f",
-  "title": "Congress Overrides Trump’s Veto of Epstein Bill",
-  "title_normalized": "congress overrides trump s veto of epstein bill",
+  "title": "Epstein Files Bill Becomes Law After Congress Overrides Trump’s Veto",
+  "title_normalized": "epstein files bill becomes law after congress overrides trump s veto",
   "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONGp3ZmNuTS1iZVBZeklzOUppRExtZ3Vqem1oWHg5ZUV4bG81dkpTVnNCOVg1cjByQmw5cUZoZ0F0Z3lLS3RRZFZZWlZkREtZV1pmMGZLUHNfY2tjbzZlNF9TX3o3YVBDWUxhRXVNZkd6ZnBWZm8tM1RibUFaeXE4bVM4Q1FLQ1JjZkU4aVlPcmlSUQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONGp3ZmNuTS1iZVBZeklzOUppRExtZ3Vqem1oWHg5ZUV4bG81dkpTVnNCOVg1cjByQmw5cUZoZ0F0Z3lLS3RRZFZZWlZkREtZV1pmMGZLUHNfY2tjbzZlNF9TX3o3YVBDWUxhRXVNZkd6ZnBWZm8tM1RibUFaeXE4bVM4Q1FLQ1JjZkU4aVlPcmlSUQ?oc=5",
   "url_hash": "9ae7b93952f470b1a19feab18a015e460d2c0bda04e27b0992b4c501a99ebad9",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "9da06e49154c3e167137403dc90cfbae3f59839cf1ad1f33003253f0a0b375ed",
+  "content_hash": "5ad8f8d534ffba983744a526390fde99964ed17c74c689f464d8393c2fb85183",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "d62f7c14-69e8-5d69-9043-8ff01ab1add3",
   "first_seen_at": "2026-12-17T22:51:47.743Z",
   "last_seen_at": "2026-12-18T02:25:25.979Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-18T09:43:52.665Z",
   "created_at": "2026-12-17T22:51:47.743Z",
-  "updated_at": "2026-12-18T02:25:25.979Z"
+  "updated_at": "2026-12-18T09:43:52.665Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "0befa1c0-a924-4f89-95b2-e10a6aa76380",
-  "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-  "title_normalized": "new epstein files bill becomes law after us congress overrides trump veto",
+  "title": "Epstein files bill becomes law after Congress overrides Trump veto",
+  "title_normalized": "epstein files bill becomes law after congress overrides trump veto",
   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fakcwTXlrakNfaG1PTlFDemw0QURoVVh2QzZjZ2kwc2pPelFaT25ta1dGNXRvazliWUh2aGE5amk1V1NScW9ZU0EwVWFhdU8zZjFCNEY3dWh0ckE?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fakcwTXlrakNfaG1PTlFDemw0QURoVVh2QzZjZ2kwc2pPelFaT25ta1dGNXRvazliWUh2aGE5amk1V1NScW9ZU0EwVWFhdU8zZjFCNEY3dWh0ckE?oc=5",
   "url_hash": "a47f6d1f5b16d655780dfbf96aafcd9f7b8aca5e54f5f752407a0edc551fbeea",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "ee2be13b9cf8d4aa2f7cc9e3c7550fd4cfe715265e45712b177a531336686bbe",
+  "content_hash": "fc7a76e93e23fb5ca944bbacb277d30e67c8e410567d3da950bcb928a9d62f3b",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "d62f7c14-69e8-5d69-9043-8ff01ab1add3",
   "first_seen_at": "2026-12-17T22:51:47.743Z",
   "last_seen_at": "2026-12-18T02:25:25.979Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-18T09:43:52.665Z",
   "created_at": "2026-12-17T22:51:47.743Z",
-  "updated_at": "2026-12-18T02:25:25.979Z"
+  "updated_at": "2026-12-18T09:43:52.665Z"
 }

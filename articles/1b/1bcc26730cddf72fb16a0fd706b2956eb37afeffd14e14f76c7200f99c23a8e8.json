@@ -1,7 +1,7 @@
 {
   "id": "414fb031-50bf-4758-9413-c8d7ce442f64",
-  "title": "US Congress override veto of Epstein bill",
-  "title_normalized": "us congress override veto of epstein bill",
+  "title": "US Congress overrides veto of Epstein bill",
+  "title_normalized": "us congress overrides veto of epstein bill",
   "canonical_url": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill",
   "original_url": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill",
   "url_hash": "1bcc26730cddf72fb16a0fd706b2956eb37afeffd14e14f76c7200f99c23a8e8",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "a9bbef0f7aa5f9208b3354eb17101681beebda32821fd601e4a2dddefac10d0a",
+  "content_hash": "2d70e256bd3dc24b411ccf89a84c128ababe3e26aa02cf414a58d63c821b917b",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "d62f7c14-69e8-5d69-9043-8ff01ab1add3",
   "first_seen_at": "2026-12-17T22:51:48.265Z",
   "last_seen_at": "2026-12-18T02:25:27.155Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-18T09:43:53.387Z",
   "created_at": "2026-12-17T22:51:48.265Z",
-  "updated_at": "2026-12-18T02:25:27.155Z"
+  "updated_at": "2026-12-18T09:43:53.387Z"
 }

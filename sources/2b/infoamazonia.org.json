@@ -1,0 +1,24 @@
+{
+  "id": "fa116136-c941-4567-bf98-28651b5fee32",
+  "name": "InfoAmazonia",
+  "domain": "infoamazonia.org",
+  "base_url": "https://infoamazonia.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "des-pt",
+    "run_id": "3e6a86d5-0930-5518-821d-ebf123ab6ea5"
+  },
+  "created_at": "2026-12-18T09:43:52.583Z",
+  "updated_at": "2026-12-18T09:43:52.583Z"
+}

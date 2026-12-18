@@ -1,0 +1,24 @@
+{
+  "id": "049feb25-a113-4537-be03-098752f6ce6e",
+  "name": "Jewish Herald-Voice",
+  "domain": "jhvonline.com",
+  "base_url": "https://jhvonline.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-en",
+    "run_id": "3e6a86d5-0930-5518-821d-ebf123ab6ea5"
+  },
+  "created_at": "2026-12-18T09:43:52.606Z",
+  "updated_at": "2026-12-18T09:43:52.606Z"
+}

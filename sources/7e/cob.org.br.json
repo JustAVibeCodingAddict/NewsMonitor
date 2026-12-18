@@ -1,0 +1,24 @@
+{
+  "id": "943770e3-962e-4737-812b-4407cb351de6",
+  "name": "Comitê Olímpico do Brasil",
+  "domain": "cob.org.br",
+  "base_url": "https://cob.org.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-pt",
+    "run_id": "3e6a86d5-0930-5518-821d-ebf123ab6ea5"
+  },
+  "created_at": "2026-12-18T09:43:52.476Z",
+  "updated_at": "2026-12-18T09:43:52.476Z"
+}
