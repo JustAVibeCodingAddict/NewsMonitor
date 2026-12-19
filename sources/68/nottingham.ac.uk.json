@@ -1,0 +1,24 @@
+{
+  "id": "5d71f6ac-13bc-4d53-b43d-4f54a1afc4e4",
+  "name": "University of Nottingham",
+  "domain": "nottingham.ac.uk",
+  "base_url": "https://nottingham.ac.uk/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-en",
+    "run_id": "c3c94075-c4fa-50f6-af3c-36557a81f2fe"
+  },
+  "created_at": "2026-12-19T17:42:05.650Z",
+  "updated_at": "2026-12-19T17:42:05.650Z"
+}

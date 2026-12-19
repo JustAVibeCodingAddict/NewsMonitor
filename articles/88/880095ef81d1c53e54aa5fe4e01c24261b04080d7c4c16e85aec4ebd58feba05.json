@@ -1,7 +1,7 @@
 {
   "id": "ece3dd2d-20f3-4a1f-8656-469ce5eef87e",
-  "title": "Abertura do mercado de VR foi sabotado, diz Flash",
-  "title_normalized": "abertura do mercado de vr foi sabotado diz flash",
+  "title": "Abertura do mercado de VR foi sabotada, diz Flash",
+  "title_normalized": "abertura do mercado de vr foi sabotada diz flash",
   "canonical_url": "https://www1.folha.uol.com.br/colunas/painelsa/2026/12/abertura-do-mercado-de-vr-foi-sabotado-diz-flash.shtml",
   "original_url": "https://www1.folha.uol.com.br/colunas/painelsa/2026/12/abertura-do-mercado-de-vr-foi-sabotado-diz-flash.shtml",
   "url_hash": "880095ef81d1c53e54aa5fe4e01c24261b04080d7c4c16e85aec4ebd58feba05",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "9f0df38466950a6df71d83b8116bce1208ebe3d0e62d93c93ec132f899e5a30a",
+  "content_hash": "792278c0cda49b97392057d296ca482dd15262ba5f3e5327035881002e7567d3",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "c13adb74-5588-518d-a6c9-515d229afabe",
   "first_seen_at": "2026-12-19T12:27:00.721Z",
   "last_seen_at": "2026-12-19T12:27:00.721Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-19T17:42:06.356Z",
   "created_at": "2026-12-19T12:27:00.721Z",
-  "updated_at": "2026-12-19T12:27:00.721Z"
+  "updated_at": "2026-12-19T17:42:06.356Z"
 }

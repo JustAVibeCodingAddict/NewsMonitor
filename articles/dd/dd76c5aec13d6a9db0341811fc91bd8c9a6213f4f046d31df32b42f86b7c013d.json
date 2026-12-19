@@ -1,7 +1,7 @@
 {
   "id": "a79c825b-6157-4c9f-857a-575e6b157cd3",
-  "title": "Winter storm warning affecting Interior Del Norte from Sunday to Tuesday",
-  "title_normalized": "winter storm warning affecting interior del norte from sunday to tuesday",
+  "title": "UPDATE: Winter storm warning for Interior Del Norte from Sunday to Tuesday",
+  "title_normalized": "update winter storm warning for interior del norte from sunday to tuesday",
   "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sbjlvQ2VGdmlKTGF4Ti1FLV9RR2JiMnlIZ2FmbDZuS1JNNkpqS2RYMHYzN2sxWkxBc0diVHZwNlE0X29wMWI2Qnhyby1iV09EVTZocHExZ1dtMm1lcWpSMGFrV3BUNnhkZWZPVUFVNA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sbjlvQ2VGdmlKTGF4Ti1FLV9RR2JiMnlIZ2FmbDZuS1JNNkpqS2RYMHYzN2sxWkxBc0diVHZwNlE0X29wMWI2Qnhyby1iV09EVTZocHExZ1dtMm1lcWpSMGFrV3BUNnhkZWZPVUFVNA?oc=5",
   "url_hash": "dd76c5aec13d6a9db0341811fc91bd8c9a6213f4f046d31df32b42f86b7c013d",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "10ad3e9c55881b1d9bbe79c389f508b9a9ff26ed4172e2740406a9df148723db",
+  "content_hash": "a706322135d79178c3ee61ed02c0ba0814ce8e83ffe2f1004e5e32ea50648d36",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "c13adb74-5588-518d-a6c9-515d229afabe",
   "first_seen_at": "2026-12-19T12:27:00.357Z",
   "last_seen_at": "2026-12-19T12:27:00.357Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-19T17:42:06.183Z",
   "created_at": "2026-12-19T12:27:00.357Z",
-  "updated_at": "2026-12-19T12:27:00.357Z"
+  "updated_at": "2026-12-19T17:42:06.183Z"
 }

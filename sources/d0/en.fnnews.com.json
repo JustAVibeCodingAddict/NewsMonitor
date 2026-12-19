@@ -1,0 +1,24 @@
+{
+  "id": "c8cbcd27-0608-4116-8afb-a070399201ff",
+  "name": "파이낸셜뉴스",
+  "domain": "en.fnnews.com",
+  "base_url": "https://en.fnnews.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "c3c94075-c4fa-50f6-af3c-36557a81f2fe"
+  },
+  "created_at": "2026-12-19T17:42:05.562Z",
+  "updated_at": "2026-12-19T17:42:05.562Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "36de7dc9-8d6d-4db8-93cb-465717af68e8",
-  "title": "Captain missing after drones strike three merchant ships in Black Sea",
-  "title_normalized": "captain missing after drones strike three merchant ships in black sea",
+  "title": "'There is no doubt': Romania blames Russia over Black Sea drone strikes",
+  "title_normalized": "there is no doubt romania blames russia over black sea drone strikes",
   "canonical_url": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
   "original_url": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
   "url_hash": "80bc57538dcd3f70788402fc3dea473df2ccc2fff15ac3dac16e4ae12a439cf8",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "d93747bb9101274a21d66735e3a3e4f6f12ca44d39164a97c7b8c662676f73e2",
+  "content_hash": "3f8d0af2c64965392551f1cf45397966a659db8a408898ff322aae3ad0ec6b93",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "c13adb74-5588-518d-a6c9-515d229afabe",
   "first_seen_at": "2026-12-19T12:27:00.673Z",
   "last_seen_at": "2026-12-19T12:27:00.673Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-19T17:42:06.326Z",
   "created_at": "2026-12-19T12:27:00.673Z",
-  "updated_at": "2026-12-19T12:27:00.673Z"
+  "updated_at": "2026-12-19T17:42:06.326Z"
 }

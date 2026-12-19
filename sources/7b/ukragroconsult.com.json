@@ -1,0 +1,24 @@
+{
+  "id": "745bb02d-0538-48b9-af95-2b5f4a2e0e8f",
+  "name": "УкрАгроКонсалт",
+  "domain": "ukragroconsult.com",
+  "base_url": "https://ukragroconsult.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "c3c94075-c4fa-50f6-af3c-36557a81f2fe"
+  },
+  "created_at": "2026-12-19T17:42:05.556Z",
+  "updated_at": "2026-12-19T17:42:05.556Z"
+}

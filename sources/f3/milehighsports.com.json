@@ -1,0 +1,24 @@
+{
+  "id": "7fd70845-f054-4dfc-8c4a-1ed213cd37b0",
+  "name": "Mile High Sports",
+  "domain": "milehighsports.com",
+  "base_url": "https://milehighsports.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "c3c94075-c4fa-50f6-af3c-36557a81f2fe"
+  },
+  "created_at": "2026-12-19T17:42:05.634Z",
+  "updated_at": "2026-12-19T17:42:05.634Z"
+}

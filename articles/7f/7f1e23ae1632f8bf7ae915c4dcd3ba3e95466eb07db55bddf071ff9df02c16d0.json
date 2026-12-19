@@ -1,7 +1,7 @@
 {
   "id": "56e62625-8238-4743-896d-4bc5b215e156",
-  "title": "You love your partner, but who wins the fight over where to spend Christmas?",
-  "title_normalized": "you love your partner but who wins the fight over where to spend christmas",
+  "title": "You love your partner, but whose family gets you for Christmas?",
+  "title_normalized": "you love your partner but whose family gets you for christmas",
   "canonical_url": "https://www.bbc.co.uk/news/articles/c65y112nrr1vo",
   "original_url": "https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss",
   "url_hash": "7f1e23ae1632f8bf7ae915c4dcd3ba3e95466eb07db55bddf071ff9df02c16d0",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "862b00614ba3b1b9aa6b2fc4c2076eacd8cac23b26fe138d01a42c09b5437e2e",
+  "content_hash": "0dd585b363c878a0dc54ed7200f68cd23d2a705e8d9dffe26900257d3678e4fb",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "017ac958-4857-5efe-9f96-8bc030c81558",
   "first_seen_at": "2026-12-19T06:20:07.873Z",
   "last_seen_at": "2026-12-19T06:20:07.873Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-19T17:42:06.326Z",
   "created_at": "2026-12-19T06:20:07.873Z",
-  "updated_at": "2026-12-19T06:20:07.873Z"
+  "updated_at": "2026-12-19T17:42:06.326Z"
 }

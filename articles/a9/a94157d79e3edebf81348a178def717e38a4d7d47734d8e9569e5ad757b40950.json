@@ -1,7 +1,7 @@
 {
   "id": "3ed63eeb-2e76-462e-afb7-82ea172a28c9",
-  "title": "She survived ovarian cancer at 14, then made a breakthrough",
-  "title_normalized": "she survived ovarian cancer at 14 then made a breakthrough",
+  "title": "She Survived Ovarian Cancer at 14—Grew up To Make Scientific Breakthrough",
+  "title_normalized": "she survived ovarian cancer at 14 grew up to make scientific breakthrough",
   "canonical_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMnlCRGM3TlRhem1SMDU4am5fbEtsMFNsR1Y4aXZHd25Oc1BkU1VaRGVmSmlfU3ZmT0JFR3RXWktMZmF5enJTVGtEV21oRkV4SGx3ZWdpU0kyZFVpTHJ5dlZsZWFSaG82S1F6TEQ5b1BYZ25yRzdLQkVkNF9BeGFIQWlWUU9DeG9aRERXV05iUGx6ZFQwa2dzNFNVRE0?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMnlCRGM3TlRhem1SMDU4am5fbEtsMFNsR1Y4aXZHd25Oc1BkU1VaRGVmSmlfU3ZmT0JFR3RXWktMZmF5enJTVGtEV21oRkV4SGx3ZWdpU0kyZFVpTHJ5dlZsZWFSaG82S1F6TEQ5b1BYZ25yRzdLQkVkNF9BeGFIQWlWUU9DeG9aRERXV05iUGx6ZFQwa2dzNFNVRE0?oc=5",
   "url_hash": "a94157d79e3edebf81348a178def717e38a4d7d47734d8e9569e5ad757b40950",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "12e699eb18e422025d361a1fcf5e8ff163bc58eafbc02bc1bf8b069d3a687a5e",
+  "content_hash": "f0c81ba619ed4559a55a168b53b44c60427f34c11ae1f396790d93902f651d64",
   "first_collector": "googleNews",
   "first_query_key": "pos-en",
   "first_run_id": "c13adb74-5588-518d-a6c9-515d229afabe",
   "first_seen_at": "2026-12-19T12:27:00.488Z",
   "last_seen_at": "2026-12-19T12:27:00.488Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-19T17:42:06.240Z",
   "created_at": "2026-12-19T12:27:00.488Z",
-  "updated_at": "2026-12-19T12:27:00.488Z"
+  "updated_at": "2026-12-19T17:42:06.240Z"
 }

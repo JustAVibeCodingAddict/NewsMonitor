@@ -1,0 +1,24 @@
+{
+  "id": "7606c49d-e86e-489d-89f0-a7ae4a46f805",
+  "name": "The Financial Express",
+  "domain": "thefinancialexpress.com.bd",
+  "base_url": "https://thefinancialexpress.com.bd/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-en",
+    "run_id": "c3c94075-c4fa-50f6-af3c-36557a81f2fe"
+  },
+  "created_at": "2026-12-19T17:42:05.648Z",
+  "updated_at": "2026-12-19T17:42:05.648Z"
+}

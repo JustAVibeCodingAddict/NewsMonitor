@@ -1,0 +1,24 @@
+{
+  "id": "44c34d43-6ac6-4168-852a-e9eeafea697f",
+  "name": "arabtimesonline.com",
+  "domain": "arabtimesonline.com",
+  "base_url": "https://arabtimesonline.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "KW",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "dir-en",
+    "run_id": "c3c94075-c4fa-50f6-af3c-36557a81f2fe"
+  },
+  "created_at": "2026-12-19T17:42:05.466Z",
+  "updated_at": "2026-12-19T17:42:05.466Z"
+}

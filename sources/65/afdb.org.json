@@ -1,0 +1,24 @@
+{
+  "id": "f2193f03-cffd-4afb-a59f-c6e2523c684a",
+  "name": "African Development Bank Group",
+  "domain": "afdb.org",
+  "base_url": "https://afdb.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "c3c94075-c4fa-50f6-af3c-36557a81f2fe"
+  },
+  "created_at": "2026-12-19T17:42:05.614Z",
+  "updated_at": "2026-12-19T17:42:05.614Z"
+}

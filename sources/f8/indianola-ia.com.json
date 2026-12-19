@@ -1,0 +1,24 @@
+{
+  "id": "abf76397-c048-4cfe-95ff-b1af78f0c510",
+  "name": "Indianola Independent Advocate",
+  "domain": "indianola-ia.com",
+  "base_url": "https://indianola-ia.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "c3c94075-c4fa-50f6-af3c-36557a81f2fe"
+  },
+  "created_at": "2026-12-19T17:42:05.523Z",
+  "updated_at": "2026-12-19T17:42:05.523Z"
+}
