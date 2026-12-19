@@ -1,0 +1,24 @@
+{
+  "id": "e6a27ba9-b4d1-4fb5-b3cf-fe010ed75064",
+  "name": "iG Esportes",
+  "domain": "esporte.ig.com.br",
+  "base_url": "https://esporte.ig.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-pt",
+    "run_id": "636755e2-3551-5331-acc6-8390374e7959"
+  },
+  "created_at": "2026-12-19T21:26:30.543Z",
+  "updated_at": "2026-12-19T21:26:30.543Z"
+}

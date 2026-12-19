@@ -1,0 +1,24 @@
+{
+  "id": "7c11e072-ba76-4746-949c-58b29c0a1904",
+  "name": "Esportes & Notícias",
+  "domain": "en.com.br",
+  "base_url": "https://en.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-pt",
+    "run_id": "636755e2-3551-5331-acc6-8390374e7959"
+  },
+  "created_at": "2026-12-19T21:26:30.524Z",
+  "updated_at": "2026-12-19T21:26:30.524Z"
+}

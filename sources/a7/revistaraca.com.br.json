@@ -1,0 +1,24 @@
+{
+  "id": "c4b3a0b1-d722-4389-ac2a-8028038d8c69",
+  "name": "Revista Raça Brasil",
+  "domain": "revistaraca.com.br",
+  "base_url": "https://revistaraca.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-pt",
+    "run_id": "636755e2-3551-5331-acc6-8390374e7959"
+  },
+  "created_at": "2026-12-19T21:26:30.522Z",
+  "updated_at": "2026-12-19T21:26:30.522Z"
+}

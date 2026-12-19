@@ -1,7 +1,7 @@
 {
   "id": "9430c0be-f657-4bd2-b116-43daad21c993",
-  "title": "Trump, again, fuels rumors that midterms were stolen from Republicans",
-  "title_normalized": "trump again fuels rumors that midterms were stolen from republicans",
+  "title": "Trump, again, fuels conspiracy theories that midterms were stolen from Republicans",
+  "title_normalized": "trump again fuels conspiracy theories that midterms were stolen from republicans",
   "canonical_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTFczTDhsTzlIbWowODFpTVRYdGE0UTFRS0taRTRUclZ2OWxDTFNaeG1jQUdaWER5NVZxYkpCemwwUTNsTF9kRDZaZFQta2NUbTJlZXBkZXktVmp4ZTBiOGJzWFZlQWJoTTVBaFBGTGotMmVVM1hFYy1uSmo3RGtuR2hhc2lIMHVHbk1seFVweG5YbjBmUWJRc1lfYjZoVnFaOGZmYmtiM3JjQ3BDZGlnWHhn?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTFczTDhsTzlIbWowODFpTVRYdGE0UTFRS0taRTRUclZ2OWxDTFNaeG1jQUdaWER5NVZxYkpCemwwUTNsTF9kRDZaZFQta2NUbTJlZXBkZXktVmp4ZTBiOGJzWFZlQWJoTTVBaFBGTGotMmVVM1hFYy1uSmo3RGtuR2hhc2lIMHVHbk1seFVweG5YbjBmUWJRc1lfYjZoVnFaOGZmYmtiM3JjQ3BDZGlnWHhn?oc=5",
   "url_hash": "ab7155d55c1a02506e33fd9ff36d7ea98c7cacfe5019d919bf0491a7355a840e",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "cc1c6401cc78a468033bf8ac0c51b9eae6064f6f5052e5c6fd5192e74e84e077",
+  "content_hash": "be3768a82cdbc38747573c41ac3f9a6a97e6303bb4c93e368efcfe044a8f4d7c",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "c3c94075-c4fa-50f6-af3c-36557a81f2fe",
   "first_seen_at": "2026-12-19T17:42:05.695Z",
   "last_seen_at": "2026-12-19T17:42:05.695Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-19T21:26:30.564Z",
   "created_at": "2026-12-19T17:42:05.695Z",
-  "updated_at": "2026-12-19T17:42:05.695Z"
+  "updated_at": "2026-12-19T21:26:30.564Z"
 }

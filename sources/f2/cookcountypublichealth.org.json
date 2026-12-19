@@ -1,0 +1,24 @@
+{
+  "id": "827b656d-9db2-4ef3-ad33-33a7fa528553",
+  "name": "Cook County Department of Public Health",
+  "domain": "cookcountypublichealth.org",
+  "base_url": "https://cookcountypublichealth.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "636755e2-3551-5331-acc6-8390374e7959"
+  },
+  "created_at": "2026-12-19T21:26:30.467Z",
+  "updated_at": "2026-12-19T21:26:30.467Z"
+}

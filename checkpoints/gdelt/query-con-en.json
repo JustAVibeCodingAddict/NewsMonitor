@@ -1,14 +1,14 @@
 {
   "collector": "gdelt",
   "scope_key": "query:con-en",
-  "last_attempt_at": "2026-12-18T16:18:03.738Z",
+  "last_attempt_at": "2026-12-19T21:24:54.187Z",
   "last_success_at": null,
   "last_item_published_at": null,
   "etag": null,
   "last_modified": null,
   "cursor": null,
-  "consecutive_failures": 7,
-  "next_eligible_at": "2026-12-18T18:18:17.660Z",
+  "consecutive_failures": 8,
+  "next_eligible_at": "2026-12-20T01:25:03.641Z",
   "last_error_code": "ERR_HTTP_429",
-  "updated_at": "2026-12-18T16:18:03.738Z"
+  "updated_at": "2026-12-19T21:24:54.187Z"
 }

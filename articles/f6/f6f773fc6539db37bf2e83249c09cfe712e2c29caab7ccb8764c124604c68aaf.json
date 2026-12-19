@@ -16,7 +16,7 @@
   "excerpt": null,
   "content_hash": "50790d012971f622b28eff99b10f70600d40abcdf237ee032aa4f277be0e782f",
   "first_collector": "rss",
-  "first_query_key": null,
+  "first_query_key": "pol-pt-gdelt",
   "first_run_id": "017ac958-4857-5efe-9f96-8bc030c81558",
   "first_seen_at": "2026-12-19T06:20:07.895Z",
   "last_seen_at": "2026-12-19T06:20:07.895Z",
@@ -24,5 +24,5 @@
   "revision_count": 0,
   "content_changed_at": null,
   "created_at": "2026-12-19T06:20:07.895Z",
-  "updated_at": "2026-12-19T06:20:07.895Z"
+  "updated_at": "2026-12-19T21:26:30.287Z"
 }

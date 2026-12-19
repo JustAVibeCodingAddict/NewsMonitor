@@ -1,0 +1,24 @@
+{
+  "id": "1febb8ca-6d74-4a85-9a83-86da725cbb49",
+  "name": "Long Beach Local News",
+  "domain": "longbeachlocalnews.com",
+  "base_url": "https://longbeachlocalnews.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "636755e2-3551-5331-acc6-8390374e7959"
+  },
+  "created_at": "2026-12-19T21:26:30.474Z",
+  "updated_at": "2026-12-19T21:26:30.474Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ba81755d-b08c-4209-a0f3-df8069f8fb3b",
+  "name": "siliconindia.com",
+  "domain": "siliconindia.com",
+  "base_url": "https://siliconindia.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "IN",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "tec-en",
+    "run_id": "636755e2-3551-5331-acc6-8390374e7959"
+  },
+  "created_at": "2026-12-19T21:26:30.269Z",
+  "updated_at": "2026-12-19T21:26:30.269Z"
+}

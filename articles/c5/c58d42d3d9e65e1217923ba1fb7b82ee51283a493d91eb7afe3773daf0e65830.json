@@ -1,7 +1,7 @@
 {
   "id": "d3cdc3d5-8745-434d-ae0f-70d6f4979b91",
-  "title": "Filme russo apoiado pelo Estado glorifica czar elogiado por Putin por guerra de conquista",
-  "title_normalized": "filme russo apoiado pelo estado glorifica czar elogiado por putin por guerra de conquista",
+  "title": "Filme russo apoiado pelo Estado glorifica czar elogiado por Putin",
+  "title_normalized": "filme russo apoiado pelo estado glorifica czar elogiado por putin",
   "canonical_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSFVTdnRMT05zYjNXRlloWXdJUFJKZ3hzSlBXbldSWUk2VXNldXlTYTFsOWVQNUhrUk1mMTh0UUUyNlVFVks5S2J0dmg0Y3ZBRHc3NG4teHdOOWFhMDlKLWFOVzVQY3hJcENlRkJ4VWhSdHZsRFhEY2pwODhBdmR2YTI1cklEa09ERG8wRU5EXzcwUmhyU1o5WWNWZmhTOE9KR01maWQtSXVFSkFrTkJzQWJ0c0lXcGpHeWxMN0lRUmFIb1h5YTc2TG10TVRFeXNKMEtkamVYWGh1NVRYa2VZRUxxd1A4cmNsVi1fYUxn?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSFVTdnRMT05zYjNXRlloWXdJUFJKZ3hzSlBXbldSWUk2VXNldXlTYTFsOWVQNUhrUk1mMTh0UUUyNlVFVks5S2J0dmg0Y3ZBRHc3NG4teHdOOWFhMDlKLWFOVzVQY3hJcENlRkJ4VWhSdHZsRFhEY2pwODhBdmR2YTI1cklEa09ERG8wRU5EXzcwUmhyU1o5WWNWZmhTOE9KR01maWQtSXVFSkFrTkJzQWJ0c0lXcGpHeWxMN0lRUmFIb1h5YTc2TG10TVRFeXNKMEtkamVYWGh1NVRYa2VZRUxxd1A4cmNsVi1fYUxn?oc=5",
   "url_hash": "c58d42d3d9e65e1217923ba1fb7b82ee51283a493d91eb7afe3773daf0e65830",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "c64b8cd494de17e05585e237765f1ed0ba86156eb2fc082d9899dfcab9b78fa1",
+  "content_hash": "7c75fc896e702dc7b156606a6a6c59caba93ae8da82558fcbc15e78b6db9614c",
   "first_collector": "googleNews",
   "first_query_key": "con-pt",
   "first_run_id": "c3c94075-c4fa-50f6-af3c-36557a81f2fe",
   "first_seen_at": "2026-12-19T17:42:05.839Z",
   "last_seen_at": "2026-12-19T17:42:05.839Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-19T21:26:30.703Z",
   "created_at": "2026-12-19T17:42:05.839Z",
-  "updated_at": "2026-12-19T17:42:05.839Z"
+  "updated_at": "2026-12-19T21:26:30.703Z"
 }

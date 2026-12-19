@@ -1,7 +1,7 @@
 {
   "id": "0c4b4347-82c3-470e-aef5-25008fd7dc73",
-  "title": "Live: France deploys 70,000 police officers amid fears of repeat of October 17 unrest",
-  "title_normalized": "live france deploys 70 000 police officers amid fears of repeat of october 17 unrest",
+  "title": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
+  "title_normalized": "live 73 000 people take to the streets across france amid high police presence",
   "canonical_url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
   "original_url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
   "url_hash": "5bcd3d2dbac03a1f639bc4506e1182b6d1c249e8ef505e535a878e92e5d9cf5f",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "a3f49b9042dcc19df356309271821c6ee8a31af6f6b37e818a4ca0352697fe0f",
+  "content_hash": "17d9150814448873c28a56df02a90e2092efac6779d84f537e16d3e737d54541",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "c13adb74-5588-518d-a6c9-515d229afabe",
   "first_seen_at": "2026-12-19T12:27:00.721Z",
   "last_seen_at": "2026-12-19T12:27:00.721Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-19T21:26:31.266Z",
   "created_at": "2026-12-19T12:27:00.721Z",
-  "updated_at": "2026-12-19T12:27:00.721Z"
+  "updated_at": "2026-12-19T21:26:31.266Z"
 }

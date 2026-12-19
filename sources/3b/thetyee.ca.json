@@ -1,0 +1,24 @@
+{
+  "id": "870ff448-34ac-486d-9a0a-d50b28799da7",
+  "name": "thetyee.ca",
+  "domain": "thetyee.ca",
+  "base_url": "https://thetyee.ca/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "CA",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "tec-en",
+    "run_id": "636755e2-3551-5331-acc6-8390374e7959"
+  },
+  "created_at": "2026-12-19T21:26:30.278Z",
+  "updated_at": "2026-12-19T21:26:30.278Z"
+}

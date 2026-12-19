@@ -1,0 +1,24 @@
+{
+  "id": "d77f0de6-ee6c-4b97-bc8a-44646719d783",
+  "name": "WGNO",
+  "domain": "wgno.com",
+  "base_url": "https://wgno.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "636755e2-3551-5331-acc6-8390374e7959"
+  },
+  "created_at": "2026-12-19T21:26:30.454Z",
+  "updated_at": "2026-12-19T21:26:30.454Z"
+}

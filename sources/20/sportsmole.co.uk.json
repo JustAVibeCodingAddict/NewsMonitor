@@ -1,0 +1,24 @@
+{
+  "id": "0f2b090a-023b-4a98-bf37-e836a93d1f70",
+  "name": "Sports Mole",
+  "domain": "sportsmole.co.uk",
+  "base_url": "https://sportsmole.co.uk/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-en",
+    "run_id": "636755e2-3551-5331-acc6-8390374e7959"
+  },
+  "created_at": "2026-12-19T21:26:30.555Z",
+  "updated_at": "2026-12-19T21:26:30.555Z"
+}
