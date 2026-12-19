@@ -1,7 +1,7 @@
 {
   "id": "ba0faad2-e012-43f7-a278-6d63da7e1991",
-  "title": "Strong Hokkaido quake prompts rare advisory for subsequent temblor",
-  "title_normalized": "strong hokkaido quake prompts rare advisory for subsequent temblor",
+  "title": "Huge quake advisory issued after Hokkaido temblor",
+  "title_normalized": "huge quake advisory issued after hokkaido temblor",
   "canonical_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMWlqeDVGUmJXSkUzLXBJUjAzZ2VuQmV6RmxuZUEzZl8xV2haZjg2WTRaNHRKWEhNcXB1RHBwTmhLSHppWnFFS3RKN0JUaEtvaUJVeWhRODFiVVh4Mzdkamo5eGk0NERsdGV2RndjaHdRUWpPM3JwSkhOY2lTRVBCWA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMWlqeDVGUmJXSkUzLXBJUjAzZ2VuQmV6RmxuZUEzZl8xV2haZjg2WTRaNHRKWEhNcXB1RHBwTmhLSHppWnFFS3RKN0JUaEtvaUJVeWhRODFiVVh4Mzdkamo5eGk0NERsdGV2RndjaHdRUWpPM3JwSkhOY2lTRVBCWA?oc=5",
   "url_hash": "ec16da59d540ee3031cfdc4c305c678faf26325cb87b2e7675d347d6ec56e20f",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "ba6686713849aaabcab99674e9fea9b37a010288e83e0cb21024dcd88a7988ae",
+  "content_hash": "733a0cb91c731446b1d38bb9bede9971f757068a5da2e64c9c8a5e4510280861",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "63b7b525-4db3-5d45-a723-ab2a8b3bd749",
   "first_seen_at": "2026-12-19T00:36:26.274Z",
   "last_seen_at": "2026-12-19T00:36:26.274Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-19T06:20:07.707Z",
   "created_at": "2026-12-19T00:36:26.274Z",
-  "updated_at": "2026-12-19T00:36:26.274Z"
+  "updated_at": "2026-12-19T06:20:07.707Z"
 }

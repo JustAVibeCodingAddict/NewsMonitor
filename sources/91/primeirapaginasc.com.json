@@ -1,0 +1,24 @@
+{
+  "id": "923a43d4-1ada-4fe6-b99b-5758127c7e71",
+  "name": "primeira página sc",
+  "domain": "primeirapaginasc.com",
+  "base_url": "https://primeirapaginasc.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-pt",
+    "run_id": "017ac958-4857-5efe-9f96-8bc030c81558"
+  },
+  "created_at": "2026-12-19T06:20:07.161Z",
+  "updated_at": "2026-12-19T06:20:07.161Z"
+}

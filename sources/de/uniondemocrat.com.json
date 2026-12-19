@@ -1,0 +1,24 @@
+{
+  "id": "a107a2b1-f6f2-43d9-bb49-b5f60cdefdc5",
+  "name": "The Union Democrat",
+  "domain": "uniondemocrat.com",
+  "base_url": "https://uniondemocrat.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "017ac958-4857-5efe-9f96-8bc030c81558"
+  },
+  "created_at": "2026-12-19T06:20:07.169Z",
+  "updated_at": "2026-12-19T06:20:07.169Z"
+}

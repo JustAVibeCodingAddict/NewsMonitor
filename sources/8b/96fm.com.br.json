@@ -1,0 +1,24 @@
+{
+  "id": "b64ced13-5b7f-4afe-b31e-94aff6529a7d",
+  "name": "Portal 96FM",
+  "domain": "96fm.com.br",
+  "base_url": "https://96fm.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-pt",
+    "run_id": "017ac958-4857-5efe-9f96-8bc030c81558"
+  },
+  "created_at": "2026-12-19T06:20:07.196Z",
+  "updated_at": "2026-12-19T06:20:07.196Z"
+}

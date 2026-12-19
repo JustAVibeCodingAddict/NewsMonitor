@@ -1,0 +1,24 @@
+{
+  "id": "df0fc8aa-7441-4a42-a57c-006dd38ffc9b",
+  "name": "KFXL",
+  "domain": "foxnebraska.com",
+  "base_url": "https://foxnebraska.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "017ac958-4857-5efe-9f96-8bc030c81558"
+  },
+  "created_at": "2026-12-19T06:20:07.120Z",
+  "updated_at": "2026-12-19T06:20:07.120Z"
+}

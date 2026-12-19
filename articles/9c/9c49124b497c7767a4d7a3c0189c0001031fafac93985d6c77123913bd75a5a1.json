@@ -1,7 +1,7 @@
 {
   "id": "efbf9496-3639-4cc8-9973-c93a3bc8439e",
-  "title": "Winter storm watch in place for Northeast Mountains for Sunday and Monday",
-  "title_normalized": "winter storm watch in place for northeast mountains for sunday and monday",
+  "title": "UPDATE: Winter storm watch for Northeast Mountains for Sunday and Monday",
+  "title_normalized": "update winter storm watch for northeast mountains for sunday and monday",
   "canonical_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zRU1zR05DcnIxQjVUc0d5NUpqTTdmellZcTRIWmNuQkJsVTRjRUhRdzBZOFA1Um9iQjV5OEhTWWlEeDlFeUZoVS1uY0c0R0xHSFAtd2pveVFJUHR4RnBjV0xQa29WOXFuS1hiejBWTlV5UWFaWUk5eERn?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zRU1zR05DcnIxQjVUc0d5NUpqTTdmellZcTRIWmNuQkJsVTRjRUhRdzBZOFA1Um9iQjV5OEhTWWlEeDlFeUZoVS1uY0c0R0xHSFAtd2pveVFJUHR4RnBjV0xQa29WOXFuS1hiejBWTlV5UWFaWUk5eERn?oc=5",
   "url_hash": "9c49124b497c7767a4d7a3c0189c0001031fafac93985d6c77123913bd75a5a1",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "3a258b31a5840e69964c7057400fc9a8cd9328d6e52df1ee89f7f658a531dbe5",
+  "content_hash": "b5a6215daee5b309e532a70c38c429d78cd64506d2f645a4ce58ee5cc1b2d667",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "63b7b525-4db3-5d45-a723-ab2a8b3bd749",
   "first_seen_at": "2026-12-19T00:36:26.274Z",
   "last_seen_at": "2026-12-19T00:36:26.274Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-19T06:20:07.707Z",
   "created_at": "2026-12-19T00:36:26.274Z",
-  "updated_at": "2026-12-19T00:36:26.274Z"
+  "updated_at": "2026-12-19T06:20:07.707Z"
 }

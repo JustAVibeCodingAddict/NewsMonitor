@@ -1,0 +1,24 @@
+{
+  "id": "34aad2cc-7c36-46bd-a701-043414258aa9",
+  "name": "Decode Civils",
+  "domain": "currentaffairs.decodecivils.com",
+  "base_url": "https://currentaffairs.decodecivils.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-en",
+    "run_id": "017ac958-4857-5efe-9f96-8bc030c81558"
+  },
+  "created_at": "2026-12-19T06:20:07.216Z",
+  "updated_at": "2026-12-19T06:20:07.216Z"
+}
