@@ -1,0 +1,24 @@
+{
+  "id": "b8584217-8948-4f50-b00d-1cb4ca9c36b0",
+  "name": "John Deere",
+  "domain": "deere.com",
+  "base_url": "https://deere.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "63b7b525-4db3-5d45-a723-ab2a8b3bd749"
+  },
+  "created_at": "2026-12-19T00:36:25.653Z",
+  "updated_at": "2026-12-19T00:36:25.653Z"
+}

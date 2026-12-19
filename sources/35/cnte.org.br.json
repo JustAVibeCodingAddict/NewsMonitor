@@ -1,0 +1,24 @@
+{
+  "id": "c339d08f-4c07-4ea3-be73-4210b8b74ca4",
+  "name": "CNTE-CUT",
+  "domain": "cnte.org.br",
+  "base_url": "https://cnte.org.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-pt",
+    "run_id": "63b7b525-4db3-5d45-a723-ab2a8b3bd749"
+  },
+  "created_at": "2026-12-19T00:36:25.717Z",
+  "updated_at": "2026-12-19T00:36:25.717Z"
+}

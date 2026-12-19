@@ -1,7 +1,7 @@
 {
   "id": "2f75cb2b-1945-4390-962a-0521746dae9f",
-  "title": "Salário mínimo deve ser de R$ 1.743 em 2027, com aumento de R$ 122",
-  "title_normalized": "salario minimo deve ser de r 1 743 em 2027 com aumento de r 122",
+  "title": "Salário mínimo será de R$ 1.743 em 2027, com aumento de R$ 122",
+  "title_normalized": "salario minimo sera de r 1 743 em 2027 com aumento de r 122",
   "canonical_url": "https://www1.folha.uol.com.br/mercado/2026/12/salario-minimo-deve-ser-de-r-1743-em-2027-com-aumento-de-r-122.shtml",
   "original_url": "https://www1.folha.uol.com.br/mercado/2026/12/salario-minimo-deve-ser-de-r-1743-em-2027-com-aumento-de-r-122.shtml",
   "url_hash": "ba9f62d9f8a0f93dc6b9a7ac9d5585bc747be4d8ccf137f994d5340dc5e686a1",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "1c88c629ad07c16b54566cd4c8f3af1611b0be0424f18fe685a7740038d0fe4c",
+  "content_hash": "c953a860e3fcae4c799b73407c0ef89cd9a404503ee16d2d41e632584899ea53",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "4a9b5942-6735-5255-aa69-42fa5c4dbdc8",
   "first_seen_at": "2026-12-18T20:35:37.983Z",
-  "last_seen_at": "2026-12-18T20:35:37.983Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-19T00:36:26.523Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-19T00:36:26.523Z",
   "created_at": "2026-12-18T20:35:37.983Z",
-  "updated_at": "2026-12-18T20:35:37.983Z"
+  "updated_at": "2026-12-19T00:36:26.523Z"
 }

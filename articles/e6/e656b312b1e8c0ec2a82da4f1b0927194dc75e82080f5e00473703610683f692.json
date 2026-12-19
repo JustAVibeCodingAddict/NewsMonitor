@@ -1,7 +1,7 @@
 {
   "id": "adef54b5-613c-47b5-a6d6-cff1c5ab2249",
-  "title": "Reunião reúne municípios capixabas para monitorar risco de contaminação do Rio Doce",
-  "title_normalized": "reuniao reune municipios capixabas para monitorar risco de contaminacao do rio doce",
+  "title": "Municípios capixabas se unem para monitorar risco de contaminação do Rio Doce",
+  "title_normalized": "municipios capixabas se unem para monitorar risco de contaminacao do rio doce",
   "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52RWxhRGcyMXZzdWJpZjcwSkpTWWhYS0J4VnRRVEdkb010YjRxM05McmlMSHpqcnRfWVRCWkwzVEFqQ3Q1RGhKZ3RLMV9fN2JwVmRNa2g2VUdFUjVGc0VZRjhRdm55RHZnQ0tPbXl6WDMySEFvb3c?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52RWxhRGcyMXZzdWJpZjcwSkpTWWhYS0J4VnRRVEdkb010YjRxM05McmlMSHpqcnRfWVRCWkwzVEFqQ3Q1RGhKZ3RLMV9fN2JwVmRNa2g2VUdFUjVGc0VZRjhRdm55RHZnQ0tPbXl6WDMySEFvb3c?oc=5",
   "url_hash": "e656b312b1e8c0ec2a82da4f1b0927194dc75e82080f5e00473703610683f692",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "8d54a26da5fdc8efbe14a3b0205004c0575ad43e91c95ef3ec5e6659d1efcbea",
+  "content_hash": "ba6675ddfad6e123f8234bf580e7907af385c145ca5463b5ada8204c44c05717",
   "first_collector": "googleNews",
   "first_query_key": "amb-pt",
   "first_run_id": "4a9b5942-6735-5255-aa69-42fa5c4dbdc8",
   "first_seen_at": "2026-12-18T20:35:37.771Z",
-  "last_seen_at": "2026-12-18T20:35:37.771Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-19T00:36:26.217Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-19T00:36:26.217Z",
   "created_at": "2026-12-18T20:35:37.771Z",
-  "updated_at": "2026-12-18T20:35:37.771Z"
+  "updated_at": "2026-12-19T00:36:26.217Z"
 }

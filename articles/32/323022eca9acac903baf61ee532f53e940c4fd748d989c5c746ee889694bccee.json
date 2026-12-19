@@ -1,7 +1,7 @@
 {
   "id": "57521fec-e25c-4952-808b-7e6413e8358f",
-  "title": "NY Fed's Williams: AI Could Boost Inflation, Rates",
-  "title_normalized": "ny fed s williams ai could boost inflation rates",
+  "title": "NY Fed's John Williams Warns AI Demand Could Push Inflation, Rates Higher",
+  "title_normalized": "ny fed s john williams warns ai demand could push inflation rates higher",
   "canonical_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORFpjV3dtRm9ESG8tY3hTTFZURTlxVkZSQ2preU5VZEdhTWlubXV1akIzZ1VNVHFoUW1DR1ZSQnNKQ0VNLVU2OU80c0F2eUR0NnpLb1VLVXBHYkF4NERRSmw4S29vbWYzcE9XQ2U2eVdJeTgzb3BxbDl5am1WR1hqSE9jUXlJUUdsdUNlZ0l6S3E?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORFpjV3dtRm9ESG8tY3hTTFZURTlxVkZSQ2preU5VZEdhTWlubXV1akIzZ1VNVHFoUW1DR1ZSQnNKQ0VNLVU2OU80c0F2eUR0NnpLb1VLVXBHYkF4NERRSmw4S29vbWYzcE9XQ2U2eVdJeTgzb3BxbDl5am1WR1hqSE9jUXlJUUdsdUNlZ0l6S3E?oc=5",
   "url_hash": "323022eca9acac903baf61ee532f53e940c4fd748d989c5c746ee889694bccee",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "da27d1f87153000c64f6ff83e153341ad2cded9ca47091a4ca5a4f85882df11f",
+  "content_hash": "b83ed94af4269ca0b111b4b0ab72b26322114f5f09ed3245bda13c86ee355c79",
   "first_collector": "googleNews",
   "first_query_key": "eco-en",
   "first_run_id": "4a9b5942-6735-5255-aa69-42fa5c4dbdc8",
   "first_seen_at": "2026-12-18T20:35:37.413Z",
-  "last_seen_at": "2026-12-18T20:35:37.413Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-19T00:36:25.865Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-19T00:36:25.865Z",
   "created_at": "2026-12-18T20:35:37.413Z",
-  "updated_at": "2026-12-18T20:35:37.413Z"
+  "updated_at": "2026-12-19T00:36:25.865Z"
 }

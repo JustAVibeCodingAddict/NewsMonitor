@@ -1,0 +1,24 @@
+{
+  "id": "4f7357c3-89a7-4b8b-bed7-7e9f68fc9753",
+  "name": "Guimarães, agora!",
+  "domain": "guimaraesagora.pt",
+  "base_url": "https://guimaraesagora.pt/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "dir-pt",
+    "run_id": "63b7b525-4db3-5d45-a723-ab2a8b3bd749"
+  },
+  "created_at": "2026-12-19T00:36:25.794Z",
+  "updated_at": "2026-12-19T00:36:25.794Z"
+}

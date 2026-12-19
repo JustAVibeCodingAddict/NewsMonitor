@@ -1,14 +1,14 @@
 {
   "collector": "gdelt",
   "scope_key": "query:tec-pt-gdelt",
-  "last_attempt_at": "2026-12-17T13:14:29.960Z",
+  "last_attempt_at": "2026-12-19T00:34:46.411Z",
   "last_success_at": "2026-12-07T13:37:14.886Z",
   "last_item_published_at": "2026-12-07T11:45:00.000Z",
   "etag": null,
   "last_modified": null,
   "cursor": null,
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "next_eligible_at": null,
   "last_error_code": "ERR_HTTP_429",
-  "updated_at": "2026-12-17T13:14:29.960Z"
+  "updated_at": "2026-12-19T00:34:46.411Z"
 }

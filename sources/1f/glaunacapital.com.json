@@ -1,0 +1,24 @@
+{
+  "id": "36fcc1e2-59c5-42f6-a5d9-25013f4570c6",
+  "name": "Blog Glau na Capital",
+  "domain": "glaunacapital.com",
+  "base_url": "https://glaunacapital.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-pt",
+    "run_id": "63b7b525-4db3-5d45-a723-ab2a8b3bd749"
+  },
+  "created_at": "2026-12-19T00:36:25.681Z",
+  "updated_at": "2026-12-19T00:36:25.681Z"
+}

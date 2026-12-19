@@ -1,7 +1,7 @@
 {
   "id": "0569f960-0224-4f18-99cf-9b930bef578b",
-  "title": "Ministério da Saúde concede Medalha de Mérito Oswaldo Cruz ao Programa Atenção Domiciliar - PAD/GHC",
-  "title_normalized": "ministerio da saude concede medalha de merito oswaldo cruz ao programa atencao domiciliar pad ghc",
+  "title": "Ministério da Saúde concede Medalha de Mérito Oswaldo Cruz ao Programa de Atenção Domiciliar - PAD/GHC",
+  "title_normalized": "ministerio da saude concede medalha de merito oswaldo cruz ao programa de atencao domiciliar pad ghc",
   "canonical_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1UlRINFUtZEtGSVRtRDczcnFpam5Sa3VfWU1HMmVyNlBpVXRHMms2c3FfQ3dhRWF4ckJUX3BiWXBJbERyUjBGWXFUM2RJeXdGdDk0U181MGlYQzZuSXNrWWdaQXoxRk11c1E?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1UlRINFUtZEtGSVRtRDczcnFpam5Sa3VfWU1HMmVyNlBpVXRHMms2c3FfQ3dhRWF4ckJUX3BiWXBJbERyUjBGWXFUM2RJeXdGdDk0U181MGlYQzZuSXNrWWdaQXoxRk11c1E?oc=5",
   "url_hash": "38a3d3d978ab3597d52cf5d73c1f2a65a732b729591fc0bf4841e91147d2c3bd",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "b44ed70ed9c973ccf2faa3b248c533ad366a8ac4cf18dc5cc8a5be86444b4b9b",
+  "content_hash": "51a4806303fe031b7ecfb986ce5eac5ee68f076e557d71d836ed8287b6eb095b",
   "first_collector": "googleNews",
   "first_query_key": "sau-pt",
   "first_run_id": "4a9b5942-6735-5255-aa69-42fa5c4dbdc8",
   "first_seen_at": "2026-12-18T20:35:37.717Z",
-  "last_seen_at": "2026-12-18T20:35:37.717Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-19T00:36:26.160Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-19T00:36:26.160Z",
   "created_at": "2026-12-18T20:35:37.717Z",
-  "updated_at": "2026-12-18T20:35:37.717Z"
+  "updated_at": "2026-12-19T00:36:26.160Z"
 }

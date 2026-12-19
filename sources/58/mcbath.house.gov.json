@@ -1,0 +1,24 @@
+{
+  "id": "614c5c46-4484-4fb1-8b7e-e47bf8a7cbde",
+  "name": "Congresswoman Lucy McBath (.gov)",
+  "domain": "mcbath.house.gov",
+  "base_url": "https://mcbath.house.gov/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "63b7b525-4db3-5d45-a723-ab2a8b3bd749"
+  },
+  "created_at": "2026-12-19T00:36:25.639Z",
+  "updated_at": "2026-12-19T00:36:25.639Z"
+}

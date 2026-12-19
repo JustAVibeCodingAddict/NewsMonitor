@@ -1,0 +1,45 @@
+{
+  "id": "9df9134a-da30-4b16-8116-fc54b69dc988",
+  "run_id": "63b7b525-4db3-5d45-a723-ab2a8b3bd749",
+  "collector": "officialSources",
+  "status": "partial",
+  "started_at": "2026-12-19T00:34:26.991Z",
+  "finished_at": "2026-12-19T00:35:17.961Z",
+  "duration_ms": 50970,
+  "http_requests": 9,
+  "documents_received": 30,
+  "documents_valid": 21,
+  "documents_invalid": 0,
+  "articles_inserted": 12,
+  "articles_updated": 9,
+  "articles_changed": 0,
+  "sources_created": 0,
+  "error_code": "ERR_TIMEOUT",
+  "error_message": "2 escopo(s) com falha; primeira: Tempo esgotado em www.camara.leg.br",
+  "metrics": {
+    "feeds_selected": 5,
+    "feeds_succeeded": 3,
+    "feeds_not_modified": 0,
+    "feeds_failed": 2,
+    "feeds_waiting": 0,
+    "feeds_not_started_deadline": 0,
+    "items_over_limit": 0,
+    "stale_feeds": [],
+    "invalid_by_reason": {},
+    "out_of_window": 9,
+    "future_dates": 0,
+    "documents_over_run_limit": 0,
+    "failures": [
+      {
+        "scope_key": "source:57a0b021-fbe1-4623-9a26-e7d7b4c20dfd",
+        "code": "ERR_TIMEOUT",
+        "message": "Tempo esgotado em www.camara.leg.br"
+      },
+      {
+        "scope_key": "source:f0fad9be-e8ca-4c1f-a951-b2e3882a74ab",
+        "code": "ERR_TIMEOUT",
+        "message": "Tempo esgotado em www12.senado.leg.br"
+      }
+    ]
+  }
+}
