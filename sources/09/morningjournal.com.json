@@ -1,0 +1,24 @@
+{
+  "id": "2ff91861-6f27-4cc4-9d9d-572e9fa377b3",
+  "name": "Morning Journal",
+  "domain": "morningjournal.com",
+  "base_url": "https://morningjournal.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "c13adb74-5588-518d-a6c9-515d229afabe"
+  },
+  "created_at": "2026-12-19T12:26:59.674Z",
+  "updated_at": "2026-12-19T12:26:59.674Z"
+}

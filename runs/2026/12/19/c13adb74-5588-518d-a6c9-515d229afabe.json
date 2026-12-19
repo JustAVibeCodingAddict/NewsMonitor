@@ -1,0 +1,73 @@
+{
+  "id": "c13adb74-5588-518d-a6c9-515d229afabe",
+  "workflow_name": "collect",
+  "trigger_type": "scheduled",
+  "status": "partial",
+  "started_at": "2026-12-19T12:25:46.607Z",
+  "finished_at": "2026-12-19T12:27:00.829Z",
+  "duration_ms": 74222,
+  "summary": {
+    "collect": {
+      "collectors": {
+        "gdelt": {
+          "status": "failed",
+          "documents_received": 0,
+          "documents_valid": 0,
+          "documents_invalid": 0,
+          "articles_inserted": 0,
+          "articles_updated": 0,
+          "articles_changed": 0,
+          "sources_created": 0
+        },
+        "googleNews": {
+          "status": "succeeded",
+          "documents_received": 2393,
+          "documents_valid": 2393,
+          "documents_invalid": 0,
+          "articles_inserted": 938,
+          "articles_updated": 422,
+          "articles_changed": 25,
+          "sources_created": 103
+        },
+        "rss": {
+          "status": "succeeded",
+          "documents_received": 503,
+          "documents_valid": 452,
+          "documents_invalid": 0,
+          "articles_inserted": 194,
+          "articles_updated": 6,
+          "articles_changed": 6,
+          "sources_created": 0
+        },
+        "officialSources": {
+          "status": "succeeded",
+          "documents_received": 65,
+          "documents_valid": 56,
+          "documents_invalid": 0,
+          "articles_inserted": 4,
+          "articles_updated": 0,
+          "articles_changed": 0,
+          "sources_created": 0
+        }
+      },
+      "invalid_examples": [],
+      "dry_run": false,
+      "schedule": {
+        "cron": "22 * * * *",
+        "planned_at": "2026-12-19T12:22:00.000Z",
+        "delay_minutes": 4
+      }
+    },
+    "metrics": {
+      "collectors": 4,
+      "documents_valid": 2901,
+      "articles_inserted": 1136,
+      "sources_created": 103,
+      "seeds_created": 0,
+      "candidates_dropped_limit": 0
+    }
+  },
+  "error_summary": null,
+  "external_run_id": "github-actions:50487099357:1:collect",
+  "created_at": "2026-12-19T12:25:46.607Z"
+}

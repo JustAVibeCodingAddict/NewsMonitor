@@ -1,0 +1,24 @@
+{
+  "id": "c9fc1dc9-6bdb-43c9-bdbc-ece61bb08c40",
+  "name": "Adufepe",
+  "domain": "adufepe.org.br",
+  "base_url": "https://adufepe.org.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-pt",
+    "run_id": "c13adb74-5588-518d-a6c9-515d229afabe"
+  },
+  "created_at": "2026-12-19T12:26:59.727Z",
+  "updated_at": "2026-12-19T12:26:59.727Z"
+}

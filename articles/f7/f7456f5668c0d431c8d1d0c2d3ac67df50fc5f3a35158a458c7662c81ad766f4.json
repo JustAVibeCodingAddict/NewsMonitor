@@ -1,7 +1,7 @@
 {
   "id": "bf3c08fb-bbf8-4c0f-a9e5-27bbdc28150f",
-  "title": "EUA incluem empresa sediada em São Paulo em lista de restrições à exportação de tecnologia",
-  "title_normalized": "eua incluem empresa sediada em sao paulo em lista de restricoes a exportacao de tecnologia",
+  "title": "EUA incluem empresa sediada em SP em lista de restrições à exportação de tecnologia",
+  "title_normalized": "eua incluem empresa sediada em sp em lista de restricoes a exportacao de tecnologia",
   "canonical_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRGsxcTRvbXdCR2Vha250TldxamhqSDMwM1VmSEdyRkdwQkZMRkhOZWpCWG9vZHVTdWFORjhlQzczNUo0anM2cTBBdm5INkxVYUJybThmNGEtME5KcXVaSmhHUlBYSU5WNUZMYlpnRDB5aHR2Y1dFNm1IOUlhQjh0TFVVNVhFaUxtLXBQUHJtOERzRFhHalJKZWx5Sm85cjRRem9BZDhCSU9BS0RzRlJ0ZXRpSkQ1Z2UyajVvSE9wV3pCaFZRZ0l0dEpKQWdZcllGRlNEeE5XTHpZU2xibkd3TUQ4U3ZXRWVwSml6ZXJodEM?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRGsxcTRvbXdCR2Vha250TldxamhqSDMwM1VmSEdyRkdwQkZMRkhOZWpCWG9vZHVTdWFORjhlQzczNUo0anM2cTBBdm5INkxVYUJybThmNGEtME5KcXVaSmhHUlBYSU5WNUZMYlpnRDB5aHR2Y1dFNm1IOUlhQjh0TFVVNVhFaUxtLXBQUHJtOERzRFhHalJKZWx5Sm85cjRRem9BZDhCSU9BS0RzRlJ0ZXRpSkQ1Z2UyajVvSE9wV3pCaFZRZ0l0dEpKQWdZcllGRlNEeE5XTHpZU2xibkd3TUQ4U3ZXRWVwSml6ZXJodEM?oc=5",
   "url_hash": "f7456f5668c0d431c8d1d0c2d3ac67df50fc5f3a35158a458c7662c81ad766f4",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "63b4f62344b81dabcbe13c40aeb82c0bb777e159689f0895685ef1ddd9563822",
+  "content_hash": "3cce8dfc72e68940275b0a8ae5bb93711d9b0e7d5b3f30a2fcd55f278fd9ad71",
   "first_collector": "googleNews",
   "first_query_key": "tec-pt",
   "first_run_id": "63b7b525-4db3-5d45-a723-ab2a8b3bd749",
   "first_seen_at": "2026-12-19T00:36:26.047Z",
   "last_seen_at": "2026-12-19T00:36:26.047Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-19T12:27:00.108Z",
   "created_at": "2026-12-19T00:36:26.047Z",
-  "updated_at": "2026-12-19T00:36:26.047Z"
+  "updated_at": "2026-12-19T12:27:00.108Z"
 }

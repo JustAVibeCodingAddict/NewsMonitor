@@ -1,7 +1,7 @@
 {
   "id": "4493e68a-d244-4580-b4c4-b8e070ef4a9c",
-  "title": "Presidente da Câmara de Vereadores assume a Prefeitura de Chapecó por dez dias",
-  "title_normalized": "presidente da camara de vereadores assume a prefeitura de chapeco por dez dias",
+  "title": "Prefeitura Municipal de Chapecó",
+  "title_normalized": "prefeitura municipal de chapeco",
   "canonical_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbXlQcVZKRXpSZVZGcFdlaV9FbXF1b1k5T0lyam1Zc3FIR0FpN0FKNFlrNEl0WUJ4SlgyVTkwc1RvWVdsMW5NYng1a0xCeTZqTXd3bUpHTE1ILWMtbV9fdF96ZExBLWFyeTVMNlRiSUQxNGlCODh2VGNXZHpVbEJtMG9yN0RfZ2FUQl8yTWNmRFRFdmZTclJQbDY5RFZmcU8taDZWN0E2clpIdXBENUp2WUJOSFpxVmNtV0ZGQ293dw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbXlQcVZKRXpSZVZGcFdlaV9FbXF1b1k5T0lyam1Zc3FIR0FpN0FKNFlrNEl0WUJ4SlgyVTkwc1RvWVdsMW5NYng1a0xCeTZqTXd3bUpHTE1ILWMtbV9fdF96ZExBLWFyeTVMNlRiSUQxNGlCODh2VGNXZHpVbEJtMG9yN0RfZ2FUQl8yTWNmRFRFdmZTclJQbDY5RFZmcU8taDZWN0E2clpIdXBENUp2WUJOSFpxVmNtV0ZGQ293dw?oc=5",
   "url_hash": "886da07feee9ee89c25f77263dc3874ded3bc72b1f1173f4fad9bd027836c14b",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "23f7d9dd71d119def25d9d2fe6fdecc34a52edc67eb237e5998ef75928a8b631",
+  "content_hash": "174d1ed4613b4d9a52ee72fcaea9ab22876aadd96f9c0ae4f9b831dae8dc7ac7",
   "first_collector": "googleNews",
   "first_query_key": "pol-pt",
   "first_run_id": "4a9b5942-6735-5255-aa69-42fa5c4dbdc8",
   "first_seen_at": "2026-12-18T20:35:37.348Z",
-  "last_seen_at": "2026-12-18T20:35:37.348Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-19T12:26:59.794Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-19T12:26:59.794Z",
   "created_at": "2026-12-18T20:35:37.348Z",
-  "updated_at": "2026-12-18T20:35:37.348Z"
+  "updated_at": "2026-12-19T12:26:59.794Z"
 }

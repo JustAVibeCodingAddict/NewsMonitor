@@ -1,7 +1,7 @@
 {
   "id": "d84ccf31-26e5-4d20-be6f-48c0e7e3ec9a",
-  "title": "US allows deportation proceedings against Somali refugees — Anadolu",
-  "title_normalized": "us allows deportation proceedings against somali refugees anadolu",
+  "title": "US allows initiation of deportation of thousands of Somali refugees — Anadolu",
+  "title_normalized": "us allows initiation of deportation of thousands of somali refugees anadolu",
   "canonical_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZWJzQXl2TUt2aFdjeWdOQnZRdUFCVjBPZDVmRFg1Q3R1eHBodEJyM24wLXVzRTFhUDVEVC1VMWI2OHVMTjJtQWJSUkVpcmR2LTNtUFlucEdaN284dG0yZzEwb0pNMl9kZkFKZlZ0TThSNUU5Y1k5THNsMlp0c2NuUjFjNFloY1NHMXNRcVBEVlg0WldJN09ySVlCSV9tLWItdzM3QUVyUlBNQld2U3c?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZWJzQXl2TUt2aFdjeWdOQnZRdUFCVjBPZDVmRFg1Q3R1eHBodEJyM24wLXVzRTFhUDVEVC1VMWI2OHVMTjJtQWJSUkVpcmR2LTNtUFlucEdaN284dG0yZzEwb0pNMl9kZkFKZlZ0TThSNUU5Y1k5THNsMlp0c2NuUjFjNFloY1NHMXNRcVBEVlg0WldJN09ySVlCSV9tLWItdzM3QUVyUlBNQld2U3c?oc=5",
   "url_hash": "83b264f271b6dcaae8f6ca8c8c2078bcb8c8a8245020f843f8fd849428be2108",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "be652dc49e5788c03cdf1cd856f31002f1d1fd19f83fc0c09b29dd8782acff8f",
+  "content_hash": "47da05b4040acf88fab9cfc81bc427646f922522f01f7f814da3a7555cb51974",
   "first_collector": "googleNews",
   "first_query_key": "dir-en",
   "first_run_id": "017ac958-4857-5efe-9f96-8bc030c81558",
   "first_seen_at": "2026-12-19T06:20:07.811Z",
   "last_seen_at": "2026-12-19T06:20:07.811Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-19T12:27:00.559Z",
   "created_at": "2026-12-19T06:20:07.811Z",
-  "updated_at": "2026-12-19T06:20:07.811Z"
+  "updated_at": "2026-12-19T12:27:00.559Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "98f0f5cf-57b5-41bf-a55a-8aa4d5fd929f",
-  "title": "Prefeitura de Aparecida amplia atendimento nas UBSs para pacientes com suspeita de dengue leve",
-  "title_normalized": "prefeitura de aparecida amplia atendimento nas ubss para pacientes com suspeita de dengue leve",
+  "title": "Prefeitura de Aparecida amplia atendimento nas UBSs para pacientes com suspeita de dengue",
+  "title_normalized": "prefeitura de aparecida amplia atendimento nas ubss para pacientes com suspeita de dengue",
   "canonical_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNm1na3JlMVI4aUZlaGhVWkFTRDREZU14UElNNUdFVE9uQkhLNkhzck1IVFE2QXZBT2VBeENwYV9kQXUtMmVBODN5ejQ3bHM4ai1vZGJtWlgxWjR2QTlHUlZxQlpGTmJKOUU0dzV4aGFKb0FLU3FnU25wQXF4ZjlCZW9tSEUtUG5XWlppa1RSN014cUJ2eDkxaXBFMmJMbHZkeGw3d3A0ODdsckZXQU84NVlOMy1RaFZxWFljdGNaWQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNm1na3JlMVI4aUZlaGhVWkFTRDREZU14UElNNUdFVE9uQkhLNkhzck1IVFE2QXZBT2VBeENwYV9kQXUtMmVBODN5ejQ3bHM4ai1vZGJtWlgxWjR2QTlHUlZxQlpGTmJKOUU0dzV4aGFKb0FLU3FnU25wQXF4ZjlCZW9tSEUtUG5XWlppa1RSN014cUJ2eDkxaXBFMmJMbHZkeGw3d3A0ODdsckZXQU84NVlOMy1RaFZxWFljdGNaWQ?oc=5",
   "url_hash": "617f6f975de463fdb0997ac4fd07acac61627e3fb50103e4576d039c6eaaa49e",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "bc9f7d7678c9bd03f50be2883369928f12c469174824ce0cd9a9c6434ad76b18",
+  "content_hash": "06b237319b27547e155434f21f425ddc0fd644044557103a56bee89c00ed8c02",
   "first_collector": "googleNews",
   "first_query_key": "sau-pt",
   "first_run_id": "4a9b5942-6735-5255-aa69-42fa5c4dbdc8",
   "first_seen_at": "2026-12-18T20:35:37.660Z",
-  "last_seen_at": "2026-12-18T20:35:37.660Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-19T12:27:00.237Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-19T12:27:00.237Z",
   "created_at": "2026-12-18T20:35:37.660Z",
-  "updated_at": "2026-12-18T20:35:37.660Z"
+  "updated_at": "2026-12-19T12:27:00.237Z"
 }

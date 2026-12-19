@@ -1,0 +1,24 @@
+{
+  "id": "7c5ea5a8-6d1d-4119-8bd5-91672e2063f5",
+  "name": "AdvaMed® - Advanced Medical Technology Association®",
+  "domain": "advamed.org",
+  "base_url": "https://advamed.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-en",
+    "run_id": "c13adb74-5588-518d-a6c9-515d229afabe"
+  },
+  "created_at": "2026-12-19T12:26:59.748Z",
+  "updated_at": "2026-12-19T12:26:59.748Z"
+}
