@@ -1,7 +1,7 @@
 {
   "id": "509eafc8-4eb4-4b9a-85a5-22d0ce31363f",
-  "title": "Jordan executes 3 convicted in church attack, and other Mideast news",
-  "title_normalized": "jordan executes 3 convicted in church attack and other mideast news",
+  "title": "Jordan executes 9, including 3 convicted in church attack, and other Mideast news",
+  "title_normalized": "jordan executes 9 including 3 convicted in church attack and other mideast news",
   "canonical_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX1Nqb3VfOUw2YWppSS1mZ0l3aHZLNzdyZjRTRTZmSFV2UG8zTGZ3eHVhaFBNb2p0aVNZVjZqbWpBMXZtRGVObGxKNjkyV0gtUHE1cXR4cGp0TE1uMENjaTVQazh0RUk3emJOcDFRbGZlQmJaSU5ucTJmWVZ3Z3FHN21NNU5mTkxrdkE3Zl8teEM5WUtiWlI4QWJtWUIzdW5RWklJSXNKUE0wek5fLTJPODdMMnhHUzhsU3NiX0V0WmIxNzJv?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX1Nqb3VfOUw2YWppSS1mZ0l3aHZLNzdyZjRTRTZmSFV2UG8zTGZ3eHVhaFBNb2p0aVNZVjZqbWpBMXZtRGVObGxKNjkyV0gtUHE1cXR4cGp0TE1uMENjaTVQazh0RUk3emJOcDFRbGZlQmJaSU5ucTJmWVZ3Z3FHN21NNU5mTkxrdkE3Zl8teEM5WUtiWlI4QWJtWUIzdW5RWklJSXNKUE0wek5fLTJPODdMMnhHUzhsU3NiX0V0WmIxNzJv?oc=5",
   "url_hash": "4c579c3df454f25efa3a05e79763eb8817c3a8b26b0064f044215bc33410606d",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "f686e02e27fe6fe39f24fbcce4c1aa5dc45111bd3d91930171352d6bdc2c159f",
+  "content_hash": "980a8993c243f4e7e0bb1d90dd8fad0d718099aa0d786cefb7720f3ebf2bca75",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "523e3d29-2bd6-5b70-a992-079bfc20398a",
   "first_seen_at": "2026-12-20T13:27:59.623Z",
   "last_seen_at": "2026-12-20T13:27:59.623Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T18:30:21.081Z",
   "created_at": "2026-12-20T13:27:59.623Z",
-  "updated_at": "2026-12-20T13:27:59.623Z"
+  "updated_at": "2026-12-20T18:30:21.081Z"
 }

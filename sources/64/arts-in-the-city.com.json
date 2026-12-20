@@ -1,0 +1,24 @@
+{
+  "id": "05806738-7dca-40fe-823f-477e95a98369",
+  "name": "Arts in the City",
+  "domain": "arts-in-the-city.com",
+  "base_url": "https://arts-in-the-city.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "8651f2c3-ab31-5726-9aad-180c8675c2ba"
+  },
+  "created_at": "2026-12-20T18:30:20.785Z",
+  "updated_at": "2026-12-20T18:30:20.785Z"
+}

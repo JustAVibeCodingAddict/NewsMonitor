@@ -1,7 +1,7 @@
 {
   "id": "f4fb03d2-b2f4-4260-bd13-52676656627a",
-  "title": "Saturday evening stabbing sends women to the hospital",
-  "title_normalized": "saturday evening stabbing sends women to the hospital",
+  "title": "Saturday evening stabbing sends woman to the hospital",
+  "title_normalized": "saturday evening stabbing sends woman to the hospital",
   "canonical_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY1dlanNsb1gtSXNDWEhlbWlSal9Kb3JVbXJoLUhzSTh5XzlxZm9kb0VGR1AxbXFIZTFNXzNEbkVMeVBZWlVFTDVPWlVVY0tCdlZ6Y3c4MVVFYXkzOEVhN196SThHZTE3OGE1VzJiMTBSLUdXNFVvMnVhdVR6c1duNUh1UUZMd2R2S1VpSmFiQUhTSXpISk5MLQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY1dlanNsb1gtSXNDWEhlbWlSal9Kb3JVbXJoLUhzSTh5XzlxZm9kb0VGR1AxbXFIZTFNXzNEbkVMeVBZWlVFTDVPWlVVY0tCdlZ6Y3c4MVVFYXkzOEVhN196SThHZTE3OGE1VzJiMTBSLUdXNFVvMnVhdVR6c1duNUh1UUZMd2R2S1VpSmFiQUhTSXpISk5MLQ?oc=5",
   "url_hash": "21b9dc0f3e41a495d39ca8bf112ef585ec9583a3348685aac4d648a7bfa496d1",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "16646040e4589b96f645679e2b0d91821d1be01a98315439091b08979554578d",
+  "content_hash": "b60821ff1d9fd3e9f61a588880b5dc132411c81d1854946efc5be0b70bd1cc36",
   "first_collector": "googleNews",
   "first_query_key": "sau-en",
   "first_run_id": "523e3d29-2bd6-5b70-a992-079bfc20398a",
   "first_seen_at": "2026-12-20T13:27:59.813Z",
   "last_seen_at": "2026-12-20T13:27:59.813Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T18:30:21.242Z",
   "created_at": "2026-12-20T13:27:59.813Z",
-  "updated_at": "2026-12-20T13:27:59.813Z"
+  "updated_at": "2026-12-20T18:30:21.242Z"
 }

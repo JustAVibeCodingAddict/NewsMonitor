@@ -1,0 +1,24 @@
+{
+  "id": "beec5d2f-44fe-4fa7-9348-a2f37d8c8726",
+  "name": "Andro-News",
+  "domain": "andro-news.com",
+  "base_url": "https://andro-news.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "8651f2c3-ab31-5726-9aad-180c8675c2ba"
+  },
+  "created_at": "2026-12-20T18:30:20.827Z",
+  "updated_at": "2026-12-20T18:30:20.827Z"
+}

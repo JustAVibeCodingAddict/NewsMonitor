@@ -1,0 +1,24 @@
+{
+  "id": "ee8dbc2f-0336-43e4-8eaf-67f91ea489cc",
+  "name": "Morris County NJ News | Daily Record",
+  "domain": "dailyrecord.com",
+  "base_url": "https://dailyrecord.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "des-en",
+    "run_id": "8651f2c3-ab31-5726-9aad-180c8675c2ba"
+  },
+  "created_at": "2026-12-20T18:30:20.876Z",
+  "updated_at": "2026-12-20T18:30:20.876Z"
+}

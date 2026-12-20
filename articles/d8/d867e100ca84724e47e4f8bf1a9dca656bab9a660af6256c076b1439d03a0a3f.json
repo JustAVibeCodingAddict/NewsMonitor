@@ -1,7 +1,7 @@
 {
   "id": "89a89783-60dd-4ee2-bf5e-a809c51e9c90",
-  "title": "Congress Gives Final Approval to Landmark College Sports Bill",
-  "title_normalized": "congress gives final approval to landmark college sports bill",
+  "title": "Congress Approves Landmark College Sports Bill, Sending It to Trump",
+  "title_normalized": "congress approves landmark college sports bill sending it to trump",
   "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNThCZF9DQlNvcm00cnVobW14bndfbE5sWFJYQV9ic3h2OXYyYzFTZHVqcTBJTkFtUk5DU2phX2dxd2lzeDJoY1J0VE9ORWw4VlA4VERvck5kNUVOa0EzMFVXbzFGSXE5b2FhMmdDUEp3a1N5Q3dmWTc5UGdUQXNXYUVVTldFQXJsWlFFNA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNThCZF9DQlNvcm00cnVobW14bndfbE5sWFJYQV9ic3h2OXYyYzFTZHVqcTBJTkFtUk5DU2phX2dxd2lzeDJoY1J0VE9ORWw4VlA4VERvck5kNUVOa0EzMFVXbzFGSXE5b2FhMmdDUEp3a1N5Q3dmWTc5UGdUQXNXYUVVTldFQXJsWlFFNA?oc=5",
   "url_hash": "d867e100ca84724e47e4f8bf1a9dca656bab9a660af6256c076b1439d03a0a3f",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "0a27e98a601224637152ec22b912ffae1eecd281aea699e9d9e1841fdfc8ae2e",
+  "content_hash": "dba91cac3839e5185de1c0d4ddc389160d1f95642c8294499b149514c4dc05a9",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "523e3d29-2bd6-5b70-a992-079bfc20398a",
   "first_seen_at": "2026-12-20T13:27:59.438Z",
   "last_seen_at": "2026-12-20T13:27:59.438Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T18:30:20.922Z",
   "created_at": "2026-12-20T13:27:59.438Z",
-  "updated_at": "2026-12-20T13:27:59.438Z"
+  "updated_at": "2026-12-20T18:30:20.922Z"
 }

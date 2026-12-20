@@ -1,7 +1,7 @@
 {
   "id": "b409cc59-f56a-4e0c-9d97-4af2a2da91bb",
-  "title": "French foreign minister Barrot visits Israel in bid to reset strained ties",
-  "title_normalized": "french foreign minister barrot visits israel in bid to reset strained ties",
+  "title": "French foreign minister confronts diplomatic differences on fence-mending visit to Israel",
+  "title_normalized": "french foreign minister confronts diplomatic differences on fence mending visit to israel",
   "canonical_url": "https://www.france24.com/en/middle-east/20261220-french-foreign-minister-barrot-visits-israel-in-bid-to-reset-strained-ties",
   "original_url": "https://www.france24.com/en/middle-east/20261220-french-foreign-minister-barrot-visits-israel-in-bid-to-reset-strained-ties",
   "url_hash": "4748cbf5cf55db9019e4c5eb402218546440f8974b2335eb4ce76ed38d563c9f",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "3f642550b6ca98af03842fa20303d0a7dc559e233c0474ab7542a5cffdf61a25",
+  "content_hash": "aaf780ca9d80cfce2f299e16a9c8f9ff0ce58b39d0175361cc51550a7284e5a5",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "523e3d29-2bd6-5b70-a992-079bfc20398a",
   "first_seen_at": "2026-12-20T13:28:00.180Z",
   "last_seen_at": "2026-12-20T13:28:00.180Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T18:30:21.530Z",
   "created_at": "2026-12-20T13:28:00.180Z",
-  "updated_at": "2026-12-20T13:28:00.180Z"
+  "updated_at": "2026-12-20T18:30:21.530Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "f6a30238-4ec0-4315-b34c-b1db6a8c8933",
-  "title": "How did a doctor banned from practicing medicine in Canada get board certified in Florida?",
-  "title_normalized": "how did a doctor banned from practicing medicine in canada get board certified in florida",
+  "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+  "title_normalized": "how did a doctor banned from practicing medicine in canada get licensed in florida",
   "canonical_url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
   "original_url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
   "url_hash": "5285a20104872dba38e2352ed63a3fa73658d29e1d3ee3f5651cea1ee00e469f",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "5f17e3c32b56fb98b253b889efd12801ee839c21bf65e8a05d2dce027f6d0611",
+  "content_hash": "218e90f9c834d7a5819e43f79dcc00870ba669d46f8209619326a1aad656adc7",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "523e3d29-2bd6-5b70-a992-079bfc20398a",
   "first_seen_at": "2026-12-20T13:28:00.151Z",
   "last_seen_at": "2026-12-20T13:28:00.151Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T18:30:21.506Z",
   "created_at": "2026-12-20T13:28:00.151Z",
-  "updated_at": "2026-12-20T13:28:00.151Z"
+  "updated_at": "2026-12-20T18:30:21.506Z"
 }

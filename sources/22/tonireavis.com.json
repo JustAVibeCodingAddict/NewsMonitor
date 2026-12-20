@@ -1,0 +1,24 @@
+{
+  "id": "b1c3aa60-ef9a-41ab-a7ec-5926ee0b8085",
+  "name": "~ Wandering in a Running World ~",
+  "domain": "tonireavis.com",
+  "base_url": "https://tonireavis.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "8651f2c3-ab31-5726-9aad-180c8675c2ba"
+  },
+  "created_at": "2026-12-20T18:30:20.777Z",
+  "updated_at": "2026-12-20T18:30:20.777Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "d90765e0-da87-496e-ac4d-6ad38126e865",
+  "name": "Landscape Management",
+  "domain": "landscapemanagement.net",
+  "base_url": "https://landscapemanagement.net/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-en",
+    "run_id": "8651f2c3-ab31-5726-9aad-180c8675c2ba"
+  },
+  "created_at": "2026-12-20T18:30:20.886Z",
+  "updated_at": "2026-12-20T18:30:20.886Z"
+}

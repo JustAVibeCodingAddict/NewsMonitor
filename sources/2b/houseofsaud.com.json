@@ -1,0 +1,24 @@
+{
+  "id": "93b449b5-dfd1-4fb7-b0cc-f394da182971",
+  "name": "houseofsaud.com",
+  "domain": "houseofsaud.com",
+  "base_url": "https://houseofsaud.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "8651f2c3-ab31-5726-9aad-180c8675c2ba"
+  },
+  "created_at": "2026-12-20T18:30:20.852Z",
+  "updated_at": "2026-12-20T18:30:20.852Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "fe63b9c0-3eef-4a74-a32d-4e9db0bf0807",
+  "name": "iAfrica.com",
+  "domain": "iafrica.com",
+  "base_url": "https://iafrica.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "8651f2c3-ab31-5726-9aad-180c8675c2ba"
+  },
+  "created_at": "2026-12-20T18:30:20.828Z",
+  "updated_at": "2026-12-20T18:30:20.828Z"
+}
