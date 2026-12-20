@@ -1,0 +1,24 @@
+{
+  "id": "e606618b-af3d-4004-b0ef-93842acc356f",
+  "name": "ClutchPoints",
+  "domain": "clutchpoints.com",
+  "base_url": "https://clutchpoints.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-en",
+    "run_id": "fd91cf0e-740e-5cf7-9909-5744ec17de39"
+  },
+  "created_at": "2026-12-20T22:29:45.943Z",
+  "updated_at": "2026-12-20T22:29:45.943Z"
+}

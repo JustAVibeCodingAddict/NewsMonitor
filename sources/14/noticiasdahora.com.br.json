@@ -1,0 +1,24 @@
+{
+  "id": "cf59a529-66ae-47fc-89a7-dd48b9c7f4e0",
+  "name": "NOTíCIAS DA HORA",
+  "domain": "noticiasdahora.com.br",
+  "base_url": "https://noticiasdahora.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "con-pt",
+    "run_id": "fd91cf0e-740e-5cf7-9909-5744ec17de39"
+  },
+  "created_at": "2026-12-20T22:29:45.842Z",
+  "updated_at": "2026-12-20T22:29:45.842Z"
+}

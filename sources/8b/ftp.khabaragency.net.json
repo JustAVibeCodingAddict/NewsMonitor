@@ -1,0 +1,24 @@
+{
+  "id": "a484d5c8-a821-44c6-adbf-bc5f61428d5a",
+  "name": "وكالة خبر للأنباء",
+  "domain": "ftp.khabaragency.net",
+  "base_url": "https://ftp.khabaragency.net/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "dir-en",
+    "run_id": "fd91cf0e-740e-5cf7-9909-5744ec17de39"
+  },
+  "created_at": "2026-12-20T22:29:45.959Z",
+  "updated_at": "2026-12-20T22:29:45.959Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "16523811-9902-41b1-888d-1c4c276d7817",
-  "title": "Trump says US report on election fraud and foreign interference submitted",
-  "title_normalized": "trump says us report on election fraud and foreign interference submitted",
+  "title": "Trump claims US report on election fraud and foreign interference submitted",
+  "title_normalized": "trump claims us report on election fraud and foreign interference submitted",
   "canonical_url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
   "original_url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
   "url_hash": "2fe98a4e7e338022229145ebb4793d99ecff73bbf9b7b2d989ca6dfe01f95832",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "578d85d805f35a7a450cf79e750ef05ba850284d3b6060424ead31db89fef549",
+  "content_hash": "6a1589998a08bba4488f12628452d685f50a4eb06e98b2d6a934ed355133d4ab",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "8651f2c3-ab31-5726-9aad-180c8675c2ba",
   "first_seen_at": "2026-12-20T18:30:21.506Z",
   "last_seen_at": "2026-12-20T18:30:21.506Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T22:29:46.593Z",
   "created_at": "2026-12-20T18:30:21.506Z",
-  "updated_at": "2026-12-20T18:30:21.506Z"
+  "updated_at": "2026-12-20T22:29:46.593Z"
 }

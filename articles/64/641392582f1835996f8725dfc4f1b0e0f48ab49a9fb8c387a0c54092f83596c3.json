@@ -1,7 +1,7 @@
 {
   "id": "012011c7-9cdf-4642-a4a7-8496ca58104b",
-  "title": "Some Labour peers push back on Burnham plan to scrap House of Lords",
-  "title_normalized": "some labour peers push back on burnham plan to scrap house of lords",
+  "title": "Labour peers push back on Burnham plan to scrap House of Lords",
+  "title_normalized": "labour peers push back on burnham plan to scrap house of lords",
   "canonical_url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords",
   "original_url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords",
   "url_hash": "641392582f1835996f8725dfc4f1b0e0f48ab49a9fb8c387a0c54092f83596c3",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "815ce160b8369b109b887c496d528b992c19e86fc8fcfb28dbfc051fc4c84724",
+  "content_hash": "2ea1f36a0ceea6189925b3f4d406c0a4c24fcfd35f457e97cae41ab463305eb9",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "8651f2c3-ab31-5726-9aad-180c8675c2ba",
   "first_seen_at": "2026-12-20T18:30:21.506Z",
   "last_seen_at": "2026-12-20T18:30:21.506Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T22:29:46.593Z",
   "created_at": "2026-12-20T18:30:21.506Z",
-  "updated_at": "2026-12-20T18:30:21.506Z"
+  "updated_at": "2026-12-20T22:29:46.593Z"
 }

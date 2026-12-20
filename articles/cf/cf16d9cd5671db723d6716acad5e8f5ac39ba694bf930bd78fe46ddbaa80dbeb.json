@@ -1,7 +1,7 @@
 {
   "id": "17a5e8f5-ec1d-4ec7-972c-3786ef06ad1c",
-  "title": "Trump says US report on election fraud and foreign interference submitted",
-  "title_normalized": "trump says us report on election fraud and foreign interference submitted",
+  "title": "Trump claims US report on election fraud and foreign interference submitted",
+  "title_normalized": "trump claims us report on election fraud and foreign interference submitted",
   "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbEZXQmdXTW43R1FrbG9VTlBHejlsZU9maldBS1F3alhRM0ItdVRQSEVWV19TbGYwbUxtY08ycjRheEZKeG5NakdTSkdrNHA3cnVyUTBudldkUFR1bkdJZ0RtMHdVcXZaQ2duTE1xM1FsVXppTlF5MHBRNkFINVJINzd4ZEI2WXlRUUstei0yd2llZw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbEZXQmdXTW43R1FrbG9VTlBHejlsZU9maldBS1F3alhRM0ItdVRQSEVWV19TbGYwbUxtY08ycjRheEZKeG5NakdTSkdrNHA3cnVyUTBudldkUFR1bkdJZ0RtMHdVcXZaQ2duTE1xM1FsVXppTlF5MHBRNkFINVJINzd4ZEI2WXlRUUstei0yd2llZw?oc=5",
   "url_hash": "cf16d9cd5671db723d6716acad5e8f5ac39ba694bf930bd78fe46ddbaa80dbeb",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "578d85d805f35a7a450cf79e750ef05ba850284d3b6060424ead31db89fef549",
+  "content_hash": "6a1589998a08bba4488f12628452d685f50a4eb06e98b2d6a934ed355133d4ab",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "8651f2c3-ab31-5726-9aad-180c8675c2ba",
   "first_seen_at": "2026-12-20T18:30:20.922Z",
   "last_seen_at": "2026-12-20T18:30:20.922Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T22:29:45.963Z",
   "created_at": "2026-12-20T18:30:20.922Z",
-  "updated_at": "2026-12-20T18:30:20.922Z"
+  "updated_at": "2026-12-20T22:29:45.963Z"
 }

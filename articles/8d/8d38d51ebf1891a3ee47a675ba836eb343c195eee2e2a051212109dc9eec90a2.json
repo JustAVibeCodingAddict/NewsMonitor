@@ -1,7 +1,7 @@
 {
   "id": "13364d4b-616c-4355-967e-291334f2e846",
-  "title": "KSHB 41 Weather | Warm, windy weather ahead of a mid-week storm",
-  "title_normalized": "kshb 41 weather warm windy weather ahead of a mid week storm",
+  "title": "Warm, windy weather ahead of a mid-week storm",
+  "title_normalized": "warm windy weather ahead of a mid week storm",
   "canonical_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNODdOWnpKTzFpbUJHVmRWeWhSZ2RIcE54akVhVHVTWGNUTmN5bGVrdml0bXhfOUl3cjloMUFsYTBzNmJhWnM2dXI4X3pXUzM1dGxpVU5uODBtRlVUdE5YcjF0STJLbDdwQUg1Zm1BTG9jc3RaaWJmU3EzakUtajF5V3ktX2FmNmhmSTBwOUNWa3d6NW8?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNODdOWnpKTzFpbUJHVmRWeWhSZ2RIcE54akVhVHVTWGNUTmN5bGVrdml0bXhfOUl3cjloMUFsYTBzNmJhWnM2dXI4X3pXUzM1dGxpVU5uODBtRlVUdE5YcjF0STJLbDdwQUg1Zm1BTG9jc3RaaWJmU3EzakUtajF5V3ktX2FmNmhmSTBwOUNWa3d6NW8?oc=5",
   "url_hash": "8d38d51ebf1891a3ee47a675ba836eb343c195eee2e2a051212109dc9eec90a2",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "7bc4c5ea7e4df5ba26c01440bca639c376500818511d9395c84eebb68890a4b7",
+  "content_hash": "c79b1a2a47da365344a737d7ace65dc4a9a5a51d1a96aa407444670cc54db1b2",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "8651f2c3-ab31-5726-9aad-180c8675c2ba",
   "first_seen_at": "2026-12-20T18:30:21.332Z",
   "last_seen_at": "2026-12-20T18:30:21.332Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T22:29:46.381Z",
   "created_at": "2026-12-20T18:30:21.332Z",
-  "updated_at": "2026-12-20T18:30:21.332Z"
+  "updated_at": "2026-12-20T22:29:46.381Z"
 }

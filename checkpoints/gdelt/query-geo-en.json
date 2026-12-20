@@ -1,14 +1,14 @@
 {
   "collector": "gdelt",
   "scope_key": "query:geo-en",
-  "last_attempt_at": "2026-12-19T17:41:49.610Z",
-  "last_success_at": "2026-12-09T14:57:25.800Z",
-  "last_item_published_at": null,
+  "last_attempt_at": "2026-12-20T22:28:34.701Z",
+  "last_success_at": "2026-12-20T22:28:34.701Z",
+  "last_item_published_at": "2026-12-20T17:45:00.000Z",
   "etag": null,
   "last_modified": null,
   "cursor": null,
-  "consecutive_failures": 4,
+  "consecutive_failures": 0,
   "next_eligible_at": null,
-  "last_error_code": "ERR_HTTP_429",
-  "updated_at": "2026-12-19T17:41:49.610Z"
+  "last_error_code": null,
+  "updated_at": "2026-12-20T22:28:34.701Z"
 }

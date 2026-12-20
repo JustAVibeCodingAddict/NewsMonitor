@@ -1,7 +1,7 @@
 {
   "id": "bd4d77c7-e57e-4eab-9d76-51adc50a6887",
-  "title": "Corpo em estado de decomposição é encontrado em plantação em Aracruz",
-  "title_normalized": "corpo em estado de decomposicao e encontrado em plantacao em aracruz",
+  "title": "Serviço de manutenção deixa trânsito lento na Terceira Ponte",
+  "title_normalized": "servico de manutencao deixa transito lento na terceira ponte",
   "canonical_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ucm51Y3BkZk81SXE5NFBpY1YwR092T0M4UzdFVVNpY05WZzJkRy1OTHNuZHlfd0xiVHowbWloYzd4MGQ2cG1v?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ucm51Y3BkZk81SXE5NFBpY1YwR092T0M4UzdFVVNpY05WZzJkRy1OTHNuZHlfd0xiVHowbWloYzd4MGQ2cG1v?oc=5",
   "url_hash": "1bb36129c8f3e6a7fc5835cfb90311f018dc549f06f34d8d050b0b6fec9f15f8",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "f108311ff67ab03ec9db54240944da87cd2dce0dbed7a7cb2d3e29b7c5d0f485",
+  "content_hash": "f2e6e745bbf89413cc4c70b83ae396b50441eedbc5e7546655491a69a2cb4ca2",
   "first_collector": "googleNews",
   "first_query_key": "des-pt",
   "first_run_id": "9acac6b9-9a7c-562e-b5fd-f9b42fc5b7b7",
   "first_seen_at": "2026-12-18T02:25:26.791Z",
   "last_seen_at": "2026-12-20T06:28:10.418Z",
   "seen_count": 3,
-  "revision_count": 2,
-  "content_changed_at": "2026-12-20T06:28:10.418Z",
+  "revision_count": 3,
+  "content_changed_at": "2026-12-20T22:29:46.381Z",
   "created_at": "2026-12-18T02:25:26.791Z",
-  "updated_at": "2026-12-20T06:28:10.418Z"
+  "updated_at": "2026-12-20T22:29:46.381Z"
 }
