@@ -1,7 +1,7 @@
 {
   "id": "bcb3e430-d232-4f44-91f8-8e9e1fa3b82c",
-  "title": "UPDATE: Coastal flood advisory for San Diego County Coastal Areas from Saturday to Tuesday",
-  "title_normalized": "update coastal flood advisory for san diego county coastal areas from saturday to tuesday",
+  "title": "UPDATE: Coastal flood advisory active for San Diego County Coastal Areas",
+  "title_normalized": "update coastal flood advisory active for san diego county coastal areas",
   "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SeHdBMVBKSEFmcHl1dk9pS2NaWFVVVWdHalhEMlpSbk5QY21WbC1lUzNfX2xZT1hFV0NxYzM3ODU3N0phTFg1LUVzT3d3V2VwSE1rR29qUjA5S2hUTVpPMzJuYmtRVUk1YmdnZjE3NA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SeHdBMVBKSEFmcHl1dk9pS2NaWFVVVWdHalhEMlpSbk5QY21WbC1lUzNfX2xZT1hFV0NxYzM3ODU3N0phTFg1LUVzT3d3V2VwSE1rR29qUjA5S2hUTVpPMzJuYmtRVUk1YmdnZjE3NA?oc=5",
   "url_hash": "9215f844b24aa32e6c2cef93b2d33fb3fe2d12ef972f34696f8b7c0442bcb5bf",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "3b46b7c4e49e815977ae44bf66c5559f2e2ab55c006a5bc06410f813fddb0eaf",
+  "content_hash": "554d32a05f90184ef530110972d5f786c9f6a2c28c138675b6dd0029693a2642",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "017ac958-4857-5efe-9f96-8bc030c81558",
   "first_seen_at": "2026-12-19T06:20:07.707Z",
-  "last_seen_at": "2026-12-19T06:20:07.707Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-20T06:28:10.499Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T06:28:10.499Z",
   "created_at": "2026-12-19T06:20:07.707Z",
-  "updated_at": "2026-12-19T06:20:07.707Z"
+  "updated_at": "2026-12-20T06:28:10.499Z"
 }

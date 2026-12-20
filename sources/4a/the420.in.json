@@ -1,0 +1,24 @@
+{
+  "id": "9a5652e6-2595-42ad-99bc-d2b2091dc143",
+  "name": "The 420.in",
+  "domain": "the420.in",
+  "base_url": "https://the420.in/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "71bb9132-b0f3-5cc5-9076-795e9e30f2ed"
+  },
+  "created_at": "2026-12-20T06:28:09.919Z",
+  "updated_at": "2026-12-20T06:28:09.919Z"
+}

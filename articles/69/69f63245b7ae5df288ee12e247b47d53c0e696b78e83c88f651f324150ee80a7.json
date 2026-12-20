@@ -1,7 +1,7 @@
 {
   "id": "4dc16ed4-9d8e-4f12-b7b4-2dbe94973c23",
-  "title": "Police officers injured as Israel anti-government protests turn violent",
-  "title_normalized": "police officers injured as israel anti government protests turn violent",
+  "title": "Dozens injured as Israel anti-government protests turn violent",
+  "title_normalized": "dozens injured as israel anti government protests turn violent",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
   "original_url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
   "url_hash": "69f63245b7ae5df288ee12e247b47d53c0e696b78e83c88f651f324150ee80a7",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "b97bc7d3998a9a38c2f9c1b75ad68b76a2be92034b64ff3a02091d76dad7a879",
+  "content_hash": "d2816fd6520640dfd5eb30b8928b19a23fa4bbe3e1a2a4c393c945f4ebca6616",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "ccb527f2-a8b7-59b2-87fb-0de0a48392f9",
   "first_seen_at": "2026-12-20T01:03:43.186Z",
   "last_seen_at": "2026-12-20T01:03:43.186Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T06:28:10.714Z",
   "created_at": "2026-12-20T01:03:43.186Z",
-  "updated_at": "2026-12-20T01:03:43.186Z"
+  "updated_at": "2026-12-20T06:28:10.714Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "9f434748-a97e-4130-b781-20df4d6f2078",
-  "title": "Bank of Korea Relocation Plan Draws BIS Warning on Central Bank Independence",
-  "title_normalized": "bank of korea relocation plan draws bis warning on central bank independence",
+  "title": "Bank of Korea Relocation Plan Draws BIS Warning on Independence",
+  "title_normalized": "bank of korea relocation plan draws bis warning on independence",
   "canonical_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTJQZUFfM3NURWJORi1QalAwUXpKUkZ6M1dkM3FveUE0NElLRFBFNUZ0b3BiQk9HaGR3bEtGcU03VnZ5X3hmSEtDLWJLSDdnVE9EbF9PZDhPNGtRU3Jzek9CeGtWaFNLME52aXdPaWdTaDRDZVEwMmJoWkNUNWJaVUtPbmRweUtvUGJRTjl3?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTJQZUFfM3NURWJORi1QalAwUXpKUkZ6M1dkM3FveUE0NElLRFBFNUZ0b3BiQk9HaGR3bEtGcU03VnZ5X3hmSEtDLWJLSDdnVE9EbF9PZDhPNGtRU3Jzek9CeGtWaFNLME52aXdPaWdTaDRDZVEwMmJoWkNUNWJaVUtPbmRweUtvUGJRTjl3?oc=5",
   "url_hash": "e5efbf0db9aa3cabb5789e65cb5d01e8f11e95d7a31b102c5ee5b5fb138f4ae9",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "bfe8e4bdca9e64ea32516ca60d01d898d029cd9929cb63609c47e10446c3ae20",
+  "content_hash": "48a01436ec861c7b87fbb0fdbb75261cc805f59b02f92af309602bce31ed9940",
   "first_collector": "googleNews",
   "first_query_key": "eco-en",
   "first_run_id": "ccb527f2-a8b7-59b2-87fb-0de0a48392f9",
   "first_seen_at": "2026-12-20T01:03:42.332Z",
   "last_seen_at": "2026-12-20T01:03:42.332Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T06:28:10.098Z",
   "created_at": "2026-12-20T01:03:42.332Z",
-  "updated_at": "2026-12-20T01:03:42.332Z"
+  "updated_at": "2026-12-20T06:28:10.098Z"
 }

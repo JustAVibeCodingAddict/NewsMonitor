@@ -1,0 +1,24 @@
+{
+  "id": "99cf6964-1c36-4b50-af23-3f5d574406f3",
+  "name": "Rota 51",
+  "domain": "rota51.com",
+  "base_url": "https://rota51.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-pt",
+    "run_id": "71bb9132-b0f3-5cc5-9076-795e9e30f2ed"
+  },
+  "created_at": "2026-12-20T06:28:09.949Z",
+  "updated_at": "2026-12-20T06:28:09.949Z"
+}

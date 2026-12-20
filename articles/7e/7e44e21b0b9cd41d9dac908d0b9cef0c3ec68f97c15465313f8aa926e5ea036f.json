@@ -1,7 +1,7 @@
 {
   "id": "0e4b3f0f-aba3-4ab1-bca8-52241562faa9",
-  "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
-  "title_normalized": "us strike on alleged drug vessel in pacific ocean leaves three survivors",
+  "title": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
+  "title_normalized": "us strikes on alleged drug boats kill four people in caribbean while three survive in pacific",
   "canonical_url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
   "original_url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
   "url_hash": "7e44e21b0b9cd41d9dac908d0b9cef0c3ec68f97c15465313f8aa926e5ea036f",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "673196daa7c2e2c3b8a12097bbbc775fe808b973a24c739102529b16e93d894c",
+  "content_hash": "edde518ffb3e92208e523bce7d960e8c41f591ceefbe930aa6757a41cadc5e72",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "ccb527f2-a8b7-59b2-87fb-0de0a48392f9",
   "first_seen_at": "2026-12-20T01:03:43.186Z",
   "last_seen_at": "2026-12-20T01:03:43.186Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T06:28:10.714Z",
   "created_at": "2026-12-20T01:03:43.186Z",
-  "updated_at": "2026-12-20T01:03:43.186Z"
+  "updated_at": "2026-12-20T06:28:10.714Z"
 }
