@@ -1,0 +1,24 @@
+{
+  "id": "590e90ee-4c02-4a0b-bc98-dd9db4b3f016",
+  "name": "Alton Telegraph",
+  "domain": "thetelegraph.com",
+  "base_url": "https://thetelegraph.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "ccb527f2-a8b7-59b2-87fb-0de0a48392f9"
+  },
+  "created_at": "2026-12-20T01:03:42.136Z",
+  "updated_at": "2026-12-20T01:03:42.136Z"
+}

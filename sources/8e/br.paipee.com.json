@@ -1,0 +1,24 @@
+{
+  "id": "2f07beaa-913a-4c3f-842e-53ac057b296e",
+  "name": "PAIPEE -",
+  "domain": "br.paipee.com",
+  "base_url": "https://br.paipee.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-pt",
+    "run_id": "ccb527f2-a8b7-59b2-87fb-0de0a48392f9"
+  },
+  "created_at": "2026-12-20T01:03:42.191Z",
+  "updated_at": "2026-12-20T01:03:42.191Z"
+}

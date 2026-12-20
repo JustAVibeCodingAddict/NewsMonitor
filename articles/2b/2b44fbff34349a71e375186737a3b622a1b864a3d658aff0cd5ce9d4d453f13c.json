@@ -1,7 +1,7 @@
 {
   "id": "5301588a-8d3a-459d-a10d-9de142a4ecf9",
-  "title": "Criança morre em hospital após ser atacada por cachorro em Timon",
-  "title_normalized": "crianca morre em hospital apos ser atacada por cachorro em timon",
+  "title": "Criança de 1 ano morre em hospital após ser atacada por cachorro em Timon",
+  "title_normalized": "crianca de 1 ano morre em hospital apos ser atacada por cachorro em timon",
   "canonical_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX3lubzQ4Qm1DTWZxdERXYXlCSWNOc2dmTFNGNERqRDFMVUNwdmNtYjRweXJWS0JBQm5mb0lKcjNzeVhid0hHZFFMZ1Y2LUktY1FtMFRtbHJnUEcwQnh6Qzh2ZTNKR1dEaEQ1YUJ1Sm9KVTE2Q21oV1N3S2ZINkhBSE1PNjRhVUhJb1laVkljTDctNl9OdkFV?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX3lubzQ4Qm1DTWZxdERXYXlCSWNOc2dmTFNGNERqRDFMVUNwdmNtYjRweXJWS0JBQm5mb0lKcjNzeVhid0hHZFFMZ1Y2LUktY1FtMFRtbHJnUEcwQnh6Qzh2ZTNKR1dEaEQ1YUJ1Sm9KVTE2Q21oV1N3S2ZINkhBSE1PNjRhVUhJb1laVkljTDctNl9OdkFV?oc=5",
   "url_hash": "2b44fbff34349a71e375186737a3b622a1b864a3d658aff0cd5ce9d4d453f13c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "128b19db4c84ff94ae9506b4187783c44a630b4b77205673acaed91d099a444f",
+  "content_hash": "93294d0ad227297b244a48606108929042e7e1a1476e4cbe06a1d0f2c93a8d94",
   "first_collector": "googleNews",
   "first_query_key": "sau-pt",
   "first_run_id": "636755e2-3551-5331-acc6-8390374e7959",
   "first_seen_at": "2026-12-19T21:26:30.966Z",
-  "last_seen_at": "2026-12-19T21:26:30.966Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-20T01:03:42.798Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T01:03:42.798Z",
   "created_at": "2026-12-19T21:26:30.966Z",
-  "updated_at": "2026-12-19T21:26:30.966Z"
+  "updated_at": "2026-12-20T01:03:42.798Z"
 }

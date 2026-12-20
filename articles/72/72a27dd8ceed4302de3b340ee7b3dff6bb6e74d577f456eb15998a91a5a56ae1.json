@@ -1,7 +1,7 @@
 {
   "id": "7a414ac7-3a77-43a2-ba15-3d3287eeb26a",
-  "title": "‘Security concern’ causes healthcare technology outage across NC, US",
-  "title_normalized": "security concern causes healthcare technology outage across nc us",
+  "title": "‘Security concern’ causes healthcare technology outage across US",
+  "title_normalized": "security concern causes healthcare technology outage across us",
   "canonical_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HSy13Ml9WMmF5MzBhYTVxUHVYaGpDSFRhblBBWFlsdXd6czk4eDRPSThmMGZiN0o5Wnl0Z2YtRzhjbHk5XzhKR0JteDdVTWZBR0E4STlBekZRT0twM0FoM0xvY3EycTctTDFaMW96UHlxZ9IBckFVX3lxTE9rdF94N2JLanl4ME93RTgwX2tRdWlwWjctd0NtNUdVaGgzdVN1dzhock9ZNGxSSWxkOGRhQk9XQUxWZHhhLUlvNzM4MFlzUVhyemstRTh3SEdzd1VlN0VkV2JxcnFwYXNlR3VkTFVVTUdYQQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HSy13Ml9WMmF5MzBhYTVxUHVYaGpDSFRhblBBWFlsdXd6czk4eDRPSThmMGZiN0o5Wnl0Z2YtRzhjbHk5XzhKR0JteDdVTWZBR0E4STlBekZRT0twM0FoM0xvY3EycTctTDFaMW96UHlxZ9IBckFVX3lxTE9rdF94N2JLanl4ME93RTgwX2tRdWlwWjctd0NtNUdVaGgzdVN1dzhock9ZNGxSSWxkOGRhQk9XQUxWZHhhLUlvNzM4MFlzUVhyemstRTh3SEdzd1VlN0VkV2JxcnFwYXNlR3VkTFVVTUdYQQ?oc=5",
   "url_hash": "72a27dd8ceed4302de3b340ee7b3dff6bb6e74d577f456eb15998a91a5a56ae1",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "423e522bb4ba5eb789087b034e430dc4edb85c852a149489f4f7bbad7c020751",
+  "content_hash": "52f45b3181ed485a97294db088929d8d0d928d1f2a88cf5480d3791af973efa7",
   "first_collector": "googleNews",
   "first_query_key": "tec-en",
   "first_run_id": "636755e2-3551-5331-acc6-8390374e7959",
   "first_seen_at": "2026-12-19T21:26:30.843Z",
-  "last_seen_at": "2026-12-19T21:26:30.843Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-20T01:03:42.612Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T01:03:42.612Z",
   "created_at": "2026-12-19T21:26:30.843Z",
-  "updated_at": "2026-12-19T21:26:30.843Z"
+  "updated_at": "2026-12-20T01:03:42.612Z"
 }

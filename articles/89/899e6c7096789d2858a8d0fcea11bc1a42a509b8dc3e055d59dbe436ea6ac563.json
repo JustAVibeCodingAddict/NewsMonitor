@@ -1,7 +1,7 @@
 {
   "id": "5a934e35-43b0-40ee-8d89-a7cc9726f763",
-  "title": "Defesa Civil de BH emite alerta de chuvas intensas neste sábado",
-  "title_normalized": "defesa civil de bh emite alerta de chuvas intensas neste sabado",
+  "title": "Forte chuva na Grande BH derruba árvores, faz poste atingir ônibus, causa falta de energia e alaga vias",
+  "title_normalized": "forte chuva na grande bh derruba arvores faz poste atingir onibus causa falta de energia e alaga vias",
   "canonical_url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/19/defesa-civil-de-bh-emite-alerta-de-chuvas-intensas-neste-sabado.ghtml",
   "original_url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/19/defesa-civil-de-bh-emite-alerta-de-chuvas-intensas-neste-sabado.ghtml",
   "url_hash": "899e6c7096789d2858a8d0fcea11bc1a42a509b8dc3e055d59dbe436ea6ac563",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "4a1172328e7d62943c85d508f98c02569e659cf700724d43f62a4edb35ae6174",
+  "content_hash": "be2c55e2daad169f1865ca8ab27a698866cfa46542b19d48c860ea1d2f6d1438",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "636755e2-3551-5331-acc6-8390374e7959",
   "first_seen_at": "2026-12-19T21:26:31.266Z",
-  "last_seen_at": "2026-12-19T21:26:31.266Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-20T01:03:43.271Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T01:03:43.271Z",
   "created_at": "2026-12-19T21:26:31.266Z",
-  "updated_at": "2026-12-19T21:26:31.266Z"
+  "updated_at": "2026-12-20T01:03:43.271Z"
 }

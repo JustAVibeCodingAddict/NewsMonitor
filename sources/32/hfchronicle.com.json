@@ -1,0 +1,24 @@
+{
+  "id": "4e6c5f43-2e5f-4171-8e39-555a17b455b0",
+  "name": "HF Chronicle",
+  "domain": "hfchronicle.com",
+  "base_url": "https://hfchronicle.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "ccb527f2-a8b7-59b2-87fb-0de0a48392f9"
+  },
+  "created_at": "2026-12-20T01:03:42.153Z",
+  "updated_at": "2026-12-20T01:03:42.153Z"
+}

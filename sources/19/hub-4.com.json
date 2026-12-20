@@ -1,0 +1,24 @@
+{
+  "id": "ee852107-75cb-45db-9a93-487530effa35",
+  "name": "HUB-4.COM",
+  "domain": "hub-4.com",
+  "base_url": "https://hub-4.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-en",
+    "run_id": "ccb527f2-a8b7-59b2-87fb-0de0a48392f9"
+  },
+  "created_at": "2026-12-20T01:03:42.044Z",
+  "updated_at": "2026-12-20T01:03:42.044Z"
+}

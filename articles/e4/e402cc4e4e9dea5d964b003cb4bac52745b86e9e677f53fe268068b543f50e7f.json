@@ -1,7 +1,7 @@
 {
   "id": "0946b09b-748f-4b29-90b1-da007e989c64",
-  "title": "CTEx realiza testes no o novo robô militar da PlasmaHub, o PUMA",
-  "title_normalized": "ctex realiza testes no o novo robo militar da plasmahub o puma",
+  "title": "CTEx testa o novo robô militar da PlasmaHub, o PUMA",
+  "title_normalized": "ctex testa o novo robo militar da plasmahub o puma",
   "canonical_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWG5ld1hxMEZYak5LbFl2bEtrWmpVRWlSU3RXZFljRlBhRmVwYVl5MXlPOU8tci0zczdaMlFzSkpPNXBnTlV5S3FUOVVKanJTc2tfd0dRVVZJQmdaYVJmUV9sU2RGTjVHOTQ1ejFjbUUzN3dVWkRfUWE0bEFYbWNWbVpBcU96eFBScXpWMDNIZmNLMFZ4?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWG5ld1hxMEZYak5LbFl2bEtrWmpVRWlSU3RXZFljRlBhRmVwYVl5MXlPOU8tci0zczdaMlFzSkpPNXBnTlV5S3FUOVVKanJTc2tfd0dRVVZJQmdaYVJmUV9sU2RGTjVHOTQ1ejFjbUUzN3dVWkRfUWE0bEFYbWNWbVpBcU96eFBScXpWMDNIZmNLMFZ4?oc=5",
   "url_hash": "e402cc4e4e9dea5d964b003cb4bac52745b86e9e677f53fe268068b543f50e7f",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "e1f61620c07bc447ccbf3516df55a63ebcb3e7292a6d8e13ba947366ba1628f9",
+  "content_hash": "f78ccc289d8c680bddba625d1beb96f8122486186c13efcd5164bd667da2c644",
   "first_collector": "googleNews",
   "first_query_key": "con-pt",
   "first_run_id": "636755e2-3551-5331-acc6-8390374e7959",
   "first_seen_at": "2026-12-19T21:26:30.703Z",
-  "last_seen_at": "2026-12-19T21:26:30.703Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-20T01:03:42.428Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T01:03:42.428Z",
   "created_at": "2026-12-19T21:26:30.703Z",
-  "updated_at": "2026-12-19T21:26:30.703Z"
+  "updated_at": "2026-12-20T01:03:42.428Z"
 }

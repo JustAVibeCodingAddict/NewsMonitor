@@ -1,7 +1,7 @@
 {
   "id": "46a3d73a-4da3-4a14-96aa-743c30002b06",
-  "title": "Governo fecha acordo para adiar por 2 meses nova etapa da reforma tributária",
-  "title_normalized": "governo fecha acordo para adiar por 2 meses nova etapa da reforma tributaria",
+  "title": "Governo fecha acordo para adiar por 2 meses começo da reforma tributária",
+  "title_normalized": "governo fecha acordo para adiar por 2 meses comeco da reforma tributaria",
   "canonical_url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-vai-pedir-ao-stf-adiamento-por-2-meses-de-nova-etapa-da-reforma-tributaria.shtml",
   "original_url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-vai-pedir-ao-stf-adiamento-por-2-meses-de-nova-etapa-da-reforma-tributaria.shtml",
   "url_hash": "3dbf05ba333a54800f4e3b32bd22872b5e01350d24831e3052161ed7ab3b716d",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "f86dd61f112427d96b94dfefd3e9553e8051be2426b55af0a89f0114810bca64",
+  "content_hash": "797a09580a3981402798446cf66c31fba694d7fbc6bc0940963c8387893c8c55",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "636755e2-3551-5331-acc6-8390374e7959",
   "first_seen_at": "2026-12-19T21:26:31.266Z",
-  "last_seen_at": "2026-12-19T21:26:31.266Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-20T01:03:43.186Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T01:03:43.186Z",
   "created_at": "2026-12-19T21:26:31.266Z",
-  "updated_at": "2026-12-19T21:26:31.266Z"
+  "updated_at": "2026-12-20T01:03:43.186Z"
 }

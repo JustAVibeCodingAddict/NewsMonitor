@@ -1,7 +1,7 @@
 {
   "id": "0c5e0509-2bfb-48fc-8454-dfc3f0e2ac58",
-  "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
-  "title_normalized": "tasmania s ancient pines reveal 2 000 years of summer temperatures and a dramatic recent rise",
+  "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+  "title_normalized": "how far back in time do you have to go to find an australia as hot as 2026 ancient trees offer clues",
   "canonical_url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
   "original_url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
   "url_hash": "99d48993b037e6ce21e88dec5fdac689c499021685d497f181092039dbc463bf",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "ab83545972bd6dae0e03db9d56aaf155af3a32e08551cb0c33f3726fda2d337a",
+  "content_hash": "4109afebf9eaefa14145746760d33e1bcd87d2f13bf9a9ac2060f33e3fa8c3d8",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "636755e2-3551-5331-acc6-8390374e7959",
   "first_seen_at": "2026-12-19T21:26:31.243Z",
-  "last_seen_at": "2026-12-19T21:26:31.243Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-20T01:03:43.186Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T01:03:43.186Z",
   "created_at": "2026-12-19T21:26:31.243Z",
-  "updated_at": "2026-12-19T21:26:31.243Z"
+  "updated_at": "2026-12-20T01:03:43.186Z"
 }
