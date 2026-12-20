@@ -1,7 +1,7 @@
 {
   "id": "89e366e9-0a64-444b-9d30-10753d214608",
-  "title": "NASA relata teste de fótons entre avião e solo",
-  "title_normalized": "nasa relata teste de fotons entre aviao e solo",
+  "title": "NASA relata envio de fótons entre avião e estação em terra",
+  "title_normalized": "nasa relata envio de fotons entre aviao e estacao em terra",
   "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVUpxMVBSalYwTW5rREg4T3NMU3laVlh6ejI1d0xibXJIeFptbkFCMFFBZGp4VG1sZlN2SUlwVHRRRmsxUHBXMkxEYi16aTFUcFh4WEh5QmhQSEhIVGZJOEZFUVRWeGZ5SHI2UkRzckl2cnBvMnpVZndMeTJqZlRlQ21HYm03N3hRMFVRRQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVUpxMVBSalYwTW5rREg4T3NMU3laVlh6ejI1d0xibXJIeFptbkFCMFFBZGp4VG1sZlN2SUlwVHRRRmsxUHBXMkxEYi16aTFUcFh4WEh5QmhQSEhIVGZJOEZFUVRWeGZ5SHI2UkRzckl2cnBvMnpVZndMeTJqZlRlQ21HYm03N3hRMFVRRQ?oc=5",
   "url_hash": "5781998f8d539b4cc3bf844a237e8bc1e59fe0ff4a81880daeafb0cbf01f03a2",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "cbed2140e83c6bbcc0b7e07a9543aea2f735d034be3e748fa1946288c18c2ba3",
+  "content_hash": "54cfc7088e6e9d390e7baedc18809b48ed0df77d7cf1c890b1db83dc87529c91",
   "first_collector": "googleNews",
   "first_query_key": "cie-pt",
   "first_run_id": "71bb9132-b0f3-5cc5-9076-795e9e30f2ed",
   "first_seen_at": "2026-12-20T06:28:10.499Z",
   "last_seen_at": "2026-12-20T06:28:10.499Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T13:27:59.988Z",
   "created_at": "2026-12-20T06:28:10.499Z",
-  "updated_at": "2026-12-20T06:28:10.499Z"
+  "updated_at": "2026-12-20T13:27:59.988Z"
 }

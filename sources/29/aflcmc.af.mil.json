@@ -1,0 +1,24 @@
+{
+  "id": "0fd4f2ca-b160-4a60-a268-82cba9bae055",
+  "name": "Department of the Air Force (.mil)",
+  "domain": "aflcmc.af.mil",
+  "base_url": "https://aflcmc.af.mil/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "523e3d29-2bd6-5b70-a992-079bfc20398a"
+  },
+  "created_at": "2026-12-20T13:27:59.377Z",
+  "updated_at": "2026-12-20T13:27:59.377Z"
+}

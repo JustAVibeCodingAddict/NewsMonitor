@@ -1,7 +1,7 @@
 {
   "id": "a42694bd-69ff-4c89-8c31-8b90c2218e3c",
-  "title": "New Wildfire Reported in Los Angeles County, Cause Unknown",
-  "title_normalized": "new wildfire reported in los angeles county cause unknown",
+  "title": "New Wildfire Ignites in Los Angeles County, Cause Still a Mystery",
+  "title_normalized": "new wildfire ignites in los angeles county cause still a mystery",
   "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT05XbnU2V2dUWHoxdV9CazNkdEJfUTBDemxZa2JYOHdTcGN3WmwwZzFocW1seFRzLXM3YmQ4MnFNZUR1ZDJvMDd0YktleEJydFNETVhmdDJlblIyTGU2OVp5TDJyZXcwNjUwR0JTZ0FUUG9WMmMwcVRHMGhabldYc2JoMFgzYnpWLWswcHpKSDJ4SDBSVGJ1SmxR?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT05XbnU2V2dUWHoxdV9CazNkdEJfUTBDemxZa2JYOHdTcGN3WmwwZzFocW1seFRzLXM3YmQ4MnFNZUR1ZDJvMDd0YktleEJydFNETVhmdDJlblIyTGU2OVp5TDJyZXcwNjUwR0JTZ0FUUG9WMmMwcVRHMGhabldYc2JoMFgzYnpWLWswcHpKSDJ4SDBSVGJ1SmxR?oc=5",
   "url_hash": "4bd39ce4d105110f08d52be216a6d9796a828384b3e3e2533b7e8d147a428b93",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "b1f403e3770b05e041f9b98595f32e22404c818057fb524586a96bab500fd291",
+  "content_hash": "eb6a198a4c6dba9d863e6438a08ee854f7ebb59be9749eeff83ff5a5fcb496a4",
   "first_collector": "googleNews",
   "first_query_key": "amb-en",
   "first_run_id": "636755e2-3551-5331-acc6-8390374e7959",
   "first_seen_at": "2026-12-19T21:26:31.029Z",
   "last_seen_at": "2026-12-20T01:03:42.874Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T13:27:59.860Z",
   "created_at": "2026-12-19T21:26:31.029Z",
-  "updated_at": "2026-12-20T01:03:42.874Z"
+  "updated_at": "2026-12-20T13:27:59.860Z"
 }

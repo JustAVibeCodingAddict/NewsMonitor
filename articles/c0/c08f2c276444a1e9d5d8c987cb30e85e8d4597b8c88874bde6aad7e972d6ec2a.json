@@ -1,7 +1,7 @@
 {
   "id": "7d769d1c-468e-46a2-ba75-ba7cf026a651",
-  "title": "Jordan executes three men over deadly church attack, state media says",
-  "title_normalized": "jordan executes three men over deadly church attack state media says",
+  "title": "Jordan executes three men over deadly church attack",
+  "title_normalized": "jordan executes three men over deadly church attack",
   "canonical_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
   "url_hash": "c08f2c276444a1e9d5d8c987cb30e85e8d4597b8c88874bde6aad7e972d6ec2a",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "8daa5bbee1cf72c6d2d22e9e75ff15d1ee63e8e2d4573e12bbe4d7f3f5109583",
+  "content_hash": "0d222180793b23e7b331bb638c8b97a0cffe640eba0b5fffc25b2f82cbb6597d",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "ccb527f2-a8b7-59b2-87fb-0de0a48392f9",
   "first_seen_at": "2026-12-20T01:03:42.525Z",
   "last_seen_at": "2026-12-20T01:03:42.525Z",
   "seen_count": 1,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-20T06:28:10.168Z",
+  "revision_count": 2,
+  "content_changed_at": "2026-12-20T13:27:59.623Z",
   "created_at": "2026-12-20T01:03:42.525Z",
-  "updated_at": "2026-12-20T06:28:10.168Z"
+  "updated_at": "2026-12-20T13:27:59.623Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "0b12527a-21a0-4e8d-889a-03027be97f89",
-  "title": "Multiple Storms Are Expected Across the Northwest Over Christmas Week",
-  "title_normalized": "multiple storms are expected across the northwest over christmas week",
+  "title": "Multiple Storms Expected Across the Washington, Oregon and California Over Christmas Week",
+  "title_normalized": "multiple storms expected across the washington oregon and california over christmas week",
   "canonical_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTkV2WkRXNFlvRXdzLXdzSGgtS2dhZ2FqOElSTFdsb3NKQXBmNm1hdXFuWE5CZi1paldKcmc2MGg4X3VadjJtcDJHbXl4VXNEMjN4eDJJd2dacVpCdHY1R0xOVnpEeURjbi10WUZkSmZSWWZvXzVBUnppZXRpWWNKSW1vMkM0Y05WQmU4UU9Kd1l3Q2N1aEg4b0puWm1FMTlzdERPdlhB?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTkV2WkRXNFlvRXdzLXdzSGgtS2dhZ2FqOElSTFdsb3NKQXBmNm1hdXFuWE5CZi1paldKcmc2MGg4X3VadjJtcDJHbXl4VXNEMjN4eDJJd2dacVpCdHY1R0xOVnpEeURjbi10WUZkSmZSWWZvXzVBUnppZXRpWWNKSW1vMkM0Y05WQmU4UU9Kd1l3Q2N1aEg4b0puWm1FMTlzdERPdlhB?oc=5",
   "url_hash": "a99d179bf6e1d1174df49a7cc0173fc127f1050f3a69a6a3301f3d1f1df992c8",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "d51d76f95a79e4eb72aafd69e8ce7d3c18ffd127d75f19738c252e3bd1c92182",
+  "content_hash": "fcade04735ad0ea1773d9c0d454e0bb8a4e39e8e6406e7f3030d2d36eb87b00d",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "ccb527f2-a8b7-59b2-87fb-0de0a48392f9",
   "first_seen_at": "2026-12-20T01:03:42.964Z",
   "last_seen_at": "2026-12-20T01:03:42.964Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T13:27:59.942Z",
   "created_at": "2026-12-20T01:03:42.964Z",
-  "updated_at": "2026-12-20T01:03:42.964Z"
+  "updated_at": "2026-12-20T13:27:59.942Z"
 }

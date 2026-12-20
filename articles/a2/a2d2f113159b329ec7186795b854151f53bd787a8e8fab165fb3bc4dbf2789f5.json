@@ -1,7 +1,7 @@
 {
   "id": "759b8707-3eda-4307-8263-78076b988218",
-  "title": "Departamento de Segurança Nacional da Austrália é alvo de ataque cibernético em meio a onda de incidentes",
-  "title_normalized": "departamento de seguranca nacional da australia e alvo de ataque cibernetico em meio a onda de incidentes",
+  "title": "Departamento de segurança interna da Austrália é alvo de ataque cibernético",
+  "title_normalized": "departamento de seguranca interna da australia e alvo de ataque cibernetico",
   "canonical_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWnkxN0xHVTNLUHJURHBHMWhtUWVLNlMyT3lLdElObVJnUlZNbWdKd1V5bVVtRzFlQ1laZmtHN2dLZjhaZTZZNnJKZUdPOEZpd090YmlDWDBManItMWl0QTl1endkak1vampsSWhZdnJreUJRcnRVRmUtLU9USm1zU3FCdlJBVkxfcGxhRk45ekVGdXhTUUFSOGZKN19sUWJyUS1nY1lxY1BtUEY2SjN6dHBvdVZSenJWODQyMGdYbmZwbThG?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWnkxN0xHVTNLUHJURHBHMWhtUWVLNlMyT3lLdElObVJnUlZNbWdKd1V5bVVtRzFlQ1laZmtHN2dLZjhaZTZZNnJKZUdPOEZpd090YmlDWDBManItMWl0QTl1endkak1vampsSWhZdnJreUJRcnRVRmUtLU9USm1zU3FCdlJBVkxfcGxhRk45ekVGdXhTUUFSOGZKN19sUWJyUS1nY1lxY1BtUEY2SjN6dHBvdVZSenJWODQyMGdYbmZwbThG?oc=5",
   "url_hash": "a2d2f113159b329ec7186795b854151f53bd787a8e8fab165fb3bc4dbf2789f5",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "e076ce9ecf1a9d775ca53bda77df6811dc1f8e8a06df89bc0a74a7fbd70086a0",
+  "content_hash": "998c0ef05857cb96b812a6f1ba354717c2353adf41c79fab39a15699ddc2eff7",
   "first_collector": "googleNews",
   "first_query_key": "con-pt",
   "first_run_id": "71bb9132-b0f3-5cc5-9076-795e9e30f2ed",
   "first_seen_at": "2026-12-20T06:28:10.168Z",
   "last_seen_at": "2026-12-20T06:28:10.168Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T13:27:59.623Z",
   "created_at": "2026-12-20T06:28:10.168Z",
-  "updated_at": "2026-12-20T06:28:10.168Z"
+  "updated_at": "2026-12-20T13:27:59.623Z"
 }

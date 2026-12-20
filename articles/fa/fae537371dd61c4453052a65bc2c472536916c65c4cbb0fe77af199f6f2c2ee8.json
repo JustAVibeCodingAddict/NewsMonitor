@@ -1,7 +1,7 @@
 {
   "id": "3bdaaecd-702d-4c76-a00a-b2d47d538550",
-  "title": "Medina vence australiano e conquista 4º título mundial de surfe",
-  "title_normalized": "medina vence australiano e conquista 4º titulo mundial de surfe",
+  "title": "Gabriel Medina conquista o tetracampeonato mundial de surfe",
+  "title_normalized": "gabriel medina conquista o tetracampeonato mundial de surfe",
   "canonical_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZWtVTTJkQzZVWmdSYmhwektsaUQwaUNYY3FQdmthclFqMC1IbXlPLW1RMk1RWGgtN2N4T1dkZXphMTJmeG1TbkhDNENwUEU1d1VIWXUtR19WYmRBS2l3ZHJuWDhhbFV3S0pXeHREUjFPcm5KQTdoNXd6V3hFSWxPR3Nnb3l2b0puU1MzWmlJcXM3Zjl0c0E5OElsX2NhdjVJbUlGeDU2NA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZWtVTTJkQzZVWmdSYmhwektsaUQwaUNYY3FQdmthclFqMC1IbXlPLW1RMk1RWGgtN2N4T1dkZXphMTJmeG1TbkhDNENwUEU1d1VIWXUtR19WYmRBS2l3ZHJuWDhhbFV3S0pXeHREUjFPcm5KQTdoNXd6V3hFSWxPR3Nnb3l2b0puU1MzWmlJcXM3Zjl0c0E5OElsX2NhdjVJbUlGeDU2NA?oc=5",
   "url_hash": "fae537371dd61c4453052a65bc2c472536916c65c4cbb0fe77af199f6f2c2ee8",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "6ce05329a9291979ec2c968853b94f9c607452a4d2b2836e18a105dc62f4400a",
+  "content_hash": "acf96620857ee64c491f01b103b9bba83d646aa4e66bdbb3be17128127c22b20",
   "first_collector": "googleNews",
   "first_query_key": "pos-pt",
   "first_run_id": "636755e2-3551-5331-acc6-8390374e7959",
   "first_seen_at": "2026-12-19T21:26:31.149Z",
-  "last_seen_at": "2026-12-19T21:26:31.149Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-20T13:28:00.041Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T13:28:00.041Z",
   "created_at": "2026-12-19T21:26:31.149Z",
-  "updated_at": "2026-12-19T21:26:31.149Z"
+  "updated_at": "2026-12-20T13:28:00.041Z"
 }

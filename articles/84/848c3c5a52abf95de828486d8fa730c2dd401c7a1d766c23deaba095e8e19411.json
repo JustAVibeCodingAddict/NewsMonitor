@@ -1,7 +1,7 @@
 {
   "id": "71d83e2f-0d3c-4dd3-ab39-247ff712a7a6",
-  "title": "Coastal flood advisory in place for Northern Coastal Humboldt for Sunday",
-  "title_normalized": "coastal flood advisory in place for northern coastal humboldt for sunday",
+  "title": "UPDATE: Coastal flood advisory issued for Northern Coastal Humboldt until Sunday morning",
+  "title_normalized": "update coastal flood advisory issued for northern coastal humboldt until sunday morning",
   "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzaTFYTHUwaGQxR1NuQ05KVnJrMGZNY21TRUVmcUx4Q2xKZGpQaFRtMWpMQWpfZngxc1QwbDAzWldLbExmQ2VUaTFnV2FyUmR5SS15czVEaDA4dWJtVmsxYXhRMmNPMy1rV1lMdnpPWQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzaTFYTHUwaGQxR1NuQ05KVnJrMGZNY21TRUVmcUx4Q2xKZGpQaFRtMWpMQWpfZngxc1QwbDAzWldLbExmQ2VUaTFnV2FyUmR5SS15czVEaDA4dWJtVmsxYXhRMmNPMy1rV1lMdnpPWQ?oc=5",
   "url_hash": "848c3c5a52abf95de828486d8fa730c2dd401c7a1d766c23deaba095e8e19411",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "b35e27b968915edc3defb55e911a0257740f6cb30e446ffb74c1b75eaa419fca",
+  "content_hash": "f196223779943fa0d6d6f025cdd094875a115a624399d51ccd4e8f4287c292f3",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "71bb9132-b0f3-5cc5-9076-795e9e30f2ed",
   "first_seen_at": "2026-12-20T06:28:10.499Z",
   "last_seen_at": "2026-12-20T06:28:10.499Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T13:27:59.942Z",
   "created_at": "2026-12-20T06:28:10.499Z",
-  "updated_at": "2026-12-20T06:28:10.499Z"
+  "updated_at": "2026-12-20T13:27:59.942Z"
 }

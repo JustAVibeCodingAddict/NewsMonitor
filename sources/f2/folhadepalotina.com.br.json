@@ -1,0 +1,24 @@
+{
+  "id": "34a5b97a-26f9-4e7b-9c2e-40e290846379",
+  "name": "Folha de Palotina",
+  "domain": "folhadepalotina.com.br",
+  "base_url": "https://folhadepalotina.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-pt",
+    "run_id": "523e3d29-2bd6-5b70-a992-079bfc20398a"
+  },
+  "created_at": "2026-12-20T13:27:59.362Z",
+  "updated_at": "2026-12-20T13:27:59.362Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "2c47743a-7558-4bfb-8b52-56a3995d573d",
-  "title": "Trump announces major move to deport Somali refugees; cites security, lack of assimilation",
-  "title_normalized": "trump announces major move to deport somali refugees cites security lack of assimilation",
+  "title": "Trump team pushes to boot Somali refugees, citing security, lack of assimilation",
+  "title_normalized": "trump team pushes to boot somali refugees citing security lack of assimilation",
   "canonical_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQTZRVmdGSFJ4VzFxX1B4dnJaS0lydnRvWk5wWUJSNjc3MzUxZjFIOURPUXl4U3c1MUJkaGM1QmhoQjIxdElRTlh4MDROTzBzSkNIanZyUTR1SFNJT0NTc0hFYmtIYXBDTEd3RmFxVEtDVzd3RHlrLXJuRjBLSHNodXh5bDlHR3hPb3VEbnpYQTB3UnhkbEtaS1dWaURYc3k2SDl4MURvcWQxYnRRMGtGUlRZaXlEaUI2SUdJ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQTZRVmdGSFJ4VzFxX1B4dnJaS0lydnRvWk5wWUJSNjc3MzUxZjFIOURPUXl4U3c1MUJkaGM1QmhoQjIxdElRTlh4MDROTzBzSkNIanZyUTR1SFNJT0NTc0hFYmtIYXBDTEd3RmFxVEtDVzd3RHlrLXJuRjBLSHNodXh5bDlHR3hPb3VEbnpYQTB3UnhkbEtaS1dWaURYc3k2SDl4MURvcWQxYnRRMGtGUlRZaXlEaUI2SUdJ?oc=5",
   "url_hash": "2a65d68eecfa862e5e89cef2eec84e9d0bd40fc0f5395914432fcecb84666a91",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "fa3ac166e554e4e97fbacf6fda8641bd859a08098d39b73a7e4115b807b752a9",
+  "content_hash": "201e17a57cacb49687858d701ea2d92ce4ff0ee7e3cf379b3b1d57db67db0990",
   "first_collector": "googleNews",
   "first_query_key": "dir-en",
   "first_run_id": "c3c94075-c4fa-50f6-af3c-36557a81f2fe",
   "first_seen_at": "2026-12-19T17:42:06.240Z",
-  "last_seen_at": "2026-12-19T17:42:06.240Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-20T13:28:00.091Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T13:28:00.091Z",
   "created_at": "2026-12-19T17:42:06.240Z",
-  "updated_at": "2026-12-19T17:42:06.240Z"
+  "updated_at": "2026-12-20T13:28:00.091Z"
 }

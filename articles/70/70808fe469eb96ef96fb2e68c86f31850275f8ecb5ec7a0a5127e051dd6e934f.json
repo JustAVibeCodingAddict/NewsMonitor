@@ -1,7 +1,7 @@
 {
   "id": "d3affbae-e9bd-4e91-a787-16b9c617365d",
-  "title": "In Kharkiv, Some People collective keeps culture alive despite war",
-  "title_normalized": "in kharkiv some people collective keeps culture alive despite war",
+  "title": "'Some People' collective keeps culture alive in Kharkiv despite the war",
+  "title_normalized": "some people collective keeps culture alive in kharkiv despite the war",
   "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeDZaVDBaTmFsdWJISEloM3BiSmp0SlUwSUF6NDgxTE5sYldXT0p6b2Q0cmwyZDlpOFJrOXNvSGEtR2RiSC1OUWRVYmN6NHFhLUxWcmt1cFFCYXdHNjh4Mk9WUEQ0ZnJyR01kb0dBcEpZenV0WFp2eFkwVkVDMEhDOU51Ny1GaFRrNThDTUwxUnVtb2VORUdBVmVWdWRiTklNRG9R?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeDZaVDBaTmFsdWJISEloM3BiSmp0SlUwSUF6NDgxTE5sYldXT0p6b2Q0cmwyZDlpOFJrOXNvSGEtR2RiSC1OUWRVYmN6NHFhLUxWcmt1cFFCYXdHNjh4Mk9WUEQ0ZnJyR01kb0dBcEpZenV0WFp2eFkwVkVDMEhDOU51Ny1GaFRrNThDTUwxUnVtb2VORUdBVmVWdWRiTklNRG9R?oc=5",
   "url_hash": "70808fe469eb96ef96fb2e68c86f31850275f8ecb5ec7a0a5127e051dd6e934f",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "cec948132b14a133c3414eb21cd221991e2523b51b5600a4fd9199cd17a3cc88",
+  "content_hash": "8f4825fb144561a903e974f1c962359d433d7a43459aa59e2fb19cfb56591640",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "71bb9132-b0f3-5cc5-9076-795e9e30f2ed",
   "first_seen_at": "2026-12-20T06:28:10.168Z",
   "last_seen_at": "2026-12-20T06:28:10.168Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T13:27:59.623Z",
   "created_at": "2026-12-20T06:28:10.168Z",
-  "updated_at": "2026-12-20T06:28:10.168Z"
+  "updated_at": "2026-12-20T13:27:59.623Z"
 }

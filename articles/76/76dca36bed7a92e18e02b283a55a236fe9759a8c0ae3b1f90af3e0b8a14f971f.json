@@ -1,7 +1,7 @@
 {
   "id": "552bd9ab-c74d-43cc-8c93-851d722efc9b",
-  "title": "9 Ways Science Is Under Siege",
-  "title_normalized": "9 ways science is under siege",
+  "title": "10 Ways Science Is Under Siege",
+  "title_normalized": "10 ways science is under siege",
   "canonical_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRExMeHFPdjNGMnlwNERJWmVXSlhvc1d3NllUdXp2UWJEWElXM01FSklIajRiYTN0N29nWm9oME1pbzRkYkZlb1ViclRIMktfOGVnMFhfYVV6VE5TRmluRFJETnhCZjVLOU9Lbm9EZ0FxdjJMa3dzc3lKRUY4UmZrYkMwZkJXR1RnMDNj?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRExMeHFPdjNGMnlwNERJWmVXSlhvc1d3NllUdXp2UWJEWElXM01FSklIajRiYTN0N29nWm9oME1pbzRkYkZlb1ViclRIMktfOGVnMFhfYVV6VE5TRmluRFJETnhCZjVLOU9Lbm9EZ0FxdjJMa3dzc3lKRUY4UmZrYkMwZkJXR1RnMDNj?oc=5",
   "url_hash": "76dca36bed7a92e18e02b283a55a236fe9759a8c0ae3b1f90af3e0b8a14f971f",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "67e86bc63bc1918027b58f5e29b0a99cda475fe8be21becad6c868606722e78a",
+  "content_hash": "e4e764de967a51fefdc3257298237a43ad77f1df38f7dbb5e0408625768d76e6",
   "first_collector": "googleNews",
   "first_query_key": "cie-en",
   "first_run_id": "4a9b5942-6735-5255-aa69-42fa5c4dbdc8",
   "first_seen_at": "2026-12-18T20:35:37.866Z",
-  "last_seen_at": "2026-12-19T00:36:26.330Z",
-  "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-20T13:27:59.988Z",
+  "seen_count": 3,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T13:27:59.988Z",
   "created_at": "2026-12-18T20:35:37.866Z",
-  "updated_at": "2026-12-19T00:36:26.330Z"
+  "updated_at": "2026-12-20T13:27:59.988Z"
 }

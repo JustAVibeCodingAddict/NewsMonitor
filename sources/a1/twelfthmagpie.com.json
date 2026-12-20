@@ -1,0 +1,24 @@
+{
+  "id": "ed02ee54-778b-442a-9307-edb9ce75f501",
+  "name": "The Twelfth Magpie",
+  "domain": "twelfthmagpie.com",
+  "base_url": "https://twelfthmagpie.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-en",
+    "run_id": "523e3d29-2bd6-5b70-a992-079bfc20398a"
+  },
+  "created_at": "2026-12-20T13:27:59.322Z",
+  "updated_at": "2026-12-20T13:27:59.322Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "7daf50aa-11b1-4bee-9ed6-01e41704071b",
-  "title": "In Kharkiv, Some People collective keeps culture alive despite war",
-  "title_normalized": "in kharkiv some people collective keeps culture alive despite war",
+  "title": "'Some People' collective keeps culture alive in Kharkiv despite the war",
+  "title_normalized": "some people collective keeps culture alive in kharkiv despite the war",
   "canonical_url": "https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine",
   "original_url": "https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine",
   "url_hash": "324e0da02ec7997234281e414e06433f729fa39cc397ef390089334d914bcc2f",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "cec948132b14a133c3414eb21cd221991e2523b51b5600a4fd9199cd17a3cc88",
+  "content_hash": "8f4825fb144561a903e974f1c962359d433d7a43459aa59e2fb19cfb56591640",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "71bb9132-b0f3-5cc5-9076-795e9e30f2ed",
   "first_seen_at": "2026-12-20T06:28:10.757Z",
   "last_seen_at": "2026-12-20T06:28:10.757Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T13:28:00.180Z",
   "created_at": "2026-12-20T06:28:10.757Z",
-  "updated_at": "2026-12-20T06:28:10.757Z"
+  "updated_at": "2026-12-20T13:28:00.180Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "db0123d9-a4c4-4bcd-8259-acc3684736ee",
-  "title": "Opinion | The Jagged Consequences of Artificial Intelligence",
-  "title_normalized": "opinion the jagged consequences of artificial intelligence",
+  "title": "Opinion | How Can A.I. Be Moving So Fast and Changing So Little?",
+  "title_normalized": "opinion how can a i be moving so fast and changing so little",
   "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFgtZnhoeG90MUhvSmpkSGNJTUF0VzNrakhRQVR5UkJ5aDFRR0JJMVVFZkE3djAzclJsYXBoenRpUzlCNkJPMzdpMjVWYmpTTWhZVzZXa2twdzl6ZjliZnhieG52LU9VOU84OGN5TkdNVms5aEVudE00cmVNeGJ3cXd1NGd1dXdtek1nWEdFMHhHdlJ0SXc?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFgtZnhoeG90MUhvSmpkSGNJTUF0VzNrakhRQVR5UkJ5aDFRR0JJMVVFZkE3djAzclJsYXBoenRpUzlCNkJPMzdpMjVWYmpTTWhZVzZXa2twdzl6ZjliZnhieG52LU9VOU84OGN5TkdNVms5aEVudE00cmVNeGJ3cXd1NGd1dXdtek1nWEdFMHhHdlJ0SXc?oc=5",
   "url_hash": "da0c72e82313d540a2a70eda2fa03ea6583640dac7d5eb2ff0c87d2eae88a3fe",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "f436be570d07c1a7dbcf34e06653980682ab8251753de42e38e3673e208c94e7",
+  "content_hash": "103a9f9aaf47f17fae782da2b0895feb0349878e4aec55677bab75812cd8dd99",
   "first_collector": "googleNews",
   "first_query_key": "tec-en",
   "first_run_id": "71bb9132-b0f3-5cc5-9076-795e9e30f2ed",
   "first_seen_at": "2026-12-20T06:28:10.235Z",
   "last_seen_at": "2026-12-20T06:28:10.235Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-20T13:27:59.702Z",
   "created_at": "2026-12-20T06:28:10.235Z",
-  "updated_at": "2026-12-20T06:28:10.235Z"
+  "updated_at": "2026-12-20T13:27:59.702Z"
 }
