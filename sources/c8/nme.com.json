@@ -1,0 +1,24 @@
+{
+  "id": "8030eaa3-f3dd-42b3-8a41-609df029d1e2",
+  "name": "NME",
+  "domain": "nme.com",
+  "base_url": "https://nme.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-en",
+    "run_id": "02071276-f7bf-5396-98f5-862376fc5e3b"
+  },
+  "created_at": "2026-12-21T19:04:49.097Z",
+  "updated_at": "2026-12-21T19:04:49.097Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "a7595572-f3ce-4f71-a6dd-e53edd050e85",
+  "name": "The Globalist",
+  "domain": "theglobalist.com",
+  "base_url": "https://theglobalist.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "con-en",
+    "run_id": "02071276-f7bf-5396-98f5-862376fc5e3b"
+  },
+  "created_at": "2026-12-21T19:04:48.986Z",
+  "updated_at": "2026-12-21T19:04:48.986Z"
+}

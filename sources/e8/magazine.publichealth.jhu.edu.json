@@ -1,0 +1,24 @@
+{
+  "id": "d3ee0eb0-b058-4f62-8f3a-e3d8a6977144",
+  "name": "Hopkins Bloomberg Public Health Magazine",
+  "domain": "magazine.publichealth.jhu.edu",
+  "base_url": "https://magazine.publichealth.jhu.edu/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "02071276-f7bf-5396-98f5-862376fc5e3b"
+  },
+  "created_at": "2026-12-21T19:04:49.024Z",
+  "updated_at": "2026-12-21T19:04:49.024Z"
+}

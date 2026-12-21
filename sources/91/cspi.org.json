@@ -1,0 +1,24 @@
+{
+  "id": "e96346d1-af33-4374-b784-9fca33f8a500",
+  "name": "Center for Science in the Public Interest",
+  "domain": "cspi.org",
+  "base_url": "https://cspi.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "02071276-f7bf-5396-98f5-862376fc5e3b"
+  },
+  "created_at": "2026-12-21T19:04:49.034Z",
+  "updated_at": "2026-12-21T19:04:49.034Z"
+}

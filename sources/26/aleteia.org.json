@@ -1,0 +1,24 @@
+{
+  "id": "0f89d650-7483-4abf-b2e6-aada9dc95f1e",
+  "name": "Aleteia EN",
+  "domain": "aleteia.org",
+  "base_url": "https://aleteia.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-en",
+    "run_id": "02071276-f7bf-5396-98f5-862376fc5e3b"
+  },
+  "created_at": "2026-12-21T19:04:49.079Z",
+  "updated_at": "2026-12-21T19:04:49.079Z"
+}

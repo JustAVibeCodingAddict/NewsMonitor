@@ -1,0 +1,24 @@
+{
+  "id": "0d109f31-76d2-4c8f-9df5-131a02a0ba63",
+  "name": "Cardinal & Pine",
+  "domain": "cardinalpine.com",
+  "base_url": "https://cardinalpine.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "02071276-f7bf-5396-98f5-862376fc5e3b"
+  },
+  "created_at": "2026-12-21T19:04:49.018Z",
+  "updated_at": "2026-12-21T19:04:49.018Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "9583f05e-2885-41a5-8ff3-4a9d4e27ca9f",
+  "name": "Universidade Federal do Ceará (UFC)",
+  "domain": "ufcinforma.ufc.br",
+  "base_url": "https://ufcinforma.ufc.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-pt",
+    "run_id": "02071276-f7bf-5396-98f5-862376fc5e3b"
+  },
+  "created_at": "2026-12-21T19:04:49.063Z",
+  "updated_at": "2026-12-21T19:04:49.063Z"
+}
