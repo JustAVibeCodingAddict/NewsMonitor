@@ -1,7 +1,7 @@
 {
   "id": "c9b8dd42-3fb4-4350-ba5b-b5886b39960f",
-  "title": "Major warming trend begins today, tracking mid-week storm",
-  "title_normalized": "major warming trend begins today tracking mid week storm",
+  "title": "Tracking a storm for mid-week",
+  "title_normalized": "tracking a storm for mid week",
   "canonical_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oSzZvb28yMUM1X2VIbFM0MzgwdnVKeDcxWXlyNjZqLVVBUnlHbVRrcHJTTXdvVERCZlROdU5yN2FSdFFra2c1dnBzbzE5N0dKNlJ3MllZazMtZE5sSk5PMjc0NXI3UENGc1pod0RTV1lFend1Um1nalRwZ2g0Q2c?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oSzZvb28yMUM1X2VIbFM0MzgwdnVKeDcxWXlyNjZqLVVBUnlHbVRrcHJTTXdvVERCZlROdU5yN2FSdFFra2c1dnBzbzE5N0dKNlJ3MllZazMtZE5sSk5PMjc0NXI3UENGc1pod0RTV1lFend1Um1nalRwZ2g0Q2c?oc=5",
   "url_hash": "71f2460810d498ff0a63911155a6b60ac375141da45d07f9e2ae3eea58a6315e",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "9eaa037271ce8b0c0a507ca3b708fd9c57f7c45a5d8085db752e8ad8db1c9a92",
+  "content_hash": "d1e46891fe7c62b0b35f52374e2bcf5c2d624913a627950d40dc0eb07a693828",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "523e3d29-2bd6-5b70-a992-079bfc20398a",
   "first_seen_at": "2026-12-20T13:27:59.942Z",
-  "last_seen_at": "2026-12-20T13:27:59.942Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-21T02:13:45.013Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-21T02:13:45.013Z",
   "created_at": "2026-12-20T13:27:59.942Z",
-  "updated_at": "2026-12-20T13:27:59.942Z"
+  "updated_at": "2026-12-21T02:13:45.013Z"
 }

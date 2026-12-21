@@ -1,0 +1,24 @@
+{
+  "id": "93e67431-2006-4efd-98a9-d2ea07a351a0",
+  "name": "The Monroe Times",
+  "domain": "themonroetimes.com",
+  "base_url": "https://themonroetimes.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "71abf83f-0402-5718-aaf3-9d35dfec9a6d"
+  },
+  "created_at": "2026-12-21T02:13:44.461Z",
+  "updated_at": "2026-12-21T02:13:44.461Z"
+}

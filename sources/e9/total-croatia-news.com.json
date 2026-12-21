@@ -1,0 +1,24 @@
+{
+  "id": "f4115b1d-a45e-4be1-8aac-640a47f92fee",
+  "name": "Total Croatia",
+  "domain": "total-croatia-news.com",
+  "base_url": "https://total-croatia-news.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-en",
+    "run_id": "71abf83f-0402-5718-aaf3-9d35dfec9a6d"
+  },
+  "created_at": "2026-12-21T02:13:44.455Z",
+  "updated_at": "2026-12-21T02:13:44.455Z"
+}

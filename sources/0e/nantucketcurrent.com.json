@@ -1,0 +1,24 @@
+{
+  "id": "15027621-a950-43c5-91c1-8424d7c96276",
+  "name": "Nantucket Current",
+  "domain": "nantucketcurrent.com",
+  "base_url": "https://nantucketcurrent.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "71abf83f-0402-5718-aaf3-9d35dfec9a6d"
+  },
+  "created_at": "2026-12-21T02:13:44.510Z",
+  "updated_at": "2026-12-21T02:13:44.510Z"
+}

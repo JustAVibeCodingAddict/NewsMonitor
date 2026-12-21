@@ -1,7 +1,7 @@
 {
   "id": "1f7fcd77-2adc-44bf-8ab9-24766be3d207",
-  "title": "Snow sweeps over Seattle metro area during winter storm",
-  "title_normalized": "snow sweeps over seattle metro area during winter storm",
+  "title": "Snow sweeps over Seattle metro area during winter storm, impacting traffic, Sea-Tac travel",
+  "title_normalized": "snow sweeps over seattle metro area during winter storm impacting traffic sea tac travel",
   "canonical_url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPRVVfdUR0Z2NkZmZFSV84LWNpTUtEdllkWmVBZjdQWEt5NVl3cXhhckI0LXlSa3I2VkxYUWgzc2lINmtGT2JUdHR4c3ZJZjJLcFhicDhvbkdEczl6ZzJMcm1OSXpOakRvWmloQXFsbWI5X2ZNeTFSZEJDU1VsR19iOFFOaVRIVU1lRjV2RU5QTkdsVDYzOGR0WGVJOFJfVjBVYXF0ejRNeXBPZlRCekw0S0M2UVhmdGhfZjVDcDFqSmNhVDN6RHRNMkZWVXBuLThnQTZKQ1VHUmVCWW5XclNpRGxxeEJBejVMX3dmUmZKbzhKWG9temQ5SWtrRDhPbG84cmtrckdnVkNvbTRDLURnTjZOUkJHeTgyUmc?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPRVVfdUR0Z2NkZmZFSV84LWNpTUtEdllkWmVBZjdQWEt5NVl3cXhhckI0LXlSa3I2VkxYUWgzc2lINmtGT2JUdHR4c3ZJZjJLcFhicDhvbkdEczl6ZzJMcm1OSXpOakRvWmloQXFsbWI5X2ZNeTFSZEJDU1VsR19iOFFOaVRIVU1lRjV2RU5QTkdsVDYzOGR0WGVJOFJfVjBVYXF0ejRNeXBPZlRCekw0S0M2UVhmdGhfZjVDcDFqSmNhVDN6RHRNMkZWVXBuLThnQTZKQ1VHUmVCWW5XclNpRGxxeEJBejVMX3dmUmZKbzhKWG9temQ5SWtrRDhPbG84cmtrckdnVkNvbTRDLURnTjZOUkJHeTgyUmc?oc=5",
   "url_hash": "0383e37f41dc36de9e8bd393280f7100dc9d4f59dc25b6c268022fbdd27c9154",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "24f62c6760e5897c37738fa9631420e2391859a426cc126409857aacfddab68e",
+  "content_hash": "0f34fc053a9bda69532d8c7fe775acc4e9409b9c5279a8b46135ed0e7319c49c",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "fd91cf0e-740e-5cf7-9909-5744ec17de39",
   "first_seen_at": "2026-12-20T22:29:46.436Z",
-  "last_seen_at": "2026-12-20T22:29:46.436Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-21T02:13:45.013Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-21T02:13:45.013Z",
   "created_at": "2026-12-20T22:29:46.436Z",
-  "updated_at": "2026-12-20T22:29:46.436Z"
+  "updated_at": "2026-12-21T02:13:45.013Z"
 }

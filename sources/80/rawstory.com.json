@@ -1,0 +1,24 @@
+{
+  "id": "bbfdb375-ad03-475c-9193-03ff76f8dd70",
+  "name": "Raw Story",
+  "domain": "rawstory.com",
+  "base_url": "https://rawstory.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "dir-en",
+    "run_id": "71abf83f-0402-5718-aaf3-9d35dfec9a6d"
+  },
+  "created_at": "2026-12-21T02:13:44.552Z",
+  "updated_at": "2026-12-21T02:13:44.552Z"
+}

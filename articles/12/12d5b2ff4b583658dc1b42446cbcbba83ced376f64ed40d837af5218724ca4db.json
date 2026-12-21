@@ -1,7 +1,7 @@
 {
   "id": "57c25bbd-7e58-4dee-9ea7-1dcb3eb61560",
-  "title": "U.S. Congress Tightens AI Chip Export Controls After NVIDIA Scandal",
-  "title_normalized": "u s congress tightens ai chip export controls after nvidia scandal",
+  "title": "U.S. Senate Passes Bill to Track AI Chips to China",
+  "title_normalized": "u s senate passes bill to track ai chips to china",
   "canonical_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYm9ZQm55TG02TzJtZzE0ZWgxX2xJdmd2YVNoZElydW9GUVVvUzdrUGloQWFUc1hTd1E2UFBPdTU1eEZnQlhVdjdyN293eUV4QV9JMEtaY0ZXRmdoeE1KNjIwMDNzNGxKRFpCSklVcXRlRVpVc1BhSmtubnA2NXg1LUU5NDI?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYm9ZQm55TG02TzJtZzE0ZWgxX2xJdmd2YVNoZElydW9GUVVvUzdrUGloQWFUc1hTd1E2UFBPdTU1eEZnQlhVdjdyN293eUV4QV9JMEtaY0ZXRmdoeE1KNjIwMDNzNGxKRFpCSklVcXRlRVpVc1BhSmtubnA2NXg1LUU5NDI?oc=5",
   "url_hash": "12d5b2ff4b583658dc1b42446cbcbba83ced376f64ed40d837af5218724ca4db",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "69036f70c146ecfd59546c7df2a5c2ef10d2e43a4562bb6232d5839b5e89b732",
+  "content_hash": "faefa57410dde80aed0f706f790433e3e64b837f988baa676a4507ad354737ca",
   "first_collector": "googleNews",
   "first_query_key": "tec-en",
   "first_run_id": "fd91cf0e-740e-5cf7-9909-5744ec17de39",
   "first_seen_at": "2026-12-20T22:29:46.206Z",
-  "last_seen_at": "2026-12-20T22:29:46.206Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-21T02:13:44.787Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-21T02:13:44.787Z",
   "created_at": "2026-12-20T22:29:46.206Z",
-  "updated_at": "2026-12-20T22:29:46.206Z"
+  "updated_at": "2026-12-21T02:13:44.787Z"
 }

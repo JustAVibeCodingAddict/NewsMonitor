@@ -1,7 +1,7 @@
 {
   "id": "c9490c5f-f7ad-4684-8614-6cba61c834fc",
-  "title": "A midweek storm brings warm air and rain as Christmas approaches",
-  "title_normalized": "a midweek storm brings warm air and rain as christmas approaches",
+  "title": "Maryland will be impacted by a strong storm just before Christmas",
+  "title_normalized": "maryland will be impacted by a strong storm just before christmas",
   "canonical_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRERLSnZ6Zkwwa25GOUNibzA1dF84OVJOakxpUEkzNTZHSFJLSTVwczBjNmt4VDhmbUdXcjBpUjZyNmJITWVYZ25heUhOakFIWWZJYUpwMTQxRm44UmFfOHFtcTlYdnJOamFSazJNeUQ5eVZwQ3hrLUpGb1hXaUoxY3FrS2dtTWpfbWp2dzh3eG5kaE1TZmlIamNwb1hpOUNyWmFTR1Z6MA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRERLSnZ6Zkwwa25GOUNibzA1dF84OVJOakxpUEkzNTZHSFJLSTVwczBjNmt4VDhmbUdXcjBpUjZyNmJITWVYZ25heUhOakFIWWZJYUpwMTQxRm44UmFfOHFtcTlYdnJOamFSazJNeUQ5eVZwQ3hrLUpGb1hXaUoxY3FrS2dtTWpfbWp2dzh3eG5kaE1TZmlIamNwb1hpOUNyWmFTR1Z6MA?oc=5",
   "url_hash": "74e14000020d7cee8fa5a6419854915335126a18dc176f0c57f0bf8345668c3b",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "aa076c9ca6bbf414e30b2f5f3837c065154806cb3e447b4880f6b3cbc0bfa842",
+  "content_hash": "a6cd08104b5c1dd8bd91230554e417d4cea07f72780f93e050ff260c770b7595",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "8651f2c3-ab31-5726-9aad-180c8675c2ba",
   "first_seen_at": "2026-12-20T18:30:21.332Z",
-  "last_seen_at": "2026-12-20T18:30:21.332Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-21T02:13:45.013Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-21T02:13:45.013Z",
   "created_at": "2026-12-20T18:30:21.332Z",
-  "updated_at": "2026-12-20T18:30:21.332Z"
+  "updated_at": "2026-12-21T02:13:45.013Z"
 }

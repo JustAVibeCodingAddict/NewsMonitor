@@ -1,0 +1,24 @@
+{
+  "id": "a798d867-95d9-454f-8b38-0a7a13b863c1",
+  "name": "Outlook India",
+  "domain": "outlookindia.com",
+  "base_url": "https://outlookindia.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "dir-en",
+    "run_id": "71abf83f-0402-5718-aaf3-9d35dfec9a6d"
+  },
+  "created_at": "2026-12-21T02:13:44.549Z",
+  "updated_at": "2026-12-21T02:13:44.549Z"
+}

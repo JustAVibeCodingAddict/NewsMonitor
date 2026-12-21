@@ -1,7 +1,7 @@
 {
   "id": "0d776f80-f166-4fbc-aeed-a64e9dc86477",
-  "title": "The Navy directed all commands to report on any injuries from the Iran war",
-  "title_normalized": "the navy directed all commands to report on any injuries from the iran war",
+  "title": "Navy orders commands to report any injuries from the Iran war",
+  "title_normalized": "navy orders commands to report any injuries from the iran war",
   "canonical_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pcDFjMkhNRGl3eHZyUEJVQzFMNGJwb0hyWjRRTlprS3pxcTdrSEpEMWs2WDNVbmxMcFA0Q1IxMEJHQ2Ffd0cyYmFXU2FwSjV1ZFJDNzZxNFc3NHFlTzluQ3U1c2dISnUwMFlfQg?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pcDFjMkhNRGl3eHZyUEJVQzFMNGJwb0hyWjRRTlprS3pxcTdrSEpEMWs2WDNVbmxMcFA0Q1IxMEJHQ2Ffd0cyYmFXU2FwSjV1ZFJDNzZxNFc3NHFlTzluQ3U1c2dISnUwMFlfQg?oc=5",
   "url_hash": "afea27ec8663814b90ab24fc6bf354a6a25228d176e056773fcf8a9787d9b9cb",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "c5bd48657dfd5e11d28ca7e4fccfb4c7ab29e75e98d5df5c61ab0b696679f6d9",
+  "content_hash": "dd3e7c39819fa792913b5f552abec7083965afe7715c07a0987e1e822d611f06",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "fd91cf0e-740e-5cf7-9909-5744ec17de39",
   "first_seen_at": "2026-12-20T22:29:46.145Z",
-  "last_seen_at": "2026-12-20T22:29:46.145Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-21T02:13:44.734Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-21T02:13:44.734Z",
   "created_at": "2026-12-20T22:29:46.145Z",
-  "updated_at": "2026-12-20T22:29:46.145Z"
+  "updated_at": "2026-12-21T02:13:44.734Z"
 }
