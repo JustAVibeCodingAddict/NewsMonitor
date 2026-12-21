@@ -1,0 +1,24 @@
+{
+  "id": "b7b4e050-4f28-4295-bf07-81ba11d2a6cd",
+  "name": "Emergent",
+  "domain": "emergent.sh",
+  "base_url": "https://emergent.sh/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-en",
+    "run_id": "dd78d89c-e572-5f24-8925-3e4bdf954717"
+  },
+  "created_at": "2026-12-21T09:01:44.533Z",
+  "updated_at": "2026-12-21T09:01:44.533Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "9125ef99-6094-44e5-b95c-60ab379fad5f",
-  "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
-  "title_normalized": "shares rise in asia inflation and nvidia remain a risk",
+  "title": "Shares climb in Asia, traders wary on Nvidia, inflation",
+  "title_normalized": "shares climb in asia traders wary on nvidia inflation",
   "canonical_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
   "url_hash": "b1ba8cf50bb5f61509c9eb963ff6a2693c209bba99c13604be5c3a9be366ed3a",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "402f6e9f9404d7eebcd7ba5ed482b666cdd721075771c013a88ae5eba6ef6e28",
+  "content_hash": "9435bb1e8572ccd18fc6a8e2087dc478324f57d93c3d13d412c9535a827c97e4",
   "first_collector": "googleNews",
   "first_query_key": "eco-en",
   "first_run_id": "71abf83f-0402-5718-aaf3-9d35dfec9a6d",
   "first_seen_at": "2026-12-21T02:13:44.617Z",
   "last_seen_at": "2026-12-21T02:13:44.617Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-21T09:01:44.633Z",
   "created_at": "2026-12-21T02:13:44.617Z",
-  "updated_at": "2026-12-21T02:13:44.617Z"
+  "updated_at": "2026-12-21T09:01:44.633Z"
 }

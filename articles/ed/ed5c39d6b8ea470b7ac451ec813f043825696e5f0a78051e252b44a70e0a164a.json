@@ -1,7 +1,7 @@
 {
   "id": "2ce838fa-b7dd-423c-a0be-8c9fb6d0e9a2",
-  "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Refugees",
-  "title_normalized": "as the u s condemns atrocities in sudan it prepares to deport sudanese refugees",
+  "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants",
+  "title_normalized": "as the u s condemns atrocities in sudan it prepares to deport sudanese immigrants",
   "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xbHN4Q3JGd3hCWThsYi1rREl4TmZYN1ZWb1hXT05EUFNWdElhYmlzeVhzYmtYcHUzZktRdXNPcEtRZmVpdmY2MWI0WlpnWlpkQUJEUldzSVRCQ1ZJQ3g1bVNGM0gwNWJuZERlN21MbnZBdW5BRlE?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xbHN4Q3JGd3hCWThsYi1rREl4TmZYN1ZWb1hXT05EUFNWdElhYmlzeVhzYmtYcHUzZktRdXNPcEtRZmVpdmY2MWI0WlpnWlpkQUJEUldzSVRCQ1ZJQ3g1bVNGM0gwNWJuZERlN21MbnZBdW5BRlE?oc=5",
   "url_hash": "ed5c39d6b8ea470b7ac451ec813f043825696e5f0a78051e252b44a70e0a164a",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "3b2e65b9964290313137a565f4787c8aef5fcb79b1b8adabc2b6fef59c56e1e9",
+  "content_hash": "f51a1d23276fc7d2cf9630fc227ee5f01e8a65b3e861d1e2116024e94be08ff4",
   "first_collector": "googleNews",
   "first_query_key": "dir-en",
   "first_run_id": "523e3d29-2bd6-5b70-a992-079bfc20398a",
   "first_seen_at": "2026-12-20T13:28:00.091Z",
-  "last_seen_at": "2026-12-20T13:28:00.091Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-21T09:01:45.284Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-21T09:01:45.284Z",
   "created_at": "2026-12-20T13:28:00.091Z",
-  "updated_at": "2026-12-20T13:28:00.091Z"
+  "updated_at": "2026-12-21T09:01:45.284Z"
 }

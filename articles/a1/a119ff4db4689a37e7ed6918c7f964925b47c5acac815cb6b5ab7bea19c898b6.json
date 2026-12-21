@@ -1,7 +1,7 @@
 {
   "id": "94273076-81d6-4be4-aff5-ebf383124d0d",
-  "title": "Asian Equities Rise Amid Improved Sentiment Toward Artificial Intelligence",
-  "title_normalized": "asian equities rise amid improved sentiment toward artificial intelligence",
+  "title": "Asian Equities Rise Amid Improved AI Sentiment",
+  "title_normalized": "asian equities rise amid improved ai sentiment",
   "canonical_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQVFNU2Y1QWdCS0M1SVd0emgzd05kTDBjbkN4YnZpMzdkbUhtcWdvOE85aXp6MFRtZ3BSOWk2M0d0NkFBdi1DR0pCbDItektLYjNGckFFcWZGNjZBYVNtMXhBMmk4Y0dERXdTTEpTYjQyVVlRY3Q0NzRGcXBrdE9pUmVCS2J2WUt0Wkttd3Jkb3kxUWR0T1cyclM2V2dHQ294QmRGUkxvNXpKT1ZjUks1b25aQWpLNWU4b3c?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQVFNU2Y1QWdCS0M1SVd0emgzd05kTDBjbkN4YnZpMzdkbUhtcWdvOE85aXp6MFRtZ3BSOWk2M0d0NkFBdi1DR0pCbDItektLYjNGckFFcWZGNjZBYVNtMXhBMmk4Y0dERXdTTEpTYjQyVVlRY3Q0NzRGcXBrdE9pUmVCS2J2WUt0Wkttd3Jkb3kxUWR0T1cyclM2V2dHQ294QmRGUkxvNXpKT1ZjUks1b25aQWpLNWU4b3c?oc=5",
   "url_hash": "a119ff4db4689a37e7ed6918c7f964925b47c5acac815cb6b5ab7bea19c898b6",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "a7d446e438110a330b1847b628544d4918dc741389110321117a4668141b0f2e",
+  "content_hash": "ef82528b77aaca33025e546f692ee8487cd21f277f8d882275e18c504993bf1b",
   "first_collector": "googleNews",
   "first_query_key": "tec-en",
   "first_run_id": "71abf83f-0402-5718-aaf3-9d35dfec9a6d",
   "first_seen_at": "2026-12-21T02:13:44.787Z",
   "last_seen_at": "2026-12-21T02:13:44.787Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-21T09:01:44.850Z",
   "created_at": "2026-12-21T02:13:44.787Z",
-  "updated_at": "2026-12-21T02:13:44.787Z"
+  "updated_at": "2026-12-21T09:01:44.850Z"
 }

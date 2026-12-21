@@ -1,0 +1,24 @@
+{
+  "id": "33366e88-d6e0-4981-927b-fad017981b1a",
+  "name": "Shanghai Metals Market",
+  "domain": "news.metal.com",
+  "base_url": "https://news.metal.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-en",
+    "run_id": "dd78d89c-e572-5f24-8925-3e4bdf954717"
+  },
+  "created_at": "2026-12-21T09:01:44.516Z",
+  "updated_at": "2026-12-21T09:01:44.516Z"
+}

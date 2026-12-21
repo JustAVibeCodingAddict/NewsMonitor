@@ -1,7 +1,7 @@
 {
   "id": "cc46ab90-3895-43af-a789-f0c5c206596b",
-  "title": "Live Updates: Winter Storm hits Seattle and Puget sound area with snow and gusty winds",
-  "title_normalized": "live updates winter storm hits seattle and puget sound area with snow and gusty winds",
+  "title": "Live Updates: Winter storm brings Seattle its snowiest day in nearly 6 years as over 400,000 lose power",
+  "title_normalized": "live updates winter storm brings seattle its snowiest day in nearly 6 years as over 400 000 lose power",
   "canonical_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWnFDN2xYbTYtRVVEM2hzUE83bXhLOGlOWnZOQUV2ZkdyaV85dHBKTlBwc2ZZOVJWX3JTR1MwTl9qUHJjaWcxNHFNSk9kT3JWbWxTdDM2eU1VZlJ4dk9ZZVlJRWd3R2ZTVmwtMmd5RlVLbTJEQlFrTEZrTE5faW5TcEo5U1JabmFUazFoYW9XY0NNak9SOGVwYlJLOVhCcEpNMXRCWHFhVlAyVmlyb3dUUg?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWnFDN2xYbTYtRVVEM2hzUE83bXhLOGlOWnZOQUV2ZkdyaV85dHBKTlBwc2ZZOVJWX3JTR1MwTl9qUHJjaWcxNHFNSk9kT3JWbWxTdDM2eU1VZlJ4dk9ZZVlJRWd3R2ZTVmwtMmd5RlVLbTJEQlFrTEZrTE5faW5TcEo5U1JabmFUazFoYW9XY0NNak9SOGVwYlJLOVhCcEpNMXRCWHFhVlAyVmlyb3dUUg?oc=5",
   "url_hash": "cf81173891a22a674ab388f0b23b1895562ee52202c551d0fe585ffacab017f2",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "f0c7ac2e9d731ec011dadc6fc61483d66b653f77105846e81726baa8daca9123",
+  "content_hash": "1c890e7b9929c0052252bfc3d280057f3027d42b0a416cfa7870f9e6e842a898",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "71abf83f-0402-5718-aaf3-9d35dfec9a6d",
   "first_seen_at": "2026-12-21T02:13:45.013Z",
   "last_seen_at": "2026-12-21T02:13:45.013Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-21T09:01:45.094Z",
   "created_at": "2026-12-21T02:13:45.013Z",
-  "updated_at": "2026-12-21T02:13:45.013Z"
+  "updated_at": "2026-12-21T09:01:45.094Z"
 }

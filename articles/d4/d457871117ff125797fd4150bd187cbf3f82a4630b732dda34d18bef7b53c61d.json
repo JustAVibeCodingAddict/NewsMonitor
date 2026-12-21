@@ -1,7 +1,7 @@
 {
   "id": "26434eb1-09af-4fae-a5bb-209f921b45ee",
-  "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
-  "title_normalized": "pre christmas heatwave warnings for five australian states with temperatures set to climb past 40c",
+  "title": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C",
+  "title_normalized": "catastrophic bushfire conditions for parts of australia with temperatures set to climb past 40c",
   "canonical_url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
   "original_url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
   "url_hash": "d457871117ff125797fd4150bd187cbf3f82a4630b732dda34d18bef7b53c61d",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "82686d628794a30a38da19c72e6eda76440014dee1006a36a00a8f9b48e2fed5",
+  "content_hash": "4e0bcfd27dc0b5da95dd6d8f0266fda174fac2c9c79853e8bfad3ad3c888eb81",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "fd91cf0e-740e-5cf7-9909-5744ec17de39",
   "first_seen_at": "2026-12-20T22:29:46.593Z",
   "last_seen_at": "2026-12-21T02:13:45.367Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-21T09:01:45.351Z",
   "created_at": "2026-12-20T22:29:46.593Z",
-  "updated_at": "2026-12-21T02:13:45.367Z"
+  "updated_at": "2026-12-21T09:01:45.351Z"
 }

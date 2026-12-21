@@ -1,7 +1,7 @@
 {
   "id": "408f1db0-ae1e-4755-9f7b-08c974e67822",
-  "title": "Meet Ledger-Enquirer environment reporter Kala Hunter (Video)",
-  "title_normalized": "meet ledger enquirer environment reporter kala hunter video",
+  "title": "Meet Ledger-Enquirer reporter Kala Hunter (Video)",
+  "title_normalized": "meet ledger enquirer reporter kala hunter video",
   "canonical_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JdjQ4R2xRZkg4T3lVMXdpU011NXhhM0dxNEhMWkEydnZqclFza3Y4TlEtWXl5RjRxTmlSWG5KVjhTcFF5REpIVGZrOVdYbnRuUnpGRndRdjB0aVFMcXNSR3pWdTlmeWs4YVJGYWxsZV9iek9OMnNMZjl3?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JdjQ4R2xRZkg4T3lVMXdpU011NXhhM0dxNEhMWkEydnZqclFza3Y4TlEtWXl5RjRxTmlSWG5KVjhTcFF5REpIVGZrOVdYbnRuUnpGRndRdjB0aVFMcXNSR3pWdTlmeWs4YVJGYWxsZV9iek9OMnNMZjl3?oc=5",
   "url_hash": "82294cf201444a26fe25722d6903b93a15c91be9e149b2025fd36e33a4379068",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "af30709a4403eddc5e25a91cbe6bdf04d3dda4658e79dae912bcd745f85c7998",
+  "content_hash": "a55709ba2bebb3667852d3b74456a3f7b1fdb5f036a15795ecdb3116fd2e4df4",
   "first_collector": "googleNews",
   "first_query_key": "amb-en",
   "first_run_id": "523e3d29-2bd6-5b70-a992-079bfc20398a",
   "first_seen_at": "2026-12-20T13:27:59.860Z",
-  "last_seen_at": "2026-12-20T13:27:59.860Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-21T09:01:45.034Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-21T09:01:45.034Z",
   "created_at": "2026-12-20T13:27:59.860Z",
-  "updated_at": "2026-12-20T13:27:59.860Z"
+  "updated_at": "2026-12-21T09:01:45.034Z"
 }

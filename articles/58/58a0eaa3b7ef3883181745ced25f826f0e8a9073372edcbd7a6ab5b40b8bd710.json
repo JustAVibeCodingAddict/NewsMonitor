@@ -1,7 +1,7 @@
 {
   "id": "87d93e6b-79f5-4b4f-874f-72fa42a4ddac",
-  "title": "Banco Central restringe saque nos fins de semana",
-  "title_normalized": "banco central restringe saque nos fins de semana",
+  "title": "Banco Central restringe uso do próprio dinheiro à noite e nos fins de semana",
+  "title_normalized": "banco central restringe uso do proprio dinheiro a noite e nos fins de semana",
   "canonical_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PMU1XR2pkcU1tRk53UWs3bFcwY0ZNeE5iNlI4c2pWQ3BpSHVOUUZoa3BsSnJQeThPbFBCRmZkWWVYb1l6b3VXaHVDTGR3aHFodUt4NGtCNzhzVHoxUGY1dW4yS3d0SU5xWUNMVU5ZMXNBMXhs?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PMU1XR2pkcU1tRk53UWs3bFcwY0ZNeE5iNlI4c2pWQ3BpSHVOUUZoa3BsSnJQeThPbFBCRmZkWWVYb1l6b3VXaHVDTGR3aHFodUt4NGtCNzhzVHoxUGY1dW4yS3d0SU5xWUNMVU5ZMXNBMXhs?oc=5",
   "url_hash": "58a0eaa3b7ef3883181745ced25f826f0e8a9073372edcbd7a6ab5b40b8bd710",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "5546e638d992d7d014a2bacba2f4b43443e65b0f5407668855aca685f6ec9f52",
+  "content_hash": "f09bc4286f179d8c9457a6bac4edbeb8ebe1cd77fb7aacf656369c1b54cf3509",
   "first_collector": "googleNews",
   "first_query_key": "eco-pt",
   "first_run_id": "8651f2c3-ab31-5726-9aad-180c8675c2ba",
   "first_seen_at": "2026-12-20T18:30:20.983Z",
-  "last_seen_at": "2026-12-20T18:30:20.983Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-21T09:01:44.633Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-21T09:01:44.633Z",
   "created_at": "2026-12-20T18:30:20.983Z",
-  "updated_at": "2026-12-20T18:30:20.983Z"
+  "updated_at": "2026-12-21T09:01:44.633Z"
 }

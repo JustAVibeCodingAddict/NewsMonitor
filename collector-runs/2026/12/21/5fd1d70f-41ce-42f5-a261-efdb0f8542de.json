@@ -1,0 +1,40 @@
+{
+  "id": "5fd1d70f-41ce-42f5-a261-efdb0f8542de",
+  "run_id": "dd78d89c-e572-5f24-8925-3e4bdf954717",
+  "collector": "rss",
+  "status": "partial",
+  "started_at": "2026-12-21T09:00:18.384Z",
+  "finished_at": "2026-12-21T09:00:21.401Z",
+  "duration_ms": 3017,
+  "http_requests": 10,
+  "documents_received": 488,
+  "documents_valid": 430,
+  "documents_invalid": 0,
+  "articles_inserted": 189,
+  "articles_updated": 34,
+  "articles_changed": 3,
+  "sources_created": 0,
+  "error_code": "ERR_HTTP_4XX",
+  "error_message": "1 escopo(s) com falha; primeira: HTTP 403 em www.france24.com",
+  "metrics": {
+    "feeds_selected": 10,
+    "feeds_succeeded": 9,
+    "feeds_not_modified": 0,
+    "feeds_failed": 1,
+    "feeds_waiting": 0,
+    "feeds_not_started_deadline": 0,
+    "items_over_limit": 35,
+    "stale_feeds": [],
+    "invalid_by_reason": {},
+    "out_of_window": 58,
+    "future_dates": 0,
+    "documents_over_run_limit": 0,
+    "failures": [
+      {
+        "scope_key": "source:4691c443-e2f2-491c-83e1-b5a70a2c35e0",
+        "code": "ERR_HTTP_4XX",
+        "message": "HTTP 403 em www.france24.com"
+      }
+    ]
+  }
+}

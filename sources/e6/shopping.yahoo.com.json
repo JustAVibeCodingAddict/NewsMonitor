@@ -1,0 +1,24 @@
+{
+  "id": "44419ae2-748d-440c-8286-de0002cf9eb4",
+  "name": "Yahoo",
+  "domain": "shopping.yahoo.com",
+  "base_url": "https://shopping.yahoo.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "des-en",
+    "run_id": "dd78d89c-e572-5f24-8925-3e4bdf954717"
+  },
+  "created_at": "2026-12-21T09:01:44.522Z",
+  "updated_at": "2026-12-21T09:01:44.522Z"
+}

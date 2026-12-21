@@ -1,0 +1,24 @@
+{
+  "id": "cc9ad288-2a50-4785-89b0-d664c5475ffc",
+  "name": "Portal AZ",
+  "domain": "portalaz.com.br",
+  "base_url": "https://portalaz.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-pt",
+    "run_id": "dd78d89c-e572-5f24-8925-3e4bdf954717"
+  },
+  "created_at": "2026-12-21T09:01:44.527Z",
+  "updated_at": "2026-12-21T09:01:44.527Z"
+}

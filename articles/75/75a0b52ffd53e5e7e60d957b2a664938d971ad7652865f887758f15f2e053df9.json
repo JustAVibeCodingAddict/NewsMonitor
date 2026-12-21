@@ -1,7 +1,7 @@
 {
   "id": "f22c7d20-0768-4c9f-ae7c-5e139a63da8b",
-  "title": "A storm sweeping the country could disrupt Christmas travel",
-  "title_normalized": "a storm sweeping the country could disrupt christmas travel",
+  "title": "A Christmas week storm threatens millions of travelers with everything from blizzard conditions to tornadoes",
+  "title_normalized": "a christmas week storm threatens millions of travelers with everything from blizzard conditions to tornadoes",
   "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFp3Uzh2QVpERkt6NG80bzUzcmM0WUE2bWVfT0RxcTQxNmpnSmRqRjZsMnVWTVR0SVhSUnp6dUtOUTlBemxyaHJzT1NVUWs2NFpLbmJlenBDX3cxYlUxYTVRX0ZKdHBfbjgtOGtwVVFaVGR4WkJUZ1VyZGp3azR5WjctTGpjR0hZdUx1TmtSUURKZERORHJLRVRJTWV3ZW8ydDZhdzV6a2VfZw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFp3Uzh2QVpERkt6NG80bzUzcmM0WUE2bWVfT0RxcTQxNmpnSmRqRjZsMnVWTVR0SVhSUnp6dUtOUTlBemxyaHJzT1NVUWs2NFpLbmJlenBDX3cxYlUxYTVRX0ZKdHBfbjgtOGtwVVFaVGR4WkJUZ1VyZGp3azR5WjctTGpjR0hZdUx1TmtSUURKZERORHJLRVRJTWV3ZW8ydDZhdzV6a2VfZw?oc=5",
   "url_hash": "75a0b52ffd53e5e7e60d957b2a664938d971ad7652865f887758f15f2e053df9",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "ff87b190a4eaa5dd2b77d6a9c352b2158d592e354858d0a550075a9389915934",
+  "content_hash": "38d11e0e7ddd599c48adc667cf33daa25ee3d1207fb3cf7a6a25de3d4e59cb3a",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "fd91cf0e-740e-5cf7-9909-5744ec17de39",
   "first_seen_at": "2026-12-20T22:29:46.381Z",
-  "last_seen_at": "2026-12-20T22:29:46.381Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-21T09:01:45.094Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-21T09:01:45.094Z",
   "created_at": "2026-12-20T22:29:46.381Z",
-  "updated_at": "2026-12-20T22:29:46.381Z"
+  "updated_at": "2026-12-21T09:01:45.094Z"
 }

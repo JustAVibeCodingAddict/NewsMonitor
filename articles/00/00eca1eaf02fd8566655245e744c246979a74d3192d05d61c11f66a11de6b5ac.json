@@ -1,7 +1,7 @@
 {
   "id": "3fbaede0-fc86-4eb6-bf07-5822f3031a86",
-  "title": "'We got a £25 dessert for £2.87' - the discount food shoppers out on Christmas Eve",
-  "title_normalized": "we got a 25 dessert for 2 87 the discount food shoppers out on christmas eve",
+  "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
+  "title_normalized": "meet the supermarket bargain hunters doing christmas dinner for under 20",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo",
   "original_url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
   "url_hash": "00eca1eaf02fd8566655245e744c246979a74d3192d05d61c11f66a11de6b5ac",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "1931cefcc31631dca97ed672c086cd92ace77eed304b43604152d68cf146bbbd",
+  "content_hash": "859740a56036871672e23dd171b237e27f491910f61279f55a430b01fb313bf0",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "0c23ec5a-e90c-506c-8c83-8414ecd7186f",
   "first_seen_at": "2026-12-15T14:01:38.927Z",
-  "last_seen_at": "2026-12-20T01:03:43.186Z",
-  "seen_count": 3,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-19T17:42:06.326Z",
+  "last_seen_at": "2026-12-21T09:01:45.351Z",
+  "seen_count": 4,
+  "revision_count": 2,
+  "content_changed_at": "2026-12-21T09:01:45.351Z",
   "created_at": "2026-12-15T14:01:38.927Z",
-  "updated_at": "2026-12-20T01:03:43.186Z"
+  "updated_at": "2026-12-21T09:01:45.351Z"
 }

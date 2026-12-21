@@ -1,7 +1,7 @@
 {
   "id": "9542cbac-5215-4712-a19a-5c2213a25d68",
-  "title": "2 arrested after shoplifting attempt, knife attack on security guard at Towson Town Center",
-  "title_normalized": "2 arrested after shoplifting attempt knife attack on security guard at towson town center",
+  "title": "2 arrested after alleged shoplifting attempt, knife attack on security guard at Towson Town Center",
+  "title_normalized": "2 arrested after alleged shoplifting attempt knife attack on security guard at towson town center",
   "canonical_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUkJucmtLY3VucU1CWm5LNUg0YWNSQTFQQWVyNDB3dW1ySWN4akY4UTlUdXUzRFFRVnIzQmxQOE9sX2k0NHI0bnNDVXRqcndqSXpwTFpvTm45UlRKTURRY2RJUDk5dGxJUmRvVGhVUmYwNldIdl9WQTFtNTNIS0VFdktuVHF3SEc0SlUxa3FXUHZPNS1hSXhOWVN0d0tURk5CZmVEMzF0dmNtYW82MWRCa08zdUdvN3hVTjIyYmlWRjNtYWhOUGlSZHpxNnR0NTY1WlVXTXZkY1labmk2Q293SE1BVFNyTEU?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUkJucmtLY3VucU1CWm5LNUg0YWNSQTFQQWVyNDB3dW1ySWN4akY4UTlUdXUzRFFRVnIzQmxQOE9sX2k0NHI0bnNDVXRqcndqSXpwTFpvTm45UlRKTURRY2RJUDk5dGxJUmRvVGhVUmYwNldIdl9WQTFtNTNIS0VFdktuVHF3SEc0SlUxa3FXUHZPNS1hSXhOWVN0d0tURk5CZmVEMzF0dmNtYW82MWRCa08zdUdvN3hVTjIyYmlWRjNtYWhOUGlSZHpxNnR0NTY1WlVXTXZkY1labmk2Q293SE1BVFNyTEU?oc=5",
   "url_hash": "0db519b1d725690419eb3f6d7e691d19f4344d1227e1b27d0ce12eec9bcbb097",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "5bb458d66b7380b11dd7b0311270ec3feadee216d47669a4dba5ce22d5fcecac",
+  "content_hash": "2a956ed8f2975d7d5f8ae00eb5516f4421cc3964d1cd693f80ae7444036add34",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "71abf83f-0402-5718-aaf3-9d35dfec9a6d",
   "first_seen_at": "2026-12-21T02:13:44.734Z",
   "last_seen_at": "2026-12-21T02:13:44.734Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-21T09:01:44.781Z",
   "created_at": "2026-12-21T02:13:44.734Z",
-  "updated_at": "2026-12-21T02:13:44.734Z"
+  "updated_at": "2026-12-21T09:01:44.781Z"
 }

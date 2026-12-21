@@ -1,7 +1,7 @@
 {
   "id": "729d1ea9-ffc5-43bd-8a60-895bcba28e63",
-  "title": "Ouro sobe enquanto mercado aguarda dados de inflação dos EUA",
-  "title_normalized": "ouro sobe enquanto mercado aguarda dados de inflacao dos eua",
+  "title": "Ouro sobe levemente enquanto mercado aguarda dados de inflação dos EUA",
+  "title_normalized": "ouro sobe levemente enquanto mercado aguarda dados de inflacao dos eua",
   "canonical_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdEpxazBOUVRYdFZFRE5kUVBSOVhNRC1FTGpXUVV1WWpfX2hUZlhPQk9ZUkk1dldtS1llQ0hIM1hUQXEwdzlBS29KZFhxQ2NCZTU3cUpUU2t4NVVnQnh3NnVOejBnUThYN1U3NHpoVTh0SThwbk40VndSMHBQQXJSVWljMXhVWXVUUHEtX3YySFRGRlVrdkhhYkVGTENFclM1QXFDclkzLTFWVzM0WDBtNmJDZF9sdw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdEpxazBOUVRYdFZFRE5kUVBSOVhNRC1FTGpXUVV1WWpfX2hUZlhPQk9ZUkk1dldtS1llQ0hIM1hUQXEwdzlBS29KZFhxQ2NCZTU3cUpUU2t4NVVnQnh3NnVOejBnUThYN1U3NHpoVTh0SThwbk40VndSMHBQQXJSVWljMXhVWXVUUHEtX3YySFRGRlVrdkhhYkVGTENFclM1QXFDclkzLTFWVzM0WDBtNmJDZF9sdw?oc=5",
   "url_hash": "ddce988e93b75fcc1157ac6a01e7cf942984e8a2788cc2d34cc8a1770baf302f",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "9eef5e8f0ae51fe44c202c14e9b32e30f5d236614fa8a7ff39d0e24a47d24f8a",
+  "content_hash": "03cb916f6f2f39fe459bea885e8f00f38df537474218362a41aef3036c1f78c8",
   "first_collector": "googleNews",
   "first_query_key": "eco-pt",
   "first_run_id": "71abf83f-0402-5718-aaf3-9d35dfec9a6d",
   "first_seen_at": "2026-12-21T02:13:44.617Z",
   "last_seen_at": "2026-12-21T02:13:44.617Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-21T09:01:44.633Z",
   "created_at": "2026-12-21T02:13:44.617Z",
-  "updated_at": "2026-12-21T02:13:44.617Z"
+  "updated_at": "2026-12-21T09:01:44.633Z"
 }
