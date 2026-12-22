@@ -1,7 +1,7 @@
 {
   "id": "caa44e5c-7de6-4287-9460-f5de110bff59",
-  "title": "Iraq says drone attack on civilian car killed four",
-  "title_normalized": "iraq says drone attack on civilian car killed four",
+  "title": "US strike in Iraq kills Iranian military figures and Kataib Hezbollah commander",
+  "title_normalized": "us strike in iraq kills iranian military figures and kataib hezbollah commander",
   "canonical_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV3hybW80WHhKbzU4NDRheXRrTlRPNUlGazFwODlzWDU1TG80NzhHanAtTUdGd29DOGFJblRFOWwwTS1adXh5SllzT21QdDB0N0RlcHZZQlNhSldTZmsxUUVhSUpLQjNsd3BNdUM3UjZvNnFVSkhPeXdWR2gtVU1ETGZLZWhQT1VaN3lqV3p3?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV3hybW80WHhKbzU4NDRheXRrTlRPNUlGazFwODlzWDU1TG80NzhHanAtTUdGd29DOGFJblRFOWwwTS1adXh5SllzT21QdDB0N0RlcHZZQlNhSldTZmsxUUVhSUpLQjNsd3BNdUM3UjZvNnFVSkhPeXdWR2gtVU1ETGZLZWhQT1VaN3lqV3p3?oc=5",
   "url_hash": "29339f9e7605d25429a9787adef1281f5bb6612e45f53a5d1c0e7b943f0f79fc",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "39d9c9e36e8f1149da680aa0e679398b9519aba3a59710dfc38a350adf5b5931",
+  "content_hash": "29b5b55fd837678c055fcea02bc5645b1bad4035df42ee95ee55d8334a3d4547",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "72acf1b2-31e4-5753-a066-b01c169e9553",
   "first_seen_at": "2026-12-22T01:31:00.016Z",
   "last_seen_at": "2026-12-22T01:31:00.016Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T09:00:54.218Z",
   "created_at": "2026-12-22T01:31:00.016Z",
-  "updated_at": "2026-12-22T01:31:00.016Z"
+  "updated_at": "2026-12-22T09:00:54.218Z"
 }

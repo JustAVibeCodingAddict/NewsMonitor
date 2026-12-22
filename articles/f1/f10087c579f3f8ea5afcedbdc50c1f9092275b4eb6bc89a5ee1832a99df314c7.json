@@ -1,7 +1,7 @@
 {
   "id": "aa0dffc8-6eb1-4326-acba-be07d8a40eb6",
-  "title": "Coastal flood watch for Northern Coastal Humboldt from Wednesday to Saturday",
-  "title_normalized": "coastal flood watch for northern coastal humboldt from wednesday to saturday",
+  "title": "UPDATE: Coastal flood watch for Northern Coastal Humboldt from Wednesday to Saturday",
+  "title_normalized": "update coastal flood watch for northern coastal humboldt from wednesday to saturday",
   "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mZGYya0lBSnZUOU1WRHFSaEFFNk53c1J0SmtlUDlrOTNxVWh5ckRTLWZHSUpmaU9wRi1QTFZ1UEtseGVuX21PVm9BbHkzRjdBLXhVNkhJM0dSaUlRdU5JWUVLb3dkc3N4c1Jud3NTVQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mZGYya0lBSnZUOU1WRHFSaEFFNk53c1J0SmtlUDlrOTNxVWh5ckRTLWZHSUpmaU9wRi1QTFZ1UEtseGVuX21PVm9BbHkzRjdBLXhVNkhJM0dSaUlRdU5JWUVLb3dkc3N4c1Jud3NTVQ?oc=5",
   "url_hash": "f10087c579f3f8ea5afcedbdc50c1f9092275b4eb6bc89a5ee1832a99df314c7",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "19f061c2d1258acb1a4db6b17a874cda41549c6e6c8108a24e1cb6ce93259e85",
+  "content_hash": "2ac823f1f3801e411eefb535edbec97cb1f39d6341ce68477826910d7608f05d",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "72acf1b2-31e4-5753-a066-b01c169e9553",
   "first_seen_at": "2026-12-22T01:31:00.425Z",
   "last_seen_at": "2026-12-22T01:31:00.425Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T09:00:54.510Z",
   "created_at": "2026-12-22T01:31:00.425Z",
-  "updated_at": "2026-12-22T01:31:00.425Z"
+  "updated_at": "2026-12-22T09:00:54.510Z"
 }

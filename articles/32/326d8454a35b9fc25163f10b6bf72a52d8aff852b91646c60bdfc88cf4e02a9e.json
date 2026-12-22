@@ -1,7 +1,7 @@
 {
   "id": "4c781cba-18f7-4389-a47b-f96b05e01d5c",
-  "title": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
-  "title_normalized": "australia s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019 20",
+  "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island amid catastrophic conditions",
+  "title_normalized": "emergency bushfire warning near ballarat as fire flares again on flinders island amid catastrophic conditions",
   "canonical_url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
   "original_url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
   "url_hash": "326d8454a35b9fc25163f10b6bf72a52d8aff852b91646c60bdfc88cf4e02a9e",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "c80f243d975ba2c9cb59917bc28db782ca09a6cd9f31306b5147795f871b64fd",
+  "content_hash": "f6c40841a474e99e4e19b6ce300048dbd355d869c13516cdbb71c767dd1ef739",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "02071276-f7bf-5396-98f5-862376fc5e3b",
   "first_seen_at": "2026-12-21T19:04:49.842Z",
   "last_seen_at": "2026-12-22T01:31:00.761Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T09:00:54.737Z",
   "created_at": "2026-12-21T19:04:49.842Z",
-  "updated_at": "2026-12-22T01:31:00.761Z"
+  "updated_at": "2026-12-22T09:00:54.737Z"
 }

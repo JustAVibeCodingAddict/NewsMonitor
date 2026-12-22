@@ -1,7 +1,7 @@
 {
   "id": "65fe5613-9c44-4474-aca4-cb70aa7e4818",
-  "title": "Lauren Boebert resigns her seat in Congress immediately",
-  "title_normalized": "lauren boebert resigns her seat in congress immediately",
+  "title": "Rep. Lauren Boebert resigns her seat in Congress immediately",
+  "title_normalized": "rep lauren boebert resigns her seat in congress immediately",
   "canonical_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ONkxwa0JTY2dNVEZjcmZ3YkQ4akxFYUVRaUVIS3cwZXo1dGM2SmpfU2wwdEVwZV9qVk0xLXhaVE8wNXA2Rmw2ZnlhNVY2Vkg4OVU3SzNDQTJ3MVV6SEJnQkhvUGFnUTN5X1FzcTY3SDU?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ONkxwa0JTY2dNVEZjcmZ3YkQ4akxFYUVRaUVIS3cwZXo1dGM2SmpfU2wwdEVwZV9qVk0xLXhaVE8wNXA2Rmw2ZnlhNVY2Vkg4OVU3SzNDQTJ3MVV6SEJnQkhvUGFnUTN5X1FzcTY3SDU?oc=5",
   "url_hash": "1c27cbeaedda0935c05e5a0ccc354d525fbb1c6438dd70af16ad9cb3ded18dcf",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "7887f64915f441b46d18ec48c96f024f1c734e472349757c9449f358875a5c7e",
+  "content_hash": "e4ace963b2dd371e07cd324c72a0374fec9415bcfa83d962cfa2d5a7ddff0af1",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "72acf1b2-31e4-5753-a066-b01c169e9553",
   "first_seen_at": "2026-12-22T01:30:59.759Z",
   "last_seen_at": "2026-12-22T01:30:59.759Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T09:00:54.048Z",
   "created_at": "2026-12-22T01:30:59.759Z",
-  "updated_at": "2026-12-22T01:30:59.759Z"
+  "updated_at": "2026-12-22T09:00:54.048Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "e0618247-7ad1-456a-9e61-d3a0ce24ba99",
-  "title": "O que a reforma em casas de Kim Jong-un revela sobre a Coreia do Norte",
-  "title_normalized": "o que a reforma em casas de kim jong un revela sobre a coreia do norte",
+  "title": "O que as recentes reformas em casas de Kim Jong-un revelam sobre o regime da Coreia do Norte",
+  "title_normalized": "o que as recentes reformas em casas de kim jong un revelam sobre o regime da coreia do norte",
   "canonical_url": "https://www.bbc.com/portuguese/articles/ckq66rq6zzv2o",
   "original_url": "https://www.bbc.com/portuguese/articles/ckq66rq6zzv2o?at_medium=RSS&at_campaign=rss",
   "url_hash": "d88eddca62fae0bf19d886d3ef895a9cc6ef9887eb38f21f213df9bcb704b7b2",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "03c6a7e5d3733000f958dbb83a6ae41bc8719ea5dcd4f03b5209deda5f642ff4",
+  "content_hash": "613ec0c0fba3041f9cabf50a76ac2801ea6bb9e6be2421764d8397f3acf53983",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "02071276-f7bf-5396-98f5-862376fc5e3b",
   "first_seen_at": "2026-12-21T19:04:49.952Z",
   "last_seen_at": "2026-12-22T01:31:00.920Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T09:00:54.838Z",
   "created_at": "2026-12-21T19:04:49.952Z",
-  "updated_at": "2026-12-22T01:31:00.920Z"
+  "updated_at": "2026-12-22T09:00:54.838Z"
 }

@@ -1,0 +1,24 @@
+{
+  "id": "cb46de3c-ddf9-4178-b80e-b6bd1d532f9a",
+  "name": "The Lexington Observer",
+  "domain": "lexobserver.org",
+  "base_url": "https://lexobserver.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-en",
+    "run_id": "8fd477e8-38e6-5a14-b39a-ebd769fdfa84"
+  },
+  "created_at": "2026-12-22T09:00:54.012Z",
+  "updated_at": "2026-12-22T09:00:54.012Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "86a209e1-6ca0-4e25-8136-c72543750e4d",
-  "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-  "title_normalized": "thousands without power in northwest us as winter storm threatens christmas travel",
+  "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
+  "title_normalized": "hundreds of thousands lose power in us as winter storm threatens christmas travel",
   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
   "url_hash": "ceb0eba0db1afff07a67bcfbb2b5d08c0dc85bcdf4e114d3fbbd05682595ffc0",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "e6aa8ff213ff8e80f4d2c4fad2e0c4310906d806b2a99378ae86dc0c513f8199",
+  "content_hash": "44b35d7ad6e533c108dff2e57c9765621253a25b65e550c2c73c601aa33b6630",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "dd78d89c-e572-5f24-8925-3e4bdf954717",
   "first_seen_at": "2026-12-21T09:01:45.094Z",
   "last_seen_at": "2026-12-22T01:31:00.425Z",
   "seen_count": 2,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-21T19:04:49.615Z",
+  "revision_count": 2,
+  "content_changed_at": "2026-12-22T09:00:54.510Z",
   "created_at": "2026-12-21T09:01:45.094Z",
-  "updated_at": "2026-12-22T01:31:00.425Z"
+  "updated_at": "2026-12-22T09:00:54.510Z"
 }

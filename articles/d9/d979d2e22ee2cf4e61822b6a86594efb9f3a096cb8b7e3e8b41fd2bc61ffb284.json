@@ -1,7 +1,7 @@
 {
   "id": "8fdef013-8605-49e1-85f0-c18f4a7438c8",
-  "title": "Catalina and Santa Barbara Islands under a coastal flood advisory until Saturday midday",
-  "title_normalized": "catalina and santa barbara islands under a coastal flood advisory until saturday midday",
+  "title": "UPDATE: Coastal flood advisory issued for Catalina and Santa Barbara Islands",
+  "title_normalized": "update coastal flood advisory issued for catalina and santa barbara islands",
   "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sRnROOUx4MEdvMUZ5dUdRb3dYdXdaWEx3OEhvTGRlNFUySTg0ZVlaNmJMVlcyVGppUUJKTTd4R0YyNEktRmFRbmF0NHZScTFWY1U3TXZQUkxqM2RZbkgwS29tbGlqMGdvNDF5UjUzRQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sRnROOUx4MEdvMUZ5dUdRb3dYdXdaWEx3OEhvTGRlNFUySTg0ZVlaNmJMVlcyVGppUUJKTTd4R0YyNEktRmFRbmF0NHZScTFWY1U3TXZQUkxqM2RZbkgwS29tbGlqMGdvNDF5UjUzRQ?oc=5",
   "url_hash": "d979d2e22ee2cf4e61822b6a86594efb9f3a096cb8b7e3e8b41fd2bc61ffb284",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "4e0238284f7a6d2c6ad4098d479443e87164daa4d3956b81f98ede898c675ca4",
+  "content_hash": "5906d704850b937e1add1c6fe4093d9086e22ac0113f70340174737d59babe0b",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "72acf1b2-31e4-5753-a066-b01c169e9553",
   "first_seen_at": "2026-12-22T01:31:00.425Z",
   "last_seen_at": "2026-12-22T01:31:00.425Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T09:00:54.510Z",
   "created_at": "2026-12-22T01:31:00.425Z",
-  "updated_at": "2026-12-22T01:31:00.425Z"
+  "updated_at": "2026-12-22T09:00:54.510Z"
 }

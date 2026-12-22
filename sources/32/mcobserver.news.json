@@ -1,0 +1,24 @@
+{
+  "id": "c86a1f40-ec9c-4729-876b-5dad66a9b0b2",
+  "name": "Moore County Observer",
+  "domain": "mcobserver.news",
+  "base_url": "https://mcobserver.news/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "dir-en",
+    "run_id": "8fd477e8-38e6-5a14-b39a-ebd769fdfa84"
+  },
+  "created_at": "2026-12-22T09:00:54.044Z",
+  "updated_at": "2026-12-22T09:00:54.044Z"
+}

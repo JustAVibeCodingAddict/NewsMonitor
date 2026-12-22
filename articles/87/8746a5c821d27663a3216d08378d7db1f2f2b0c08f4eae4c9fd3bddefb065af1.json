@@ -1,7 +1,7 @@
 {
   "id": "b260ecae-5aaf-474a-9ac3-aa205d2dc813",
-  "title": "Calor e mudanças climáticas podem ter causado 75,8 mil mortes no Brasil",
-  "title_normalized": "calor e mudancas climaticas podem ter causado 75 8 mil mortes no brasil",
+  "title": "Calor agravado pela ação humana pode ter causado 75,8 mil mortes no Brasil",
+  "title_normalized": "calor agravado pela acao humana pode ter causado 75 8 mil mortes no brasil",
   "canonical_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tOUVnT2dCZlNWLUdFN2MwekpOeTgzX1hoR2VxNFVneWU3WmotWnZLUWR1NjdZaWUxb015MlltMzhWYVNEUEFRVkdRQ0ZIazBqWlpVbWNsOU9rVk1qZEZHdTA3OHZwXzE4d1dzTy03SGxQandOdmRZ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tOUVnT2dCZlNWLUdFN2MwekpOeTgzX1hoR2VxNFVneWU3WmotWnZLUWR1NjdZaWUxb015MlltMzhWYVNEUEFRVkdRQ0ZIazBqWlpVbWNsOU9rVk1qZEZHdTA3OHZwXzE4d1dzTy03SGxQandOdmRZ?oc=5",
   "url_hash": "8746a5c821d27663a3216d08378d7db1f2f2b0c08f4eae4c9fd3bddefb065af1",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "a17416cd54c714abe4985e1697bccfef6e844e969e8ad806fb69fbc1f21e1d1a",
+  "content_hash": "297a74799ff2e08d74e34280c718bb2d33fee7d073e4dfd2059afaeea44e880a",
   "first_collector": "googleNews",
   "first_query_key": "cie-pt",
   "first_run_id": "72acf1b2-31e4-5753-a066-b01c169e9553",
   "first_seen_at": "2026-12-22T01:31:00.505Z",
   "last_seen_at": "2026-12-22T01:31:00.505Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T09:00:54.562Z",
   "created_at": "2026-12-22T01:31:00.505Z",
-  "updated_at": "2026-12-22T01:31:00.505Z"
+  "updated_at": "2026-12-22T09:00:54.562Z"
 }

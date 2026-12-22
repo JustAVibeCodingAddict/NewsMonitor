@@ -1,7 +1,7 @@
 {
   "id": "3b457882-21c5-4bf5-a33a-fd45002ffcb5",
-  "title": "NASA contrata a Voyager para levar a carga LID-1 da Northrop Grumman ao Polo Sul da Lua e avança na construção da Base Lunar",
-  "title_normalized": "nasa contrata a voyager para levar a carga lid 1 da northrop grumman ao polo sul da lua e avanca na construcao da base lunar",
+  "title": "NASA contrata a Voyager para levar a carga LID-1 da Northrop Grumman ao Polo Sul da Lua e avança na construção da Base Lunar – Space Today",
+  "title_normalized": "nasa contrata a voyager para levar a carga lid 1 da northrop grumman ao polo sul da lua e avanca na construcao da base lunar space today",
   "canonical_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX2JmRUUxT2tfcHIzY2FqQ0hjWXRQVjE1a05MSXpabDhRZV9ld1hGb0dreGM3b2FaZ3luU3NVczNqWnRqQW12QzhPUzhFaEVIQjNfeGJUeDNCNVRDMzNDR0t0RVQweXF2d0o1ekRjREVXMVZ3ZjJiUm00bmtRVzgwQWFfQ2g1ZWlBTWc?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX2JmRUUxT2tfcHIzY2FqQ0hjWXRQVjE1a05MSXpabDhRZV9ld1hGb0dreGM3b2FaZ3luU3NVczNqWnRqQW12QzhPUzhFaEVIQjNfeGJUeDNCNVRDMzNDR0t0RVQweXF2d0o1ekRjREVXMVZ3ZjJiUm00bmtRVzgwQWFfQ2g1ZWlBTWc?oc=5",
   "url_hash": "a5d71d0e731a0b5a40bc0b196ee0296d966c053915c539cb901bc696d5f2d5ca",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "e9c618f1754ad4a4a456b445fec0168b0a7730e98f29425a8fb05c87b3eda3e3",
+  "content_hash": "89aca8eb020ab38613eea0e8c257e52854ae042da93b04d0423a5211fc0a1f49",
   "first_collector": "googleNews",
   "first_query_key": "cie-pt",
   "first_run_id": "72acf1b2-31e4-5753-a066-b01c169e9553",
   "first_seen_at": "2026-12-22T01:31:00.505Z",
   "last_seen_at": "2026-12-22T01:31:00.505Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T09:00:54.562Z",
   "created_at": "2026-12-22T01:31:00.505Z",
-  "updated_at": "2026-12-22T01:31:00.505Z"
+  "updated_at": "2026-12-22T09:00:54.562Z"
 }

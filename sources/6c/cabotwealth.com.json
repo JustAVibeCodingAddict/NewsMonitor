@@ -1,0 +1,24 @@
+{
+  "id": "609ec206-7151-46e4-bca1-507834fa2046",
+  "name": "Cabot Wealth Network",
+  "domain": "cabotwealth.com",
+  "base_url": "https://cabotwealth.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-en",
+    "run_id": "8fd477e8-38e6-5a14-b39a-ebd769fdfa84"
+  },
+  "created_at": "2026-12-22T09:00:53.883Z",
+  "updated_at": "2026-12-22T09:00:53.883Z"
+}

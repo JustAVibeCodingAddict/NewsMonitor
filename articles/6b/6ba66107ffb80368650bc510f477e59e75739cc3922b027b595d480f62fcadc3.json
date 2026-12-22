@@ -1,7 +1,7 @@
 {
   "id": "73978a00-c890-430a-ba8c-8c176ae17be8",
-  "title": "US lawmakers pass bill tightening AI chip exports to China",
-  "title_normalized": "us lawmakers pass bill tightening ai chip exports to china",
+  "title": "US lawmakers unanimously pass bill tightening AI chip exports to China",
+  "title_normalized": "us lawmakers unanimously pass bill tightening ai chip exports to china",
   "canonical_url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
   "original_url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
   "url_hash": "6ba66107ffb80368650bc510f477e59e75739cc3922b027b595d480f62fcadc3",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "1d6a3e31c4999edaac7e2b93cff38da3d734e91da791fc2f46f774a2c0d1262e",
+  "content_hash": "b4b3b8dbeb9d2f829012e26ac6ac923aa1095b43c317008c4ad7ef346508917e",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "72acf1b2-31e4-5753-a066-b01c169e9553",
   "first_seen_at": "2026-12-22T01:31:00.853Z",
   "last_seen_at": "2026-12-22T01:31:00.853Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T09:00:54.781Z",
   "created_at": "2026-12-22T01:31:00.853Z",
-  "updated_at": "2026-12-22T01:31:00.853Z"
+  "updated_at": "2026-12-22T09:00:54.781Z"
 }

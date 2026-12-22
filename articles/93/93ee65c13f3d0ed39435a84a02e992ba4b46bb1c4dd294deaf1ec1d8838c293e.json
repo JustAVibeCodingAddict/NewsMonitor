@@ -1,7 +1,7 @@
 {
   "id": "abca1041-65a3-455a-a7f1-5ec42eb24d98",
-  "title": "Storm warning on tap as 6 to 9 inches of snow could blanket Minnesota",
-  "title_normalized": "storm warning on tap as 6 to 9 inches of snow could blanket minnesota",
+  "title": "Up to 9 inches of snow could snarl holiday travel starting Wednesday",
+  "title_normalized": "up to 9 inches of snow could snarl holiday travel starting wednesday",
   "canonical_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRV8wQ2JHNXNVZVhUMm40bW9wT1lRLVpOVUQ0ZDlSTjYzQmJRQ3hKcWEzdXljY3ZXLUpBM0lTUzNpM1V4LUM2alZsVFBkTlhuanlFS1hFMnNVb3RjRTd0TloyNDZwX0FxUWd2OVRvLWhZYjh5UHJ0RHJZN3FSY0pNUWpIN05MLVlDeExmNU5pQWJrRlVGZ1NrV2E0ZmU?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRV8wQ2JHNXNVZVhUMm40bW9wT1lRLVpOVUQ0ZDlSTjYzQmJRQ3hKcWEzdXljY3ZXLUpBM0lTUzNpM1V4LUM2alZsVFBkTlhuanlFS1hFMnNVb3RjRTd0TloyNDZwX0FxUWd2OVRvLWhZYjh5UHJ0RHJZN3FSY0pNUWpIN05MLVlDeExmNU5pQWJrRlVGZ1NrV2E0ZmU?oc=5",
   "url_hash": "93ee65c13f3d0ed39435a84a02e992ba4b46bb1c4dd294deaf1ec1d8838c293e",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "e0679982f4a050e13a294af9401132a5e770dff1d067b62bf2cad204e05a92b8",
+  "content_hash": "1bbafa1015cbbe90be3e66addbc728e072ceecc6aad1462f62a9b1f220090681",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "71abf83f-0402-5718-aaf3-9d35dfec9a6d",
   "first_seen_at": "2026-12-21T02:13:45.013Z",
   "last_seen_at": "2026-12-22T01:31:00.425Z",
   "seen_count": 2,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-22T01:31:00.425Z",
+  "revision_count": 2,
+  "content_changed_at": "2026-12-22T09:00:54.510Z",
   "created_at": "2026-12-21T02:13:45.013Z",
-  "updated_at": "2026-12-22T01:31:00.425Z"
+  "updated_at": "2026-12-22T09:00:54.510Z"
 }
