@@ -1,0 +1,24 @@
+{
+  "id": "6543cfb7-9051-4241-a280-2d62de0fcd70",
+  "name": "Mass General Brigham",
+  "domain": "news.massgeneralbrigham.org",
+  "base_url": "https://news.massgeneralbrigham.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-en",
+    "run_id": "72acf1b2-31e4-5753-a066-b01c169e9553"
+  },
+  "created_at": "2026-12-22T01:30:59.713Z",
+  "updated_at": "2026-12-22T01:30:59.713Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "bf2f3328-f711-45d4-b340-f7aee14b79d0",
-  "title": "Winter welcome: Cold storm brings rain, wind, snow to Southern California",
-  "title_normalized": "winter welcome cold storm brings rain wind snow to southern california",
+  "title": "Winter storm blasts West Coast: Snow cripples Seattle, brings a cold California Christmas",
+  "title_normalized": "winter storm blasts west coast snow cripples seattle brings a cold california christmas",
   "canonical_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ0d6cW5WS0hjN0h2Rl9aMFdiVDI3RkxHSkNfNkt0SlBWY0t2YXhyWEFtT0VGRlBMTXRlSW9KUmxhUXpDZV9fOEJCQ2t6VFJ0YVVGbTE2UWV1UnBSMGcyaFFFczVDclE0NTN3S0tESzlaZXdHbmIzNWRhNWtiWDRlZ25zdjVUN1BmT0E?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ0d6cW5WS0hjN0h2Rl9aMFdiVDI3RkxHSkNfNkt0SlBWY0t2YXhyWEFtT0VGRlBMTXRlSW9KUmxhUXpDZV9fOEJCQ2t6VFJ0YVVGbTE2UWV1UnBSMGcyaFFFczVDclE0NTN3S0tESzlaZXdHbmIzNWRhNWtiWDRlZ25zdjVUN1BmT0E?oc=5",
   "url_hash": "11a11bfcec5cd0a9549f26b374f6faf9527923ed149e73e74cedf8a90dcec25e",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "5acca4e1719aec7e7a650cb158c7e28ec491da66f928e209cf457873a30bc76d",
+  "content_hash": "ab18b6c79ffa0dab72f1428a9cd1deae6286b43e3b6f12ff705c7d1573753b95",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "02071276-f7bf-5396-98f5-862376fc5e3b",
   "first_seen_at": "2026-12-21T19:04:49.615Z",
-  "last_seen_at": "2026-12-21T19:04:49.615Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-22T01:31:00.425Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T01:31:00.425Z",
   "created_at": "2026-12-21T19:04:49.615Z",
-  "updated_at": "2026-12-21T19:04:49.615Z"
+  "updated_at": "2026-12-22T01:31:00.425Z"
 }

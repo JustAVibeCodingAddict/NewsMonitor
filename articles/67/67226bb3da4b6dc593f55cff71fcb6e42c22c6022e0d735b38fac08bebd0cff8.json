@@ -1,7 +1,7 @@
 {
   "id": "a0b0ece2-2f57-4546-9f67-d8d66564204e",
-  "title": "China threatens ‘resolute measures’ if House passes bill to tighten export controls on advanced chips amid Nvidia scandal – live",
-  "title_normalized": "china threatens resolute measures if house passes bill to tighten export controls on advanced chips amid nvidia scandal live",
+  "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
+  "title_normalized": "us lawmakers celebrate overwhelming passage of ai chip export bill as trump s support for measure uncertain as it happened",
   "canonical_url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
   "original_url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
   "url_hash": "67226bb3da4b6dc593f55cff71fcb6e42c22c6022e0d735b38fac08bebd0cff8",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "8967b678fd0916b369587b9bc5a801ada20cdc564d4105cd33ebc1b241ae2751",
+  "content_hash": "34d42a17643e1098e401f050c8d2bcbd0767ba4a1946c0d212a1ac9a7716784c",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "02071276-f7bf-5396-98f5-862376fc5e3b",
   "first_seen_at": "2026-12-21T19:04:49.842Z",
-  "last_seen_at": "2026-12-21T19:04:49.842Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-22T01:31:00.761Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T01:31:00.761Z",
   "created_at": "2026-12-21T19:04:49.842Z",
-  "updated_at": "2026-12-21T19:04:49.842Z"
+  "updated_at": "2026-12-22T01:31:00.761Z"
 }

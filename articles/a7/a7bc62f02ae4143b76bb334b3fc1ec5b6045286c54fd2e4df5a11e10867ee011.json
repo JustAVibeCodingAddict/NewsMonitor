@@ -1,7 +1,7 @@
 {
   "id": "b2c5e48a-e98f-45b9-acce-9be5c552a933",
-  "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe com exterior e tenta manter os 166 mil pontos",
-  "title_normalized": "ibovespa hoje ao vivo bolsa sobe com exterior e tenta manter os 166 mil pontos",
+  "title": "Ibovespa engata 4ª alta seguida, em linha com exterior; dólar vira no final e recua",
+  "title_normalized": "ibovespa engata 4ª alta seguida em linha com exterior dolar vira no final e recua",
   "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU0hjbnBkZVVHdENlRUFwMHp2anJINW5oWG92SFFzNS1vRktrTTlqM2hkdnl1QkRJTjE5ckd0QWhnaUswY3FrNFQ2ZHRDaXh2MUFjRDVONHNQQVdmUDN1MElzU2E2UWppOExnQjZNTlNBdTZGZmh4ZmxhTlJoTHNyZ0ZVUXRid256WEVrM1dBTQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU0hjbnBkZVVHdENlRUFwMHp2anJINW5oWG92SFFzNS1vRktrTTlqM2hkdnl1QkRJTjE5ckd0QWhnaUswY3FrNFQ2ZHRDaXh2MUFjRDVONHNQQVdmUDN1MElzU2E2UWppOExnQjZNTlNBdTZGZmh4ZmxhTlJoTHNyZ0ZVUXRid256WEVrM1dBTQ?oc=5",
   "url_hash": "a7bc62f02ae4143b76bb334b3fc1ec5b6045286c54fd2e4df5a11e10867ee011",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "ad3c5df6bdd46ea4978c5153ca0036f32d8bf6454e7f44bf498e41c7ef9b55e7",
+  "content_hash": "19a2e512c108443571dcefe83fe556b569bc47583c9af661344a823a3e0817d1",
   "first_collector": "googleNews",
   "first_query_key": "eco-pt",
   "first_run_id": "02071276-f7bf-5396-98f5-862376fc5e3b",
   "first_seen_at": "2026-12-21T19:04:49.197Z",
-  "last_seen_at": "2026-12-21T19:04:49.197Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-22T01:30:59.842Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T01:30:59.842Z",
   "created_at": "2026-12-21T19:04:49.197Z",
-  "updated_at": "2026-12-21T19:04:49.197Z"
+  "updated_at": "2026-12-22T01:30:59.842Z"
 }

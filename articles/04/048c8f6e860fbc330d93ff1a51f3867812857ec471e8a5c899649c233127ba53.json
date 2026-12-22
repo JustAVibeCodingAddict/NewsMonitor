@@ -1,7 +1,7 @@
 {
   "id": "0512c1c7-baa7-4c81-96e3-b3232a394f2d",
-  "title": "UN to appoint caretaker secretary general as UK row with UAE deepens",
-  "title_normalized": "un to appoint caretaker secretary general as uk row with uae deepens",
+  "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+  "title_normalized": "un forced to appoint caretaker secretary general as uk row with uae deepens",
   "canonical_url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
   "original_url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
   "url_hash": "048c8f6e860fbc330d93ff1a51f3867812857ec471e8a5c899649c233127ba53",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "a359cd6e0738f5345080ece694cab6c6dd21a96bc46ba47493583b430a12dd34",
+  "content_hash": "53f75cf4592abbdca4fc60d84c2b550de9d14602d577a5ed6af29e20f78f54c7",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "02071276-f7bf-5396-98f5-862376fc5e3b",
   "first_seen_at": "2026-12-21T19:04:49.842Z",
-  "last_seen_at": "2026-12-21T19:04:49.842Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-22T01:31:00.761Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T01:31:00.761Z",
   "created_at": "2026-12-21T19:04:49.842Z",
-  "updated_at": "2026-12-21T19:04:49.842Z"
+  "updated_at": "2026-12-22T01:31:00.761Z"
 }

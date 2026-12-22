@@ -1,7 +1,7 @@
 {
   "id": "649c7e39-5470-472a-b928-2b23cb430a06",
-  "title": "Mercado eleva previsão de inflação e reduz PIB de 2027, diz Banco Central",
-  "title_normalized": "mercado eleva previsao de inflacao e reduz pib de 2027 diz banco central",
+  "title": "Mercado eleva previsão de inflação e reduz projeção do PIB",
+  "title_normalized": "mercado eleva previsao de inflacao e reduz projecao do pib",
   "canonical_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUVlEb0RPRWFtS1p2dnl3WmcwWEVuQnRWWV9DeTR5UVYwWUJVYVBvNDNpaE9iZHNleHVkNExYdldRZ1FjUkZwZ3B6WnZ4TE45d1NOcURYMVB4dHJHdDBsV2JMS21BUDNDQVlmclFSVHNSSTllLVFOY3pRcExrWVVJeXgta0VCTTlhYUdPeEE4ZTRyUDl3T24tell6dkQ3OVNlTloxYzM2dm1FM0JMOG0xa0xkRlpTQWM?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUVlEb0RPRWFtS1p2dnl3WmcwWEVuQnRWWV9DeTR5UVYwWUJVYVBvNDNpaE9iZHNleHVkNExYdldRZ1FjUkZwZ3B6WnZ4TE45d1NOcURYMVB4dHJHdDBsV2JMS21BUDNDQVlmclFSVHNSSTllLVFOY3pRcExrWVVJeXgta0VCTTlhYUdPeEE4ZTRyUDl3T24tell6dkQ3OVNlTloxYzM2dm1FM0JMOG0xa0xkRlpTQWM?oc=5",
   "url_hash": "a0fea374421fb4a9cac8bce01ba27e16eba6a8dab10682e69c1cd9061b640fd2",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "24c90506c38e7cfc9d925dcbf9b219be5b18f526d38621dd7448b7485f529c3c",
+  "content_hash": "2a13792ac197a1789a093b3348303c635dfb97ae149c01032b44493c54642ad8",
   "first_collector": "googleNews",
   "first_query_key": "eco-pt",
   "first_run_id": "02071276-f7bf-5396-98f5-862376fc5e3b",
   "first_seen_at": "2026-12-21T19:04:49.197Z",
-  "last_seen_at": "2026-12-21T19:04:49.197Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-22T01:30:59.842Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T01:30:59.842Z",
   "created_at": "2026-12-21T19:04:49.197Z",
-  "updated_at": "2026-12-21T19:04:49.197Z"
+  "updated_at": "2026-12-22T01:30:59.842Z"
 }

@@ -1,0 +1,24 @@
+{
+  "id": "8a45a59a-33f2-4141-b368-9c3326947848",
+  "name": "Salesforce",
+  "domain": "salesforce.com",
+  "base_url": "https://salesforce.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-pt",
+    "run_id": "72acf1b2-31e4-5753-a066-b01c169e9553"
+  },
+  "created_at": "2026-12-22T01:30:59.655Z",
+  "updated_at": "2026-12-22T01:30:59.655Z"
+}

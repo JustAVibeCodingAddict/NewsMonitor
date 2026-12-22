@@ -1,7 +1,7 @@
 {
   "id": "739ecdc2-1e7a-4802-a53b-260c02247c7f",
-  "title": "Major winter storm closes U.S. 26 west of Warm Springs",
-  "title_normalized": "major winter storm closes u s 26 west of warm springs",
+  "title": "Winter storm wreaks havoc on Central Oregon roadways; Hoodoo sets opening date",
+  "title_normalized": "winter storm wreaks havoc on central oregon roadways hoodoo sets opening date",
   "canonical_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUTNfRURhN0ZabFBrMW1GaGZWZTNlaVlmNnduX2lJWThyVjA4cHlTOVhtdTFTaUNaUHVoekhHeGxkT3ZTbjJPRzRSVzc1cFhERUVFR1dBX2tJS3c0OWhXWWROdExoSU9RejhyOUlNdV9URFozWUItaUQ5aWNvNW9lLUQ2SGZhV21XZzdGWE1kZ2FQYTRR?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUTNfRURhN0ZabFBrMW1GaGZWZTNlaVlmNnduX2lJWThyVjA4cHlTOVhtdTFTaUNaUHVoekhHeGxkT3ZTbjJPRzRSVzc1cFhERUVFR1dBX2tJS3c0OWhXWWROdExoSU9RejhyOUlNdV9URFozWUItaUQ5aWNvNW9lLUQ2SGZhV21XZzdGWE1kZ2FQYTRR?oc=5",
   "url_hash": "864b5b4c86e5064f91c0e36c9892d89d021880064ee2c3630c7cc85932a14f26",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "cddd38ab242d2009524156d312b0a0b84839ddd90a33b63c495f47def1620db6",
+  "content_hash": "4b9f33e15a3aa8192546daf6f3b23f852fe7f121ca4406068ad3c2948e7ab194",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "02071276-f7bf-5396-98f5-862376fc5e3b",
   "first_seen_at": "2026-12-21T19:04:49.615Z",
-  "last_seen_at": "2026-12-21T19:04:49.615Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-22T01:31:00.425Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T01:31:00.425Z",
   "created_at": "2026-12-21T19:04:49.615Z",
-  "updated_at": "2026-12-21T19:04:49.615Z"
+  "updated_at": "2026-12-22T01:31:00.425Z"
 }

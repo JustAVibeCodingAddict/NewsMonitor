@@ -1,0 +1,24 @@
+{
+  "id": "1288dc99-5da8-40c7-934f-3c12ffaa85af",
+  "name": "Jornal do Parabrisa",
+  "domain": "parabrisa.com.br",
+  "base_url": "https://parabrisa.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "des-pt",
+    "run_id": "72acf1b2-31e4-5753-a066-b01c169e9553"
+  },
+  "created_at": "2026-12-22T01:30:59.699Z",
+  "updated_at": "2026-12-22T01:30:59.699Z"
+}

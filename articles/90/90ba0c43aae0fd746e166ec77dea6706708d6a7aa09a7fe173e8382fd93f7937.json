@@ -1,7 +1,7 @@
 {
   "id": "a496080d-64ce-4388-a0f6-d40bf7742a1f",
-  "title": "Minnesota weather: Winter storm watch issued for late Tuesday into Wednesday",
-  "title_normalized": "minnesota weather winter storm watch issued for late tuesday into wednesday",
+  "title": "Minnesota weather: Winter storm warning issued for Wednesday into Thursday",
+  "title_normalized": "minnesota weather winter storm warning issued for wednesday into thursday",
   "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRmZYLXhaTmNXRndCWFd4Q21TU0xJUDV1c3hrTDRDbkR4bmJ5OEtNQnZHUVRJZXZhejlhbFJ4UmpNeGUwVERSTXQzWUJIMlRvbmFXcWF5bnlWR1Q5WVpNZ3NrbzROT3VIQ2NnbG5KQ045TDNiMGtqUXFFTlNwdjhIaTJydkc4LVhiajd5MkppONIBlAFBVV95cUxNVmlKaHpWcV8tTG16TW1LXzlPU1IzNFFtUkEzUnhWcjZ5cFVJQTBWcmI4ME56UmRsYkR6ajNWajNlODF3b2lidkRNZ05yd3c4WHNIWjI3V1BCVnBzM0Q4X0MtSjlPamFlOHU3WE56YWQ1VW9GekFoeEl6MXVEOHMtMWpFQ0hNVkU3THlNcjgwa2dONXA2?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRmZYLXhaTmNXRndCWFd4Q21TU0xJUDV1c3hrTDRDbkR4bmJ5OEtNQnZHUVRJZXZhejlhbFJ4UmpNeGUwVERSTXQzWUJIMlRvbmFXcWF5bnlWR1Q5WVpNZ3NrbzROT3VIQ2NnbG5KQ045TDNiMGtqUXFFTlNwdjhIaTJydkc4LVhiajd5MkppONIBlAFBVV95cUxNVmlKaHpWcV8tTG16TW1LXzlPU1IzNFFtUkEzUnhWcjZ5cFVJQTBWcmI4ME56UmRsYkR6ajNWajNlODF3b2lidkRNZ05yd3c4WHNIWjI3V1BCVnBzM0Q4X0MtSjlPamFlOHU3WE56YWQ1VW9GekFoeEl6MXVEOHMtMWpFQ0hNVkU3THlNcjgwa2dONXA2?oc=5",
   "url_hash": "90ba0c43aae0fd746e166ec77dea6706708d6a7aa09a7fe173e8382fd93f7937",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "8370f0fc51ac19f33487b33ca2d75621a5f606ef64654b8b1ccdc87927f02123",
+  "content_hash": "eb55200c5fe4f42ac9edf7fbfe7038f4f5aa54acd2c1f5778920262111c52da9",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "02071276-f7bf-5396-98f5-862376fc5e3b",
   "first_seen_at": "2026-12-21T19:04:49.615Z",
-  "last_seen_at": "2026-12-21T19:04:49.615Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-22T01:31:00.425Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T01:31:00.425Z",
   "created_at": "2026-12-21T19:04:49.615Z",
-  "updated_at": "2026-12-21T19:04:49.615Z"
+  "updated_at": "2026-12-22T01:31:00.425Z"
 }
