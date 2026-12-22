@@ -1,0 +1,24 @@
+{
+  "id": "069e34ea-bc76-4519-a355-9f954187e2f0",
+  "name": "Ashley County Ledger",
+  "domain": "ashleycountyledger.com",
+  "base_url": "https://ashleycountyledger.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "dir-en",
+    "run_id": "a24e1246-451e-5db2-8de3-c71c85a737bf"
+  },
+  "created_at": "2026-12-22T22:03:38.418Z",
+  "updated_at": "2026-12-22T22:03:38.418Z"
+}

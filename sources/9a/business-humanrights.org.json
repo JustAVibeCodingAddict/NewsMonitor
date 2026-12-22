@@ -1,0 +1,24 @@
+{
+  "id": "c410c746-eb6d-49b0-984b-bf6afdba0e87",
+  "name": "Business and Human Rights Centre",
+  "domain": "business-humanrights.org",
+  "base_url": "https://business-humanrights.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "dir-en",
+    "run_id": "a24e1246-451e-5db2-8de3-c71c85a737bf"
+  },
+  "created_at": "2026-12-22T22:03:38.416Z",
+  "updated_at": "2026-12-22T22:03:38.416Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "ff47f44c-493f-453d-a429-0520b76a9f13",
-  "title": "'Por que escolhi passar o Natal sozinha'",
-  "title_normalized": "por que escolhi passar o natal sozinha",
+  "title": "'Escolhi passar o Natal sozinha para me concentrar em mim mesma'",
+  "title_normalized": "escolhi passar o natal sozinha para me concentrar em mim mesma",
   "canonical_url": "https://www.bbc.com/portuguese/articles/c6kggn12nr39o",
   "original_url": "https://www.bbc.com/portuguese/articles/c6kggn12nr39o?at_medium=RSS&at_campaign=rss",
   "url_hash": "8db132e2282a2f39ddee619b062444d7948f4f2073dfab603d9237a598536384",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "8979f150adcf0e60ac338fd7f5e2387c44209ecbc003232e3337b84dd213e576",
+  "content_hash": "14efdc3ca54d428a9cfa5132c0913736449997ba3584f422e6945cf81a957124",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "7d2946d8-06ef-5b3b-b67a-7bbb95a4e97c",
   "first_seen_at": "2026-12-22T16:53:11.396Z",
   "last_seen_at": "2026-12-22T16:53:11.396Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T22:03:39.164Z",
   "created_at": "2026-12-22T16:53:11.396Z",
-  "updated_at": "2026-12-22T16:53:11.396Z"
+  "updated_at": "2026-12-22T22:03:39.164Z"
 }

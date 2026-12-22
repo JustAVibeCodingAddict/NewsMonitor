@@ -1,0 +1,24 @@
+{
+  "id": "40ee01f0-b297-40d3-91d5-a6e5117b2a6f",
+  "name": "Diário de Niterói",
+  "domain": "diariodeniteroi.com.br",
+  "base_url": "https://diariodeniteroi.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "des-pt",
+    "run_id": "a24e1246-451e-5db2-8de3-c71c85a737bf"
+  },
+  "created_at": "2026-12-22T22:03:38.356Z",
+  "updated_at": "2026-12-22T22:03:38.356Z"
+}

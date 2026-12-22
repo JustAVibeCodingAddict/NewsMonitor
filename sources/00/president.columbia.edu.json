@@ -1,0 +1,24 @@
+{
+  "id": "4a7f17ed-32c2-4217-8fa8-9d85c2974fb9",
+  "name": "Columbia University",
+  "domain": "president.columbia.edu",
+  "base_url": "https://president.columbia.edu/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "a24e1246-451e-5db2-8de3-c71c85a737bf"
+  },
+  "created_at": "2026-12-22T22:03:38.242Z",
+  "updated_at": "2026-12-22T22:03:38.242Z"
+}

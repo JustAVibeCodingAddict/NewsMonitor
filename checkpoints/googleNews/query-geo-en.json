@@ -1,8 +1,8 @@
 {
   "collector": "googleNews",
   "scope_key": "query:geo-en",
-  "last_attempt_at": "2026-12-22T16:52:13.504Z",
-  "last_success_at": "2026-12-22T16:52:13.504Z",
+  "last_attempt_at": "2026-12-22T22:02:35.148Z",
+  "last_success_at": "2026-12-22T22:02:35.148Z",
   "last_item_published_at": null,
   "etag": null,
   "last_modified": null,
@@ -10,5 +10,5 @@
   "consecutive_failures": 0,
   "next_eligible_at": null,
   "last_error_code": null,
-  "updated_at": "2026-12-22T16:52:13.504Z"
+  "updated_at": "2026-12-22T22:02:35.148Z"
 }

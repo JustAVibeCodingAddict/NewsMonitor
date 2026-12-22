@@ -1,0 +1,24 @@
+{
+  "id": "2cd2184f-63dd-48fb-b8c6-fc278cabb624",
+  "name": "Correio do Minho",
+  "domain": "correiodominho.pt",
+  "base_url": "https://correiodominho.pt/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-pt",
+    "run_id": "a24e1246-451e-5db2-8de3-c71c85a737bf"
+  },
+  "created_at": "2026-12-22T22:03:38.370Z",
+  "updated_at": "2026-12-22T22:03:38.370Z"
+}

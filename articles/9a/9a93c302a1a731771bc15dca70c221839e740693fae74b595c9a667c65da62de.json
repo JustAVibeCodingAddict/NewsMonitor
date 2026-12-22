@@ -1,7 +1,7 @@
 {
   "id": "f9d27b39-c1b9-4ae1-9557-8e31228bccae",
-  "title": "Dólar oscila a R$ 5,66 e Bolsa cai 1% com restrição de chips no exterior",
-  "title_normalized": "dolar oscila a r 5 66 e bolsa cai 1 com restricao de chips no exterior",
+  "title": "Dólar sobe a R$ 5,67 e Bolsa cai 1,5% com restrição de chips no exterior",
+  "title_normalized": "dolar sobe a r 5 67 e bolsa cai 1 5 com restricao de chips no exterior",
   "canonical_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaHc1Ni1Od1MtX25Cd0hhS2FYdm1KLVVpR194NEdsV3VWZ0lrRnp0S3J6V0NmczdxUXcyWVVsbTN5aWV6Y3kxLUxrdDVLQldsNW5McFhFcm0zNjlmcVVUNHQ0U1lTOUVZbnRfcEc1Ry0yM3VMazQxTEZOVUV1M3QzMGJmQjQ4c2tLYmV2VjZIcWVKeXJVUzFqNmNJTHZ1TVJQRWRoMEZHZkU2MEltdHlXbVR1T1E?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaHc1Ni1Od1MtX25Cd0hhS2FYdm1KLVVpR194NEdsV3VWZ0lrRnp0S3J6V0NmczdxUXcyWVVsbTN5aWV6Y3kxLUxrdDVLQldsNW5McFhFcm0zNjlmcVVUNHQ0U1lTOUVZbnRfcEc1Ry0yM3VMazQxTEZOVUV1M3QzMGJmQjQ4c2tLYmV2VjZIcWVKeXJVUzFqNmNJTHZ1TVJQRWRoMEZHZkU2MEltdHlXbVR1T1E?oc=5",
   "url_hash": "9a93c302a1a731771bc15dca70c221839e740693fae74b595c9a667c65da62de",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "b21fed5ff516da4c1696415664cd1ff000d05431d2426be420e714af785a5e58",
+  "content_hash": "f62900891785d6e6f9e894d64bc8bf14c859a0bc495839160728bc9f9a544899",
   "first_collector": "googleNews",
   "first_query_key": "eco-pt",
   "first_run_id": "7d2946d8-06ef-5b3b-b67a-7bbb95a4e97c",
   "first_seen_at": "2026-12-22T16:53:10.718Z",
   "last_seen_at": "2026-12-22T16:53:10.718Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T22:03:38.499Z",
   "created_at": "2026-12-22T16:53:10.718Z",
-  "updated_at": "2026-12-22T16:53:10.718Z"
+  "updated_at": "2026-12-22T22:03:38.499Z"
 }

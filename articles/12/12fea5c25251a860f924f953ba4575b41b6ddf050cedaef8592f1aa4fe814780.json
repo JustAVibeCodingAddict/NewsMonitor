@@ -1,7 +1,7 @@
 {
   "id": "22767272-a7b8-492a-8580-282ce2719441",
-  "title": "Major Xbox outage stops some gamers from logging in and playing games",
-  "title_normalized": "major xbox outage stops some gamers from logging in and playing games",
+  "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+  "title_normalized": "major xbox outage resolved after gamers were unable to log in and play games",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o",
   "original_url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
   "url_hash": "12fea5c25251a860f924f953ba4575b41b6ddf050cedaef8592f1aa4fe814780",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "033271ee6f22fab17e74533ff2f3ffb09a3476f713586c069ed870ee3395dfe0",
+  "content_hash": "3ca7fe876db391a3d3975a2a92e172bc25968216732cea2f4f46ee3032245dc6",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "7d2946d8-06ef-5b3b-b67a-7bbb95a4e97c",
   "first_seen_at": "2026-12-22T16:53:11.359Z",
   "last_seen_at": "2026-12-22T16:53:11.359Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T22:03:39.136Z",
   "created_at": "2026-12-22T16:53:11.359Z",
-  "updated_at": "2026-12-22T16:53:11.359Z"
+  "updated_at": "2026-12-22T22:03:39.136Z"
 }

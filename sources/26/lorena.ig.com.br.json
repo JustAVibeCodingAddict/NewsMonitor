@@ -1,0 +1,24 @@
+{
+  "id": "8c7d12af-149b-4b4b-8ed8-3e06a6e0eeac",
+  "name": "Portal iG",
+  "domain": "lorena.ig.com.br",
+  "base_url": "https://lorena.ig.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-pt",
+    "run_id": "a24e1246-451e-5db2-8de3-c71c85a737bf"
+  },
+  "created_at": "2026-12-22T22:03:38.372Z",
+  "updated_at": "2026-12-22T22:03:38.372Z"
+}

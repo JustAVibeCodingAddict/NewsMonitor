@@ -1,7 +1,7 @@
 {
   "id": "b1c5bac6-0f39-43f0-8bcf-273365d44bf1",
-  "title": "New Israeli PM arrives in Florida for first meeting with Trump to discuss Iran and Gaza – live",
-  "title_normalized": "new israeli pm arrives in florida for first meeting with trump to discuss iran and gaza live",
+  "title": "Trump set to meet Israel’s new prime minister Gadi Eisenkot at Mar-a-Lago – US politics live",
+  "title_normalized": "trump set to meet israel s new prime minister gadi eisenkot at mar a lago us politics live",
   "canonical_url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
   "original_url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
   "url_hash": "b3a6388e89d6cddd91aa8f0733ff225020622d04fb0fc74eaff40b5c7b8fc764",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "9ae6ad66a7224f7245cdc80a1e18ca905a2ceb6df95d86e8736ddc6c1490d569",
+  "content_hash": "2e6d0bfdb2c130c0d069fdfd6bc78afb3edb960b465f9f985ade36dfd8843451",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "7d2946d8-06ef-5b3b-b67a-7bbb95a4e97c",
   "first_seen_at": "2026-12-22T16:53:11.359Z",
   "last_seen_at": "2026-12-22T16:53:11.359Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T22:03:39.136Z",
   "created_at": "2026-12-22T16:53:11.359Z",
-  "updated_at": "2026-12-22T16:53:11.359Z"
+  "updated_at": "2026-12-22T22:03:39.136Z"
 }

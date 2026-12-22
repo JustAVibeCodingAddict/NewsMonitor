@@ -1,0 +1,24 @@
+{
+  "id": "3b2fca9d-71fe-4cd0-a5b1-bdf24f916432",
+  "name": "RV PRO",
+  "domain": "rv-pro.com",
+  "base_url": "https://rv-pro.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "a24e1246-451e-5db2-8de3-c71c85a737bf"
+  },
+  "created_at": "2026-12-22T22:03:38.302Z",
+  "updated_at": "2026-12-22T22:03:38.302Z"
+}

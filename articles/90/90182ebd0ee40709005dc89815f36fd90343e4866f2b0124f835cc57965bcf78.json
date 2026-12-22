@@ -1,7 +1,7 @@
 {
   "id": "f24b8e35-5c69-4c9d-af54-3cb642c4aae7",
-  "title": "Carpinejar: Estamos mais casados com o celular do que com o outro",
-  "title_normalized": "carpinejar estamos mais casados com o celular do que com o outro",
+  "title": "Carpinejar: 'Nos acostumamos a priorizar falar com alguém no celular do que com quem está na nossa frente'",
+  "title_normalized": "carpinejar nos acostumamos a priorizar falar com alguem no celular do que com quem esta na nossa frente",
   "canonical_url": "https://www.bbc.com/portuguese/watch/cwddd4e0151vo",
   "original_url": "https://www.bbc.com/portuguese/watch/cwddd4e0151vo?at_medium=RSS&at_campaign=rss",
   "url_hash": "90182ebd0ee40709005dc89815f36fd90343e4866f2b0124f835cc57965bcf78",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "edf9fa56d3d0fdfc7a92727145b44fe3fc8d65b32f8d5b96ca8c3ea5b5616860",
+  "content_hash": "e0db17cd9b7e3d1cb90fa8c795882f2fbc927a20c1a8bdd55cf33454184e954a",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "7d2946d8-06ef-5b3b-b67a-7bbb95a4e97c",
   "first_seen_at": "2026-12-22T16:53:11.396Z",
   "last_seen_at": "2026-12-22T16:53:11.396Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T22:03:39.164Z",
   "created_at": "2026-12-22T16:53:11.396Z",
-  "updated_at": "2026-12-22T16:53:11.396Z"
+  "updated_at": "2026-12-22T22:03:39.164Z"
 }

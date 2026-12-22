@@ -1,0 +1,24 @@
+{
+  "id": "fe365c26-608b-4cc8-9a8c-64e4a410399f",
+  "name": "Newsroom | University of St. Thomas",
+  "domain": "news.stthomas.edu",
+  "base_url": "https://news.stthomas.edu/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-en",
+    "run_id": "a24e1246-451e-5db2-8de3-c71c85a737bf"
+  },
+  "created_at": "2026-12-22T22:03:38.255Z",
+  "updated_at": "2026-12-22T22:03:38.255Z"
+}
