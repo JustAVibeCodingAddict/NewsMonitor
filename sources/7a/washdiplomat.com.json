@@ -1,0 +1,24 @@
+{
+  "id": "bf2ae8eb-290e-4b1b-a3af-1dbe25554d5a",
+  "name": "Washington Diplomat",
+  "domain": "washdiplomat.com",
+  "base_url": "https://washdiplomat.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "7d2946d8-06ef-5b3b-b67a-7bbb95a4e97c"
+  },
+  "created_at": "2026-12-22T16:53:10.496Z",
+  "updated_at": "2026-12-22T16:53:10.496Z"
+}

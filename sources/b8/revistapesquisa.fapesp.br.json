@@ -1,0 +1,24 @@
+{
+  "id": "f340aa5f-1314-4863-b0a0-1fedda98df57",
+  "name": "Revista Pesquisa FAPESP",
+  "domain": "revistapesquisa.fapesp.br",
+  "base_url": "https://revistapesquisa.fapesp.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-pt",
+    "run_id": "7d2946d8-06ef-5b3b-b67a-7bbb95a4e97c"
+  },
+  "created_at": "2026-12-22T16:53:10.574Z",
+  "updated_at": "2026-12-22T16:53:10.574Z"
+}

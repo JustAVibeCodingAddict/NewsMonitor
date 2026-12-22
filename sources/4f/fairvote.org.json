@@ -1,0 +1,24 @@
+{
+  "id": "f7a8fd34-9b8f-44a2-9f8f-f5e1b9a52283",
+  "name": "FairVote",
+  "domain": "fairvote.org",
+  "base_url": "https://fairvote.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "7d2946d8-06ef-5b3b-b67a-7bbb95a4e97c"
+  },
+  "created_at": "2026-12-22T16:53:10.451Z",
+  "updated_at": "2026-12-22T16:53:10.451Z"
+}

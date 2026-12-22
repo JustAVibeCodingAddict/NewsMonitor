@@ -1,7 +1,7 @@
 {
   "id": "3cc31b97-92f2-4297-8afd-ec05949613aa",
-  "title": "Live: Macron to meet with Lebanese president in Beirut",
-  "title_normalized": "live macron to meet with lebanese president in beirut",
+  "title": "Live: Macron pledges French support for Lebanon's reconstruction as he wraps up visit",
+  "title_normalized": "live macron pledges french support for lebanon s reconstruction as he wraps up visit",
   "canonical_url": "https://www.france24.com/en/europe/20261222-live-macron-to-meet-with-lebanese-president-in-beirut",
   "original_url": "https://www.france24.com/en/europe/20261222-live-macron-to-meet-with-lebanese-president-in-beirut",
   "url_hash": "3a4328639b5790ca7690a8a1881db77d8505374c4c63082b78a3a26b6f7d6cbf",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "9c5ab85cd1a2a50ba4459b010fa28f54b2be29cd7153f49b839b105c36f3bbae",
+  "content_hash": "5a0b64960902635dfe163c228b701179dbdcf21076823e1073347b0d51795fd0",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "8fd477e8-38e6-5a14-b39a-ebd769fdfa84",
   "first_seen_at": "2026-12-22T09:00:54.781Z",
   "last_seen_at": "2026-12-22T09:00:54.781Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T16:53:11.441Z",
   "created_at": "2026-12-22T09:00:54.781Z",
-  "updated_at": "2026-12-22T09:00:54.781Z"
+  "updated_at": "2026-12-22T16:53:11.441Z"
 }

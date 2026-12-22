@@ -1,7 +1,7 @@
 {
   "id": "c54c24e2-31f5-49e3-87b7-daed5d166c13",
-  "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-  "title_normalized": "us congress passes ai chip export restrictions in wake of nvidia scandal",
+  "title": "China and EU criticise US move to restrict AI chip exports",
+  "title_normalized": "china and eu criticise us move to restrict ai chip exports",
   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa2JOa2JxVnlWRlU2eDF3R1VkOC01LUJ5em1xWF8xeENjOUp1a1NDZnJfeHFDM0lLYnNjNVBPWmsxOGZ3SjhGb3dsOW5GTXpiaEpiSzM0ZkZsNGs?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa2JOa2JxVnlWRlU2eDF3R1VkOC01LUJ5em1xWF8xeENjOUp1a1NDZnJfeHFDM0lLYnNjNVBPWmsxOGZ3SjhGb3dsOW5GTXpiaEpiSzM0ZkZsNGs?oc=5",
   "url_hash": "4ec6ec3308918faa5ba63e2cbcc90287711f43d2def7bf2a4af1cec9c7d26779",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "a009869a19a4091c5d71cc462e1f3ba225c5b2a8ab8a0ce8eaba29f192f55872",
+  "content_hash": "c198386288406e7a22080c0bfadd5589c7b1a3ef6e943e8db9e840b30045f07c",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "72acf1b2-31e4-5753-a066-b01c169e9553",
   "first_seen_at": "2026-12-22T01:30:59.759Z",
   "last_seen_at": "2026-12-22T01:30:59.759Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T16:53:10.610Z",
   "created_at": "2026-12-22T01:30:59.759Z",
-  "updated_at": "2026-12-22T01:30:59.759Z"
+  "updated_at": "2026-12-22T16:53:10.610Z"
 }

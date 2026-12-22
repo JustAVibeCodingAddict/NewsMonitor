@@ -1,0 +1,24 @@
+{
+  "id": "eab9509a-e094-4cc6-9bc4-4e468b26c9b0",
+  "name": "Robohub",
+  "domain": "robohub.org",
+  "base_url": "https://robohub.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "7d2946d8-06ef-5b3b-b67a-7bbb95a4e97c"
+  },
+  "created_at": "2026-12-22T16:53:10.534Z",
+  "updated_at": "2026-12-22T16:53:10.534Z"
+}

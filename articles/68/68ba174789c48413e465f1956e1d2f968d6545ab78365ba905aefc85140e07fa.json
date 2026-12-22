@@ -1,7 +1,7 @@
 {
   "id": "cb67b5ca-425f-49a6-8c29-cc34632a1740",
-  "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
-  "title_normalized": "routine baby checks carried out by less qualified staff in parts of england analysis finds",
+  "title": "Key baby checks carried out by less qualified staff in parts of England, analysis finds",
+  "title_normalized": "key baby checks carried out by less qualified staff in parts of england analysis finds",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o",
   "original_url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
   "url_hash": "68ba174789c48413e465f1956e1d2f968d6545ab78365ba905aefc85140e07fa",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "d60b4a02d88945d7c70e567aa54e33869f702930e0d714f5dfb8181d7d797c8e",
+  "content_hash": "c061932cc191ac60f0a7c7faf28d216f9b00d39942341b3fbb3a789093f94d02",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "72acf1b2-31e4-5753-a066-b01c169e9553",
   "first_seen_at": "2026-12-22T01:31:00.761Z",
   "last_seen_at": "2026-12-22T01:31:00.761Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T16:53:11.359Z",
   "created_at": "2026-12-22T01:31:00.761Z",
-  "updated_at": "2026-12-22T01:31:00.761Z"
+  "updated_at": "2026-12-22T16:53:11.359Z"
 }

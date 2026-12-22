@@ -1,7 +1,7 @@
 {
   "id": "553a89c7-1e71-4d0f-8b4d-71ef735f3e8f",
-  "title": "BOJ’s Indicator of Inflation Trend Hits Highest in Three Years",
-  "title_normalized": "boj s indicator of inflation trend hits highest in three years",
+  "title": "BOJ’s Indicator of Inflation Trend Hits Highest Since 2023",
+  "title_normalized": "boj s indicator of inflation trend hits highest since 2023",
   "canonical_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWWx3WDJYdXQyVzgtSW52d1BjaFR4cDZ5WDlrWjdHQlo2enZjcGM3SkQtWGE1bnRMaTdyZ0RpejhHNl81TTE5VjgwdzU1OHFzOEY3OTE0S1ZxNFQ2NEp1NWJqNF83cnBOMlFNLTBUUGhXNFB2WDlEZHN4ZzlubE1Gd0FxWkJPTUR5Nk5EWVktRnMxTW01ZnBaUEt0a04yNHRpdlQ4NzhuWlQ3NUtmclNMWHhiMFBkdGVFbV96bDFR?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWWx3WDJYdXQyVzgtSW52d1BjaFR4cDZ5WDlrWjdHQlo2enZjcGM3SkQtWGE1bnRMaTdyZ0RpejhHNl81TTE5VjgwdzU1OHFzOEY3OTE0S1ZxNFQ2NEp1NWJqNF83cnBOMlFNLTBUUGhXNFB2WDlEZHN4ZzlubE1Gd0FxWkJPTUR5Nk5EWVktRnMxTW01ZnBaUEt0a04yNHRpdlQ4NzhuWlQ3NUtmclNMWHhiMFBkdGVFbV96bDFR?oc=5",
   "url_hash": "3a353559294262e00ba66ac12ac02e70833b387e16e2fcb62c5da9edb574c0a6",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "94efd7a13ccbdd0fca816042e1eabab4fb97af0ee0732144ceb8f9b5cee8de15",
+  "content_hash": "8657a9ba52306bdf10a2d11e087907933f32a6f490784263b69b18c3fe391e1d",
   "first_collector": "googleNews",
   "first_query_key": "eco-en",
   "first_run_id": "8fd477e8-38e6-5a14-b39a-ebd769fdfa84",
   "first_seen_at": "2026-12-22T09:00:54.109Z",
   "last_seen_at": "2026-12-22T09:00:54.109Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T16:53:10.718Z",
   "created_at": "2026-12-22T09:00:54.109Z",
-  "updated_at": "2026-12-22T09:00:54.109Z"
+  "updated_at": "2026-12-22T16:53:10.718Z"
 }

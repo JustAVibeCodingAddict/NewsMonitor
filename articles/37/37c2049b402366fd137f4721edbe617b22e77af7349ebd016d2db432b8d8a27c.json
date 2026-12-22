@@ -1,7 +1,7 @@
 {
   "id": "feb0d542-87be-4d8e-88d9-012c48b5b12d",
-  "title": "What your company can do to cut business travel emissions",
-  "title_normalized": "what your company can do to cut business travel emissions",
+  "title": "Why business travel emissions remain high — and what your company can do about it",
+  "title_normalized": "why business travel emissions remain high and what your company can do about it",
   "canonical_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nTlBRcGM2UlNncmtiT09SNmZJQzZTS1NGQ3QwTFN1bkJkWnhvR0xVM0lmdnA1N1R1ZkZtbVFRdFJ1ZkI1QlJpSzFuaXFXQXBwOE5PMTZpem80b3ZlN2pmU3dTXzM3c0I5T2FyVWc2Qnc?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nTlBRcGM2UlNncmtiT09SNmZJQzZTS1NGQ3QwTFN1bkJkWnhvR0xVM0lmdnA1N1R1ZkZtbVFRdFJ1ZkI1QlJpSzFuaXFXQXBwOE5PMTZpem80b3ZlN2pmU3dTXzM3c0I5T2FyVWc2Qnc?oc=5",
   "url_hash": "37c2049b402366fd137f4721edbe617b22e77af7349ebd016d2db432b8d8a27c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "a0fc7c6f8b1055a9f65c4affc0b5e8514dfa7f1e8fa123a143c1dcd47a1670fc",
+  "content_hash": "d5800a58e4927c3ff823e7a8ec0b9d40b367902afca8236f6d5325cd5e0107f5",
   "first_collector": "googleNews",
   "first_query_key": "amb-en",
   "first_run_id": "8fd477e8-38e6-5a14-b39a-ebd769fdfa84",
   "first_seen_at": "2026-12-22T09:00:54.461Z",
   "last_seen_at": "2026-12-22T09:00:54.461Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-22T16:53:11.104Z",
   "created_at": "2026-12-22T09:00:54.461Z",
-  "updated_at": "2026-12-22T09:00:54.461Z"
+  "updated_at": "2026-12-22T16:53:11.104Z"
 }

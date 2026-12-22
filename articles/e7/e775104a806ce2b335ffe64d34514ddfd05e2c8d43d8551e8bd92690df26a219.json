@@ -1,7 +1,7 @@
 {
   "id": "d615d917-d7a9-45ec-835d-f0b098fec9f9",
-  "title": "Argentine court to rule if Maradona killed by negligent doctors",
-  "title_normalized": "argentine court to rule if maradona killed by negligent doctors",
+  "title": "Main accused in Maradona death trial given prison terms of up to 10 years",
+  "title_normalized": "main accused in maradona death trial given prison terms of up to 10 years",
   "canonical_url": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
   "original_url": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
   "url_hash": "e775104a806ce2b335ffe64d34514ddfd05e2c8d43d8551e8bd92690df26a219",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "3dce863e7298969c916bd38cdcc8b91daddf65b7f77bcf66d7edf2c33963641f",
+  "content_hash": "689200b182e8bcf701083ea23860f6de66f03c7690ce11c3e9167232eaf6a059",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "8fd477e8-38e6-5a14-b39a-ebd769fdfa84",
   "first_seen_at": "2026-12-22T09:00:54.781Z",
   "last_seen_at": "2026-12-22T09:00:54.781Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 2,
+  "content_changed_at": "2026-12-22T16:53:11.441Z",
   "created_at": "2026-12-22T09:00:54.781Z",
-  "updated_at": "2026-12-22T09:00:54.781Z"
+  "updated_at": "2026-12-22T16:53:11.441Z"
 }
