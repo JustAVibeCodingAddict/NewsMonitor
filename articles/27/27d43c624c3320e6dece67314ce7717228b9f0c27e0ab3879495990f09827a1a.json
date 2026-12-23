@@ -1,7 +1,7 @@
 {
   "id": "b87582c3-8b45-4157-8738-4b84fbfd3954",
-  "title": "Magnitude 3.8 earthquake strikes near Danville",
-  "title_normalized": "magnitude 3 8 earthquake strikes near danville",
+  "title": "Magnitude 3.7 earthquake strikes Danville",
+  "title_normalized": "magnitude 3 7 earthquake strikes danville",
   "canonical_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMVBPcjFrdHMzQ3JTX3NOMFhjZE9FNE1PNFFIZ000U2JjY0J1dXMtSXBwRTA0SGE0YU5TTWJYM0VKbWZ0MjlNd01Vc1hVbjVyd2oxM21fUV9NRlRibFNLYUZjNlZSMmR5bDgwWWRFLWg3RURCRnI2NG1zbTNDRzJyQUhwWWtUZUs1Q29TM1o2YmVsUjZKZE5RNk9fQ3VUS0JXOGNKcA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMVBPcjFrdHMzQ3JTX3NOMFhjZE9FNE1PNFFIZ000U2JjY0J1dXMtSXBwRTA0SGE0YU5TTWJYM0VKbWZ0MjlNd01Vc1hVbjVyd2oxM21fUV9NRlRibFNLYUZjNlZSMmR5bDgwWWRFLWg3RURCRnI2NG1zbTNDRzJyQUhwWWtUZUs1Q29TM1o2YmVsUjZKZE5RNk9fQ3VUS0JXOGNKcA?oc=5",
   "url_hash": "27d43c624c3320e6dece67314ce7717228b9f0c27e0ab3879495990f09827a1a",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "bd08d06cd379afb79f619a1ac8c132bd715e604b019cd60ac1a8bde243b34d49",
+  "content_hash": "6a038dfeaf8d97155c443e3bf1aaf3feb46ce81c7dd4c9e8813a41503059351f",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "6cd884c2-ca0a-5d7a-8763-9915e5bb49cf",
   "first_seen_at": "2026-12-23T02:28:42.702Z",
   "last_seen_at": "2026-12-23T02:28:42.702Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-23T17:26:19.395Z",
   "created_at": "2026-12-23T02:28:42.702Z",
-  "updated_at": "2026-12-23T02:28:42.702Z"
+  "updated_at": "2026-12-23T17:26:19.395Z"
 }

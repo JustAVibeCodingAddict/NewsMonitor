@@ -1,0 +1,24 @@
+{
+  "id": "25d02338-4c0f-45e1-82a5-1309fd5706fc",
+  "name": "finanzen.ch",
+  "domain": "finanzen.ch",
+  "base_url": "https://finanzen.ch/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "CH",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "pol-en",
+    "run_id": "65c40170-7e61-56f3-87d6-135f274091ac"
+  },
+  "created_at": "2026-12-23T17:26:18.375Z",
+  "updated_at": "2026-12-23T17:26:18.375Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "ff7028db-ab66-4ae0-9a0c-4fa19a86573a",
-  "title": "Christmas Eve storm to bring windy rain, chance of flooding",
-  "title_normalized": "christmas eve storm to bring windy rain chance of flooding",
+  "title": "StormTeam 5 issues Weather Alert ahead of Christmas Eve storm",
+  "title_normalized": "stormteam 5 issues weather alert ahead of christmas eve storm",
   "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX1pXeUpLSFVadzFQamlMOXZ2Z3FtVDBnSGVlZEl1aGxZZWJ2MTg5RjVaSDNZQkxtc0lIZ2xkb0VNSVNZcV9PcTlBRlR4elJReXgtVWEtbXpVSzlEUWItS29uQWNDRTZUQTBuWUktSW1pNFVsbkhMLTBBbktnZDB3QjBnNGhWMDhUWVZiOHJjcXE1WkRBeTBjblRZQzVPaWdVanpoTWpZSVA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX1pXeUpLSFVadzFQamlMOXZ2Z3FtVDBnSGVlZEl1aGxZZWJ2MTg5RjVaSDNZQkxtc0lIZ2xkb0VNSVNZcV9PcTlBRlR4elJReXgtVWEtbXpVSzlEUWItS29uQWNDRTZUQTBuWUktSW1pNFVsbkhMLTBBbktnZDB3QjBnNGhWMDhUWVZiOHJjcXE1WkRBeTBjblRZQzVPaWdVanpoTWpZSVA?oc=5",
   "url_hash": "532c982dc9eab635e2af8f73093a0b2147da9cfd813951f3be56f855822ddb27",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "6cbd073a55314f3eab3d70ab727beaad25e0c7ed8da0a14e7ddeedb547d1468f",
+  "content_hash": "51a5c21ed0cfcebdc6cddcc4b4bb2ac2602a672939a9cd328f071f58bfae1e40",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "8fd477e8-38e6-5a14-b39a-ebd769fdfa84",
   "first_seen_at": "2026-12-22T09:00:54.510Z",
   "last_seen_at": "2026-12-23T02:28:42.702Z",
   "seen_count": 2,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-22T16:53:11.148Z",
+  "revision_count": 2,
+  "content_changed_at": "2026-12-23T17:26:19.395Z",
   "created_at": "2026-12-22T09:00:54.510Z",
-  "updated_at": "2026-12-23T02:28:42.702Z"
+  "updated_at": "2026-12-23T17:26:19.395Z"
 }

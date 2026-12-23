@@ -1,0 +1,24 @@
+{
+  "id": "fef50f8a-263e-4b72-9d39-7f264f26db42",
+  "name": "Institution of Mechanical Engineers - IMechE",
+  "domain": "imeche.org",
+  "base_url": "https://imeche.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-en",
+    "run_id": "65c40170-7e61-56f3-87d6-135f274091ac"
+  },
+  "created_at": "2026-12-23T17:26:18.628Z",
+  "updated_at": "2026-12-23T17:26:18.628Z"
+}

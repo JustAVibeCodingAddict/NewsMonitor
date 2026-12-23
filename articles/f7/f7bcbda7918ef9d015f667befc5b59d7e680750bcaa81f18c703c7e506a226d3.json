@@ -1,7 +1,7 @@
 {
   "id": "07b18af6-1c69-4b93-9bef-4b8d775b4eee",
-  "title": "Chile charges Anglo American executives over copper mine river spill",
-  "title_normalized": "chile charges anglo american executives over copper mine river spill",
+  "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
+  "title_normalized": "santiago governor says anglo american should lose mining licence over toxic chemical spill",
   "canonical_url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
   "original_url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
   "url_hash": "f7bcbda7918ef9d015f667befc5b59d7e680750bcaa81f18c703c7e506a226d3",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "f1dbda3139196fd4ab33f67ee3a685a375136e3daf90f37aa90d18e81c970a43",
+  "content_hash": "84be5dcc67b57a5e928d53656fce926e4863451a8e2d08f2d7d1198a40e68a6d",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "6cd884c2-ca0a-5d7a-8763-9915e5bb49cf",
   "first_seen_at": "2026-12-23T02:28:43.019Z",
   "last_seen_at": "2026-12-23T02:28:43.019Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-23T17:26:19.753Z",
   "created_at": "2026-12-23T02:28:43.019Z",
-  "updated_at": "2026-12-23T02:28:43.019Z"
+  "updated_at": "2026-12-23T17:26:19.753Z"
 }

@@ -1,0 +1,24 @@
+{
+  "id": "599ad06b-2290-46f5-b432-df3e459c753e",
+  "name": "RoyNews",
+  "domain": "roynews.com.br",
+  "base_url": "https://roynews.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-pt",
+    "run_id": "65c40170-7e61-56f3-87d6-135f274091ac"
+  },
+  "created_at": "2026-12-23T17:26:18.474Z",
+  "updated_at": "2026-12-23T17:26:18.474Z"
+}

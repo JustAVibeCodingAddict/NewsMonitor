@@ -1,0 +1,24 @@
+{
+  "id": "8f3f56ef-e206-4c23-9680-efc00866e5f2",
+  "name": "ARTICLE 19 - Defending freedom of expression and information.",
+  "domain": "article19.org",
+  "base_url": "https://article19.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "dir-en",
+    "run_id": "65c40170-7e61-56f3-87d6-135f274091ac"
+  },
+  "created_at": "2026-12-23T17:26:18.670Z",
+  "updated_at": "2026-12-23T17:26:18.670Z"
+}

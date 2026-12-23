@@ -1,7 +1,7 @@
 {
   "id": "924125b2-fb90-4648-90d3-7dbaf90fa64b",
-  "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-  "title_normalized": "russian strikes kill at least 10 in ukraine on eve of christmas ceasefire",
+  "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+  "title_normalized": "russian strikes kill at least 14 in ukraine as christmas ceasefire approaches",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
   "original_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
   "url_hash": "bdba94081f3f52cc67047a22460e6415d47278be51687ba24d25b6dd2e46d050",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "0014d8efa6dd552b06b36191fc52244df0ec5fd50262254936d2ff7adf05409f",
+  "content_hash": "7136746782518877137b53f76d091ada02ea1b0fb538e6fe482736cac73be9e0",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "34ece2b6-eb26-5330-8b5a-27f2a2a8537a",
   "first_seen_at": "2026-12-23T10:22:58.473Z",
   "last_seen_at": "2026-12-23T10:22:58.473Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-23T17:26:19.753Z",
   "created_at": "2026-12-23T10:22:58.473Z",
-  "updated_at": "2026-12-23T10:22:58.473Z"
+  "updated_at": "2026-12-23T17:26:19.753Z"
 }

@@ -1,0 +1,24 @@
+{
+  "id": "d2c3aa46-2351-4e06-9fd9-70a1e5af4557",
+  "name": "Mecânica Online",
+  "domain": "mecanicaonline.com.br",
+  "base_url": "https://mecanicaonline.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-pt",
+    "run_id": "65c40170-7e61-56f3-87d6-135f274091ac"
+  },
+  "created_at": "2026-12-23T17:26:18.638Z",
+  "updated_at": "2026-12-23T17:26:18.638Z"
+}
