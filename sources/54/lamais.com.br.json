@@ -1,0 +1,24 @@
+{
+  "id": "bd4d8ad2-4fba-4a62-8851-0f6630436e79",
+  "name": "Complexo Luz e Alegria",
+  "domain": "lamais.com.br",
+  "base_url": "https://lamais.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-pt",
+    "run_id": "6cd884c2-ca0a-5d7a-8763-9915e5bb49cf"
+  },
+  "created_at": "2026-12-23T02:28:41.896Z",
+  "updated_at": "2026-12-23T02:28:41.896Z"
+}

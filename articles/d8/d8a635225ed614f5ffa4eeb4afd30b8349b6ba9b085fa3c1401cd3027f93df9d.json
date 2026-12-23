@@ -1,7 +1,7 @@
 {
   "id": "b8e91fec-c834-4f03-9465-6cf4590bcddc",
-  "title": "SpaceX Successfully Snags Starship in First ‘Double Catch’ Landing",
-  "title_normalized": "spacex successfully snags starship in first double catch landing",
+  "title": "SpaceX Completes First ‘Double Catch’ of Starship and Super Heavy Booster",
+  "title_normalized": "spacex completes first double catch of starship and super heavy booster",
   "canonical_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLTNJaWJ5cTAzbkU3VDdMZkxDRUdBUWpzX3VDQm1hQldINndCc3V0RUFZNDN5QkJ6Vlg4UmNPZ0hBTW9HZ21FQ0ZaYXYwWHVtVmp6V2piNExOOV93aVptOGZsMUNGWm1qQ0ZaQ1QzOUZzcDMzZGpUTUE4ZlA2S1hGZ0tR?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLTNJaWJ5cTAzbkU3VDdMZkxDRUdBUWpzX3VDQm1hQldINndCc3V0RUFZNDN5QkJ6Vlg4UmNPZ0hBTW9HZ21FQ0ZaYXYwWHVtVmp6V2piNExOOV93aVptOGZsMUNGWm1qQ0ZaQ1QzOUZzcDMzZGpUTUE4ZlA2S1hGZ0tR?oc=5",
   "url_hash": "d8a635225ed614f5ffa4eeb4afd30b8349b6ba9b085fa3c1401cd3027f93df9d",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "bb5cf302f031e07694ac104686fd7ca3f7a946441fd6ded3626189769291050a",
+  "content_hash": "6b0850b48d65e82fed8d563fb25248d8fcca841492e4cb643755488dd644c9ce",
   "first_collector": "googleNews",
   "first_query_key": "cie-en",
   "first_run_id": "a24e1246-451e-5db2-8de3-c71c85a737bf",
   "first_seen_at": "2026-12-22T22:03:38.981Z",
-  "last_seen_at": "2026-12-22T22:03:38.981Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-23T02:28:42.895Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-23T02:28:42.895Z",
   "created_at": "2026-12-22T22:03:38.981Z",
-  "updated_at": "2026-12-22T22:03:38.981Z"
+  "updated_at": "2026-12-23T02:28:42.895Z"
 }

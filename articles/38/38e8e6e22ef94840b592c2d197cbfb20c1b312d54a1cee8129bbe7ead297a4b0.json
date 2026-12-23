@@ -1,7 +1,7 @@
 {
   "id": "999fbbfa-0222-4c18-ad2a-0227f2ccce9d",
-  "title": "Video: Watch Live: Trump Hosts Israeli Prime Minister",
-  "title_normalized": "video watch live trump hosts israeli prime minister",
+  "title": "Video: Trump and Eisenkot Hold News Conference at Mar-a-Lago",
+  "title_normalized": "video trump and eisenkot hold news conference at mar a lago",
   "canonical_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGY4RmRwTExTaFllUlNHVDAteGpIMEptajBOQml3Ul9ncFlLX0Z6ZEl5M2gzTjh0Rk1hRUdoamt1SElNcmhGa1VjbmxNUlhFaVVidHlLUTkxejRxa1IwbmFycTdtOHBTLTh3b2JuaDk3bWVoV2NyT0ZIdXZlVURRMk80ODE4Rjl5cmJfOGt4WUp6VXFXUzRGNFNmSTdGTk5PQkNUWDhxemJXUURy?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGY4RmRwTExTaFllUlNHVDAteGpIMEptajBOQml3Ul9ncFlLX0Z6ZEl5M2gzTjh0Rk1hRUdoamt1SElNcmhGa1VjbmxNUlhFaVVidHlLUTkxejRxa1IwbmFycTdtOHBTLTh3b2JuaDk3bWVoV2NyT0ZIdXZlVURRMk80ODE4Rjl5cmJfOGt4WUp6VXFXUzRGNFNmSTdGTk5PQkNUWDhxemJXUURy?oc=5",
   "url_hash": "38e8e6e22ef94840b592c2d197cbfb20c1b312d54a1cee8129bbe7ead297a4b0",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "e822acac2f303bdd0936b71eb3afbfe905042a3b12f128dad1a493f08db1fa97",
+  "content_hash": "53268044388c8994b37f32e979a92f5d28df9f64372951878db3274a3b8dbc47",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "a24e1246-451e-5db2-8de3-c71c85a737bf",
   "first_seen_at": "2026-12-22T22:03:38.422Z",
-  "last_seen_at": "2026-12-22T22:03:38.422Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-23T02:28:41.932Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-23T02:28:41.932Z",
   "created_at": "2026-12-22T22:03:38.422Z",
-  "updated_at": "2026-12-22T22:03:38.422Z"
+  "updated_at": "2026-12-23T02:28:41.932Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "cdea32c5-7e59-4794-86fc-83577055b42f",
-  "title": "Entenda a investigação contra Flávio Bolsonaro e o advogado Willer Tomaz",
-  "title_normalized": "entenda a investigacao contra flavio bolsonaro e o advogado willer tomaz",
+  "title": "Entenda a investigação contra Flávio e advogado Willer Tomaz",
+  "title_normalized": "entenda a investigacao contra flavio e advogado willer tomaz",
   "canonical_url": "https://www.bbc.com/portuguese/articles/crgqq830yglqo",
   "original_url": "https://www.bbc.com/portuguese/articles/crgqq830yglqo?at_medium=RSS&at_campaign=rss",
   "url_hash": "91a8f05b71237df1150c410b41846d4df37fd5f2de6ad50ecf576202ff7537a5",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "dd7655e79ddf7aa20fc06212182d5d05dcc0b6d15942cc48147c99f49105fb43",
+  "content_hash": "a23a1579c230e1a118789baa6170417a6dd2de51cfe39a8badf3c6348cccf806",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "7d2946d8-06ef-5b3b-b67a-7bbb95a4e97c",
   "first_seen_at": "2026-12-22T16:53:11.396Z",
-  "last_seen_at": "2026-12-22T16:53:11.396Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-23T02:28:43.136Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-23T02:28:43.136Z",
   "created_at": "2026-12-22T16:53:11.396Z",
-  "updated_at": "2026-12-22T16:53:11.396Z"
+  "updated_at": "2026-12-23T02:28:43.136Z"
 }

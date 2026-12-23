@@ -1,0 +1,24 @@
+{
+  "id": "a1b7eb2a-20d1-4f90-bd43-7aa9a63efd06",
+  "name": "Jornal Repercussão",
+  "domain": "jornalrepercussao.com.br",
+  "base_url": "https://jornalrepercussao.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-pt",
+    "run_id": "6cd884c2-ca0a-5d7a-8763-9915e5bb49cf"
+  },
+  "created_at": "2026-12-23T02:28:41.844Z",
+  "updated_at": "2026-12-23T02:28:41.844Z"
+}

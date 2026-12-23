@@ -1,0 +1,24 @@
+{
+  "id": "fffb0a18-7af2-4e30-ab6a-c1f686326dc7",
+  "name": "Bespoke Investment Group",
+  "domain": "bespokepremium.com",
+  "base_url": "https://bespokepremium.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "6cd884c2-ca0a-5d7a-8763-9915e5bb49cf"
+  },
+  "created_at": "2026-12-23T02:28:41.818Z",
+  "updated_at": "2026-12-23T02:28:41.818Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "8700128a-26bd-4eaa-b2bb-129198040a25",
-  "title": "Snow and Rain Could Snarl Christmas Travel for Millions Across the U.S. This Week",
-  "title_normalized": "snow and rain could snarl christmas travel for millions across the u s this week",
+  "title": "Storms Threaten to Upend Christmas Travel With Snow and Rain",
+  "title_normalized": "storms threaten to upend christmas travel with snow and rain",
   "canonical_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaV9YMVhURDFkWkY1cU1KWHIxYjZoajlJS2R2Tzh1YThZcE9hN25GMGpOdE1EOG5GdmZEVDJvMTJ3ZjYyRm5EVll2ZkZGZnJ0SGZhSHBXOVJ6TW14U3Vwb0VQOEVEbXRUdVlMbGE4TUtYTmViWHU3ZFFWYTNIeXVCbDl6RU80TkU?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaV9YMVhURDFkWkY1cU1KWHIxYjZoajlJS2R2Tzh1YThZcE9hN25GMGpOdE1EOG5GdmZEVDJvMTJ3ZjYyRm5EVll2ZkZGZnJ0SGZhSHBXOVJ6TW14U3Vwb0VQOEVEbXRUdVlMbGE4TUtYTmViWHU3ZFFWYTNIeXVCbDl6RU80TkU?oc=5",
   "url_hash": "0e041a35753fcde64f087f1d8924cfffcf209b3815932dd5d29748d80568a47a",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "0960289f2e1432260ffe8e55e0c0354d702acb05ce79e719ea9430e3425f4224",
+  "content_hash": "e9e68911808b0cda9b5064d815e995d6c503ae9e244b45d2c82956deebc610b8",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "72acf1b2-31e4-5753-a066-b01c169e9553",
   "first_seen_at": "2026-12-22T01:31:00.425Z",
-  "last_seen_at": "2026-12-22T01:31:00.425Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-23T02:28:42.702Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-23T02:28:42.702Z",
   "created_at": "2026-12-22T01:31:00.425Z",
-  "updated_at": "2026-12-22T01:31:00.425Z"
+  "updated_at": "2026-12-23T02:28:42.702Z"
 }

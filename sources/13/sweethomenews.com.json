@@ -1,0 +1,24 @@
+{
+  "id": "5c1d4a77-8b7a-446d-a5d8-3257b8797b1e",
+  "name": "The New Era | Sweet Home, OR",
+  "domain": "sweethomenews.com",
+  "base_url": "https://sweethomenews.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "6cd884c2-ca0a-5d7a-8763-9915e5bb49cf"
+  },
+  "created_at": "2026-12-23T02:28:41.839Z",
+  "updated_at": "2026-12-23T02:28:41.839Z"
+}

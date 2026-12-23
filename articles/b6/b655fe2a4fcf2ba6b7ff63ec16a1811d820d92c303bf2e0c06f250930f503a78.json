@@ -1,7 +1,7 @@
 {
   "id": "a1391611-7ed8-4caa-aa8c-1301b1f186a1",
-  "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
-  "title_normalized": "cool change brings some relief as australia s christmas day weather forecast comes into focus",
+  "title": "Cool change brings relief to firefighters as Australia’s Christmas Day weather forecast comes into focus",
+  "title_normalized": "cool change brings relief to firefighters as australia s christmas day weather forecast comes into focus",
   "canonical_url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
   "original_url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
   "url_hash": "b655fe2a4fcf2ba6b7ff63ec16a1811d820d92c303bf2e0c06f250930f503a78",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "fedc8fbc6dc1f2ed1780342681c65af5196b6672fece017c83c751761931334f",
+  "content_hash": "93f7370b54a7cc6efb27c002b36567d31c11262edef7881e16faea75b8c0eb19",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "a24e1246-451e-5db2-8de3-c71c85a737bf",
   "first_seen_at": "2026-12-22T22:03:39.136Z",
-  "last_seen_at": "2026-12-22T22:03:39.136Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-23T02:28:43.019Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-23T02:28:43.019Z",
   "created_at": "2026-12-22T22:03:39.136Z",
-  "updated_at": "2026-12-22T22:03:39.136Z"
+  "updated_at": "2026-12-23T02:28:43.019Z"
 }

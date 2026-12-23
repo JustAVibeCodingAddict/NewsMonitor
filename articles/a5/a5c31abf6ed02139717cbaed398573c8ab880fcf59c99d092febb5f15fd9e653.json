@@ -1,7 +1,7 @@
 {
   "id": "d2377efc-eb33-43a3-8a63-55fbc7e1c3a2",
-  "title": "An Error Reversed an Election in Ohio. The Loser Accepted the Corrected Result.",
-  "title_normalized": "an error reversed an election in ohio the loser accepted the corrected result",
+  "title": "Ohio Republican Concedes Race Flipped by 2,567 Uncounted Votes",
+  "title_normalized": "ohio republican concedes race flipped by 2 567 uncounted votes",
   "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRjNDTVBINVExZXgxaUt5Nzk4UG1lTW5sT2I5Yk9VZVpsdkhlN2RnZVJKSC1iX05mSEl4cHZNeDhNWUNKRDRUNk9kbndIa0NiMHo1SEtsVkh3dkRTNDJ3aG1TNG02cm9rd2ptdW95QTR5ajJGNHU3SGM0SnRRemZKRG9kWnJLQ2lhaEZHQVlBUVZDSk85V0ZRSG5n?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRjNDTVBINVExZXgxaUt5Nzk4UG1lTW5sT2I5Yk9VZVpsdkhlN2RnZVJKSC1iX05mSEl4cHZNeDhNWUNKRDRUNk9kbndIa0NiMHo1SEtsVkh3dkRTNDJ3aG1TNG02cm9rd2ptdW95QTR5ajJGNHU3SGM0SnRRemZKRG9kWnJLQ2lhaEZHQVlBUVZDSk85V0ZRSG5n?oc=5",
   "url_hash": "a5c31abf6ed02139717cbaed398573c8ab880fcf59c99d092febb5f15fd9e653",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "74b290179d7b6cee53cdb039c5c1ab46baec11a33d90f88d5745169ff84353ca",
+  "content_hash": "14b828935670b2efb76e24c3128f7e6ecf2ce6eb40431519efdc66f980d3adb2",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "a24e1246-451e-5db2-8de3-c71c85a737bf",
   "first_seen_at": "2026-12-22T22:03:38.422Z",
-  "last_seen_at": "2026-12-22T22:03:38.422Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-23T02:28:41.932Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-23T02:28:41.932Z",
   "created_at": "2026-12-22T22:03:38.422Z",
-  "updated_at": "2026-12-22T22:03:38.422Z"
+  "updated_at": "2026-12-23T02:28:41.932Z"
 }

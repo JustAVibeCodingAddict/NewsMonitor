@@ -1,7 +1,7 @@
 {
   "id": "1ac8013d-ee08-48bd-bd69-d86063eec5f2",
-  "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-  "title_normalized": "trump confirms deal to sell historic building near white house to his library foundation",
+  "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+  "title_normalized": "trump confirms deal to sell historic property near white house to his library foundation",
   "canonical_url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
   "original_url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
   "url_hash": "cc091239ed23323e38cb5e7f8210df969d199985ac235f650ee0e1dc4d298dee",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "e52cdf632beeed752c8f79f26b7fed13290f0401206bc0893180e246c94e2f44",
+  "content_hash": "6940a73d4cf5421a6652dc3eb7603ebe0d17fa93997297eb474323a4648e9544",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "a24e1246-451e-5db2-8de3-c71c85a737bf",
   "first_seen_at": "2026-12-22T22:03:39.136Z",
-  "last_seen_at": "2026-12-22T22:03:39.136Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-23T02:28:43.019Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-23T02:28:43.019Z",
   "created_at": "2026-12-22T22:03:39.136Z",
-  "updated_at": "2026-12-22T22:03:39.136Z"
+  "updated_at": "2026-12-23T02:28:43.019Z"
 }

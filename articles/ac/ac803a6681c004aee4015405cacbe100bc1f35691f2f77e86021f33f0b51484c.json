@@ -1,7 +1,7 @@
 {
   "id": "b1e8c94a-417a-4ef0-86aa-9173084e1250",
-  "title": "Governo projeta início obrigatório do SAF para aéreas no fim de 2027",
-  "title_normalized": "governo projeta inicio obrigatorio do saf para aereas no fim de 2027",
+  "title": "Governo projeta início obrigatório do SAF para aéreas no meio de 2027",
+  "title_normalized": "governo projeta inicio obrigatorio do saf para aereas no meio de 2027",
   "canonical_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWWlUUld5SEk4U3d4c2k2SDUxNGh5bVBDQnZWNlU2ejNkWlVhMVJhVW9ZdHBldF9xUXRtWjBxOFFLNGd1ZGI5dVhoc2dveWo4WkhVSnNnd1AtYmt0UWZKc3hQdGNYMWZEYjJrWGZuS0tzT3diT3NpZDhfWmpPTXhIZC1fSTZpTUlDTDRnVklhQ3V2QUMzaE5GMk1iWFYtMm1Yc3h6WjJXZllBQzZnRkE?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWWlUUld5SEk4U3d4c2k2SDUxNGh5bVBDQnZWNlU2ejNkWlVhMVJhVW9ZdHBldF9xUXRtWjBxOFFLNGd1ZGI5dVhoc2dveWo4WkhVSnNnd1AtYmt0UWZKc3hQdGNYMWZEYjJrWGZuS0tzT3diT3NpZDhfWmpPTXhIZC1fSTZpTUlDTDRnVklhQ3V2QUMzaE5GMk1iWFYtMm1Yc3h6WjJXZllBQzZnRkE?oc=5",
   "url_hash": "ac803a6681c004aee4015405cacbe100bc1f35691f2f77e86021f33f0b51484c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "5139ee2aab6e30727e415db1dfa733c8770d15488d9d589d7640e0374ae222de",
+  "content_hash": "c6d252a12032c740acd08ca4b8d732ae5dcd73018db040dcc5f2266f5743a150",
   "first_collector": "googleNews",
   "first_query_key": "amb-pt",
   "first_run_id": "a24e1246-451e-5db2-8de3-c71c85a737bf",
   "first_seen_at": "2026-12-22T22:03:38.801Z",
-  "last_seen_at": "2026-12-22T22:03:38.801Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-23T02:28:42.531Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-23T02:28:42.531Z",
   "created_at": "2026-12-22T22:03:38.801Z",
-  "updated_at": "2026-12-22T22:03:38.801Z"
+  "updated_at": "2026-12-23T02:28:42.531Z"
 }
