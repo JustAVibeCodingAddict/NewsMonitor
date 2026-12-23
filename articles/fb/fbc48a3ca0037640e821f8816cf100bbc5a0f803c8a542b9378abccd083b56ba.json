@@ -1,7 +1,7 @@
 {
   "id": "70f4957b-a6a9-4988-bebd-ca55de48c6e5",
-  "title": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
-  "title_normalized": "live russian ballistic missiles strike kyiv and zaporizhzhia ahead of holiday ceasefires",
+  "title": "Live: Zelensky blasts Russia's 'asinine evil', 'desire to destroy lives' after pre-ceasefire barrage",
+  "title_normalized": "live zelensky blasts russia s asinine evil desire to destroy lives after pre ceasefire barrage",
   "canonical_url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
   "original_url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
   "url_hash": "fbc48a3ca0037640e821f8816cf100bbc5a0f803c8a542b9378abccd083b56ba",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "ab475ee44f1d3166d8ad05e9b5b65722999be1ede8aca8f531012e6d1526d1e2",
+  "content_hash": "7594d5bf1449ab601cd251e783d6323bec484fd8b27355442e300f8de1a3c327",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "6cd884c2-ca0a-5d7a-8763-9915e5bb49cf",
   "first_seen_at": "2026-12-23T02:28:43.136Z",
   "last_seen_at": "2026-12-23T02:28:43.136Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-23T10:22:58.528Z",
   "created_at": "2026-12-23T02:28:43.136Z",
-  "updated_at": "2026-12-23T02:28:43.136Z"
+  "updated_at": "2026-12-23T10:22:58.528Z"
 }

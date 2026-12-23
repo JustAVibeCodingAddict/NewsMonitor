@@ -1,7 +1,7 @@
 {
   "id": "be533e60-2219-401a-b984-cfbfe2e39bbb",
-  "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
-  "title_normalized": "at least six killed in zaporizhzhia by russian attacks as kyiv also hit",
+  "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+  "title_normalized": "russian attacks on ukraine kill at least 10 people before christmas truce",
   "canonical_url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
   "original_url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
   "url_hash": "c511a092aed534bdb0b9d9a1adedd0f67afd9aae37fc7097fe855679e518e997",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "cf5ec2b0623e5f53512951afda030cede44d9e0f159bcd60cd0004a16e937913",
+  "content_hash": "39288dccb814c545e00c5533504c230fe6a6861102fd1bba42b804b2cb6b8677",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "a24e1246-451e-5db2-8de3-c71c85a737bf",
   "first_seen_at": "2026-12-22T22:03:39.136Z",
   "last_seen_at": "2026-12-23T02:28:43.019Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-23T10:22:58.473Z",
   "created_at": "2026-12-22T22:03:39.136Z",
-  "updated_at": "2026-12-23T02:28:43.019Z"
+  "updated_at": "2026-12-23T10:22:58.473Z"
 }

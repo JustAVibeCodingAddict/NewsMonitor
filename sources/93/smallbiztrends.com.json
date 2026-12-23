@@ -1,0 +1,24 @@
+{
+  "id": "815d97d0-8ce3-493a-a3d5-038a40c120da",
+  "name": "smallbiztrends.com",
+  "domain": "smallbiztrends.com",
+  "base_url": "https://smallbiztrends.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "US",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "amb-en",
+    "run_id": "34ece2b6-eb26-5330-8b5a-27f2a2a8537a"
+  },
+  "created_at": "2026-12-23T10:22:58.391Z",
+  "updated_at": "2026-12-23T10:22:58.391Z"
+}

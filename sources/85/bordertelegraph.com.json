@@ -1,0 +1,24 @@
+{
+  "id": "cb28807b-c2ea-4690-953e-0942bacfd45a",
+  "name": "bordertelegraph.com",
+  "domain": "bordertelegraph.com",
+  "base_url": "https://bordertelegraph.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "GB",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "amb-en",
+    "run_id": "34ece2b6-eb26-5330-8b5a-27f2a2a8537a"
+  },
+  "created_at": "2026-12-23T10:22:58.397Z",
+  "updated_at": "2026-12-23T10:22:58.397Z"
+}

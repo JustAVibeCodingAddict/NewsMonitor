@@ -1,0 +1,24 @@
+{
+  "id": "f20b65df-470b-4b1b-a35a-245d0cba9d97",
+  "name": "cairnspost.com.au",
+  "domain": "cairnspost.com.au",
+  "base_url": "https://cairnspost.com.au/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "AU",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "amb-en",
+    "run_id": "34ece2b6-eb26-5330-8b5a-27f2a2a8537a"
+  },
+  "created_at": "2026-12-23T10:22:58.394Z",
+  "updated_at": "2026-12-23T10:22:58.394Z"
+}

@@ -1,0 +1,133 @@
+{
+  "id": "fa186a83-e8c0-424e-9ded-58e465540788",
+  "run_id": "34ece2b6-eb26-5330-8b5a-27f2a2a8537a",
+  "collector": "googleNews",
+  "status": "failed",
+  "started_at": "2026-12-23T10:13:09.244Z",
+  "finished_at": "2026-12-23T10:22:58.373Z",
+  "duration_ms": 589129,
+  "http_requests": 72,
+  "documents_received": 0,
+  "documents_valid": 0,
+  "documents_invalid": 0,
+  "articles_inserted": 0,
+  "articles_updated": 0,
+  "articles_changed": 0,
+  "sources_created": 0,
+  "error_code": "ERR_HTTP_5XX",
+  "error_message": "24 escopo(s) com falha; primeira: HTTP 503 em news.google.com",
+  "metrics": {
+    "queries_available": 24,
+    "queries_succeeded": 0,
+    "queries_failed": 24,
+    "queries_waiting": 0,
+    "queries_not_started_deadline": 0,
+    "items_over_limit": 0,
+    "invalid_by_reason": {},
+    "out_of_window": 0,
+    "future_dates": 0,
+    "documents_over_run_limit": 0,
+    "failures": [
+      {
+        "scope_key": "query:pol-pt",
+        "code": "ERR_HTTP_5XX",
+        "message": "HTTP 503 em news.google.com"
+      },
+      {
+        "scope_key": "query:pol-en",
+        "code": "ERR_HTTP_5XX",
+        "message": "HTTP 503 em news.google.com"
+      },
+      {
+        "scope_key": "query:eco-pt",
+        "code": "ERR_HTTP_5XX",
+        "message": "HTTP 503 em news.google.com"
+      },
+      {
+        "scope_key": "query:eco-en",
+        "code": "ERR_HTTP_5XX",
+        "message": "HTTP 503 em news.google.com"
+      },
+      {
+        "scope_key": "query:geo-pt",
+        "code": "ERR_HTTP_5XX",
+        "message": "HTTP 503 em news.google.com"
+      },
+      {
+        "scope_key": "query:geo-en",
+        "code": "ERR_HTTP_5XX",
+        "message": "HTTP 503 em news.google.com"
+      },
+      {
+        "scope_key": "query:con-pt",
+        "code": "ERR_HTTP_429",
+        "message": "HTTP 429 em news.google.com"
+      },
+      {
+        "scope_key": "query:con-en",
+        "code": "ERR_HTTP_5XX",
+        "message": "HTTP 503 em news.google.com"
+      },
+      {
+        "scope_key": "query:tec-pt",
+        "code": "ERR_HTTP_5XX",
+        "message": "HTTP 503 em news.google.com"
+      },
+      {
+        "scope_key": "query:tec-en",
+        "code": "ERR_HTTP_5XX",
+        "message": "HTTP 503 em news.google.com"
+      },
+      {
+        "scope_key": "query:soc-pt",
+        "code": "ERR_HTTP_5XX",
+        "message": "HTTP 503 em news.google.com"
+      },
+      {
+        "scope_key": "query:soc-en",
+        "code": "ERR_HTTP_5XX",
+        "message": "HTTP 503 em news.google.com"
+      },
+      {
+        "scope_key": "query:sau-pt",
+        "code": "ERR_HTTP_5XX",
+        "message": "HTTP 503 em news.google.com"
+      },
+      {
+        "scope_key": "query:sau-en",
+        "code": "ERR_HTTP_5XX",
+        "message": "HTTP 503 em news.google.com"
+      },
+      {
+        "scope_key": "query:amb-pt",
+        "code": "ERR_HTTP_5XX",
+        "message": "HTTP 503 em news.google.com"
+      },
+      {
+        "scope_key": "query:amb-en",
+        "code": "ERR_HTTP_5XX",
+        "message": "HTTP 503 em news.google.com"
+      },
+      {
+        "scope_key": "query:des-pt",
+        "code": "ERR_HTTP_5XX",
+        "message": "HTTP 503 em news.google.com"
+      },
+      {
+        "scope_key": "query:des-en",
+        "code": "ERR_HTTP_5XX",
+        "message": "HTTP 503 em news.google.com"
+      },
+      {
+        "scope_key": "query:cie-pt",
+        "code": "ERR_HTTP_5XX",
+        "message": "HTTP 503 em news.google.com"
+      },
+      {
+        "scope_key": "query:cie-en",
+        "code": "ERR_HTTP_5XX",
+        "message": "HTTP 503 em news.google.com"
+      }
+    ]
+  }
+}

@@ -1,14 +1,14 @@
 {
   "collector": "gdelt",
   "scope_key": "query:cie-en",
-  "last_attempt_at": "2026-12-22T01:30:10.788Z",
-  "last_success_at": "2026-12-08T15:34:06.342Z",
-  "last_item_published_at": null,
+  "last_attempt_at": "2026-12-23T10:14:58.025Z",
+  "last_success_at": "2026-12-23T10:14:58.025Z",
+  "last_item_published_at": "2026-12-22T18:15:00.000Z",
   "etag": null,
   "last_modified": null,
   "cursor": null,
-  "consecutive_failures": 6,
-  "next_eligible_at": "2026-12-22T02:30:27.159Z",
-  "last_error_code": "ERR_HTTP_429",
-  "updated_at": "2026-12-22T01:30:10.788Z"
+  "consecutive_failures": 0,
+  "next_eligible_at": null,
+  "last_error_code": null,
+  "updated_at": "2026-12-23T10:14:58.025Z"
 }

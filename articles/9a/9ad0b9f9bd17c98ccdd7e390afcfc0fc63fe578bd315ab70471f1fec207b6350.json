@@ -1,7 +1,7 @@
 {
   "id": "70c99ef1-b791-4153-9935-74510102bf5a",
-  "title": "New Peru mudslide linked to El Niño leaves at least 23 dead",
-  "title_normalized": "new peru mudslide linked to el nino leaves at least 23 dead",
+  "title": "New Peru mudslide linked to El Niño leaves at least 31 dead, government says",
+  "title_normalized": "new peru mudslide linked to el nino leaves at least 31 dead government says",
   "canonical_url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
   "original_url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
   "url_hash": "9ad0b9f9bd17c98ccdd7e390afcfc0fc63fe578bd315ab70471f1fec207b6350",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "f7cab9fa2e3651ae8025c47c975cae174eaf933543720e522f7f048d0da21022",
+  "content_hash": "bc6738914857c8db79c4810c17b9060ad90980877979bf22f58109cf0a50d51f",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "a24e1246-451e-5db2-8de3-c71c85a737bf",
   "first_seen_at": "2026-12-22T22:03:39.136Z",
   "last_seen_at": "2026-12-23T02:28:43.019Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-23T10:22:58.473Z",
   "created_at": "2026-12-22T22:03:39.136Z",
-  "updated_at": "2026-12-23T02:28:43.019Z"
+  "updated_at": "2026-12-23T10:22:58.473Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "a1391611-7ed8-4caa-aa8c-1301b1f186a1",
-  "title": "Cool change brings relief to firefighters as Australia’s Christmas Day weather forecast comes into focus",
-  "title_normalized": "cool change brings relief to firefighters as australia s christmas day weather forecast comes into focus",
+  "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain",
+  "title_normalized": "after the heatwave came the storms sydney battered by damaging winds and heavy rain",
   "canonical_url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
   "original_url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
   "url_hash": "b655fe2a4fcf2ba6b7ff63ec16a1811d820d92c303bf2e0c06f250930f503a78",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "93f7370b54a7cc6efb27c002b36567d31c11262edef7881e16faea75b8c0eb19",
+  "content_hash": "c5c81703e87eb20987da67efc3aa0ebe9fac83f6a72b51636ae6f0038563e9e7",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "a24e1246-451e-5db2-8de3-c71c85a737bf",
   "first_seen_at": "2026-12-22T22:03:39.136Z",
   "last_seen_at": "2026-12-23T02:28:43.019Z",
   "seen_count": 2,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-23T02:28:43.019Z",
+  "revision_count": 2,
+  "content_changed_at": "2026-12-23T10:22:58.473Z",
   "created_at": "2026-12-22T22:03:39.136Z",
-  "updated_at": "2026-12-23T02:28:43.019Z"
+  "updated_at": "2026-12-23T10:22:58.473Z"
 }

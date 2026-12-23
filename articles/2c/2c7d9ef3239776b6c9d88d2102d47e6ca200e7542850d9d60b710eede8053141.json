@@ -1,7 +1,7 @@
 {
   "id": "a38fe2fc-c6f4-4739-8250-9e373f2c7734",
-  "title": "Why are tensions high between the US and Cuba right now?",
-  "title_normalized": "why are tensions high between the us and cuba right now",
+  "title": "Why Washington is continuing its 'maximum pressure' campaign against Cuba",
+  "title_normalized": "why washington is continuing its maximum pressure campaign against cuba",
   "canonical_url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
   "original_url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
   "url_hash": "2c7d9ef3239776b6c9d88d2102d47e6ca200e7542850d9d60b710eede8053141",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "5761942d2a8056a1a7318509ef5ad8928cfac6a65dce2035baf4c03c52ddb104",
+  "content_hash": "ceccb3f4903e0a15aceb279787984afba9bccca3aa9fc959066ea6238920b0f9",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "a24e1246-451e-5db2-8de3-c71c85a737bf",
   "first_seen_at": "2026-12-22T22:03:39.136Z",
   "last_seen_at": "2026-12-23T02:28:43.019Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-23T10:22:58.473Z",
   "created_at": "2026-12-22T22:03:39.136Z",
-  "updated_at": "2026-12-23T02:28:43.019Z"
+  "updated_at": "2026-12-23T10:22:58.473Z"
 }
