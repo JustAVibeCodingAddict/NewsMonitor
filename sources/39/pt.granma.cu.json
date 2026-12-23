@@ -1,0 +1,24 @@
+{
+  "id": "c4c3e926-43be-4b60-9df4-137f2e8ae5f7",
+  "name": "Granma",
+  "domain": "pt.granma.cu",
+  "base_url": "https://pt.granma.cu/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-pt",
+    "run_id": "e3aa3606-9edc-54e8-a760-54bd9f6c8124"
+  },
+  "created_at": "2026-12-23T23:04:15.205Z",
+  "updated_at": "2026-12-23T23:04:15.205Z"
+}

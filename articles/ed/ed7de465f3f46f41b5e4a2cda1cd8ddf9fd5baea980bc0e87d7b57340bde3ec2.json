@@ -1,7 +1,7 @@
 {
   "id": "79abc2ae-b06f-4285-b6b5-c466f24d6ef2",
-  "title": "Lula 4: quem são os ministros confirmados para novo mandato do presidente",
-  "title_normalized": "lula 4 quem sao os ministros confirmados para novo mandato do presidente",
+  "title": "Lula anuncia leva de ministros petistas: quem são os nomes confirmados para novo mandato do presidente",
+  "title_normalized": "lula anuncia leva de ministros petistas quem sao os nomes confirmados para novo mandato do presidente",
   "canonical_url": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo",
   "original_url": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
   "url_hash": "ed7de465f3f46f41b5e4a2cda1cd8ddf9fd5baea980bc0e87d7b57340bde3ec2",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "ba01ac8d14a0eba3232f38f35964cf1ab762de9ca447ecf8e5c4e75009803001",
+  "content_hash": "c4a16c45eb5bc6d8ab9967703a465804e0fd5b6aa3e8a48c1a997447cc06963a",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "81682e88-70f8-58be-b372-6643e51315e1",
   "first_seen_at": "2026-12-17T18:29:56.318Z",
-  "last_seen_at": "2026-12-21T02:13:45.427Z",
-  "seen_count": 5,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-23T23:04:16.564Z",
+  "seen_count": 6,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-23T23:04:16.564Z",
   "created_at": "2026-12-17T18:29:56.318Z",
-  "updated_at": "2026-12-21T02:13:45.427Z"
+  "updated_at": "2026-12-23T23:04:16.564Z"
 }

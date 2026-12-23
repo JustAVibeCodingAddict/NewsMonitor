@@ -1,7 +1,7 @@
 {
   "id": "1fbffc03-1d5b-4488-8992-504317810870",
-  "title": "Ex-midfielder Barton in prison for Christmas as bail refused",
-  "title_normalized": "ex midfielder barton in prison for christmas as bail refused",
+  "title": "Joey Barton remains in prison as bail refused",
+  "title_normalized": "joey barton remains in prison as bail refused",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o",
   "original_url": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&at_campaign=rss",
   "url_hash": "f66644ed639c3f601a9b55504619e2644520fbf3316ef04afd39fc4d2a379bb5",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "dfcda0659ae69ce9e7d0be184407d2022e4695af723214ad9897ec72f4c7a3b0",
+  "content_hash": "1b80be97bf0bb82ec11e72c4fd171b3be9d5a389223680981428b63439b741aa",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "65c40170-7e61-56f3-87d6-135f274091ac",
   "first_seen_at": "2026-12-23T17:26:19.753Z",
   "last_seen_at": "2026-12-23T17:26:19.753Z",
   "seen_count": 1,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-23T17:26:19.753Z",
+  "revision_count": 2,
+  "content_changed_at": "2026-12-23T23:04:16.514Z",
   "created_at": "2026-12-23T17:26:19.753Z",
-  "updated_at": "2026-12-23T17:26:19.753Z"
+  "updated_at": "2026-12-23T23:04:16.514Z"
 }

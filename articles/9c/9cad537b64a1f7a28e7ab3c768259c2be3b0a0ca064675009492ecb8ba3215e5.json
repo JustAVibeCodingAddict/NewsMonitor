@@ -1,7 +1,7 @@
 {
   "id": "b0ae8fa9-b6d3-4e2f-8b6d-a90ef7c2ff85",
-  "title": "Southeast Niagara under snow squall watch, Environment Canada says",
-  "title_normalized": "southeast niagara under snow squall watch environment canada says",
+  "title": "Niagara under snow squall watch with severe weather alert for southeast region, Environment Canada says",
+  "title_normalized": "niagara under snow squall watch with severe weather alert for southeast region environment canada says",
   "canonical_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDOHE5RmR6Wk82STBIenB4WlExbEF1Ym9IamZJc2t3SFFJcVVHaEtISVFPS3hBMjZ6Qk5LTXJDVXVnT0QwWmVVS3I3SEdJZEdWTTc4TFFPZkV2WTdrNGxyak5vaGtTaGUxeDBGcjVqZzgxdzB1bVRsNg?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDOHE5RmR6Wk82STBIenB4WlExbEF1Ym9IamZJc2t3SFFJcVVHaEtISVFPS3hBMjZ6Qk5LTXJDVXVnT0QwWmVVS3I3SEdJZEdWTTc4TFFPZkV2WTdrNGxyak5vaGtTaGUxeDBGcjVqZzgxdzB1bVRsNg?oc=5",
   "url_hash": "9cad537b64a1f7a28e7ab3c768259c2be3b0a0ca064675009492ecb8ba3215e5",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "CA",
   "excerpt": null,
-  "content_hash": "79749679430459d3e403b5edf3c6ac3a67c2481d203674dc15f7124988151c45",
+  "content_hash": "42367dddc9182cda8cdb59bbf9058d0320530f7332498112f5d1356a83898157",
   "first_collector": "googleNews",
   "first_query_key": "amb-en",
   "first_run_id": "65c40170-7e61-56f3-87d6-135f274091ac",
   "first_seen_at": "2026-12-23T17:26:19.315Z",
   "last_seen_at": "2026-12-23T17:26:19.315Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-23T23:04:16.078Z",
   "created_at": "2026-12-23T17:26:19.315Z",
-  "updated_at": "2026-12-23T17:26:19.315Z"
+  "updated_at": "2026-12-23T23:04:16.078Z"
 }

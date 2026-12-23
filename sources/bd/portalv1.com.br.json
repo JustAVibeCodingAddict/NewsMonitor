@@ -1,0 +1,24 @@
+{
+  "id": "9e63557d-17b2-4c8c-8060-7c33db225f5c",
+  "name": "Portal V1",
+  "domain": "portalv1.com.br",
+  "base_url": "https://portalv1.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-pt",
+    "run_id": "e3aa3606-9edc-54e8-a760-54bd9f6c8124"
+  },
+  "created_at": "2026-12-23T23:04:15.334Z",
+  "updated_at": "2026-12-23T23:04:15.334Z"
+}

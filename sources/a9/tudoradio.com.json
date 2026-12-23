@@ -1,0 +1,24 @@
+{
+  "id": "1ad7ad90-d959-4601-ac21-922967386029",
+  "name": "Tudo Rádio",
+  "domain": "tudoradio.com",
+  "base_url": "https://tudoradio.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-pt",
+    "run_id": "e3aa3606-9edc-54e8-a760-54bd9f6c8124"
+  },
+  "created_at": "2026-12-23T23:04:15.267Z",
+  "updated_at": "2026-12-23T23:04:15.267Z"
+}

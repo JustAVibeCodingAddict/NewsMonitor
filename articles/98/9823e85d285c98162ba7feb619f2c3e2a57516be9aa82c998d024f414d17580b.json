@@ -1,7 +1,7 @@
 {
   "id": "563f6ee0-fd52-41fa-aaee-c83a94c72c90",
-  "title": "Medals stolen from ex armed forces minister",
-  "title_normalized": "medals stolen from ex armed forces minister",
+  "title": "Lord offers £50k for ex-minister's stolen medals",
+  "title_normalized": "lord offers 50k for ex minister s stolen medals",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o",
   "original_url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
   "url_hash": "9823e85d285c98162ba7feb619f2c3e2a57516be9aa82c998d024f414d17580b",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "5fa86ec4c198fbe6efb50f5cead9595840ccf2cf21b0fcecf1a52cbd1370d06b",
+  "content_hash": "f3eeb12780189ec16c67df26456bdd21477839c345f86e16ef2ccb131fba2c90",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "65c40170-7e61-56f3-87d6-135f274091ac",
   "first_seen_at": "2026-12-23T17:26:19.753Z",
   "last_seen_at": "2026-12-23T17:26:19.753Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-23T23:04:16.514Z",
   "created_at": "2026-12-23T17:26:19.753Z",
-  "updated_at": "2026-12-23T17:26:19.753Z"
+  "updated_at": "2026-12-23T23:04:16.514Z"
 }

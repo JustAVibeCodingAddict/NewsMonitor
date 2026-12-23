@@ -1,7 +1,7 @@
 {
   "id": "1d96693c-3a56-4525-b0e5-3587a08f4929",
-  "title": "Triple lock bill referred to supreme court by Irish president",
-  "title_normalized": "triple lock bill referred to supreme court by irish president",
+  "title": "Constitutionality of Triple lock bill to be examined by Irish Supreme Court",
+  "title_normalized": "constitutionality of triple lock bill to be examined by irish supreme court",
   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91Mkl1cXNnNmtlN29lTlJpTVZ6ajRPeXRVb2dVV0g3U2RyZHlNYXhUYVF1bGwzdm81eDRTbENuNklUV2dJU18tUFBDVlUyWFJFZUxuLVNRR3dHamM?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91Mkl1cXNnNmtlN29lTlJpTVZ6ajRPeXRVb2dVV0g3U2RyZHlNYXhUYVF1bGwzdm81eDRTbENuNklUV2dJU18tUFBDVlUyWFJFZUxuLVNRR3dHamM?oc=5",
   "url_hash": "50c660fa86e6e97199ed9125d469b734d5f7fb147143db94d2e3dfe6c108ae33",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "d2b9a869901c54723b191ab755dcbc1434118f5c0dd6918708d4cf90e9695c48",
+  "content_hash": "6934ade13fab844d310d4f7d7c163583fb5a10b4fd4a5a121381bd61e7c59bb0",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "65c40170-7e61-56f3-87d6-135f274091ac",
   "first_seen_at": "2026-12-23T17:26:18.675Z",
   "last_seen_at": "2026-12-23T17:26:18.675Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-23T23:04:15.426Z",
   "created_at": "2026-12-23T17:26:18.675Z",
-  "updated_at": "2026-12-23T17:26:18.675Z"
+  "updated_at": "2026-12-23T23:04:15.426Z"
 }

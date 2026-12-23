@@ -1,0 +1,24 @@
+{
+  "id": "ed2b703b-fb74-4ba7-bc95-f9911eda4b82",
+  "name": "Prefeitura Municipal de Além Paraíba, MG",
+  "domain": "alemparaiba.mg.gov.br",
+  "base_url": "https://alemparaiba.mg.gov.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-pt",
+    "run_id": "e3aa3606-9edc-54e8-a760-54bd9f6c8124"
+  },
+  "created_at": "2026-12-23T23:04:15.287Z",
+  "updated_at": "2026-12-23T23:04:15.287Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "4e4085a9-cce4-4d6d-9fb7-01fe38d8f002",
+  "name": "inkl",
+  "domain": "inkl.com",
+  "base_url": "https://inkl.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-en",
+    "run_id": "e3aa3606-9edc-54e8-a760-54bd9f6c8124"
+  },
+  "created_at": "2026-12-23T23:04:15.345Z",
+  "updated_at": "2026-12-23T23:04:15.345Z"
+}
