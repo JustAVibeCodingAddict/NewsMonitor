@@ -1,7 +1,7 @@
 {
   "id": "776c0a95-eb5c-4a1d-896d-9c01c133b386",
-  "title": "Reston Hospital physician seriously injured after shooting in parking lot near ER entrance",
-  "title_normalized": "reston hospital physician seriously injured after shooting in parking lot near er entrance",
+  "title": "Reston Hospital doctor seriously injured after shooting in parking lot near ER entrance",
+  "title_normalized": "reston hospital doctor seriously injured after shooting in parking lot near er entrance",
   "canonical_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRlBRMkEwRzhkNHhVX0NkMXJfSDlvZ0NWdFlyRHpHMFRpakpRRGpfNG0wc2QzLWV3ZnMzMERWdWljbEVmZFFoSUoydWtBV0hQa2ozSWVWTWZJel8xNlhmNkplY0FUWHNXazhUdXUtZThmWldWd2t4UzBROEpueU9zYUdTNVEzR0hrdGt2Nnk1S0xZSlVqZTRsUUNqX1UtaUZtQzA2OV9zTm8wbnhmemVaU0RkMl9PX1NCWEJDeHB5NkducnFDNVliQzZaYjhrSGlDcDYxSl9LVWpKdw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRlBRMkEwRzhkNHhVX0NkMXJfSDlvZ0NWdFlyRHpHMFRpakpRRGpfNG0wc2QzLWV3ZnMzMERWdWljbEVmZFFoSUoydWtBV0hQa2ozSWVWTWZJel8xNlhmNkplY0FUWHNXazhUdXUtZThmWldWd2t4UzBROEpueU9zYUdTNVEzR0hrdGt2Nnk1S0xZSlVqZTRsUUNqX1UtaUZtQzA2OV9zTm8wbnhmemVaU0RkMl9PX1NCWEJDeHB5NkducnFDNVliQzZaYjhrSGlDcDYxSl9LVWpKdw?oc=5",
   "url_hash": "d57c1d7a9a735d991e3d2f8c1642dd0c08d8e8eafd52b79430ddca79fb589c0d",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "216862d38c14edf8a9970ad740bc57fd7116bc67df86685bcf7e3732d42ddb09",
+  "content_hash": "a6af6bd9e29f93ad1a44aa8659dcceffc7d4c1c894943d31ababf32d0d7167dc",
   "first_collector": "googleNews",
   "first_query_key": "sau-en",
   "first_run_id": "e3aa3606-9edc-54e8-a760-54bd9f6c8124",
   "first_seen_at": "2026-12-23T23:04:15.987Z",
   "last_seen_at": "2026-12-24T03:22:49.201Z",
   "seen_count": 2,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-24T03:22:49.201Z",
+  "revision_count": 2,
+  "content_changed_at": "2026-12-24T10:43:19.455Z",
   "created_at": "2026-12-23T23:04:15.987Z",
-  "updated_at": "2026-12-24T03:22:49.201Z"
+  "updated_at": "2026-12-24T10:43:19.455Z"
 }

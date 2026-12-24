@@ -1,7 +1,7 @@
 {
   "id": "3d8b6f2a-c025-48b8-9e77-a7aaa3ab25d4",
-  "title": "Sydney on track for coolest Christmas in more than a decade as heatwave gives way to severe storms",
-  "title_normalized": "sydney on track for coolest christmas in more than a decade as heatwave gives way to severe storms",
+  "title": "Storms, rain and hazardous surf expected for Christmas Day in south-east Australia",
+  "title_normalized": "storms rain and hazardous surf expected for christmas day in south east australia",
   "canonical_url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
   "original_url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
   "url_hash": "ead34a839cced4f74e24a4a326fdcb1f17bdcb2e046552f39af6a51b103c0a51",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "ef95237452d01b9255853dbc92a433cff18faea52f2212fd7dea6087f814673f",
+  "content_hash": "9dca429492310234f93fdde4c22ca3d03b3c6242a94d3be9cab770d034d84720",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "e3aa3606-9edc-54e8-a760-54bd9f6c8124",
   "first_seen_at": "2026-12-23T23:04:16.462Z",
   "last_seen_at": "2026-12-24T03:22:49.608Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T10:43:19.892Z",
   "created_at": "2026-12-23T23:04:16.462Z",
-  "updated_at": "2026-12-24T03:22:49.608Z"
+  "updated_at": "2026-12-24T10:43:19.892Z"
 }

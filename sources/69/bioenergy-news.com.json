@@ -1,0 +1,24 @@
+{
+  "id": "86badb4f-efa4-4ec6-96a4-519385c0430d",
+  "name": "Bioenergy Insight Magazine",
+  "domain": "bioenergy-news.com",
+  "base_url": "https://bioenergy-news.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "63450c58-7dcf-524d-93e5-b14e7da9f697"
+  },
+  "created_at": "2026-12-24T10:43:18.919Z",
+  "updated_at": "2026-12-24T10:43:18.919Z"
+}

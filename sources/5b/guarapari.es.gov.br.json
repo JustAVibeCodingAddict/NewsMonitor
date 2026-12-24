@@ -1,0 +1,24 @@
+{
+  "id": "992bd98b-4616-418f-a3a3-268c0c2d287f",
+  "name": "Prefeitura de Guarapari-ES",
+  "domain": "guarapari.es.gov.br",
+  "base_url": "https://guarapari.es.gov.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-pt",
+    "run_id": "63450c58-7dcf-524d-93e5-b14e7da9f697"
+  },
+  "created_at": "2026-12-24T10:43:18.923Z",
+  "updated_at": "2026-12-24T10:43:18.923Z"
+}

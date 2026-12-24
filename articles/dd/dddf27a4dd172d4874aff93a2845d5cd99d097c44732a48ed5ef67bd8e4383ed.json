@@ -1,7 +1,7 @@
 {
   "id": "398d8489-2bea-4ebb-b28f-1a49bc1a44b4",
-  "title": "Trabuco define cúpula da Fazenda após reunião com Lula",
-  "title_normalized": "trabuco define cupula da fazenda apos reuniao com lula",
+  "title": "Trabuco confirma nomes para a Fazenda",
+  "title_normalized": "trabuco confirma nomes para a fazenda",
   "canonical_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ05GOFcxR1ZjN3oxS2dnU2c1UFEyRkZjN25tRTNlTDU0U0pXcVI2ZWVQYVVtOXdNcnNxQkQ0dll1NE0yeW84YWdTLXBkcWtrWFZ4MGxZZm9IYkkxcDV6TEJ1S2ZSUzg5T1oyUzR5TW5MZE50NGdEZ2hua2JwdVJVMXV0MkNnaTIxVkJpQ1RjLWN6OVZvS1RVUzhPUEk4WWc?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ05GOFcxR1ZjN3oxS2dnU2c1UFEyRkZjN25tRTNlTDU0U0pXcVI2ZWVQYVVtOXdNcnNxQkQ0dll1NE0yeW84YWdTLXBkcWtrWFZ4MGxZZm9IYkkxcDV6TEJ1S2ZSUzg5T1oyUzR5TW5MZE50NGdEZ2hua2JwdVJVMXV0MkNnaTIxVkJpQ1RjLWN6OVZvS1RVUzhPUEk4WWc?oc=5",
   "url_hash": "dddf27a4dd172d4874aff93a2845d5cd99d097c44732a48ed5ef67bd8e4383ed",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "a094beca89d34abfcb4321a5383cd74e8f6934dc8961893eac323c83e3c73d9c",
+  "content_hash": "17644e7ffee4495af2fafed04b91ff7197aaa6f520c6b8e70697e78e9a05c782",
   "first_collector": "googleNews",
   "first_query_key": "geo-pt",
   "first_run_id": "65c40170-7e61-56f3-87d6-135f274091ac",
   "first_seen_at": "2026-12-23T17:26:18.888Z",
-  "last_seen_at": "2026-12-23T17:26:18.888Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-24T10:43:19.160Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T10:43:19.160Z",
   "created_at": "2026-12-23T17:26:18.888Z",
-  "updated_at": "2026-12-23T17:26:18.888Z"
+  "updated_at": "2026-12-24T10:43:19.160Z"
 }

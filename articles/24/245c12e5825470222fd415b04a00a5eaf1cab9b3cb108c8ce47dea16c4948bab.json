@@ -1,7 +1,7 @@
 {
   "id": "55e97bb9-b0c5-4934-a65c-7474eb6f0963",
-  "title": "Polícia faz operação contra grupo suspeito de planejar ataques em Brasília",
-  "title_normalized": "policia faz operacao contra grupo suspeito de planejar ataques em brasilia",
+  "title": "Grupo suspeito de planejar atentados em Brasília rejeitava políticos de todos os partidos",
+  "title_normalized": "grupo suspeito de planejar atentados em brasilia rejeitava politicos de todos os partidos",
   "canonical_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR1ZBMjVvd2kzcGduUzB2OHdQSlJlOC1PNEs2N3hRWFhaNURDNHhuMDlCX0FEc0loTkFvbXh4THIzYWVHUTBLdmNmeVJHRkJ6SWNYZjBGYklYeTNJc3FhX1l1MHJRZ1packI4RHdjUGdqbUg3bUNicW1NNGVaQkw4XzR0Y01QUm5nbWxUTUxaalBzdWZXWUNPZXU0LW1walhadVdPcjJIWWsyX1gtSmpmcm56akRWN1JudWZHNkVNeDZueXdTOUxDSw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR1ZBMjVvd2kzcGduUzB2OHdQSlJlOC1PNEs2N3hRWFhaNURDNHhuMDlCX0FEc0loTkFvbXh4THIzYWVHUTBLdmNmeVJHRkJ6SWNYZjBGYklYeTNJc3FhX1l1MHJRZ1packI4RHdjUGdqbUg3bUNicW1NNGVaQkw4XzR0Y01QUm5nbWxUTUxaalBzdWZXWUNPZXU0LW1walhadVdPcjJIWWsyX1gtSmpmcm56akRWN1JudWZHNkVNeDZueXdTOUxDSw?oc=5",
   "url_hash": "245c12e5825470222fd415b04a00a5eaf1cab9b3cb108c8ce47dea16c4948bab",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "96a77312a2e51f648cb626dc80049e977e239b2765b0ae357c1560e03ae545e0",
+  "content_hash": "8f03fd3155ce4a4a7f44290ffd07bccb463307e298925cadf3a7042d36e3c039",
   "first_collector": "googleNews",
   "first_query_key": "con-pt",
   "first_run_id": "65c40170-7e61-56f3-87d6-135f274091ac",
   "first_seen_at": "2026-12-23T17:26:18.970Z",
-  "last_seen_at": "2026-12-23T17:26:18.970Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-24T10:43:19.236Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T10:43:19.236Z",
   "created_at": "2026-12-23T17:26:18.970Z",
-  "updated_at": "2026-12-23T17:26:18.970Z"
+  "updated_at": "2026-12-24T10:43:19.236Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "67f2f9eb-a066-456d-938f-8afc31328e2b",
-  "title": "NASA prepares fleet of lunar drones for ambitious 2028 Moon mission",
-  "title_normalized": "nasa prepares fleet of lunar drones for ambitious 2028 moon mission",
+  "title": "NASA prepares three rocket-powered drones for 2028 MoonFall mission to Moon’s South Pole",
+  "title_normalized": "nasa prepares three rocket powered drones for 2028 moonfall mission to moon s south pole",
   "canonical_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa1RDbmNnRWxkR2JsQnJoblVzOVBOWGVvLVU5OHM5S2VsdWR1dVl6SENtVlBoYzRZY005d2h3TXR0RGxBb3R1VVp4NE9CVXFnZkpvT1VGOFRSYTZ4ZV82a0FJZGRhSDAxOTBNZk5DOVYtUFJPRlVWUFA4d29rNXBaV01FMTlvbEd4UEZn?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa1RDbmNnRWxkR2JsQnJoblVzOVBOWGVvLVU5OHM5S2VsdWR1dVl6SENtVlBoYzRZY005d2h3TXR0RGxBb3R1VVp4NE9CVXFnZkpvT1VGOFRSYTZ4ZV82a0FJZGRhSDAxOTBNZk5DOVYtUFJPRlVWUFA4d29rNXBaV01FMTlvbEd4UEZn?oc=5",
   "url_hash": "2e7f4e2d8b433fe46128f110e9aadc3fd32734510c46a13771e923e7c94b0c16",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "5e2064723a0b3f2fca48628df91378db89d1792162e47f169dc18523ec61a994",
+  "content_hash": "680456f67d9df561cb2d247b1781fe8ad75ead551131d0e2d702c5849d7c9f79",
   "first_collector": "googleNews",
   "first_query_key": "cie-en",
   "first_run_id": "376d43cd-aefe-5dc3-aaf6-9fe2c1d57cbb",
   "first_seen_at": "2026-12-24T03:22:49.435Z",
   "last_seen_at": "2026-12-24T03:22:49.435Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T10:43:19.661Z",
   "created_at": "2026-12-24T03:22:49.435Z",
-  "updated_at": "2026-12-24T03:22:49.435Z"
+  "updated_at": "2026-12-24T10:43:19.661Z"
 }

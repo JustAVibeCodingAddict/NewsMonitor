@@ -1,7 +1,7 @@
 {
   "id": "0646f720-0eab-4a16-9f0d-6362a3411487",
-  "title": "Ataque hacker no Caism da Unicamp suspende radioterapia por dois dias impactando pacientes",
-  "title_normalized": "ataque hacker no caism da unicamp suspende radioterapia por dois dias impactando pacientes",
+  "title": "Ataque hacker no Caism da Unicamp suspende radioterapia por três dias impactando pacientes",
+  "title_normalized": "ataque hacker no caism da unicamp suspende radioterapia por tres dias impactando pacientes",
   "canonical_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdFE1bUg2eFVZeWdPRktycXpSVEtBb1NQbmJ3UkRraWNCWGpwOHFSS1BSWkJtQlhmejV2VXhhTVhGbjNWczJEVEZyUlhHcHh5QWZtZXhyMlRqWFp1c19Hdi1nWHBhZXJtTVEwTk42MnRabVpMWm5BSHN0MjBYNURibXBBeUJiaW04Ql90b0taM2JLelU5MnJoZHdtbFUybENVVndUcldaOXpQUzNTeEdpbXZoOHFaTHlxTUdGUVNnM20?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdFE1bUg2eFVZeWdPRktycXpSVEtBb1NQbmJ3UkRraWNCWGpwOHFSS1BSWkJtQlhmejV2VXhhTVhGbjNWczJEVEZyUlhHcHh5QWZtZXhyMlRqWFp1c19Hdi1nWHBhZXJtTVEwTk42MnRabVpMWm5BSHN0MjBYNURibXBBeUJiaW04Ql90b0taM2JLelU5MnJoZHdtbFUybENVVndUcldaOXpQUzNTeEdpbXZoOHFaTHlxTUdGUVNnM20?oc=5",
   "url_hash": "657d1c2ffbaad5139af7d8094bdc8430cf1b5dd622cf60c0843a3b58634f77d4",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "2c78ba59e7828ae76a9f0a8de5cc3dee945ecb54912e46445699ba78f59361b7",
+  "content_hash": "4cf8aaf56763952fe6ec6bc16aceb8e6859be3586fc6f42998954834629642ca",
   "first_collector": "googleNews",
   "first_query_key": "con-pt",
   "first_run_id": "e3aa3606-9edc-54e8-a760-54bd9f6c8124",
   "first_seen_at": "2026-12-23T23:04:15.628Z",
-  "last_seen_at": "2026-12-23T23:04:15.628Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-24T10:43:19.236Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T10:43:19.236Z",
   "created_at": "2026-12-23T23:04:15.628Z",
-  "updated_at": "2026-12-23T23:04:15.628Z"
+  "updated_at": "2026-12-24T10:43:19.236Z"
 }

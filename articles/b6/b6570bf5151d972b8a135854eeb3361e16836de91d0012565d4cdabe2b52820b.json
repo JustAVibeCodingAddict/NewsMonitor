@@ -1,7 +1,7 @@
 {
   "id": "0afd0636-efee-4c0a-ac21-1b4062b8d9e9",
-  "title": "Economia: prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
-  "title_normalized": "economia previa da inflacao acelera em dezembro e faz ano fechar em 5 08",
+  "title": "Economia: prévia da inflação acelera em dez/26 e faz ano fechar em 5,08%",
+  "title_normalized": "economia previa da inflacao acelera em dez 26 e faz ano fechar em 5 08",
   "canonical_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcVZrVC02NGEtbGtjTUY3eWlUT3cydTFEQUhtYnc3d1Q1VWtjWXZtSnlhV1lVclRtcXdOVHA3THdiYXc4Tk5aNlliLW5LaXFiLU9NeVFLNDU0VFVvWmp3V05FVldLTFZyaG5IUExLVXJKT0F3Rldad0V2Q0RZRXBid2xkXzNlNnM1bW9ya25PZHRDb1RfVFBEQXBEbnJnQQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcVZrVC02NGEtbGtjTUY3eWlUT3cydTFEQUhtYnc3d1Q1VWtjWXZtSnlhV1lVclRtcXdOVHA3THdiYXc4Tk5aNlliLW5LaXFiLU9NeVFLNDU0VFVvWmp3V05FVldLTFZyaG5IUExLVXJKT0F3Rldad0V2Q0RZRXBid2xkXzNlNnM1bW9ya25PZHRDb1RfVFBEQXBEbnJnQQ?oc=5",
   "url_hash": "b6570bf5151d972b8a135854eeb3361e16836de91d0012565d4cdabe2b52820b",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "48b1b59d1eb36ddd28e12e226a04ca6325ac35b3169952c9a2e9f82ab3a5ed0a",
+  "content_hash": "050613eef53c8283d7c3a7f7efb0e8fa69589c0558e4a085a1edc5cdd7b22051",
   "first_collector": "googleNews",
   "first_query_key": "eco-pt",
   "first_run_id": "e3aa3606-9edc-54e8-a760-54bd9f6c8124",
   "first_seen_at": "2026-12-23T23:04:15.520Z",
-  "last_seen_at": "2026-12-23T23:04:15.520Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-24T10:43:19.082Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T10:43:19.082Z",
   "created_at": "2026-12-23T23:04:15.520Z",
-  "updated_at": "2026-12-23T23:04:15.520Z"
+  "updated_at": "2026-12-24T10:43:19.082Z"
 }

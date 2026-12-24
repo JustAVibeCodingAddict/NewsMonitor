@@ -1,7 +1,7 @@
 {
   "id": "6b9ad4da-b276-4c7e-a697-381d0e75893f",
-  "title": "WATCH LIVE: Trump expected to sign farm bill at Mar-a-Lago",
-  "title_normalized": "watch live trump expected to sign farm bill at mar a lago",
+  "title": "WATCH: Trump signs 5-year farm bill to expand ethanol in gasoline and delay SNAP changes",
+  "title_normalized": "watch trump signs 5 year farm bill to expand ethanol in gasoline and delay snap changes",
   "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNHg2VWpaTWlDbGlvQlc1ZU8xcUJLc05iX2M2SEN0N2Z4QzhWTzN6TTlrYzZGYVFYbC1FMTgzLTFnSVNlaWRpS0ViT05kQ2RscGNkdC1uZHFZalBzQldmQmRvMThLMVlCbTIyZ2I1VWF6VFJFdGJQQk9Ed0NVNDdrQ0QxVlgzeDBSZWVLUHFzNnBmRnhjRkFfdGtGSQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNHg2VWpaTWlDbGlvQlc1ZU8xcUJLc05iX2M2SEN0N2Z4QzhWTzN6TTlrYzZGYVFYbC1FMTgzLTFnSVNlaWRpS0ViT05kQ2RscGNkdC1uZHFZalBzQldmQmRvMThLMVlCbTIyZ2I1VWF6VFJFdGJQQk9Ed0NVNDdrQ0QxVlgzeDBSZWVLUHFzNnBmRnhjRkFfdGtGSQ?oc=5",
   "url_hash": "b10fc0dc3fcff4407142c837fba6e2d12436724cc7e572a4cc27778b894ceaf4",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "c89362b1c78e4a65fb0cdaf2feee3f2354efaf82758dfeb1de4cf3b0c3aa2302",
+  "content_hash": "46d0e9c1488bd46e5606c93aaae0a88087ddd763cf3a51d8cb0decbae98c1361",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "e3aa3606-9edc-54e8-a760-54bd9f6c8124",
   "first_seen_at": "2026-12-23T23:04:15.426Z",
-  "last_seen_at": "2026-12-23T23:04:15.426Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-24T10:43:18.996Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T10:43:18.996Z",
   "created_at": "2026-12-23T23:04:15.426Z",
-  "updated_at": "2026-12-23T23:04:15.426Z"
+  "updated_at": "2026-12-24T10:43:18.996Z"
 }

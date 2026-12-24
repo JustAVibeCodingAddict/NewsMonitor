@@ -1,0 +1,24 @@
+{
+  "id": "b9b54cde-ccd6-4e2b-8607-6d7e6ddeb0fc",
+  "name": "兼松株式会社",
+  "domain": "kanematsu.co.jp",
+  "base_url": "https://kanematsu.co.jp/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-en",
+    "run_id": "63450c58-7dcf-524d-93e5-b14e7da9f697"
+  },
+  "created_at": "2026-12-24T10:43:18.954Z",
+  "updated_at": "2026-12-24T10:43:18.954Z"
+}

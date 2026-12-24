@@ -1,0 +1,24 @@
+{
+  "id": "6e77fe0a-fb48-4b6b-90df-b630dbf2173a",
+  "name": "Home – Africa CDC",
+  "domain": "africacdc.org",
+  "base_url": "https://africacdc.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "63450c58-7dcf-524d-93e5-b14e7da9f697"
+  },
+  "created_at": "2026-12-24T10:43:18.938Z",
+  "updated_at": "2026-12-24T10:43:18.938Z"
+}

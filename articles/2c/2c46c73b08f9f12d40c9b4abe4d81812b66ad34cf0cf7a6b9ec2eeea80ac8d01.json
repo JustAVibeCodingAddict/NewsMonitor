@@ -1,7 +1,7 @@
 {
   "id": "d21d3d89-36ff-43b5-889e-1af59ea224cf",
-  "title": "Ministério da Saúde encaminha compra de medicamento contra o câncer que pode beneficiar 10 mil pacientes",
-  "title_normalized": "ministerio da saude encaminha compra de medicamento contra o cancer que pode beneficiar 10 mil pacientes",
+  "title": "Ministério da Saúde encaminha compra de medicamento contra o câncer que pode beneficiar até 18 mil pacientes",
+  "title_normalized": "ministerio da saude encaminha compra de medicamento contra o cancer que pode beneficiar ate 18 mil pacientes",
   "canonical_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYUNfQnhwN1U3emwzM0ZZYmQyd256SHVvaDRHQTJPQmxrSzRfZ3U2OW5qNXdJZWh0Rl9fakd5QTd5b1NybkxxdkVNOUhNQ2J3Q2VQdkhYcmJFZUY2THpUMVBZMFJGUFRDRHI3cWtSLXN1VUpPbUdhcUFLSlFBRExpUXVEM3NLMmNhbUNLd2JSQ3ZtcjVCTEROWFNfckZ3NlJYYnJZcHNTdWJWSWpnTnBxMlBPM0xSWDVCcEJRcFIwU2VDOW5wQ0ltUzlfZE1YUTFkcm9SQURfVlZ4X2xYdENoQW8tMFZMN2ZHVThNM2JzTU52QdIBgAJBVV95cUxPT0Vtcy12akF1c2RXY25DbUFEZEtsR0xMbGpNUlNFTURZcWlROWRBakd5SmF6TlJMb1NqaEZ3NVhvTmdWbXRObmdLdlljaVU0OFM1ZlBDcmRBUVJ5UmlENlZGbjNUMnF2SWxVb0RuT01FZE1zTi1HbjVxWHJfNk92UWxDUlg3T3o3U3pURHpoREtreXFDNnd6SWd3MGY2c3dmT0VqVFpNdzROLWJRdlBWYXBtT0kySHlaQmN6ZUhNaVJ6amVLR0xLZGlrZm9QbW1mcEFjbUJkZGF6Tk9raGxrX1AxTS0xUEJQaWhwUzE2ZzVNZlhQTmZEMm1JZEFJeVFv?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYUNfQnhwN1U3emwzM0ZZYmQyd256SHVvaDRHQTJPQmxrSzRfZ3U2OW5qNXdJZWh0Rl9fakd5QTd5b1NybkxxdkVNOUhNQ2J3Q2VQdkhYcmJFZUY2THpUMVBZMFJGUFRDRHI3cWtSLXN1VUpPbUdhcUFLSlFBRExpUXVEM3NLMmNhbUNLd2JSQ3ZtcjVCTEROWFNfckZ3NlJYYnJZcHNTdWJWSWpnTnBxMlBPM0xSWDVCcEJRcFIwU2VDOW5wQ0ltUzlfZE1YUTFkcm9SQURfVlZ4X2xYdENoQW8tMFZMN2ZHVThNM2JzTU52QdIBgAJBVV95cUxPT0Vtcy12akF1c2RXY25DbUFEZEtsR0xMbGpNUlNFTURZcWlROWRBakd5SmF6TlJMb1NqaEZ3NVhvTmdWbXRObmdLdlljaVU0OFM1ZlBDcmRBUVJ5UmlENlZGbjNUMnF2SWxVb0RuT01FZE1zTi1HbjVxWHJfNk92UWxDUlg3T3o3U3pURHpoREtreXFDNnd6SWd3MGY2c3dmT0VqVFpNdzROLWJRdlBWYXBtT0kySHlaQmN6ZUhNaVJ6amVLR0xLZGlrZm9QbW1mcEFjbUJkZGF6Tk9raGxrX1AxTS0xUEJQaWhwUzE2ZzVNZlhQTmZEMm1JZEFJeVFv?oc=5",
   "url_hash": "2c46c73b08f9f12d40c9b4abe4d81812b66ad34cf0cf7a6b9ec2eeea80ac8d01",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "65ede2e4686a3477ba46e6abbd76aebfc616d3d027f57b8d3f20e2c3000d7e93",
+  "content_hash": "cc25638d48d327cbaf32a590da58a6f0feaa7029a8aa8e8a008211ed8d48ac24",
   "first_collector": "googleNews",
   "first_query_key": "sau-pt",
   "first_run_id": "e3aa3606-9edc-54e8-a760-54bd9f6c8124",
   "first_seen_at": "2026-12-23T23:04:15.897Z",
-  "last_seen_at": "2026-12-23T23:04:15.897Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-24T10:43:19.455Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T10:43:19.455Z",
   "created_at": "2026-12-23T23:04:15.897Z",
-  "updated_at": "2026-12-23T23:04:15.897Z"
+  "updated_at": "2026-12-24T10:43:19.455Z"
 }

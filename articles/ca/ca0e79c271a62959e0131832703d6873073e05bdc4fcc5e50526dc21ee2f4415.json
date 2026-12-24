@@ -1,7 +1,7 @@
 {
   "id": "960c0f6a-f0ec-4b1d-a8a8-5e33abba19d1",
-  "title": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation of HMRC investigation",
-  "title_normalized": "farage says tax authorities are all over him prompting fresh speculation of hmrc investigation",
+  "title": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation about HMRC investigation",
+  "title_normalized": "farage says tax authorities are all over him prompting fresh speculation about hmrc investigation",
   "canonical_url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
   "original_url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
   "url_hash": "ca0e79c271a62959e0131832703d6873073e05bdc4fcc5e50526dc21ee2f4415",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "bb398c170d755be151b721804cf526b6207e8c87cfcea7be93aff1b85ba3eb10",
+  "content_hash": "ec04b1222e812fcf9a032cdcd1322f97bc74c9f286636f9667ebef579c517fad",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "e3aa3606-9edc-54e8-a760-54bd9f6c8124",
   "first_seen_at": "2026-12-23T23:04:16.462Z",
   "last_seen_at": "2026-12-24T03:22:49.608Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T10:43:19.892Z",
   "created_at": "2026-12-23T23:04:16.462Z",
-  "updated_at": "2026-12-24T03:22:49.608Z"
+  "updated_at": "2026-12-24T10:43:19.892Z"
 }

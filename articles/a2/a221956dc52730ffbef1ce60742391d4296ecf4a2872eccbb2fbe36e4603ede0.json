@@ -1,7 +1,7 @@
 {
   "id": "a9b8a8b5-6827-4b41-a9d0-9827b163c586",
-  "title": "Inside King's choice to deliver 'personal' Christmas message from Highgrove",
-  "title_normalized": "inside king s choice to deliver personal christmas message from highgrove",
+  "title": "Why the King's Christmas message is coming from Highgrove this year",
+  "title_normalized": "why the king s christmas message is coming from highgrove this year",
   "canonical_url": "https://www.bbc.co.uk/news/articles/c3x22ller1dno",
   "original_url": "https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_medium=RSS&at_campaign=rss",
   "url_hash": "a221956dc52730ffbef1ce60742391d4296ecf4a2872eccbb2fbe36e4603ede0",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "a8c09605ae44e28052c09431393b9aa1b25238e93b6a41357ebe024561036f17",
+  "content_hash": "6b0492375e655c825a2ecbc6575fbbdaf65d8d5f9afe1fb29ae33324957be4fe",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "e3aa3606-9edc-54e8-a760-54bd9f6c8124",
   "first_seen_at": "2026-12-23T23:04:16.514Z",
   "last_seen_at": "2026-12-24T03:22:49.608Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T10:43:19.892Z",
   "created_at": "2026-12-23T23:04:16.514Z",
-  "updated_at": "2026-12-24T03:22:49.608Z"
+  "updated_at": "2026-12-24T10:43:19.892Z"
 }
