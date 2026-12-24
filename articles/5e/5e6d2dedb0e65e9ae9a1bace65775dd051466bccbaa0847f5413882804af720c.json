@@ -1,7 +1,7 @@
 {
   "id": "532e2b9d-8787-4f09-8461-98e2f8e4d27c",
-  "title": "Massachusetts opts in to federal education tax credit program",
-  "title_normalized": "massachusetts opts in to federal education tax credit program",
+  "title": "Massachusetts opts in to federal education tax credit program, but will wait a year",
+  "title_normalized": "massachusetts opts in to federal education tax credit program but will wait a year",
   "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWYxTHU5SzBjczQzMkVvUVRxcmpRamQ0NDh5SW5keW1vZ2RWNHhqeUcxNDZfNnJOU1I3Ump5VHF6MXhNaUJCLWdhUlRqRktBNEhheEdDNzBrbVV2LUxIdVdORTFuSVdsUmpTcGxLQUpQRFZKcTBJOXNpVzJiMld4bnhfMDJOQ0dUQXRqN3RZaFAyallFNU9QLWNmaw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWYxTHU5SzBjczQzMkVvUVRxcmpRamQ0NDh5SW5keW1vZ2RWNHhqeUcxNDZfNnJOU1I3Ump5VHF6MXhNaUJCLWdhUlRqRktBNEhheEdDNzBrbVV2LUxIdVdORTFuSVdsUmpTcGxLQUpQRFZKcTBJOXNpVzJiMld4bnhfMDJOQ0dUQXRqN3RZaFAyallFNU9QLWNmaw?oc=5",
   "url_hash": "5e6d2dedb0e65e9ae9a1bace65775dd051466bccbaa0847f5413882804af720c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "26b7b25971be1f5b7f1b59b1b9518c2173b18f2a81a0360c6484db8759d3f979",
+  "content_hash": "d1a5eda717a335613b54ec2d26c2ce8d7cc3110772fb3a24bafd682c93a80788",
   "first_collector": "googleNews",
   "first_query_key": "soc-en",
   "first_run_id": "e3aa3606-9edc-54e8-a760-54bd9f6c8124",
   "first_seen_at": "2026-12-23T23:04:15.897Z",
-  "last_seen_at": "2026-12-23T23:04:15.897Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-24T03:22:49.128Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T03:22:49.128Z",
   "created_at": "2026-12-23T23:04:15.897Z",
-  "updated_at": "2026-12-23T23:04:15.897Z"
+  "updated_at": "2026-12-24T03:22:49.128Z"
 }

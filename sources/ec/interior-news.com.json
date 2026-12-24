@@ -1,0 +1,24 @@
+{
+  "id": "947b9898-30af-4ea0-b489-038397d14047",
+  "name": "interior-news.com",
+  "domain": "interior-news.com",
+  "base_url": "https://interior-news.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "CA",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "tec-en",
+    "run_id": "376d43cd-aefe-5dc3-aaf6-9fe2c1d57cbb"
+  },
+  "created_at": "2026-12-24T03:22:48.470Z",
+  "updated_at": "2026-12-24T03:22:48.470Z"
+}

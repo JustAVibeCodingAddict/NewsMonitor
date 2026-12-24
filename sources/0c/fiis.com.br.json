@@ -1,0 +1,24 @@
+{
+  "id": "271948c8-c17b-4c41-a467-3245a41dd8b2",
+  "name": "Fiis",
+  "domain": "fiis.com.br",
+  "base_url": "https://fiis.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-pt",
+    "run_id": "376d43cd-aefe-5dc3-aaf6-9fe2c1d57cbb"
+  },
+  "created_at": "2026-12-24T03:22:48.741Z",
+  "updated_at": "2026-12-24T03:22:48.741Z"
+}

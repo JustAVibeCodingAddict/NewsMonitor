@@ -1,7 +1,7 @@
 {
   "id": "9a288633-3ab7-48aa-ac7a-c538fbd87420",
-  "title": "Christmas week storm brings tornado threat to South and Midwest",
-  "title_normalized": "christmas week storm brings tornado threat to south and midwest",
+  "title": "Christmas week storm brings flood, wind threats to the Northeast",
+  "title_normalized": "christmas week storm brings flood wind threats to the northeast",
   "canonical_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcFFmOWxnRHRGSkN3RzJuckRpWk92V19pOGZlZGdja09hcy10S0c2VEx3dWltUGtoSWpYNUVxUzFVLUpKckZDamMtbm1xeURLendWMnJ1ZjktMklVQUxBZjN1elh4c3V5cDdqTUdCTGhqZEpONDE4WVN4aFJVRTgycEtONlJ4bVFjOHc?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcFFmOWxnRHRGSkN3RzJuckRpWk92V19pOGZlZGdja09hcy10S0c2VEx3dWltUGtoSWpYNUVxUzFVLUpKckZDamMtbm1xeURLendWMnJ1ZjktMklVQUxBZjN1elh4c3V5cDdqTUdCTGhqZEpONDE4WVN4aFJVRTgycEtONlJ4bVFjOHc?oc=5",
   "url_hash": "1cde01e92b6324072002283a1ce7a0425f42c029e46036d3c27a3cffe6e9a66d",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "db8aeee7d3bd076d7bc38bc2788cc41ed541d357c00cd774951e29b7432078f3",
+  "content_hash": "59bf625886fc4487b4d816695e83d8417d6b89021e07c9208fd101f8292a7d16",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "65c40170-7e61-56f3-87d6-135f274091ac",
   "first_seen_at": "2026-12-23T17:26:19.395Z",
-  "last_seen_at": "2026-12-23T17:26:19.395Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-24T03:22:49.365Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T03:22:49.365Z",
   "created_at": "2026-12-23T17:26:19.395Z",
-  "updated_at": "2026-12-23T17:26:19.395Z"
+  "updated_at": "2026-12-24T03:22:49.365Z"
 }

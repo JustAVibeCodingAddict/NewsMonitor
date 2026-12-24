@@ -1,7 +1,7 @@
 {
   "id": "09f0b839-a426-4d0f-b1b2-e892de225730",
-  "title": "Ukraine and Russia two-day Christmas ceasefire period begins",
-  "title_normalized": "ukraine and russia two day christmas ceasefire period begins",
+  "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
+  "title_normalized": "two day christmas ceasefire between ukraine and russia begins",
   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ld2NtWTdFekRWQV9ZMVhmVk16ZGstQkxBWlJlYlN0dkRZc1FVVUtEWWZrM3NsMWUxYVQ4SnJENkZiNkNjd2QzSnFwOTB5NUFjRkV3WXd4WWZoQ28?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ld2NtWTdFekRWQV9ZMVhmVk16ZGstQkxBWlJlYlN0dkRZc1FVVUtEWWZrM3NsMWUxYVQ4SnJENkZiNkNjd2QzSnFwOTB5NUFjRkV3WXd4WWZoQ28?oc=5",
   "url_hash": "07f80d30951a8b081c2171f6eac9e38eefce96aa6e6cdc64575f91baf0a0069c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "ecd32ddd9bf75366f7d84a21fb82ae1ef59db772846f59bdd52d1224d12f7841",
+  "content_hash": "b47f99e21298939e8d6601d2d93eb483b30534605261776584c33a977950c95b",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "e3aa3606-9edc-54e8-a760-54bd9f6c8124",
   "first_seen_at": "2026-12-23T23:04:15.720Z",
-  "last_seen_at": "2026-12-23T23:04:15.720Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-24T03:22:48.976Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T03:22:48.976Z",
   "created_at": "2026-12-23T23:04:15.720Z",
-  "updated_at": "2026-12-23T23:04:15.720Z"
+  "updated_at": "2026-12-24T03:22:48.976Z"
 }

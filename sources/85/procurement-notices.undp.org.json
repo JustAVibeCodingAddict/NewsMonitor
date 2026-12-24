@@ -1,0 +1,24 @@
+{
+  "id": "143fc688-62c2-45ca-8c77-d17dd1157d1c",
+  "name": "procurement-notices.undp.org",
+  "domain": "procurement-notices.undp.org",
+  "base_url": "https://procurement-notices.undp.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "LB",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "soc-en",
+    "run_id": "376d43cd-aefe-5dc3-aaf6-9fe2c1d57cbb"
+  },
+  "created_at": "2026-12-24T03:22:48.522Z",
+  "updated_at": "2026-12-24T03:22:48.522Z"
+}

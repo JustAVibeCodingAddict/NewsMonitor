@@ -1,0 +1,24 @@
+{
+  "id": "692f40d4-9cae-4d8a-bc2a-2586a60b737d",
+  "name": "Japan Economy Watch",
+  "domain": "richardkatz.substack.com",
+  "base_url": "https://richardkatz.substack.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-en",
+    "run_id": "376d43cd-aefe-5dc3-aaf6-9fe2c1d57cbb"
+  },
+  "created_at": "2026-12-24T03:22:48.679Z",
+  "updated_at": "2026-12-24T03:22:48.679Z"
+}

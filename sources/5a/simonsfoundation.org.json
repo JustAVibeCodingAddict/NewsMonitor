@@ -1,0 +1,24 @@
+{
+  "id": "15307fee-3a7d-43f1-a8a3-835220ad2d76",
+  "name": "Simons Foundation",
+  "domain": "simonsfoundation.org",
+  "base_url": "https://simonsfoundation.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-en",
+    "run_id": "376d43cd-aefe-5dc3-aaf6-9fe2c1d57cbb"
+  },
+  "created_at": "2026-12-24T03:22:48.779Z",
+  "updated_at": "2026-12-24T03:22:48.779Z"
+}

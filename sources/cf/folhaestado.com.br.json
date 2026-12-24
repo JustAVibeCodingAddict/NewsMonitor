@@ -1,0 +1,24 @@
+{
+  "id": "c179cc40-b13c-41f3-8d35-30c0b62a39f5",
+  "name": "folhaestado.com.br",
+  "domain": "folhaestado.com.br",
+  "base_url": "https://folhaestado.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-pt",
+    "run_id": "376d43cd-aefe-5dc3-aaf6-9fe2c1d57cbb"
+  },
+  "created_at": "2026-12-24T03:22:48.752Z",
+  "updated_at": "2026-12-24T03:22:48.752Z"
+}

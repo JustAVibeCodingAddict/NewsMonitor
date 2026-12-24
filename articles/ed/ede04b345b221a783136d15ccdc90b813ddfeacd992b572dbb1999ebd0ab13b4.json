@@ -1,7 +1,7 @@
 {
   "id": "0476dea1-7bcb-46a9-b93b-8d6f52369fff",
-  "title": "Yossi Matias do Google Research alerta que avanço da IA exige reestruturação profunda nos sistemas acadêmicos",
-  "title_normalized": "yossi matias do google research alerta que avanco da ia exige reestruturacao profunda nos sistemas academicos",
+  "title": "Yossi Matias do Google Research alerta que avanço da IA exige reestruturação acadêmica",
+  "title_normalized": "yossi matias do google research alerta que avanco da ia exige reestruturacao academica",
   "canonical_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNzFyNGZlVnREWWZ5X0pCUjc1QVpZd0hSYUV5aFkyUUg5N01uUWhBTjNsdlVwUlFZUGdPNzdCNHE3djM1MDBpQXpUcmRfWGw2ZVY1eDhCQlVGUzVTa2pFMnhROTNBcTFEMC1mSFlHMk9STERFRHlMN2tyRWQzVEpDX3NzVnJlZVBpN2RwS2E3MzUyU0QxQS1ZZWowcndmeXJ4LXktdjYwcHlXVGR2NHM0dGJwM0RWRTlLMkp4Z3FtSXE2VDRHVkdfY2piLTlPR1VqWEctVDBPNA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNzFyNGZlVnREWWZ5X0pCUjc1QVpZd0hSYUV5aFkyUUg5N01uUWhBTjNsdlVwUlFZUGdPNzdCNHE3djM1MDBpQXpUcmRfWGw2ZVY1eDhCQlVGUzVTa2pFMnhROTNBcTFEMC1mSFlHMk9STERFRHlMN2tyRWQzVEpDX3NzVnJlZVBpN2RwS2E3MzUyU0QxQS1ZZWowcndmeXJ4LXktdjYwcHlXVGR2NHM0dGJwM0RWRTlLMkp4Z3FtSXE2VDRHVkdfY2piLTlPR1VqWEctVDBPNA?oc=5",
   "url_hash": "ede04b345b221a783136d15ccdc90b813ddfeacd992b572dbb1999ebd0ab13b4",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "23c947f5e9401b8a8a6e10fd8733021c54349b4645ea3dffc8cd36ea83c912ed",
+  "content_hash": "a6fc1e8fce85ac9b4688de30cc8f47f062f31fff83928eae9f609c09f7d8c2e9",
   "first_collector": "googleNews",
   "first_query_key": "pos-pt",
   "first_run_id": "e3aa3606-9edc-54e8-a760-54bd9f6c8124",
   "first_seen_at": "2026-12-23T23:04:16.258Z",
-  "last_seen_at": "2026-12-23T23:04:16.258Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-24T03:22:49.435Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T03:22:49.435Z",
   "created_at": "2026-12-23T23:04:16.258Z",
-  "updated_at": "2026-12-23T23:04:16.258Z"
+  "updated_at": "2026-12-24T03:22:49.435Z"
 }

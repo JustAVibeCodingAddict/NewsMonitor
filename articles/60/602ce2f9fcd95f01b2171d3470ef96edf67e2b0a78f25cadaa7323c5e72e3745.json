@@ -1,7 +1,7 @@
 {
   "id": "423e3b62-7ce9-4440-b42b-032c921dd267",
-  "title": "Strong rain storm will impact Maryland through Christmas Eve",
-  "title_normalized": "strong rain storm will impact maryland through christmas eve",
+  "title": "Rounds of rain and wind will impact Maryland through Christmas Eve",
+  "title_normalized": "rounds of rain and wind will impact maryland through christmas eve",
   "canonical_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTGpSRE9LMXVNRV9ydUtwQXZ3M25NM2lyajlkeEVvQmQ3WUMxMmp1WDlQa0JTTnlXNko1ekVtVFZjVDFjU1lfR2FIdzVBOGFEN1NSeGpQX1ljeWUyVUxKZGdBcTc3bVYxYjdxY09ySXB2TWlxd29TWTBlbnB1SjJtQUw0U3JrYUgwNlZCVjV4TUJFMmQ0OXVoTDZBNzNQbE9RZzVHbVNn?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTGpSRE9LMXVNRV9ydUtwQXZ3M25NM2lyajlkeEVvQmQ3WUMxMmp1WDlQa0JTTnlXNko1ekVtVFZjVDFjU1lfR2FIdzVBOGFEN1NSeGpQX1ljeWUyVUxKZGdBcTc3bVYxYjdxY09ySXB2TWlxd29TWTBlbnB1SjJtQUw0U3JrYUgwNlZCVjV4TUJFMmQ0OXVoTDZBNzNQbE9RZzVHbVNn?oc=5",
   "url_hash": "602ce2f9fcd95f01b2171d3470ef96edf67e2b0a78f25cadaa7323c5e72e3745",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "a41d0f2561a2ee69a88df490fbaeed0bcecc61f85a57466940aef5c4c16cb7de",
+  "content_hash": "56950cacd5413ce0374b7e7b38aba3e579557d2d6dc9bccbf9612c3120d4ea58",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "7d2946d8-06ef-5b3b-b67a-7bbb95a4e97c",
   "first_seen_at": "2026-12-22T16:53:11.148Z",
-  "last_seen_at": "2026-12-23T02:28:42.702Z",
-  "seen_count": 2,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-23T17:26:19.395Z",
+  "last_seen_at": "2026-12-24T03:22:49.365Z",
+  "seen_count": 3,
+  "revision_count": 2,
+  "content_changed_at": "2026-12-24T03:22:49.365Z",
   "created_at": "2026-12-22T16:53:11.148Z",
-  "updated_at": "2026-12-23T17:26:19.395Z"
+  "updated_at": "2026-12-24T03:22:49.365Z"
 }

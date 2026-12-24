@@ -1,7 +1,7 @@
 {
   "id": "be5ad75e-56b9-4304-ab3d-0a921ee20daa",
-  "title": "Christmas Eve storm approaches Philly; New Jersey announces state of emergency",
-  "title_normalized": "christmas eve storm approaches philly new jersey announces state of emergency",
+  "title": "‘This is not an average rainstorm’: Strong storm approaches Philly, N.J. announces state of emergency",
+  "title_normalized": "this is not an average rainstorm strong storm approaches philly n j announces state of emergency",
   "canonical_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVGhHeG80WnlwQTdsRlFrbFNIOS1jdnFuRHNUemktMVl2MFBiYmxGdlI5UHQ4WjIwME5uZUg0T2hPTjU3eW1ib1NIUDMxU2gtTS14RHo5aG16WnJ4amt3MmFpREk3RUcxWUgyZDVkNlotU01mMWg2TkZscEduaWFkSUhaOHk5NnY2eC1IWFVTZXo2bndrY0ZORW5DRmZSSjZQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVGhHeG80WnlwQTdsRlFrbFNIOS1jdnFuRHNUemktMVl2MFBiYmxGdlI5UHQ4WjIwME5uZUg0T2hPTjU3eW1ib1NIUDMxU2gtTS14RHo5aG16WnJ4amt3MmFpREk3RUcxWUgyZDVkNlotU01mMWg2TkZscEduaWFkSUhaOHk5NnY2eC1IWFVTZXo2bndrY0ZORW5DRmZSSjZQ?oc=5",
   "url_hash": "f19e1cb734a8bb9d057fd9df591b3ff455ced15ffe9d7e192f0d785a78fb5369",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "e69d90027437320684f72369cb7847c73a45fecdcaf1219926d5b7998c7ed48f",
+  "content_hash": "8cab33fd6028d8dc016faf1b7dd890744110cc16ff9ba1d224e2eb7e6d9be5ea",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "65c40170-7e61-56f3-87d6-135f274091ac",
   "first_seen_at": "2026-12-23T17:26:19.395Z",
-  "last_seen_at": "2026-12-23T17:26:19.395Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-24T03:22:49.365Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T03:22:49.365Z",
   "created_at": "2026-12-23T17:26:19.395Z",
-  "updated_at": "2026-12-23T17:26:19.395Z"
+  "updated_at": "2026-12-24T03:22:49.365Z"
 }

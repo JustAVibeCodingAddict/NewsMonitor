@@ -1,0 +1,24 @@
+{
+  "id": "40a08d48-8414-4fc0-a150-9392ca3b3001",
+  "name": "1055thedove.com",
+  "domain": "1055thedove.com",
+  "base_url": "https://1055thedove.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "tec-en",
+    "run_id": "376d43cd-aefe-5dc3-aaf6-9fe2c1d57cbb"
+  },
+  "created_at": "2026-12-24T03:22:48.478Z",
+  "updated_at": "2026-12-24T03:22:48.478Z"
+}

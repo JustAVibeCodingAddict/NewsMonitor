@@ -1,7 +1,7 @@
 {
   "id": "721493cd-4a5c-4993-8826-c9d3658a4651",
-  "title": "Magnitude 2.4 earthquake strikes near Nyack in Rockland County, NY",
-  "title_normalized": "magnitude 2 4 earthquake strikes near nyack in rockland county ny",
+  "title": "Nyack earthquake reveals previously unknown fault line",
+  "title_normalized": "nyack earthquake reveals previously unknown fault line",
   "canonical_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOF9XNnJIS0wwdXFKRS1kWFUzU0VrcnAtWTFLQkcxM2lsZ2h6cDNPNjMwQUNHSzc4QmRFUmxESmdyblJLWU1HT1BQUFFrbXJXR1FReVVXMzd4Um1QWExiM3BJSlRKZk5rNVNZMVRwV3VBSGRkLXBpR2NxTXFvQWg5aXZQR2RTWEhrTlZESUNwRU1RMUQw0gGaAUFVX3lxTE53NGRjMVhNWi1Kd3lkdGNJMzRjaDJ5R0diT1R4N241ZlRidlVEaTM5S0hrMjVDWktZWDFCMTJrb2xlRWxyck96M245ZE1PUEZUQ0h5SjJXZjV0LUgxa1JuZ2FvS1c4QVM3T0JKemVBRWdwNDVzSG1ZdHVyU1ZBUUU3QnRVUnVsRzB3Y1RPYTZoWnczZHVybFl2TWc?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOF9XNnJIS0wwdXFKRS1kWFUzU0VrcnAtWTFLQkcxM2lsZ2h6cDNPNjMwQUNHSzc4QmRFUmxESmdyblJLWU1HT1BQUFFrbXJXR1FReVVXMzd4Um1QWExiM3BJSlRKZk5rNVNZMVRwV3VBSGRkLXBpR2NxTXFvQWg5aXZQR2RTWEhrTlZESUNwRU1RMUQw0gGaAUFVX3lxTE53NGRjMVhNWi1Kd3lkdGNJMzRjaDJ5R0diT1R4N241ZlRidlVEaTM5S0hrMjVDWktZWDFCMTJrb2xlRWxyck96M245ZE1PUEZUQ0h5SjJXZjV0LUgxa1JuZ2FvS1c4QVM3T0JKemVBRWdwNDVzSG1ZdHVyU1ZBUUU3QnRVUnVsRzB3Y1RPYTZoWnczZHVybFl2TWc?oc=5",
   "url_hash": "8b764c18ba9c5f43f02705bf90395c986c49e86b388bebce1674cabdd14de040",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "513335a181666e7d2e701752c9e2ed7c501345e6b008906aef2781afc020237c",
+  "content_hash": "bc10e6b0d25cd3a15a35de6331171dd53ea95991efde3976959b6dc7300e615c",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "65c40170-7e61-56f3-87d6-135f274091ac",
   "first_seen_at": "2026-12-23T17:26:19.395Z",
-  "last_seen_at": "2026-12-23T17:26:19.395Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-24T03:22:49.365Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T03:22:49.365Z",
   "created_at": "2026-12-23T17:26:19.395Z",
-  "updated_at": "2026-12-23T17:26:19.395Z"
+  "updated_at": "2026-12-24T03:22:49.365Z"
 }

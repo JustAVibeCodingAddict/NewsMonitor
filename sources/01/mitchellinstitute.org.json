@@ -1,0 +1,24 @@
+{
+  "id": "1c5359e9-e0a6-446c-9b15-01bfeff671f0",
+  "name": "www.mitchellinstitute.org",
+  "domain": "mitchellinstitute.org",
+  "base_url": "https://mitchellinstitute.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "376d43cd-aefe-5dc3-aaf6-9fe2c1d57cbb"
+  },
+  "created_at": "2026-12-24T03:22:48.731Z",
+  "updated_at": "2026-12-24T03:22:48.731Z"
+}

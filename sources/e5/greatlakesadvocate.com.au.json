@@ -1,0 +1,24 @@
+{
+  "id": "9d7a640a-85a9-449f-b41e-a18c7ce494cf",
+  "name": "greatlakesadvocate.com.au",
+  "domain": "greatlakesadvocate.com.au",
+  "base_url": "https://greatlakesadvocate.com.au/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "AU",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "tec-en",
+    "run_id": "376d43cd-aefe-5dc3-aaf6-9fe2c1d57cbb"
+  },
+  "created_at": "2026-12-24T03:22:48.472Z",
+  "updated_at": "2026-12-24T03:22:48.472Z"
+}

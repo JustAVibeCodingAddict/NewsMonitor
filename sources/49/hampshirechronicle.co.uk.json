@@ -1,0 +1,24 @@
+{
+  "id": "dca419a4-63e0-464e-bf02-36d91be26294",
+  "name": "hampshirechronicle.co.uk",
+  "domain": "hampshirechronicle.co.uk",
+  "base_url": "https://hampshirechronicle.co.uk/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "GB",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "soc-en",
+    "run_id": "376d43cd-aefe-5dc3-aaf6-9fe2c1d57cbb"
+  },
+  "created_at": "2026-12-24T03:22:48.529Z",
+  "updated_at": "2026-12-24T03:22:48.529Z"
+}

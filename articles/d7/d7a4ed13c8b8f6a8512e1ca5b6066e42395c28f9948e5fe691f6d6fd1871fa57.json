@@ -1,7 +1,7 @@
 {
   "id": "0d3aff00-8b33-4890-a96e-28822fccbbdb",
-  "title": "Consumidores se revoltam contra 'lixo de IA' que invade lojas no Natal",
-  "title_normalized": "consumidores se revoltam contra lixo de ia que invade lojas no natal",
+  "title": "Consumidores europeus se revoltam contra 'lixo de IA' que invade lojas no Natal",
+  "title_normalized": "consumidores europeus se revoltam contra lixo de ia que invade lojas no natal",
   "canonical_url": "https://c-level.folha.uol.com.br/ia/2026/12/consumidores-se-revoltam-contra-lixo-de-ia-que-invade-lojas-no-natal.shtml",
   "original_url": "https://c-level.folha.uol.com.br/ia/2026/12/consumidores-se-revoltam-contra-lixo-de-ia-que-invade-lojas-no-natal.shtml",
   "url_hash": "d7a4ed13c8b8f6a8512e1ca5b6066e42395c28f9948e5fe691f6d6fd1871fa57",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "69bbb77c909eb7a0327b7f767a1abfbde3a78d5695489b68ec65db7aa051c68d",
+  "content_hash": "2f90e31775174a592e07d7dd1c7de956016982e1d531a33d739007c9fd10d979",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "e3aa3606-9edc-54e8-a760-54bd9f6c8124",
   "first_seen_at": "2026-12-23T23:04:16.462Z",
-  "last_seen_at": "2026-12-23T23:04:16.462Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-24T03:22:49.608Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T03:22:49.608Z",
   "created_at": "2026-12-23T23:04:16.462Z",
-  "updated_at": "2026-12-23T23:04:16.462Z"
+  "updated_at": "2026-12-24T03:22:49.608Z"
 }

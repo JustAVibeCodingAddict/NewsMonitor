@@ -1,7 +1,7 @@
 {
   "id": "a46c0a4d-a3ca-4349-93ae-f774d26a7588",
-  "title": "[Posted: December 22, 2026] PA Environment Digest",
-  "title_normalized": "posted december 22 2026 pa environment digest",
+  "title": "[Posted: December 23, 2026] PA Environment Digest",
+  "title_normalized": "posted december 23 2026 pa environment digest",
   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaNXNiTTh2MHNnMUZlWnFhbDI0X3Axa29MZS1UUWh0dkxydEkyQnFaNkJTWFRLVW5QazFxZndoZmxTV0t6U1pHejlWN25ncHVyRUM2SkFKZkRjRWs?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaNXNiTTh2MHNnMUZlWnFhbDI0X3Axa29MZS1UUWh0dkxydEkyQnFaNkJTWFRLVW5QazFxZndoZmxTV0t6U1pHejlWN25ncHVyRUM2SkFKZkRjRWs?oc=5",
   "url_hash": "13f7357e517fe007d37824ccbda7ad9710ab04a3036a4b0dea274bd0b253c211",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "842d7b451c3d5407f0e564050424efa013eafd256a9b9c8d648cec32dd58a8c6",
+  "content_hash": "1fc6ba81682420210e6edd9b2001cdb1b996b001c5bc7a7e824dced9755ca48e",
   "first_collector": "googleNews",
   "first_query_key": "amb-en",
   "first_run_id": "6cd884c2-ca0a-5d7a-8763-9915e5bb49cf",
   "first_seen_at": "2026-12-23T02:28:42.618Z",
-  "last_seen_at": "2026-12-23T02:28:42.618Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-24T03:22:49.292Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T03:22:49.292Z",
   "created_at": "2026-12-23T02:28:42.618Z",
-  "updated_at": "2026-12-23T02:28:42.618Z"
+  "updated_at": "2026-12-24T03:22:49.292Z"
 }

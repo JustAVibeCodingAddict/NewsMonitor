@@ -1,0 +1,45 @@
+{
+  "id": "92398dc6-6994-46af-8429-60bfc7ccac45",
+  "run_id": "376d43cd-aefe-5dc3-aaf6-9fe2c1d57cbb",
+  "collector": "googleNews",
+  "status": "partial",
+  "started_at": "2026-12-24T03:21:04.678Z",
+  "finished_at": "2026-12-24T03:22:32.070Z",
+  "duration_ms": 87392,
+  "http_requests": 30,
+  "documents_received": 2009,
+  "documents_valid": 1998,
+  "documents_invalid": 11,
+  "articles_inserted": 1469,
+  "articles_updated": 479,
+  "articles_changed": 29,
+  "sources_created": 114,
+  "error_code": "ERR_HTTP_429",
+  "error_message": "2 escopo(s) com falha; primeira: HTTP 429 em news.google.com",
+  "metrics": {
+    "queries_available": 24,
+    "queries_succeeded": 22,
+    "queries_failed": 2,
+    "queries_waiting": 0,
+    "queries_not_started_deadline": 0,
+    "items_over_limit": 0,
+    "invalid_by_reason": {
+      "candidate_limit": 11
+    },
+    "out_of_window": 0,
+    "future_dates": 0,
+    "documents_over_run_limit": 0,
+    "failures": [
+      {
+        "scope_key": "query:pol-en",
+        "code": "ERR_HTTP_429",
+        "message": "HTTP 429 em news.google.com"
+      },
+      {
+        "scope_key": "query:eco-pt",
+        "code": "ERR_HTTP_429",
+        "message": "HTTP 429 em news.google.com"
+      }
+    ]
+  }
+}

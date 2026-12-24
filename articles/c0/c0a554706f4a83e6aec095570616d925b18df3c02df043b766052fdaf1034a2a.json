@@ -1,7 +1,7 @@
 {
   "id": "123a2bcb-a1a7-4565-bfa5-5e0d086d6199",
-  "title": "Police: 1 dead after shooting involving multiple victims in Roselawn",
-  "title_normalized": "police 1 dead after shooting involving multiple victims in roselawn",
+  "title": "Police: 1 dead, 2 hurt after shooting in Roselawn",
+  "title_normalized": "police 1 dead 2 hurt after shooting in roselawn",
   "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc2o4R3FyUW80U2U4bFpxanFabGpaa21teThUUUNJVkJHZF81OXJUajlvM3hjb29IeDBfY1VZdXo4MExPUWhCc09na2tsY2U4aXNzUndRTmpYZDMwbFJqMDEwNV9qOWg3bHNMRVRkY2lwLUY5WUpObTFfNEc1bFRaSGI2ek1ha2xNd1hacEdVbjY1QQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc2o4R3FyUW80U2U4bFpxanFabGpaa21teThUUUNJVkJHZF81OXJUajlvM3hjb29IeDBfY1VZdXo4MExPUWhCc09na2tsY2U4aXNzUndRTmpYZDMwbFJqMDEwNV9qOWg3bHNMRVRkY2lwLUY5WUpObTFfNEc1bFRaSGI2ek1ha2xNd1hacEdVbjY1QQ?oc=5",
   "url_hash": "c0a554706f4a83e6aec095570616d925b18df3c02df043b766052fdaf1034a2a",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "1fb432518f96a7dec41fbed2e44dd51e4f622a4b017274e675eb4a577e9ef29c",
+  "content_hash": "2a04c9db2aeb1f7ff6d5e6c33cea92c2783dd5643447f0a660769ba6a2e4dac8",
   "first_collector": "googleNews",
   "first_query_key": "geo-en",
   "first_run_id": "e3aa3606-9edc-54e8-a760-54bd9f6c8124",
   "first_seen_at": "2026-12-23T23:04:15.628Z",
-  "last_seen_at": "2026-12-23T23:04:15.628Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-24T03:22:48.895Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T03:22:48.895Z",
   "created_at": "2026-12-23T23:04:15.628Z",
-  "updated_at": "2026-12-23T23:04:15.628Z"
+  "updated_at": "2026-12-24T03:22:48.895Z"
 }

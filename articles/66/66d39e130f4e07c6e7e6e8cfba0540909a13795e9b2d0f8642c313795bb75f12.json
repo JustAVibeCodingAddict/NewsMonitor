@@ -1,7 +1,7 @@
 {
   "id": "0ed10f05-bf71-495f-a839-3414256cbbd3",
-  "title": "Live updates: Winter storm slams Iowa, dropping nearly a foot of snow in some areas",
-  "title_normalized": "live updates winter storm slams iowa dropping nearly a foot of snow in some areas",
+  "title": "Live updates: Winter storm slams Iowa, dropping over a foot of snow in some areas",
+  "title_normalized": "live updates winter storm slams iowa dropping over a foot of snow in some areas",
   "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZE8yVDdJaUQ3N1hvVWtXMlFRVTRVejBjYzZLT1pNcmdwMHQ3UnYyYVJYclpab3YyMVp2YkFlaUNYaDdmeFVwNEdFcDlQeU9FTEVMUWtZanZxX2lOSDBtc3I5dGQ4c3hmUkIzbkhGZ1o4Rjlpc2ZOal94UDZkbjA0UnJjUUZqUER4dEdiLW9fNHlhRUhrNkROUDdCaXczVE9wTXNseUtyZEs?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZE8yVDdJaUQ3N1hvVWtXMlFRVTRVejBjYzZLT1pNcmdwMHQ3UnYyYVJYclpab3YyMVp2YkFlaUNYaDdmeFVwNEdFcDlQeU9FTEVMUWtZanZxX2lOSDBtc3I5dGQ4c3hmUkIzbkhGZ1o4Rjlpc2ZOal94UDZkbjA0UnJjUUZqUER4dEdiLW9fNHlhRUhrNkROUDdCaXczVE9wTXNseUtyZEs?oc=5",
   "url_hash": "66d39e130f4e07c6e7e6e8cfba0540909a13795e9b2d0f8642c313795bb75f12",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "e5236a77f59e35452c12c0851add1361dcf702c0eabca9277fff501324c9d534",
+  "content_hash": "49aa29ef4765b830a4c15302713056e30aa51dd5d7b1130ef911d9f74416f6fb",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "71bb9132-b0f3-5cc5-9076-795e9e30f2ed",
   "first_seen_at": "2026-12-20T06:28:10.499Z",
-  "last_seen_at": "2026-12-23T02:28:42.702Z",
-  "seen_count": 4,
-  "revision_count": 4,
-  "content_changed_at": "2026-12-23T23:04:16.174Z",
+  "last_seen_at": "2026-12-24T03:22:49.365Z",
+  "seen_count": 5,
+  "revision_count": 5,
+  "content_changed_at": "2026-12-24T03:22:49.365Z",
   "created_at": "2026-12-20T06:28:10.499Z",
-  "updated_at": "2026-12-23T23:04:16.174Z"
+  "updated_at": "2026-12-24T03:22:49.365Z"
 }

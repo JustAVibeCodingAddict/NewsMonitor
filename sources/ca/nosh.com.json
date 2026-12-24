@@ -1,0 +1,24 @@
+{
+  "id": "5b9c4390-6895-4ca2-a0c9-1c8f43cbb5e3",
+  "name": "Nosh.com",
+  "domain": "nosh.com",
+  "base_url": "https://nosh.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-en",
+    "run_id": "376d43cd-aefe-5dc3-aaf6-9fe2c1d57cbb"
+  },
+  "created_at": "2026-12-24T03:22:48.798Z",
+  "updated_at": "2026-12-24T03:22:48.798Z"
+}

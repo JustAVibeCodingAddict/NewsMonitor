@@ -1,0 +1,24 @@
+{
+  "id": "d79ccc50-5495-40da-9180-cd3a270cda08",
+  "name": "Jornal Extra Alagoas",
+  "domain": "ojornalextra.com.br",
+  "base_url": "https://ojornalextra.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "con-pt",
+    "run_id": "376d43cd-aefe-5dc3-aaf6-9fe2c1d57cbb"
+  },
+  "created_at": "2026-12-24T03:22:48.711Z",
+  "updated_at": "2026-12-24T03:22:48.711Z"
+}
