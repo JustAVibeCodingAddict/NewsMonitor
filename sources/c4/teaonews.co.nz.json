@@ -1,0 +1,24 @@
+{
+  "id": "eb39c06e-62aa-4d97-abdd-09c49990d25f",
+  "name": "Te Ao Māori News",
+  "domain": "teaonews.co.nz",
+  "base_url": "https://teaonews.co.nz/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-en",
+    "run_id": "aaa6f755-e81a-5b1e-a2ea-cfb53f1221c3"
+  },
+  "created_at": "2026-12-24T23:02:47.527Z",
+  "updated_at": "2026-12-24T23:02:47.527Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "133a5812-c4d3-4369-91fb-a84914e6cdf1",
+  "name": "The Mercury",
+  "domain": "themercury.com.au",
+  "base_url": "https://themercury.com.au/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-en",
+    "run_id": "aaa6f755-e81a-5b1e-a2ea-cfb53f1221c3"
+  },
+  "created_at": "2026-12-24T23:02:47.579Z",
+  "updated_at": "2026-12-24T23:02:47.579Z"
+}

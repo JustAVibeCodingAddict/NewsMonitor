@@ -1,0 +1,24 @@
+{
+  "id": "40f311dd-16b5-41ae-b338-91dfc9d1a4cd",
+  "name": "Instituto Liberal",
+  "domain": "institutoliberal.org.br",
+  "base_url": "https://institutoliberal.org.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-pt",
+    "run_id": "aaa6f755-e81a-5b1e-a2ea-cfb53f1221c3"
+  },
+  "created_at": "2026-12-24T23:02:47.381Z",
+  "updated_at": "2026-12-24T23:02:47.381Z"
+}

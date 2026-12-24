@@ -16,7 +16,7 @@
   "excerpt": null,
   "content_hash": "a3255fa7ed2955dcce094c5fa71a40c079ad54ca589de58b9be45d9838228c17",
   "first_collector": "rss",
-  "first_query_key": null,
+  "first_query_key": "con-pt-gdelt",
   "first_run_id": "5f158e24-51d4-5ad1-a68b-e1251813e37e",
   "first_seen_at": "2026-12-24T17:49:16.738Z",
   "last_seen_at": "2026-12-24T17:49:16.738Z",
@@ -24,5 +24,5 @@
   "revision_count": 0,
   "content_changed_at": null,
   "created_at": "2026-12-24T17:49:16.738Z",
-  "updated_at": "2026-12-24T17:49:16.738Z"
+  "updated_at": "2026-12-24T23:02:47.290Z"
 }

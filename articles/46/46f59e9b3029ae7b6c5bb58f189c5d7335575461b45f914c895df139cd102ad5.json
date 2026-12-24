@@ -1,7 +1,7 @@
 {
   "id": "3e8cdefe-526c-46a6-be85-6902f3e6a066",
-  "title": "Christmas Eve storm: Expect high winds, downpours, flooding across Mass.",
-  "title_normalized": "christmas eve storm expect high winds downpours flooding across mass",
+  "title": "Heavy rain, gusty winds, flooding hit Mass. in Christmas Eve storm",
+  "title_normalized": "heavy rain gusty winds flooding hit mass in christmas eve storm",
   "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZWdnampSNVJidE1GTTdfSU1PdWpMZkY0MkNfTkVIR3IwbVJSUkdsTmhidmRmeUhoczFaUUZwem15VHJGdUxpRlBGZ29MR2FseVFDcTUxY3cwY1RUd0RKVlVLdlZ3b2tpQkMzRjg3WW9sWjdQdTlJNFItV3duWEl3Z0lsM082NUtHUWVLRmdtbDhSbFhGNlpITzFVa1BvR3N5ME1F?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZWdnampSNVJidE1GTTdfSU1PdWpMZkY0MkNfTkVIR3IwbVJSUkdsTmhidmRmeUhoczFaUUZwem15VHJGdUxpRlBGZ29MR2FseVFDcTUxY3cwY1RUd0RKVlVLdlZ3b2tpQkMzRjg3WW9sWjdQdTlJNFItV3duWEl3Z0lsM082NUtHUWVLRmdtbDhSbFhGNlpITzFVa1BvR3N5ME1F?oc=5",
   "url_hash": "46f59e9b3029ae7b6c5bb58f189c5d7335575461b45f914c895df139cd102ad5",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "54c31fa861051fde893f7402503e64d2b949098ec477481290aeaaf6138eed02",
+  "content_hash": "57a1489c6fce85962f4ecaf806a111f6bd57d840f5d1e343a105c2a1898548f8",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "e3aa3606-9edc-54e8-a760-54bd9f6c8124",
   "first_seen_at": "2026-12-23T23:04:16.174Z",
   "last_seen_at": "2026-12-24T10:43:19.595Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T23:02:48.319Z",
   "created_at": "2026-12-23T23:04:16.174Z",
-  "updated_at": "2026-12-24T10:43:19.595Z"
+  "updated_at": "2026-12-24T23:02:48.319Z"
 }

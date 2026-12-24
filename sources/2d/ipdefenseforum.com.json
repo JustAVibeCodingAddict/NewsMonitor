@@ -1,0 +1,24 @@
+{
+  "id": "dea03ea7-dcb8-4088-8668-b5d10b1ca9de",
+  "name": "Indo-Pacific Defense FORUM",
+  "domain": "ipdefenseforum.com",
+  "base_url": "https://ipdefenseforum.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-en",
+    "run_id": "aaa6f755-e81a-5b1e-a2ea-cfb53f1221c3"
+  },
+  "created_at": "2026-12-24T23:02:47.555Z",
+  "updated_at": "2026-12-24T23:02:47.555Z"
+}

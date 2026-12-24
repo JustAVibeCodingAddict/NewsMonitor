@@ -1,0 +1,32 @@
+{
+  "id": "39dc8a17-5452-4e2f-9cae-eae2f6b21705",
+  "run_id": "aaa6f755-e81a-5b1e-a2ea-cfb53f1221c3",
+  "collector": "googleNews",
+  "status": "succeeded",
+  "started_at": "2026-12-24T22:59:59.257Z",
+  "finished_at": "2026-12-24T23:01:12.711Z",
+  "duration_ms": 73454,
+  "http_requests": 25,
+  "documents_received": 2157,
+  "documents_valid": 2157,
+  "documents_invalid": 0,
+  "articles_inserted": 1899,
+  "articles_updated": 36,
+  "articles_changed": 13,
+  "sources_created": 140,
+  "error_code": null,
+  "error_message": null,
+  "metrics": {
+    "queries_available": 24,
+    "queries_succeeded": 24,
+    "queries_failed": 0,
+    "queries_waiting": 0,
+    "queries_not_started_deadline": 0,
+    "items_over_limit": 0,
+    "invalid_by_reason": {},
+    "out_of_window": 0,
+    "future_dates": 0,
+    "documents_over_run_limit": 0,
+    "failures": []
+  }
+}

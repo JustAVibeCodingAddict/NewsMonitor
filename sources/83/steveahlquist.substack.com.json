@@ -1,0 +1,24 @@
+{
+  "id": "975e5f93-de81-4d4b-8421-4d53915283ef",
+  "name": "SteveAhlquist.news",
+  "domain": "steveahlquist.substack.com",
+  "base_url": "https://steveahlquist.substack.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "aaa6f755-e81a-5b1e-a2ea-cfb53f1221c3"
+  },
+  "created_at": "2026-12-24T23:02:47.365Z",
+  "updated_at": "2026-12-24T23:02:47.365Z"
+}

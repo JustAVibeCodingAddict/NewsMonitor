@@ -1,0 +1,24 @@
+{
+  "id": "74105833-2b8a-4709-b15b-cd1927fa5071",
+  "name": "Jornal Folha do Aço",
+  "domain": "folhadoaco.com.br",
+  "base_url": "https://folhadoaco.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "con-pt",
+    "run_id": "aaa6f755-e81a-5b1e-a2ea-cfb53f1221c3"
+  },
+  "created_at": "2026-12-24T23:02:47.426Z",
+  "updated_at": "2026-12-24T23:02:47.426Z"
+}

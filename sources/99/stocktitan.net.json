@@ -1,0 +1,24 @@
+{
+  "id": "caddc1b8-b608-4c61-98b7-a3fff9b160fb",
+  "name": "StockTitan",
+  "domain": "stocktitan.net",
+  "base_url": "https://stocktitan.net/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-en",
+    "run_id": "aaa6f755-e81a-5b1e-a2ea-cfb53f1221c3"
+  },
+  "created_at": "2026-12-24T23:02:47.394Z",
+  "updated_at": "2026-12-24T23:02:47.394Z"
+}

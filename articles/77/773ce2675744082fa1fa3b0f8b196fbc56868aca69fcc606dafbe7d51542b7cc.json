@@ -1,7 +1,7 @@
 {
   "id": "42c98f4e-d9cc-4a4c-9d7d-69a9a27ab5a7",
-  "title": "One in four Church of England senior bishop posts vacant at Christmas",
-  "title_normalized": "one in four church of england senior bishop posts vacant at christmas",
+  "title": "One in four senior bishop posts vacant at Christmas",
+  "title_normalized": "one in four senior bishop posts vacant at christmas",
   "canonical_url": "https://www.bbc.co.uk/news/articles/c6200j57zdqxo",
   "original_url": "https://www.bbc.co.uk/news/articles/c6200j57zdqxo?at_medium=RSS&at_campaign=rss",
   "url_hash": "773ce2675744082fa1fa3b0f8b196fbc56868aca69fcc606dafbe7d51542b7cc",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "5c8a1b8f79b2d240a5d2319e66908a8f1c27522c45e87fcfa54efc1c350a42a5",
+  "content_hash": "dc4b8ca3587c619899711886400b930698165dc655d391f81edd236f9897319e",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "63450c58-7dcf-524d-93e5-b14e7da9f697",
   "first_seen_at": "2026-12-24T10:43:19.892Z",
   "last_seen_at": "2026-12-24T10:43:19.892Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T23:02:48.568Z",
   "created_at": "2026-12-24T10:43:19.892Z",
-  "updated_at": "2026-12-24T10:43:19.892Z"
+  "updated_at": "2026-12-24T23:02:48.568Z"
 }

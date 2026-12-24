@@ -1,7 +1,7 @@
 {
   "id": "0f5d6511-5dfd-4669-b0c6-4ba88fab1e87",
-  "title": "Incoming Democratic Congress raises hopes for bipartisan immigration package",
-  "title_normalized": "incoming democratic congress raises hopes for bipartisan immigration package",
+  "title": "Incoming Democratic Congress raises hopes for immigration package",
+  "title_normalized": "incoming democratic congress raises hopes for immigration package",
   "canonical_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1czdyLW12a09VZmJ2RmZmcWFDUDZoektKbTFWVTNCNXZNU2dpM1dRUzZUUm9vRkJoRUN5ZzhMR0drbTBmY0FfVG9aZy0tVjd0Y193YlRkcUVSWnR1SWtSYzRUclZPaXQ4?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1czdyLW12a09VZmJ2RmZmcWFDUDZoektKbTFWVTNCNXZNU2dpM1dRUzZUUm9vRkJoRUN5ZzhMR0drbTBmY0FfVG9aZy0tVjd0Y193YlRkcUVSWnR1SWtSYzRUclZPaXQ4?oc=5",
   "url_hash": "7b0524350020014ada62959cdd157f93fdf511406ddbaf6e4228a76399967be5",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "3578f165eb94adacecc9ef47ee67d2f07f8b7a027e6603ddd43aaeec571ce591",
+  "content_hash": "f31bffad02e2185f495d57df862c99b85884e7800e3946ca53bdbac746bb2d75",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "5f158e24-51d4-5ad1-a68b-e1251813e37e",
   "first_seen_at": "2026-12-24T17:49:16.103Z",
   "last_seen_at": "2026-12-24T17:49:16.103Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T23:02:47.600Z",
   "created_at": "2026-12-24T17:49:16.103Z",
-  "updated_at": "2026-12-24T17:49:16.103Z"
+  "updated_at": "2026-12-24T23:02:47.600Z"
 }
