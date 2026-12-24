@@ -1,0 +1,24 @@
+{
+  "id": "d1b9f492-5a92-4ddf-8e2e-cd8adabfd65f",
+  "name": "Juicy Santos",
+  "domain": "juicysantos.com.br",
+  "base_url": "https://juicysantos.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-pt",
+    "run_id": "5f158e24-51d4-5ad1-a68b-e1251813e37e"
+  },
+  "created_at": "2026-12-24T17:49:16.056Z",
+  "updated_at": "2026-12-24T17:49:16.056Z"
+}

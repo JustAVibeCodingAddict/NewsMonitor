@@ -1,7 +1,7 @@
 {
   "id": "9ce2f5b2-c192-47a4-b3a6-04b40e2f9fe9",
-  "title": "Man allegedly throws twin babies from third-floor window in Paris",
-  "title_normalized": "man allegedly throws twin babies from third floor window in paris",
+  "title": "Baby dies after man throws twins from third-floor window in Paris suburb",
+  "title_normalized": "baby dies after man throws twins from third floor window in paris suburb",
   "canonical_url": "https://www.euronews.com/2026/12/24/man-allegedly-throws-twin-babies-from-third-floor-window-in-paris",
   "original_url": "https://www.euronews.com/2026/12/24/man-allegedly-throws-twin-babies-from-third-floor-window-in-paris",
   "url_hash": "f82d98392cfd5114573d37ab2a567874fee7bf507f1356797ed58c93c2d962a6",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "6ea4025e89bf50c32f24a1ccbc7f0dedd645c5b4721d47be64109e061a94cdb7",
+  "content_hash": "66e65bcd98675a6c4f237e080c7c4356f3c856d229f2c97f396a75f1fd852a16",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "63450c58-7dcf-524d-93e5-b14e7da9f697",
   "first_seen_at": "2026-12-24T10:43:19.892Z",
   "last_seen_at": "2026-12-24T10:43:19.892Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T17:49:16.663Z",
   "created_at": "2026-12-24T10:43:19.892Z",
-  "updated_at": "2026-12-24T10:43:19.892Z"
+  "updated_at": "2026-12-24T17:49:16.663Z"
 }

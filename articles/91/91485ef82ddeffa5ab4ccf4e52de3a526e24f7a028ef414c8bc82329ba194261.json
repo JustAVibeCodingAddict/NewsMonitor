@@ -1,7 +1,7 @@
 {
   "id": "fdaede7b-bbad-4c96-a563-436ec5e5bba2",
-  "title": "Torrential rain, strong winds, and serious flood threat",
-  "title_normalized": "torrential rain strong winds and serious flood threat",
+  "title": "Flash Flood Warnings issued across parts of the state",
+  "title_normalized": "flash flood warnings issued across parts of the state",
   "canonical_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDZLVW03RGRIS0tMeXNVWURuTjlmbDhJWUx6Snh1YUJGaVBlNGRTWnl6dDVib0J4cHRPWnNBSk0yWWhkZzIxa0Z5blA1OVZtaHZmeUU3czVHV1VpTUdMSzhjYk9lLWtvS09SNmRZVmZLaWJPbkRfdGRMaTk4eE5mMVRyOWc5enFyRmdZQWRhMlY4ZFFYbklVMUgzVGpRcmVkUm5zRkRlOFZONXZhS1haZtIBtgFBVV95cUxQTDBybkdoTHF6YjdGZmRYejljLVdfaWVDZ0pCc1prZW9HTFFhd3VZNXA2dmhvcEgyclNXblpQT3BDdTM3VVg2WEFSR2lOX3prc1pVa05LY2YzNjhiT3RFMFhKX3gxZjJpb09VRV9rQmJYZldHZ2t4UzR4SzBtUlBSWHRRT3pXUTJFYWJGczBwSDVwTEQ1ckhZSWxxcWN2NlV1WHJ1LTdfXzdldy1lQjZqdFJBWGFUQQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDZLVW03RGRIS0tMeXNVWURuTjlmbDhJWUx6Snh1YUJGaVBlNGRTWnl6dDVib0J4cHRPWnNBSk0yWWhkZzIxa0Z5blA1OVZtaHZmeUU3czVHV1VpTUdMSzhjYk9lLWtvS09SNmRZVmZLaWJPbkRfdGRMaTk4eE5mMVRyOWc5enFyRmdZQWRhMlY4ZFFYbklVMUgzVGpRcmVkUm5zRkRlOFZONXZhS1haZtIBtgFBVV95cUxQTDBybkdoTHF6YjdGZmRYejljLVdfaWVDZ0pCc1prZW9HTFFhd3VZNXA2dmhvcEgyclNXblpQT3BDdTM3VVg2WEFSR2lOX3prc1pVa05LY2YzNjhiT3RFMFhKX3gxZjJpb09VRV9rQmJYZldHZ2t4UzR4SzBtUlBSWHRRT3pXUTJFYWJGczBwSDVwTEQ1ckhZSWxxcWN2NlV1WHJ1LTdfXzdldy1lQjZqdFJBWGFUQQ?oc=5",
   "url_hash": "91485ef82ddeffa5ab4ccf4e52de3a526e24f7a028ef414c8bc82329ba194261",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "41e18319e62616945df7be198cff55d2a7f23d9fb5211a299b3976fac93c9c67",
+  "content_hash": "84af6f192bf50855a628b9896b1085ec5f0c8ea2b6059e69a1a0d5800f3c9de4",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "63450c58-7dcf-524d-93e5-b14e7da9f697",
   "first_seen_at": "2026-12-24T10:43:19.595Z",
   "last_seen_at": "2026-12-24T10:43:19.595Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T17:49:16.489Z",
   "created_at": "2026-12-24T10:43:19.595Z",
-  "updated_at": "2026-12-24T10:43:19.595Z"
+  "updated_at": "2026-12-24T17:49:16.489Z"
 }

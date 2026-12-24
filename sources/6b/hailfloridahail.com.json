@@ -1,0 +1,24 @@
+{
+  "id": "8909b920-de4f-476d-a89a-634013167a4e",
+  "name": "Hail Florida Hail",
+  "domain": "hailfloridahail.com",
+  "base_url": "https://hailfloridahail.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-en",
+    "run_id": "5f158e24-51d4-5ad1-a68b-e1251813e37e"
+  },
+  "created_at": "2026-12-24T17:49:16.097Z",
+  "updated_at": "2026-12-24T17:49:16.097Z"
+}

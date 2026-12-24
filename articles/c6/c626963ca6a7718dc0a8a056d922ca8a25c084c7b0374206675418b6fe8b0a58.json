@@ -1,7 +1,7 @@
 {
   "id": "b8faaceb-7af8-4a09-be19-d1d41cb3e913",
-  "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-  "title_normalized": "severe weather sweeps across us on busiest travel day before christmas",
+  "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+  "title_normalized": "a stormy christmas eve and more travel disruption ahead for millions of americans",
   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rTml2Smp6Q3AwNVFoSzFsVU5xOUpuOGZtd18xejBIOXVfSFFGOFdQcjRqTU5lNnlaYnRlbW43aGU0dEo3VlZYV0cyczhQdlh0R3Y0UDBIMm5WRm8?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rTml2Smp6Q3AwNVFoSzFsVU5xOUpuOGZtd18xejBIOXVfSFFGOFdQcjRqTU5lNnlaYnRlbW43aGU0dEo3VlZYV0cyczhQdlh0R3Y0UDBIMm5WRm8?oc=5",
   "url_hash": "c626963ca6a7718dc0a8a056d922ca8a25c084c7b0374206675418b6fe8b0a58",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "ce3c4cb90ea9177639b20263767b612a3ff54b56e193c08b65af8a77c9b77f76",
+  "content_hash": "02df4b48befa517aad4b26df7bddbc732d8af311db97ad67c805264ec26004fe",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "376d43cd-aefe-5dc3-aaf6-9fe2c1d57cbb",
   "first_seen_at": "2026-12-24T03:22:49.365Z",
   "last_seen_at": "2026-12-24T03:22:49.365Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T17:49:16.489Z",
   "created_at": "2026-12-24T03:22:49.365Z",
-  "updated_at": "2026-12-24T03:22:49.365Z"
+  "updated_at": "2026-12-24T17:49:16.489Z"
 }

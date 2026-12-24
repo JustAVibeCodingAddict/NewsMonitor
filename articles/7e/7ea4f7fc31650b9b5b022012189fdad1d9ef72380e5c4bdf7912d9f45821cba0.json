@@ -1,7 +1,7 @@
 {
   "id": "45750d47-9b55-4d1d-ba4b-0311183abb95",
-  "title": "New Jersey declares state of emergency ahead of holiday storm",
-  "title_normalized": "new jersey declares state of emergency ahead of holiday storm",
+  "title": "Christmas Eve storm brings flood threat to East Coast, blizzard conditions in Midwest",
+  "title_normalized": "christmas eve storm brings flood threat to east coast blizzard conditions in midwest",
   "canonical_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUFNYR0xnWFBDQzN2MGQ5U3BQek43T3N0M0N3UmlUallWdkl4MlhLQWpLMDZpRnNUdHBtV0ZyX043ZE85QlFzRmJDT2JfY1NYVWh6Y21ScU1OYVJnS2ZBb2dxRkF2ZXhWNXFiM3dkYnpLajMwbi1WWmQ2QjAyVDcwSFdpSzVzUThRZmpJZ0xOaC1FRGdIT1ZUclgtVGrSAaIBQVVfeXFMT09wNkx1cHp5bGQyN24tUFpYVEhvb29OaHNHUHVka2ViYk44TU82eWduT2s3WTNWWHNzdTJ0TUE3STVKeXltVmt1bnpfTVdTeGszOWd1bzA2Vm1YbldkVFc4ckpnV2pmbTdiYnNjN3E1cG5udDFITWNIQU9zNks2TzJXWEpJTkRQRWRFS2h3Zi1YVTVQQl95STV1RWxFRGUyakxn?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUFNYR0xnWFBDQzN2MGQ5U3BQek43T3N0M0N3UmlUallWdkl4MlhLQWpLMDZpRnNUdHBtV0ZyX043ZE85QlFzRmJDT2JfY1NYVWh6Y21ScU1OYVJnS2ZBb2dxRkF2ZXhWNXFiM3dkYnpLajMwbi1WWmQ2QjAyVDcwSFdpSzVzUThRZmpJZ0xOaC1FRGdIT1ZUclgtVGrSAaIBQVVfeXFMT09wNkx1cHp5bGQyN24tUFpYVEhvb29OaHNHUHVka2ViYk44TU82eWduT2s3WTNWWHNzdTJ0TUE3STVKeXltVmt1bnpfTVdTeGszOWd1bzA2Vm1YbldkVFc4ckpnV2pmbTdiYnNjN3E1cG5udDFITWNIQU9zNks2TzJXWEpJTkRQRWRFS2h3Zi1YVTVQQl95STV1RWxFRGUyakxn?oc=5",
   "url_hash": "7ea4f7fc31650b9b5b022012189fdad1d9ef72380e5c4bdf7912d9f45821cba0",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "b7742162aba942b76acb7ea827dc042064d2c040aa6415d12bf3d31e586b8634",
+  "content_hash": "18a500ef90c445aafad3e29d9e8711d224f231d4052eac5f14b5349c13c2a5d3",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "65c40170-7e61-56f3-87d6-135f274091ac",
   "first_seen_at": "2026-12-23T17:26:19.395Z",
   "last_seen_at": "2026-12-24T03:22:49.365Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T17:49:16.489Z",
   "created_at": "2026-12-23T17:26:19.395Z",
-  "updated_at": "2026-12-24T03:22:49.365Z"
+  "updated_at": "2026-12-24T17:49:16.489Z"
 }

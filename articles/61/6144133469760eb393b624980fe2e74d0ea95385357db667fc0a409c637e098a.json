@@ -1,7 +1,7 @@
 {
   "id": "2c2df041-6892-4dde-a01d-e31360960179",
-  "title": "Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name",
-  "title_normalized": "mum of boy 6 with childhood dementia targeted by scammers raising money in her name",
+  "title": "Scammers target mum of six-year-old with childhood dementia by fundraising in her name",
+  "title_normalized": "scammers target mum of six year old with childhood dementia by fundraising in her name",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o",
   "original_url": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o?at_medium=RSS&at_campaign=rss",
   "url_hash": "6144133469760eb393b624980fe2e74d0ea95385357db667fc0a409c637e098a",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "13628d99fcfb574a31f76595099219d546ff87f5bafefde1e6f030308670c7f4",
+  "content_hash": "6228ecad050df82a6f7d52fd0d09b18495fb9fdef3eb50651156ebc8973d1327",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "63450c58-7dcf-524d-93e5-b14e7da9f697",
   "first_seen_at": "2026-12-24T10:43:19.892Z",
   "last_seen_at": "2026-12-24T10:43:19.892Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T17:49:16.699Z",
   "created_at": "2026-12-24T10:43:19.892Z",
-  "updated_at": "2026-12-24T10:43:19.892Z"
+  "updated_at": "2026-12-24T17:49:16.699Z"
 }

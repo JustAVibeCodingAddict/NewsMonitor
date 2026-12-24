@@ -1,0 +1,24 @@
+{
+  "id": "9cc0a9e5-e065-4510-8ff2-ed145b43f7a5",
+  "name": "SDB News",
+  "domain": "sdbnews.com.br",
+  "base_url": "https://sdbnews.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-pt",
+    "run_id": "5f158e24-51d4-5ad1-a68b-e1251813e37e"
+  },
+  "created_at": "2026-12-24T17:49:16.025Z",
+  "updated_at": "2026-12-24T17:49:16.025Z"
+}

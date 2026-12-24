@@ -1,0 +1,24 @@
+{
+  "id": "3eab66ad-6a12-4188-a748-8c0b36f96a52",
+  "name": "knrs.iheart.com",
+  "domain": "knrs.iheart.com",
+  "base_url": "https://knrs.iheart.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "US",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "dir-en",
+    "run_id": "5f158e24-51d4-5ad1-a68b-e1251813e37e"
+  },
+  "created_at": "2026-12-24T17:49:15.971Z",
+  "updated_at": "2026-12-24T17:49:15.971Z"
+}

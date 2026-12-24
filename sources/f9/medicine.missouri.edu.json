@@ -1,0 +1,24 @@
+{
+  "id": "569bc3f6-5a0b-4a0f-b862-59a1839de190",
+  "name": "University of Missouri School of Medicine",
+  "domain": "medicine.missouri.edu",
+  "base_url": "https://medicine.missouri.edu/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "5f158e24-51d4-5ad1-a68b-e1251813e37e"
+  },
+  "created_at": "2026-12-24T17:49:16.028Z",
+  "updated_at": "2026-12-24T17:49:16.028Z"
+}

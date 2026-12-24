@@ -1,0 +1,79 @@
+{
+  "id": "5f158e24-51d4-5ad1-a68b-e1251813e37e",
+  "workflow_name": "collect",
+  "trigger_type": "scheduled",
+  "status": "partial",
+  "started_at": "2026-12-24T17:47:56.579Z",
+  "finished_at": "2026-12-24T17:49:16.775Z",
+  "duration_ms": 80196,
+  "summary": {
+    "collect": {
+      "collectors": {
+        "gdelt": {
+          "status": "partial",
+          "documents_received": 106,
+          "documents_valid": 106,
+          "documents_invalid": 0,
+          "articles_inserted": 85,
+          "articles_updated": 0,
+          "articles_changed": 0,
+          "sources_created": 21
+        },
+        "googleNews": {
+          "status": "succeeded",
+          "documents_received": 2379,
+          "documents_valid": 2378,
+          "documents_invalid": 1,
+          "articles_inserted": 1632,
+          "articles_updated": 47,
+          "articles_changed": 25,
+          "sources_created": 72
+        },
+        "rss": {
+          "status": "succeeded",
+          "documents_received": 511,
+          "documents_valid": 448,
+          "documents_invalid": 0,
+          "articles_inserted": 270,
+          "articles_updated": 19,
+          "articles_changed": 15,
+          "sources_created": 0
+        },
+        "officialSources": {
+          "status": "partial",
+          "documents_received": 55,
+          "documents_valid": 47,
+          "documents_invalid": 0,
+          "articles_inserted": 10,
+          "articles_updated": 0,
+          "articles_changed": 0,
+          "sources_created": 0
+        }
+      },
+      "invalid_examples": [
+        {
+          "collector": "googleNews",
+          "reason": "invalid_url",
+          "host": "news.google.com"
+        }
+      ],
+      "dry_run": false,
+      "schedule": {
+        "cron": "22 * * * *",
+        "planned_at": "2026-12-24T17:22:00.000Z",
+        "delay_minutes": 26
+      }
+    },
+    "metrics": {
+      "collectors": 4,
+      "documents_valid": 2979,
+      "articles_inserted": 1997,
+      "sources_created": 93,
+      "seeds_created": 0,
+      "candidates_dropped_limit": 0
+    }
+  },
+  "error_summary": null,
+  "external_run_id": "github-actions:51637553815:1:collect",
+  "created_at": "2026-12-24T17:47:56.579Z"
+}

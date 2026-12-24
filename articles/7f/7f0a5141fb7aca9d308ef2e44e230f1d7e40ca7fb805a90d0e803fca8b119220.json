@@ -1,7 +1,7 @@
 {
   "id": "324974e1-c6d4-4d3c-bb31-d73dad1db49d",
-  "title": "Winter storm threatens holiday travel across U.S. ahead of Christmas. Maps show latest forecast.",
-  "title_normalized": "winter storm threatens holiday travel across u s ahead of christmas maps show latest forecast",
+  "title": "Winter storm threatens holiday travel across U.S. with snow, heavy rain. Maps show latest forecast.",
+  "title_normalized": "winter storm threatens holiday travel across u s with snow heavy rain maps show latest forecast",
   "canonical_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43bUZieVhwRVJwRmJseGRHLTFDSXlvNW5pVnRoS3RaUndEUFdWcjR0ZEIwRVZSUWp6Rmh6Qjdib3RraFRHNWx1TXpxT3p1NHlucE8yVTJYOWxMLUhtbXo0RHkxNEp5WE5YNUJ4RmozLWNJdUZjSkdTSmxybw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43bUZieVhwRVJwRmJseGRHLTFDSXlvNW5pVnRoS3RaUndEUFdWcjR0ZEIwRVZSUWp6Rmh6Qjdib3RraFRHNWx1TXpxT3p1NHlucE8yVTJYOWxMLUhtbXo0RHkxNEp5WE5YNUJ4RmozLWNJdUZjSkdTSmxybw?oc=5",
   "url_hash": "7f0a5141fb7aca9d308ef2e44e230f1d7e40ca7fb805a90d0e803fca8b119220",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "cbf852367abde712b9bd5aacd5ba2f1cc1ee2c8411cc549f3092b8032be2c8e8",
+  "content_hash": "2c4cbc864fc2b68ed6555968d4c45b50ce7546faa98735050a4538e3a5c5cbda",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "ccb527f2-a8b7-59b2-87fb-0de0a48392f9",
   "first_seen_at": "2026-12-20T01:03:42.874Z",
   "last_seen_at": "2026-12-24T03:22:49.365Z",
   "seen_count": 5,
-  "revision_count": 2,
-  "content_changed_at": "2026-12-23T17:26:19.395Z",
+  "revision_count": 3,
+  "content_changed_at": "2026-12-24T17:49:16.489Z",
   "created_at": "2026-12-20T01:03:42.874Z",
-  "updated_at": "2026-12-24T03:22:49.365Z"
+  "updated_at": "2026-12-24T17:49:16.489Z"
 }

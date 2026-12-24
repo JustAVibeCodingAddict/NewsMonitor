@@ -1,8 +1,8 @@
 {
   "collector": "googleNews",
   "scope_key": "query:eco-pt",
-  "last_attempt_at": "2026-12-24T10:41:40.080Z",
-  "last_success_at": "2026-12-24T10:41:40.080Z",
+  "last_attempt_at": "2026-12-24T17:48:01.251Z",
+  "last_success_at": "2026-12-24T17:48:01.251Z",
   "last_item_published_at": null,
   "etag": null,
   "last_modified": null,
@@ -10,5 +10,5 @@
   "consecutive_failures": 0,
   "next_eligible_at": null,
   "last_error_code": null,
-  "updated_at": "2026-12-24T10:41:40.080Z"
+  "updated_at": "2026-12-24T17:48:01.251Z"
 }

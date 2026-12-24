@@ -1,7 +1,7 @@
 {
   "id": "23d8b992-46af-49c6-8f75-65ce507d2edf",
-  "title": "Zelenski pede prorrogação da trégua de Natal com a Rússia",
-  "title_normalized": "zelenski pede prorrogacao da tregua de natal com a russia",
+  "title": "Rússia e Ucrânia se acusam de violação de cessar-fogo de Natal; Zelenski pede extensão",
+  "title_normalized": "russia e ucrania se acusam de violacao de cessar fogo de natal zelenski pede extensao",
   "canonical_url": "https://www1.folha.uol.com.br/mundo/2026/12/zelenski-pede-prorrogacao-da-tregua-de-natal-com-a-russia.shtml",
   "original_url": "https://www1.folha.uol.com.br/mundo/2026/12/zelenski-pede-prorrogacao-da-tregua-de-natal-com-a-russia.shtml",
   "url_hash": "fbf768b8bf80e3604ce516892a23c7f3cf123eac4f6eef7cd035446a171a426e",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "404a689ca9bafb96d80c1e9fc2f3ccf7bd12650ff11687afbb93591bcedf8227",
+  "content_hash": "34b3a7c95876226eddb1ad5be6705bf1686ee4a2c4427ad17d3420f984eb2f37",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "63450c58-7dcf-524d-93e5-b14e7da9f697",
   "first_seen_at": "2026-12-24T10:43:19.892Z",
   "last_seen_at": "2026-12-24T10:43:19.892Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T17:49:16.663Z",
   "created_at": "2026-12-24T10:43:19.892Z",
-  "updated_at": "2026-12-24T10:43:19.892Z"
+  "updated_at": "2026-12-24T17:49:16.663Z"
 }

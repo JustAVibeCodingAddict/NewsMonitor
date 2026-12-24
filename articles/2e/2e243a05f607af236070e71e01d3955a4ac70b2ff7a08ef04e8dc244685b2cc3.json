@@ -1,7 +1,7 @@
 {
   "id": "609a0ceb-1448-4b8c-bb6d-0d058a11fb5b",
-  "title": "EMBERPOINT unveils EIV-1 wildfire intelligence aircraft",
-  "title_normalized": "emberpoint unveils eiv 1 wildfire intelligence aircraft",
+  "title": "EMBERPOINT unveils EIV-1 wildfire intelligence aircraft for fire response",
+  "title_normalized": "emberpoint unveils eiv 1 wildfire intelligence aircraft for fire response",
   "canonical_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14QTFJM0xMdUl2ZlpDTC1iVXQwelAwSUt1YXZiWWltWkNNdXM3WXQ5amtjbk1kT2NkZHZKQVF3aFYwUUFfRHRBMEp4RFVLVlU3SlBXQnFKT3dYZGxMbm5PMVRteldRRFBDbWQ2aUxOWUdfV0RVSHNmZEd3?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14QTFJM0xMdUl2ZlpDTC1iVXQwelAwSUt1YXZiWWltWkNNdXM3WXQ5amtjbk1kT2NkZHZKQVF3aFYwUUFfRHRBMEp4RFVLVlU3SlBXQnFKT3dYZGxMbm5PMVRteldRRFBDbWQ2aUxOWUdfV0RVSHNmZEd3?oc=5",
   "url_hash": "2e243a05f607af236070e71e01d3955a4ac70b2ff7a08ef04e8dc244685b2cc3",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "bdd9271e850ed2794f2a74a9303391e7ec2f47d5b62a6a567c690addfae24d61",
+  "content_hash": "031c050796d02fc969b393b6ca9167f7f3a6fafc1d45c4d2e29ff51147119ef8",
   "first_collector": "googleNews",
   "first_query_key": "amb-en",
   "first_run_id": "63450c58-7dcf-524d-93e5-b14e7da9f697",
   "first_seen_at": "2026-12-24T10:43:19.525Z",
   "last_seen_at": "2026-12-24T10:43:19.525Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T17:49:16.456Z",
   "created_at": "2026-12-24T10:43:19.525Z",
-  "updated_at": "2026-12-24T10:43:19.525Z"
+  "updated_at": "2026-12-24T17:49:16.456Z"
 }

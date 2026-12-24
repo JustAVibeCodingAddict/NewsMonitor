@@ -1,7 +1,7 @@
 {
   "id": "4cd41c5c-62b1-41f1-8946-d3719f2eece6",
-  "title": "Ukraine: Foster families offer children a new home",
-  "title_normalized": "ukraine foster families offer children a new home",
+  "title": "Ukraine: Foster families offer children a new home amid war",
+  "title_normalized": "ukraine foster families offer children a new home amid war",
   "canonical_url": "https://www.france24.com/en/video/20261224-ukraine-foster-families-offer-children-a-new-home",
   "original_url": "https://www.france24.com/en/video/20261224-ukraine-foster-families-offer-children-a-new-home",
   "url_hash": "e41351bbc712306543579a9b1bc3d9eb449f1d5c618b4237939e15cf16ff435c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "27eb1b8f36b0275b88b70a25708aabcbbb3a0e20f7b280fad8f68562e43bc12e",
+  "content_hash": "9dafbc8586fdec7c829c089a4eee2d7a79fe842b345faaac875accc6cc1c0286",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "63450c58-7dcf-524d-93e5-b14e7da9f697",
   "first_seen_at": "2026-12-24T10:43:19.947Z",
   "last_seen_at": "2026-12-24T10:43:19.947Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T17:49:16.699Z",
   "created_at": "2026-12-24T10:43:19.947Z",
-  "updated_at": "2026-12-24T10:43:19.947Z"
+  "updated_at": "2026-12-24T17:49:16.699Z"
 }

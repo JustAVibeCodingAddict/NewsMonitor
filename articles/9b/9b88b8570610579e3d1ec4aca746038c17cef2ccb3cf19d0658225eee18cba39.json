@@ -1,7 +1,7 @@
 {
   "id": "f04cdcf7-230e-451d-b7ca-40ae5e4c28af",
-  "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
-  "title_normalized": "zelenskyy calls for two week christmas ceasefire between ukraine and russia",
+  "title": "Zelenskyy and European leaders call for ceasefire extension as Ukraine and Russia accuse each other of violations",
+  "title_normalized": "zelenskyy and european leaders call for ceasefire extension as ukraine and russia accuse each other of violations",
   "canonical_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObWFuQ21OcUdjdVVCcDlCWWxIQjg2WWZFRnR3Ymk2M0N6Y283MkJ5SFFqMVJrMnBvaEE4TE5MeFpVdl93LUxsSEtiNS10ODlsVklRRXpNa1k3aXhrLUpjLVJEUEtrSUxiYjFXNmVpQ19NR0ZRZ1RWZEdoMENPbmNnTUFkODI2UzM2T3RxX0pxOThkMzQ1UWlVYzU1QUtId3UzX2pXZUFkbFBsaVQxU2IwZXIteWtyVWhPWDhNLQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObWFuQ21OcUdjdVVCcDlCWWxIQjg2WWZFRnR3Ymk2M0N6Y283MkJ5SFFqMVJrMnBvaEE4TE5MeFpVdl93LUxsSEtiNS10ODlsVklRRXpNa1k3aXhrLUpjLVJEUEtrSUxiYjFXNmVpQ19NR0ZRZ1RWZEdoMENPbmNnTUFkODI2UzM2T3RxX0pxOThkMzQ1UWlVYzU1QUtId3UzX2pXZUFkbFBsaVQxU2IwZXIteWtyVWhPWDhNLQ?oc=5",
   "url_hash": "9b88b8570610579e3d1ec4aca746038c17cef2ccb3cf19d0658225eee18cba39",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "255569c2d327bbb1321ea237d9d9d183250e89f252d6ea938769d4b7a2aba6e1",
+  "content_hash": "a3edfad86b12f06c695e231bf3822c03e682949806cf13c1562ec39711ef6898",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "63450c58-7dcf-524d-93e5-b14e7da9f697",
   "first_seen_at": "2026-12-24T10:43:19.236Z",
   "last_seen_at": "2026-12-24T10:43:19.236Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T17:49:16.227Z",
   "created_at": "2026-12-24T10:43:19.236Z",
-  "updated_at": "2026-12-24T10:43:19.236Z"
+  "updated_at": "2026-12-24T17:49:16.227Z"
 }

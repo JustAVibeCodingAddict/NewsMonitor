@@ -1,7 +1,7 @@
 {
   "id": "b7441e9f-8514-48d9-a0c8-3e7182e60842",
-  "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-  "title_normalized": "musk s spacex says it restricted starlink in ukraine over drone use",
+  "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+  "title_normalized": "musk s spacex says it restricted satellite speeds in ukraine over drone warfare",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
   "original_url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
   "url_hash": "8337105d813014d348497e629ee94c9734ef8453fbec7fed16582a3da5ca9446",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "9c761ecf37f97043889cf601fc11353b49dd8de81a1f717d1d3f0727894c5f66",
+  "content_hash": "77dc0ded9fa4238d6da32e64a3608a51dc273005616308887745858761eb69cf",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "376d43cd-aefe-5dc3-aaf6-9fe2c1d57cbb",
   "first_seen_at": "2026-12-24T03:22:49.608Z",
   "last_seen_at": "2026-12-24T03:22:49.608Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-24T17:49:16.699Z",
   "created_at": "2026-12-24T03:22:49.608Z",
-  "updated_at": "2026-12-24T03:22:49.608Z"
+  "updated_at": "2026-12-24T17:49:16.699Z"
 }
