@@ -1,0 +1,24 @@
+{
+  "id": "26175ec2-7ea9-4ef3-b3ef-cac8668d4a50",
+  "name": "Saúde Digital News",
+  "domain": "saudedigitalnews.com.br",
+  "base_url": "https://saudedigitalnews.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-pt",
+    "run_id": "105f23b4-ffff-575c-a763-dbda213c3fc8"
+  },
+  "created_at": "2026-12-25T17:50:21.805Z",
+  "updated_at": "2026-12-25T17:50:21.805Z"
+}

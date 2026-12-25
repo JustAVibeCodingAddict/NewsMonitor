@@ -1,7 +1,7 @@
 {
   "id": "05f005d9-8939-47a9-8513-92815cb57948",
-  "title": "Track live: Tens of thousands lose power as Christmas Eve storm batters Maine",
-  "title_normalized": "track live tens of thousands lose power as christmas eve storm batters maine",
+  "title": "Track live: Tens of thousands lose power as Christmas storm batters Maine",
+  "title_normalized": "track live tens of thousands lose power as christmas storm batters maine",
   "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNkNWdE1NTkVWNlpsUk5LelBvNlQyeWhRZVpGSFRNc2xZaHo1MVRtT21rQnpLVkc0M1BSR2Q5UExKV3lieEFidVBZbEpsZm5iYmd6NUZpa1ItMUJBY1YxR1o0anV0WDZOMy0xcHVzLWg3dWlmSWF6V2FfQ2N4al9aZWUtMkkxSXowa0dsRE15RE5BeXM1ZmZOdERR?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNkNWdE1NTkVWNlpsUk5LelBvNlQyeWhRZVpGSFRNc2xZaHo1MVRtT21rQnpLVkc0M1BSR2Q5UExKV3lieEFidVBZbEpsZm5iYmd6NUZpa1ItMUJBY1YxR1o0anV0WDZOMy0xcHVzLWg3dWlmSWF6V2FfQ2N4al9aZWUtMkkxSXowa0dsRE15RE5BeXM1ZmZOdERR?oc=5",
   "url_hash": "a2e561c69754055ba5df68850cb5b6cd730f5d13756cb2730bf50b507336ab3e",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "cc917684ff9f98eda4bfe6b395b71aa2b8c312e6672843d6671b7eebcd6a6036",
+  "content_hash": "ab31b08d77f84c0bb04339b10c41ab4d5526053b0ae3ef98a35b4ad92eae9783",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "aaa6f755-e81a-5b1e-a2ea-cfb53f1221c3",
   "first_seen_at": "2026-12-24T23:02:48.319Z",
   "last_seen_at": "2026-12-25T03:12:17.289Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T17:50:22.520Z",
   "created_at": "2026-12-24T23:02:48.319Z",
-  "updated_at": "2026-12-25T03:12:17.289Z"
+  "updated_at": "2026-12-25T17:50:22.520Z"
 }

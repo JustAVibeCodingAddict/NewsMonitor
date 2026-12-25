@@ -1,0 +1,24 @@
+{
+  "id": "3560a67d-a54e-4110-bfe5-97b1d8e8cd8c",
+  "name": "GlobalChinaEV",
+  "domain": "globalchinaev.com",
+  "base_url": "https://globalchinaev.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "105f23b4-ffff-575c-a763-dbda213c3fc8"
+  },
+  "created_at": "2026-12-25T17:50:21.811Z",
+  "updated_at": "2026-12-25T17:50:21.811Z"
+}

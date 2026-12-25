@@ -1,7 +1,7 @@
 {
   "id": "9435a80a-c52b-4206-9e13-e2e6bf4a20f3",
-  "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-  "title_normalized": "pope prays for peace of christmas as ukraine and russia truce holds",
+  "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+  "title_normalized": "russia and ukraine christmas truce holds but kremlin resists calls to extend it",
   "canonical_url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
   "original_url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
   "url_hash": "3003b924eadf550b0a27287668f40990e0dd075bd20e52a4be487414f9794861",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "71c35a869a43dcff72797bfa6f36c086d20f30e412d953a4f45b2a627ee6d6e8",
+  "content_hash": "9c32fab6eb9c4acecf48f07413622bdf5300866a105297f081c6a3670e7aa09c",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "d53103d7-8e96-5425-8742-20c3963c66b0",
   "first_seen_at": "2026-12-25T10:42:34.460Z",
   "last_seen_at": "2026-12-25T10:42:34.460Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T17:50:22.809Z",
   "created_at": "2026-12-25T10:42:34.460Z",
-  "updated_at": "2026-12-25T10:42:34.460Z"
+  "updated_at": "2026-12-25T17:50:22.809Z"
 }

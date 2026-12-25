@@ -1,7 +1,7 @@
 {
   "id": "3d473960-ba50-4d36-b3fe-5f107526f92a",
-  "title": "'Fatherland', filme que mira o Oscar: o que ver na TV e streaming nesta sexta",
-  "title_normalized": "fatherland filme que mira o oscar o que ver na tv e streaming nesta sexta",
+  "title": "'A Terra do Meu Pai', que mira o Oscar: o que ver na TV e streaming nesta sexta-feira",
+  "title_normalized": "a terra do meu pai que mira o oscar o que ver na tv e streaming nesta sexta feira",
   "canonical_url": "https://www1.folha.uol.com.br/ilustrada/2026/12/fatherland-filme-que-mira-o-oscar-o-que-ver-na-tv-e-streaming-nesta-sexta.shtml",
   "original_url": "https://www1.folha.uol.com.br/ilustrada/2026/12/fatherland-filme-que-mira-o-oscar-o-que-ver-na-tv-e-streaming-nesta-sexta.shtml",
   "url_hash": "7e17782f6fd4f5bda1bbca5a3e5746ed7ba6610b97330181053a1b542cdd0562",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "365ec5a58b61611adc11921ff150492b4bd1b73a43c71edddd04b3c4fe49f169",
+  "content_hash": "e637deabee86d361eb2a811ae680c8ae27a5f2c736f750fca9d280db33782c15",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "aaa6f755-e81a-5b1e-a2ea-cfb53f1221c3",
   "first_seen_at": "2026-12-24T23:02:48.568Z",
   "last_seen_at": "2026-12-25T03:12:17.472Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T17:50:22.860Z",
   "created_at": "2026-12-24T23:02:48.568Z",
-  "updated_at": "2026-12-25T03:12:17.472Z"
+  "updated_at": "2026-12-25T17:50:22.860Z"
 }

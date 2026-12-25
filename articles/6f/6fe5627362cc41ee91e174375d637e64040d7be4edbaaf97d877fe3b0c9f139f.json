@@ -1,7 +1,7 @@
 {
   "id": "4717b226-6093-48be-bfa0-cf30cf47bdde",
-  "title": "Pope Leo prays for peace as world celebrates Christmas",
-  "title_normalized": "pope leo prays for peace as world celebrates christmas",
+  "title": "Pope prays for an end to the 'darkness of humanity' in traditional Urbi et Orbi blessing",
+  "title_normalized": "pope prays for an end to the darkness of humanity in traditional urbi et orbi blessing",
   "canonical_url": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
   "original_url": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
   "url_hash": "6fe5627362cc41ee91e174375d637e64040d7be4edbaaf97d877fe3b0c9f139f",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "d50eb87fcc2958d1b87c951627372fd62afc492034a2295c987f9b768286c115",
+  "content_hash": "4e5962547f604f352906bf21d6b2a8a50c3506de882e903c9283dde7bfa1805c",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "d53103d7-8e96-5425-8742-20c3963c66b0",
   "first_seen_at": "2026-12-25T10:42:34.532Z",
   "last_seen_at": "2026-12-25T10:42:34.532Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T17:50:22.860Z",
   "created_at": "2026-12-25T10:42:34.532Z",
-  "updated_at": "2026-12-25T10:42:34.532Z"
+  "updated_at": "2026-12-25T17:50:22.860Z"
 }

@@ -1,0 +1,24 @@
+{
+  "id": "2f16febf-8e46-4ad6-9853-5cf5aef16257",
+  "name": "東京大学",
+  "domain": "u-tokyo.ac.jp",
+  "base_url": "https://u-tokyo.ac.jp/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "dir-en",
+    "run_id": "105f23b4-ffff-575c-a763-dbda213c3fc8"
+  },
+  "created_at": "2026-12-25T17:50:21.920Z",
+  "updated_at": "2026-12-25T17:50:21.920Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "27181b04-db44-43c4-bb72-b7a6b7239b2d",
+  "name": "Greensboro News and Record",
+  "domain": "greensboro.com",
+  "base_url": "https://greensboro.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "dir-en",
+    "run_id": "105f23b4-ffff-575c-a763-dbda213c3fc8"
+  },
+  "created_at": "2026-12-25T17:50:21.910Z",
+  "updated_at": "2026-12-25T17:50:21.910Z"
+}

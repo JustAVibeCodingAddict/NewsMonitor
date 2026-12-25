@@ -1,7 +1,7 @@
 {
   "id": "c4095967-0f43-4002-a0b5-2033e0b876d4",
-  "title": "Alert weather: Flash flood warnings in effect into Christmas morning in northern NH",
-  "title_normalized": "alert weather flash flood warnings in effect into christmas morning in northern nh",
+  "title": "Impact weather: Flood warning in effect in northern NH; sun comes out in afternoon",
+  "title_normalized": "impact weather flood warning in effect in northern nh sun comes out in afternoon",
   "canonical_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR3ozRVJCTW9XQ0p1OURFM0JndzJIU0dSX2lnS2xJeEV5R21ETUZQVjd5bzJ6d082Zk91d2JpQUdkY3I2VXZLWHZ2VXFGb3gyOHRISzhETzdKc0ZHcVRzR2lzNnNNaTAzSllHWVdZR3FKTTBubnpQQms4TGs1bDlHZU9nTFF4YWQ1NkRUTW9aQWo0M0xCcmR3?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR3ozRVJCTW9XQ0p1OURFM0JndzJIU0dSX2lnS2xJeEV5R21ETUZQVjd5bzJ6d082Zk91d2JpQUdkY3I2VXZLWHZ2VXFGb3gyOHRISzhETzdKc0ZHcVRzR2lzNnNNaTAzSllHWVdZR3FKTTBubnpQQms4TGs1bDlHZU9nTFF4YWQ1NkRUTW9aQWo0M0xCcmR3?oc=5",
   "url_hash": "be64dd7273f091c9aa9fba480718779c8db1b57fd90ef8421bc8a3036ed0acd8",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "6c2e0c96a13b528bf8ea7f7c6050da92b3c657cb4dcc2831ffc62382f5f0ea68",
+  "content_hash": "c5f783d91905c9b829f3544b61fc248fff4d029a69108f1cfd7913f650835759",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "d53103d7-8e96-5425-8742-20c3963c66b0",
   "first_seen_at": "2026-12-25T10:42:34.087Z",
   "last_seen_at": "2026-12-25T10:42:34.087Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T17:50:22.520Z",
   "created_at": "2026-12-25T10:42:34.087Z",
-  "updated_at": "2026-12-25T10:42:34.087Z"
+  "updated_at": "2026-12-25T17:50:22.520Z"
 }

@@ -1,0 +1,24 @@
+{
+  "id": "570fdf04-9be1-4531-aaae-00a4c4c8257b",
+  "name": "Viva a Cidade",
+  "domain": "vivaacidadenews.com.br",
+  "base_url": "https://vivaacidadenews.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-pt",
+    "run_id": "105f23b4-ffff-575c-a763-dbda213c3fc8"
+  },
+  "created_at": "2026-12-25T17:50:21.872Z",
+  "updated_at": "2026-12-25T17:50:21.872Z"
+}

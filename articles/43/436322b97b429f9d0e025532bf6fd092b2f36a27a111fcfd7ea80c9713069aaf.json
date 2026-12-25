@@ -1,7 +1,7 @@
 {
   "id": "32e49201-b20f-4fec-b30d-9cea36dda39d",
-  "title": "Ukraine war live: Four wounded in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
-  "title_normalized": "ukraine war live four wounded in russian strikes on zaporizhzhia in 24 hours despite holiday truce",
+  "title": "Live: NATO chief slams Finland airspace violation as 'dangerous' result of Russia-Ukraine war",
+  "title_normalized": "live nato chief slams finland airspace violation as dangerous result of russia ukraine war",
   "canonical_url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
   "original_url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
   "url_hash": "436322b97b429f9d0e025532bf6fd092b2f36a27a111fcfd7ea80c9713069aaf",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "3c12a1a21563ab516bbab6395bf14bdb3a07aa65b6d3e6969a42e60ebcada0ff",
+  "content_hash": "06645efdb4c2b058ef48f245b7c68bc9f57c30e83e2f856444f351ac5f9e5604",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "d53103d7-8e96-5425-8742-20c3963c66b0",
   "first_seen_at": "2026-12-25T10:42:34.532Z",
   "last_seen_at": "2026-12-25T10:42:34.532Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T17:50:22.860Z",
   "created_at": "2026-12-25T10:42:34.532Z",
-  "updated_at": "2026-12-25T10:42:34.532Z"
+  "updated_at": "2026-12-25T17:50:22.860Z"
 }

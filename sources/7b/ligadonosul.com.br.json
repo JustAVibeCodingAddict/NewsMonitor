@@ -1,0 +1,24 @@
+{
+  "id": "1c1eb82c-1ed1-4111-bc87-b49d976bc0b5",
+  "name": "Ligado no Sul",
+  "domain": "ligadonosul.com.br",
+  "base_url": "https://ligadonosul.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-pt",
+    "run_id": "105f23b4-ffff-575c-a763-dbda213c3fc8"
+  },
+  "created_at": "2026-12-25T17:50:21.892Z",
+  "updated_at": "2026-12-25T17:50:21.892Z"
+}

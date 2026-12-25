@@ -1,7 +1,7 @@
 {
   "id": "4af1430b-6421-4956-9a0f-3a840f9f487e",
-  "title": "Camilla to miss traditional service at Sandringham due to flu",
-  "title_normalized": "camilla to miss traditional service at sandringham due to flu",
+  "title": "Camilla misses traditional service at Sandringham due to flu",
+  "title_normalized": "camilla misses traditional service at sandringham due to flu",
   "canonical_url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o",
   "original_url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
   "url_hash": "31ba12f34ef6155028f92a606efdd4ac68e20c6a690a438e94cc23acdedf7592",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "dcbd1aefafe6a27ff06c049cda942762429465925646c711186beff7e3a1e249",
+  "content_hash": "ba51b61815679f97a17f6e46a2728361fd8218377d2be55a946cd76885af8d24",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "af0d8ec4-5c41-522e-87d8-417f105e0a3a",
   "first_seen_at": "2026-12-25T03:12:17.472Z",
   "last_seen_at": "2026-12-25T03:12:17.472Z",
   "seen_count": 1,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-25T10:42:34.460Z",
+  "revision_count": 2,
+  "content_changed_at": "2026-12-25T17:50:22.809Z",
   "created_at": "2026-12-25T03:12:17.472Z",
-  "updated_at": "2026-12-25T10:42:34.460Z"
+  "updated_at": "2026-12-25T17:50:22.809Z"
 }
