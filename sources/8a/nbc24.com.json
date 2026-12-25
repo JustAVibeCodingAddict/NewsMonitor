@@ -1,0 +1,24 @@
+{
+  "id": "e9e3a52e-cd28-4751-90b9-3653c0a97abe",
+  "name": "nbc24.com",
+  "domain": "nbc24.com",
+  "base_url": "https://nbc24.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "US",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "des-en",
+    "run_id": "d53103d7-8e96-5425-8742-20c3963c66b0"
+  },
+  "created_at": "2026-12-25T10:42:33.232Z",
+  "updated_at": "2026-12-25T10:42:33.232Z"
+}

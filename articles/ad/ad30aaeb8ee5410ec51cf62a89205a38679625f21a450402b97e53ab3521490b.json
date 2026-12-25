@@ -1,7 +1,7 @@
 {
   "id": "79c6d041-110c-4b59-bfe4-568bac655588",
-  "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-  "title_normalized": "christmas eve storm bring flight chaos and flood warnings to us",
+  "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+  "title_normalized": "christmas eve storms bring flight chaos and flood warnings to us",
   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wcm5uUFpBb2dMbXZGa2dxTEt4UW9tT0oyZ280Tms3TEhsbUpOemxrZmxpSS1PVkUxVEtqNHhpaERvLXBLVmRsckUwbGFmM3REQkYyTjB4ZU9vX1U?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wcm5uUFpBb2dMbXZGa2dxTEt4UW9tT0oyZ280Tms3TEhsbUpOemxrZmxpSS1PVkUxVEtqNHhpaERvLXBLVmRsckUwbGFmM3REQkYyTjB4ZU9vX1U?oc=5",
   "url_hash": "ad30aaeb8ee5410ec51cf62a89205a38679625f21a450402b97e53ab3521490b",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "d13006f5838bae1aa9650e8c78ebc3753a56eaaa1adb29dbca4543f3f3563bc8",
+  "content_hash": "d19ffef9aa44d14ba41148c0225cdb101fff06689127d143dc9aac596a445196",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "aaa6f755-e81a-5b1e-a2ea-cfb53f1221c3",
   "first_seen_at": "2026-12-24T23:02:48.319Z",
   "last_seen_at": "2026-12-25T03:12:17.289Z",
   "seen_count": 2,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-25T03:12:17.289Z",
+  "revision_count": 2,
+  "content_changed_at": "2026-12-25T10:42:34.087Z",
   "created_at": "2026-12-24T23:02:48.319Z",
-  "updated_at": "2026-12-25T03:12:17.289Z"
+  "updated_at": "2026-12-25T10:42:34.087Z"
 }

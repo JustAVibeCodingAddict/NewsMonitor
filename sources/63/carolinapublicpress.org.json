@@ -1,0 +1,24 @@
+{
+  "id": "0ca847cd-8015-474a-8317-fb50c79b3f29",
+  "name": "carolinapublicpress.org",
+  "domain": "carolinapublicpress.org",
+  "base_url": "https://carolinapublicpress.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "US",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "des-en",
+    "run_id": "d53103d7-8e96-5425-8742-20c3963c66b0"
+  },
+  "created_at": "2026-12-25T10:42:33.222Z",
+  "updated_at": "2026-12-25T10:42:33.222Z"
+}

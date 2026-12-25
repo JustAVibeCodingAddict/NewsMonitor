@@ -1,0 +1,24 @@
+{
+  "id": "1602181d-5c95-4d10-a670-d86664a98c53",
+  "name": "Mission Network News",
+  "domain": "mnnonline.org",
+  "base_url": "https://mnnonline.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "con-en",
+    "run_id": "d53103d7-8e96-5425-8742-20c3963c66b0"
+  },
+  "created_at": "2026-12-25T10:42:33.319Z",
+  "updated_at": "2026-12-25T10:42:33.319Z"
+}

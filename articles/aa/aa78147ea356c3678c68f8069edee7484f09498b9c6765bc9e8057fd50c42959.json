@@ -1,7 +1,7 @@
 {
   "id": "ffeec4d8-2a80-4ac6-9408-cce5ed0f31f9",
-  "title": "Before Orlando Health cyber event, extortion group executed data breach, lawsuit says",
-  "title_normalized": "before orlando health cyber event extortion group executed data breach lawsuit says",
+  "title": "Before Orlando Health cyberattack, extortion group executed data breach, lawsuit says",
+  "title_normalized": "before orlando health cyberattack extortion group executed data breach lawsuit says",
   "canonical_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZG9GMF9PUU04T3ZYVHJ1ZGQxRjh6cXNVVHh5dHNGLWNRbThJWGxPdkRBZGZoeXEwN2lyTUdZWVVOcGc0Vm9Pbk0yZGlMZnB5ZjFFWV82SmRCejk4b2FwTVFaYURWV2hPMVRBVHB3Mjlibk81OG5jUHkyZjl1RjBPVUZDUUNwT0hjenRobi1ZSWlMaEhld0h3S05rcF83X1E2SVJUV2ZaSzV0OC16MVcwWFIwOWk2YzFDamFfR0w3cmtQTFhlaHJMY0lkS2RodDNP?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZG9GMF9PUU04T3ZYVHJ1ZGQxRjh6cXNVVHh5dHNGLWNRbThJWGxPdkRBZGZoeXEwN2lyTUdZWVVOcGc0Vm9Pbk0yZGlMZnB5ZjFFWV82SmRCejk4b2FwTVFaYURWV2hPMVRBVHB3Mjlibk81OG5jUHkyZjl1RjBPVUZDUUNwT0hjenRobi1ZSWlMaEhld0h3S05rcF83X1E2SVJUV2ZaSzV0OC16MVcwWFIwOWk2YzFDamFfR0w3cmtQTFhlaHJMY0lkS2RodDNP?oc=5",
   "url_hash": "aa78147ea356c3678c68f8069edee7484f09498b9c6765bc9e8057fd50c42959",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "US",
   "excerpt": null,
-  "content_hash": "cb14dfd9e8faea7828a45ff8f26d9224312c5a95bbd75f9fdd3fd692471eb8f4",
+  "content_hash": "40031da4b03063565f2fba20abe9109b43d2a3630a9e4e12be87962e1cb22964",
   "first_collector": "googleNews",
   "first_query_key": "sau-en",
   "first_run_id": "aaa6f755-e81a-5b1e-a2ea-cfb53f1221c3",
   "first_seen_at": "2026-12-24T23:02:48.141Z",
-  "last_seen_at": "2026-12-24T23:02:48.141Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-25T10:42:33.919Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T10:42:33.919Z",
   "created_at": "2026-12-24T23:02:48.141Z",
-  "updated_at": "2026-12-24T23:02:48.141Z"
+  "updated_at": "2026-12-25T10:42:33.919Z"
 }

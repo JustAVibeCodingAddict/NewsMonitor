@@ -1,7 +1,7 @@
 {
   "id": "00b25e2d-1e61-4a34-81f2-099a93f47746",
-  "title": "Doctor shot in Reston Hospital parking lot",
-  "title_normalized": "doctor shot in reston hospital parking lot",
+  "title": "UPDATED: Man who shot Reston Hospital doctor lay in wait, left ‘manifesto,’ police say",
+  "title_normalized": "updated man who shot reston hospital doctor lay in wait left manifesto police say",
   "canonical_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNU10ZTYtNnhFalBHbUZBcnN6TDNkRm9hdnRDTFJ2eW96cTVZdTkwWmVWa0ZzcWlPZFBkaEhBREFjaFd4NjFXMTdkV2RfcVB5OEhJRTQwbW5zcVQ3VzFma3poV1ctQWpoajFoMTVra1o5eng4NXcyRVlOa2dha1M1eFRNVnVjTDRqbDA0?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNU10ZTYtNnhFalBHbUZBcnN6TDNkRm9hdnRDTFJ2eW96cTVZdTkwWmVWa0ZzcWlPZFBkaEhBREFjaFd4NjFXMTdkV2RfcVB5OEhJRTQwbW5zcVQ3VzFma3poV1ctQWpoajFoMTVra1o5eng4NXcyRVlOa2dha1M1eFRNVnVjTDRqbDA0?oc=5",
   "url_hash": "3b879161713c6596d4c6c7b5eb8f0fb7e17a30b590ffc6bc6315338c40e9c9df",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "c96acefbd8cfb07adc0ce9f6a5a3172973f85ba89f1b49cc9bdcd369d1582b29",
+  "content_hash": "a4731acec7f4b6e4edd9429d91cdf31a1399971b8284217030652e7ecf16c3f7",
   "first_collector": "googleNews",
   "first_query_key": "sau-en",
   "first_run_id": "376d43cd-aefe-5dc3-aaf6-9fe2c1d57cbb",
   "first_seen_at": "2026-12-24T03:22:49.201Z",
-  "last_seen_at": "2026-12-24T03:22:49.201Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-25T10:42:33.919Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T10:42:33.919Z",
   "created_at": "2026-12-24T03:22:49.201Z",
-  "updated_at": "2026-12-24T03:22:49.201Z"
+  "updated_at": "2026-12-25T10:42:33.919Z"
 }

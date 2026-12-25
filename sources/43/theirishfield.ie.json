@@ -1,0 +1,24 @@
+{
+  "id": "65733ccc-ad90-4092-b37a-e5f65e0d75e3",
+  "name": "theirishfield.ie",
+  "domain": "theirishfield.ie",
+  "base_url": "https://theirishfield.ie/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "IE",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "des-en",
+    "run_id": "d53103d7-8e96-5425-8742-20c3963c66b0"
+  },
+  "created_at": "2026-12-25T10:42:33.231Z",
+  "updated_at": "2026-12-25T10:42:33.231Z"
+}

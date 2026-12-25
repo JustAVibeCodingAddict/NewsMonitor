@@ -1,7 +1,7 @@
 {
   "id": "6e7fe212-161b-40e5-9520-a6895f15de54",
-  "title": "Vento derruba galpão sobre trilhos e paralisa trens para aeroporto de Guarulhos e zona leste de São Paulo",
-  "title_normalized": "vento derruba galpao sobre trilhos e paralisa trens para aeroporto de guarulhos e zona leste de sao paulo",
+  "title": "Trens para aeroporto de Guarulhos e zona leste de São Paulo funcionam normalmente após interrupção na véspera do Natal",
+  "title_normalized": "trens para aeroporto de guarulhos e zona leste de sao paulo funcionam normalmente apos interrupcao na vespera do natal",
   "canonical_url": "https://www1.folha.uol.com.br/cotidiano/2026/12/vento-derruba-galpao-sobre-trilhos-e-paralisa-trens-para-aeroporto-de-guarulhos-e-zona-leste-de-sao-paulo.shtml",
   "original_url": "https://www1.folha.uol.com.br/cotidiano/2026/12/vento-derruba-galpao-sobre-trilhos-e-paralisa-trens-para-aeroporto-de-guarulhos-e-zona-leste-de-sao-paulo.shtml",
   "url_hash": "9d21bb05c6ad6ecc5dc325ace777cfefa6f31e06a35b6940318f6fab3e49a695",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "3c02531bb97f159f561ec70d1c57a37f94e792f1661b30af13a37e8ed0613c00",
+  "content_hash": "d35c2016bd43092b2a97c4661d81b3342c7f0f5fc00c4343d75b625fced8030c",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "aaa6f755-e81a-5b1e-a2ea-cfb53f1221c3",
   "first_seen_at": "2026-12-24T23:02:48.568Z",
   "last_seen_at": "2026-12-25T03:12:17.472Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T10:42:34.532Z",
   "created_at": "2026-12-24T23:02:48.568Z",
-  "updated_at": "2026-12-25T03:12:17.472Z"
+  "updated_at": "2026-12-25T10:42:34.532Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "544f28d0-54b2-408c-ba18-7f22381e22d8",
-  "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
-  "title_normalized": "canadian banks seek to ease cash shortage concerns after cyber attack warning",
+  "title": "Demand for cash jumps in Canada after cyber-attack warning",
+  "title_normalized": "demand for cash jumps in canada after cyber attack warning",
   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11Qm9wbnlvVzAtVlhkUi1mZ1pqN21ya0VVaHJYQWJyekNpMVlneVNUMWJOa3lIYjlMbk1yWGpSYU9KWnlBY0lYWGlCTnRVQ25kZUZLNWk5dnpzOXc?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11Qm9wbnlvVzAtVlhkUi1mZ1pqN21ya0VVaHJYQWJyekNpMVlneVNUMWJOa3lIYjlMbk1yWGpSYU9KWnlBY0lYWGlCTnRVQ25kZUZLNWk5dnpzOXc?oc=5",
   "url_hash": "44a9616e9dd786b09c4216c02739951d748cf802ef92ad910277a7bb7b99f502",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "df7ea4572bdbac3ea692081326b21e8b76416907086dbb6000e6ec983fc31ad4",
+  "content_hash": "079737619b919c9061b839e6eb5f2e46da2757153d1a38774d8643e22e7f5b2a",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "aaa6f755-e81a-5b1e-a2ea-cfb53f1221c3",
   "first_seen_at": "2026-12-24T23:02:47.880Z",
-  "last_seen_at": "2026-12-24T23:02:47.880Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-25T10:42:33.674Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T10:42:33.674Z",
   "created_at": "2026-12-24T23:02:47.880Z",
-  "updated_at": "2026-12-24T23:02:47.880Z"
+  "updated_at": "2026-12-25T10:42:33.674Z"
 }

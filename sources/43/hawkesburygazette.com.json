@@ -1,0 +1,24 @@
+{
+  "id": "013ee86f-3d2b-4469-84d1-35fa1898a9d6",
+  "name": "hawkesburygazette.com",
+  "domain": "hawkesburygazette.com",
+  "base_url": "https://hawkesburygazette.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "des-en",
+    "run_id": "d53103d7-8e96-5425-8742-20c3963c66b0"
+  },
+  "created_at": "2026-12-25T10:42:33.233Z",
+  "updated_at": "2026-12-25T10:42:33.233Z"
+}

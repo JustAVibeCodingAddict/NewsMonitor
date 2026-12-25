@@ -1,7 +1,7 @@
 {
   "id": "26d92f7e-7958-4319-aac9-aee53dfe2755",
-  "title": "Trump says weighing whether Cuba military action necessary",
-  "title_normalized": "trump says weighing whether cuba military action necessary",
+  "title": "Trump to decide on Cuba intervention in the 'next couple of weeks'",
+  "title_normalized": "trump to decide on cuba intervention in the next couple of weeks",
   "canonical_url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
   "original_url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
   "url_hash": "03d344c8038a35e678177a750e0478c25c65f75e59c6375c41d83d2c35528e77",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "ac5b37cb4c5b0ee9d3868499d5f9d1c584ef8ee163dbaae62b0634d579cf67f2",
+  "content_hash": "98885dde28cad240a125b65c1afa318efacce92e8875889f1703bd126076a620",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "aaa6f755-e81a-5b1e-a2ea-cfb53f1221c3",
   "first_seen_at": "2026-12-24T23:02:48.659Z",
   "last_seen_at": "2026-12-25T03:12:17.541Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T10:42:34.532Z",
   "created_at": "2026-12-24T23:02:48.659Z",
-  "updated_at": "2026-12-25T03:12:17.541Z"
+  "updated_at": "2026-12-25T10:42:34.532Z"
 }

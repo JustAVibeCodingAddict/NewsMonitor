@@ -1,7 +1,7 @@
 {
   "id": "33b89e1a-d52d-4ac6-8489-9ffc522c6ef9",
-  "title": "Flash flood warnings, evacuations reported across NH due to heavy rain",
-  "title_normalized": "flash flood warnings evacuations reported across nh due to heavy rain",
+  "title": "Flooding update: Evacuations for some in Holderness; Jackson residents asked to stay home",
+  "title_normalized": "flooding update evacuations for some in holderness jackson residents asked to stay home",
   "canonical_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcW5PLVEwa1dVSmk2YXN2V1N0LXJOTnlmSzJDX25vWWVNb045amZvQjFQdjlsU3VsX3Z5anktVnQySDZOSWYtU0ZyaHNSUWoxcGcyYjQtTVdBVjNLa3JHZlhVVlowUGFWXzJtRWYzRTh6WHJDTHhwWXVreWFRMmNUcXFjSGdpbjhJd3RnYXlzWHM5NEloLWRtSV91N0dXVWVZdTVid0cxb25Xa1k?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcW5PLVEwa1dVSmk2YXN2V1N0LXJOTnlmSzJDX25vWWVNb045amZvQjFQdjlsU3VsX3Z5anktVnQySDZOSWYtU0ZyaHNSUWoxcGcyYjQtTVdBVjNLa3JHZlhVVlowUGFWXzJtRWYzRTh6WHJDTHhwWXVreWFRMmNUcXFjSGdpbjhJd3RnYXlzWHM5NEloLWRtSV91N0dXVWVZdTVid0cxb25Xa1k?oc=5",
   "url_hash": "905ab8c01af1ad277bfb3412fdb32527910892c7bcfec560d4857036c9513ea8",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "007966c3e56030534f06c0e9cce1b3279f749b2e5804433cd268e13420779d0f",
+  "content_hash": "e1318b9981e2a1f6e5b9e6ffb84971fae3f3a42ae3fe0d4d4a4a48276bbc1d2c",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "af0d8ec4-5c41-522e-87d8-417f105e0a3a",
   "first_seen_at": "2026-12-25T03:12:17.289Z",
   "last_seen_at": "2026-12-25T03:12:17.289Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T10:42:34.087Z",
   "created_at": "2026-12-25T03:12:17.289Z",
-  "updated_at": "2026-12-25T03:12:17.289Z"
+  "updated_at": "2026-12-25T10:42:34.087Z"
 }

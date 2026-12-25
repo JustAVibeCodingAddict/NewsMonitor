@@ -1,0 +1,24 @@
+{
+  "id": "8a619185-45c8-447a-a61d-003a04e9e77e",
+  "name": "dailyrecord.co.uk",
+  "domain": "dailyrecord.co.uk",
+  "base_url": "https://dailyrecord.co.uk/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "GB",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "des-en",
+    "run_id": "d53103d7-8e96-5425-8742-20c3963c66b0"
+  },
+  "created_at": "2026-12-25T10:42:33.197Z",
+  "updated_at": "2026-12-25T10:42:33.197Z"
+}

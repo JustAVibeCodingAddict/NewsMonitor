@@ -1,7 +1,7 @@
 {
   "id": "9cbaec05-ff0d-41ef-be09-fe6a682c76d6",
-  "title": "Gov. Kemp issues state of emergency after major flooding hits Georgia counties",
-  "title_normalized": "gov kemp issues state of emergency after major flooding hits georgia counties",
+  "title": "Gov. Kemp declares a state of emergency after storms flood Georgia counties",
+  "title_normalized": "gov kemp declares a state of emergency after storms flood georgia counties",
   "canonical_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORnFFY2pubkFSR1ZxVVoyMnZDVVZ5c2dUX1NrY2FWVDJld3hBMkhFb3FfaWl0Sm5wVm9MQ29mUC1HdldjbFg3NG1ENGl4cGwxaWV5Nm40LWNYV3k1YlAxbC1BZ25SUnctOXFPVW52SGx2UFBaSEFHdHpvaG5uQzVlY3JBUVBPUQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORnFFY2pubkFSR1ZxVVoyMnZDVVZ5c2dUX1NrY2FWVDJld3hBMkhFb3FfaWl0Sm5wVm9MQ29mUC1HdldjbFg3NG1ENGl4cGwxaWV5Nm40LWNYV3k1YlAxbC1BZ25SUnctOXFPVW52SGx2UFBaSEFHdHpvaG5uQzVlY3JBUVBPUQ?oc=5",
   "url_hash": "775bc90819484fc0628d3d247ff8fa044426c36add538db038c3f67e46f47d4c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "6e135659e09f108fdc7bbfeb414c74ad0450e7d73757100ba20dad1d0bb2ef93",
+  "content_hash": "757c6c99762fc49401a7f0cfca84404a84bbf7ac0ef26ea2a95d1725cd9294d1",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "af0d8ec4-5c41-522e-87d8-417f105e0a3a",
   "first_seen_at": "2026-12-25T03:12:17.289Z",
   "last_seen_at": "2026-12-25T03:12:17.289Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T10:42:34.087Z",
   "created_at": "2026-12-25T03:12:17.289Z",
-  "updated_at": "2026-12-25T03:12:17.289Z"
+  "updated_at": "2026-12-25T10:42:34.087Z"
 }
