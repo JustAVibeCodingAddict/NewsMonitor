@@ -1,7 +1,7 @@
 {
   "id": "b89a2584-d862-44bb-8c9e-1d634662a075",
-  "title": "Papa Leão XIV celebra Missa do Galo no Vaticano; mensagem de Natal destaca luz em meio à escuridão",
-  "title_normalized": "papa leao xiv celebra missa do galo no vaticano mensagem de natal destaca luz em meio a escuridao",
+  "title": "Papa Leão XIV celebra Missa do Galo no Vaticano e pede que 'paz do Natal' chegue a todo o mundo",
+  "title_normalized": "papa leao xiv celebra missa do galo no vaticano e pede que paz do natal chegue a todo o mundo",
   "canonical_url": "https://g1.globo.com/mundo/noticia/2026/12/24/papa-leao-xiv-celebra-segunda-missa-do-galo-de-seu-pontificado-nesta-quinta-feira-24-no-vaticano.ghtml",
   "original_url": "https://g1.globo.com/mundo/noticia/2026/12/24/papa-leao-xiv-celebra-segunda-missa-do-galo-de-seu-pontificado-nesta-quinta-feira-24-no-vaticano.ghtml",
   "url_hash": "03de25d9eadc928df1cb12caa97650721e03764cbefa1a0d82000db6b965790b",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "21998c87fa5509e087dbc4fdcee89819082b802367945e0f2ad55ad1029e4ac8",
+  "content_hash": "37a7e4af9dd80758e71b36eca70f1afc9093a254525ff3869e66e0836e426a01",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "aaa6f755-e81a-5b1e-a2ea-cfb53f1221c3",
   "first_seen_at": "2026-12-24T23:02:48.604Z",
-  "last_seen_at": "2026-12-24T23:02:48.604Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-25T03:12:17.541Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T03:12:17.541Z",
   "created_at": "2026-12-24T23:02:48.604Z",
-  "updated_at": "2026-12-24T23:02:48.604Z"
+  "updated_at": "2026-12-25T03:12:17.541Z"
 }

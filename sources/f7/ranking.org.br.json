@@ -1,0 +1,24 @@
+{
+  "id": "bdb48eb9-a008-4bbd-ae50-3d597d7a9cc7",
+  "name": "Ranking dos Políticos",
+  "domain": "ranking.org.br",
+  "base_url": "https://ranking.org.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-pt",
+    "run_id": "af0d8ec4-5c41-522e-87d8-417f105e0a3a"
+  },
+  "created_at": "2026-12-25T03:12:16.805Z",
+  "updated_at": "2026-12-25T03:12:16.805Z"
+}

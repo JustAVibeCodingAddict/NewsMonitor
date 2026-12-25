@@ -1,7 +1,7 @@
 {
   "id": "8936c942-31e8-425c-afa2-08846c09ba07",
-  "title": "Judge: US Unlawfully Ended 13 Education Grants",
-  "title_normalized": "judge us unlawfully ended 13 education grants",
+  "title": "Judge rules Education Department unlawfully ended 13 multi-year grants, two of them held by universities",
+  "title_normalized": "judge rules education department unlawfully ended 13 multi year grants two of them held by universities",
   "canonical_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONElYc2dOZ1dNdEJlR1RMb0JVTWljUm1sNU10ZG81d0ZBS0ZIdndYVFRYN0d0NGFxMFdIM1N5NklVMW1qSWZtanJ4VThQczdkd2VnYlMwTmtweElDcFpyN0gxMlJrVll0WjBNdXpickh4SXFmRFczeHVwaUtWc2VNS3JwNllVODJ0THlqS1Nn?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONElYc2dOZ1dNdEJlR1RMb0JVTWljUm1sNU10ZG81d0ZBS0ZIdndYVFRYN0d0NGFxMFdIM1N5NklVMW1qSWZtanJ4VThQczdkd2VnYlMwTmtweElDcFpyN0gxMlJrVll0WjBNdXpickh4SXFmRFczeHVwaUtWc2VNS3JwNllVODJ0THlqS1Nn?oc=5",
   "url_hash": "6b481ee6f28469a7142d82346a85ba302cdf9fd98369dd668e67b8807498b0ab",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "a3aa63deb597b57497b91ede9cba626e400ae9ca549841015a977216aebaa021",
+  "content_hash": "29788e06c5fd3eaaa2c69d236ce6c32311bb3a525a959ac1013d9db959a2b9bb",
   "first_collector": "googleNews",
   "first_query_key": "soc-en",
   "first_run_id": "aaa6f755-e81a-5b1e-a2ea-cfb53f1221c3",
   "first_seen_at": "2026-12-24T23:02:48.062Z",
-  "last_seen_at": "2026-12-24T23:02:48.062Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-25T03:12:17.160Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T03:12:17.160Z",
   "created_at": "2026-12-24T23:02:48.062Z",
-  "updated_at": "2026-12-24T23:02:48.062Z"
+  "updated_at": "2026-12-25T03:12:17.160Z"
 }

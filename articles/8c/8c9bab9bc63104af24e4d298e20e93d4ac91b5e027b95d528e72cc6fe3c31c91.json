@@ -1,7 +1,7 @@
 {
   "id": "c16f0af1-d4ae-4170-bb66-d1a03fa4d72d",
-  "title": "Winter storm wallops the Northeast, wiping out power and stranding holiday travelers nationwide",
-  "title_normalized": "winter storm wallops the northeast wiping out power and stranding holiday travelers nationwide",
+  "title": "Winter storm brings flooding and power outages to Northeast, disrupts thousands of flights nationwide",
+  "title_normalized": "winter storm brings flooding and power outages to northeast disrupts thousands of flights nationwide",
   "canonical_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkYmdMMEMtaVVESXI4YkllRFktMWhLOEllal9ZcVFMNHRPdVlpUW56MVVzWWV4eThvbUJTb3pxempfalpxUjZlaWxIb2NEalJFTjNjOWlqS1VIN1hEcERmWlJaR1RJMmxHR1ZJUFZ3?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkYmdMMEMtaVVESXI4YkllRFktMWhLOEllal9ZcVFMNHRPdVlpUW56MVVzWWV4eThvbUJTb3pxempfalpxUjZlaWxIb2NEalJFTjNjOWlqS1VIN1hEcERmWlJaR1RJMmxHR1ZJUFZ3?oc=5",
   "url_hash": "8c9bab9bc63104af24e4d298e20e93d4ac91b5e027b95d528e72cc6fe3c31c91",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "2c78a7342b47e87e0e489246bfffed82b28615b6b56299666dd1f751790b2755",
+  "content_hash": "43363bfb0eefc4d0a11cfb694ec91bbfeb23b7b5a37810e31dac50cf47558726",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "aaa6f755-e81a-5b1e-a2ea-cfb53f1221c3",
   "first_seen_at": "2026-12-24T23:02:48.319Z",
-  "last_seen_at": "2026-12-24T23:02:48.319Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-25T03:12:17.289Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T03:12:17.289Z",
   "created_at": "2026-12-24T23:02:48.319Z",
-  "updated_at": "2026-12-24T23:02:48.319Z"
+  "updated_at": "2026-12-25T03:12:17.289Z"
 }

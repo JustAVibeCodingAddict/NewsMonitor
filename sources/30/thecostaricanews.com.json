@@ -1,0 +1,24 @@
+{
+  "id": "0e3ab922-e32a-4752-a680-09c9d7c895ec",
+  "name": "The Costa Rica News",
+  "domain": "thecostaricanews.com",
+  "base_url": "https://thecostaricanews.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "af0d8ec4-5c41-522e-87d8-417f105e0a3a"
+  },
+  "created_at": "2026-12-25T03:12:16.802Z",
+  "updated_at": "2026-12-25T03:12:16.802Z"
+}

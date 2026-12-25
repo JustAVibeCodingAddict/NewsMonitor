@@ -1,7 +1,7 @@
 {
   "id": "c51999c7-3560-40b3-8d51-2f6f30f9e3ad",
-  "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-  "title_normalized": "christmas eve spacewalk disrupted by finicky connector on international space station",
+  "title": "Spacewalk disrupted by 'finicky' connector on International Space Station",
+  "title_normalized": "spacewalk disrupted by finicky connector on international space station",
   "canonical_url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
   "original_url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
   "url_hash": "94646b45f2aca9009755c3ac2f03f199f275c1522d6409b19251906843d3ac8f",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "4e4741c95d5c922d379ebdd1d21e9dac1e361398870a1ddfd63e9c40a0e77c73",
+  "content_hash": "208600ebd28292665a7d2205f6c885aa29f3afefdd3f4785608bb675f61aa219",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "aaa6f755-e81a-5b1e-a2ea-cfb53f1221c3",
   "first_seen_at": "2026-12-24T23:02:48.568Z",
-  "last_seen_at": "2026-12-24T23:02:48.568Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-25T03:12:17.472Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T03:12:17.472Z",
   "created_at": "2026-12-24T23:02:48.568Z",
-  "updated_at": "2026-12-24T23:02:48.568Z"
+  "updated_at": "2026-12-25T03:12:17.472Z"
 }

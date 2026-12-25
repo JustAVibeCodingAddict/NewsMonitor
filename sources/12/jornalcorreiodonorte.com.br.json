@@ -1,0 +1,24 @@
+{
+  "id": "b1c42e8b-f2e1-4591-aca0-d3cc99fa8e66",
+  "name": "Jornal Correio do Norte",
+  "domain": "jornalcorreiodonorte.com.br",
+  "base_url": "https://jornalcorreiodonorte.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-pt",
+    "run_id": "af0d8ec4-5c41-522e-87d8-417f105e0a3a"
+  },
+  "created_at": "2026-12-25T03:12:16.757Z",
+  "updated_at": "2026-12-25T03:12:16.757Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "a551995d-f156-40ca-b4bf-6361e72668ba",
+  "name": "UNICEF Data",
+  "domain": "data.unicef.org",
+  "base_url": "https://data.unicef.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "dir-en",
+    "run_id": "af0d8ec4-5c41-522e-87d8-417f105e0a3a"
+  },
+  "created_at": "2026-12-25T03:12:16.856Z",
+  "updated_at": "2026-12-25T03:12:16.856Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "5764e0bb-c2ac-4d8f-8bb6-2b06b51aafc1",
+  "name": "California Department of Transportation | Caltrans (.gov)",
+  "domain": "dot.ca.gov",
+  "base_url": "https://dot.ca.gov/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "des-en",
+    "run_id": "af0d8ec4-5c41-522e-87d8-417f105e0a3a"
+  },
+  "created_at": "2026-12-25T03:12:16.833Z",
+  "updated_at": "2026-12-25T03:12:16.833Z"
+}

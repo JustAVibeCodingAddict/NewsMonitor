@@ -1,0 +1,24 @@
+{
+  "id": "e87cfe8e-9e2e-4263-aa30-c9546cba4f5f",
+  "name": "Portal 24 Horas",
+  "domain": "portal24.com.br",
+  "base_url": "https://portal24.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "des-pt",
+    "run_id": "af0d8ec4-5c41-522e-87d8-417f105e0a3a"
+  },
+  "created_at": "2026-12-25T03:12:16.831Z",
+  "updated_at": "2026-12-25T03:12:16.831Z"
+}
