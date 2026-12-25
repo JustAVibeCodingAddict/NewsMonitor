@@ -1,0 +1,24 @@
+{
+  "id": "57a7d449-555d-4126-ab2a-9649e3d3cf47",
+  "name": "AutoHebdo",
+  "domain": "pt.autohebdo.fr",
+  "base_url": "https://pt.autohebdo.fr/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-pt",
+    "run_id": "da4fe6d8-f747-52e5-9fdd-9393ff5141d8"
+  },
+  "created_at": "2026-12-25T23:02:15.513Z",
+  "updated_at": "2026-12-25T23:02:15.513Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "e27d9e2c-dfbf-417e-82cf-29c081224c1e",
-  "title": "Magnitude 3.2 earthquake strikes San Ramon",
-  "title_normalized": "magnitude 3 2 earthquake strikes san ramon",
+  "title": "Magnitude 3.5 earthquake strikes Contra Costa County",
+  "title_normalized": "magnitude 3 5 earthquake strikes contra costa county",
   "canonical_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT195ekIxQ1N1X1RQNzQ2M3dGMWhQUFZsQUJGZnQtRFpNTHVqaldncEpIblBFTi1fNWp0eEVLTTE0QnZ0X25mbVY1MGJtV3N5MXd3T21pWU0xeDB2cUpSUm5YcTFRX0piRjV6OVZuWkZpUTFhTnBmTEQzSUZQYWl1QVRabF9jZXZMTTZZUGRjVF9oTGJoMjRLV0FzSkJRNlBLNDYwbVNn?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT195ekIxQ1N1X1RQNzQ2M3dGMWhQUFZsQUJGZnQtRFpNTHVqaldncEpIblBFTi1fNWp0eEVLTTE0QnZ0X25mbVY1MGJtV3N5MXd3T21pWU0xeDB2cUpSUm5YcTFRX0piRjV6OVZuWkZpUTFhTnBmTEQzSUZQYWl1QVRabF9jZXZMTTZZUGRjVF9oTGJoMjRLV0FzSkJRNlBLNDYwbVNn?oc=5",
   "url_hash": "202ebad4e0cfa34b2ad8835d8d3d956a50cb5514a65abe7bea0eed56f9be7d24",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "d58f9509cb632467debfb348215d48739664794a0714e77d9251254d2184823f",
+  "content_hash": "a481a2541d2689d6e3c326f338e8c24778a56c79b17dcc7060f4ee439a1b6190",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "105f23b4-ffff-575c-a763-dbda213c3fc8",
   "first_seen_at": "2026-12-25T17:50:22.520Z",
   "last_seen_at": "2026-12-25T17:50:22.520Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T23:02:16.008Z",
   "created_at": "2026-12-25T17:50:22.520Z",
-  "updated_at": "2026-12-25T17:50:22.520Z"
+  "updated_at": "2026-12-25T23:02:16.008Z"
 }

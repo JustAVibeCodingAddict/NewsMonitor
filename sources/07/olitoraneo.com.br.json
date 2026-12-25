@@ -1,0 +1,24 @@
+{
+  "id": "71e51c5c-c1a7-42de-a31a-eee0499298e4",
+  "name": "O Litorâneo",
+  "domain": "olitoraneo.com.br",
+  "base_url": "https://olitoraneo.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "des-pt",
+    "run_id": "da4fe6d8-f747-52e5-9fdd-9393ff5141d8"
+  },
+  "created_at": "2026-12-25T23:02:15.501Z",
+  "updated_at": "2026-12-25T23:02:15.501Z"
+}

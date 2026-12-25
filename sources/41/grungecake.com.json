@@ -1,0 +1,24 @@
+{
+  "id": "0584046c-3eee-430d-92b7-1a6a1c826245",
+  "name": "GRUNGECAKE",
+  "domain": "grungecake.com",
+  "base_url": "https://grungecake.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "da4fe6d8-f747-52e5-9fdd-9393ff5141d8"
+  },
+  "created_at": "2026-12-25T23:02:15.472Z",
+  "updated_at": "2026-12-25T23:02:15.472Z"
+}

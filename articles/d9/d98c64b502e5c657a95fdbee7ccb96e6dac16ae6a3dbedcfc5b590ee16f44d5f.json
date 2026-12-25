@@ -1,7 +1,7 @@
 {
   "id": "207b3709-662f-465d-a875-3b3655dba8cc",
-  "title": "Risk of river flooding increases during, after Christmas Eve storm in NH",
-  "title_normalized": "risk of river flooding increases during after christmas eve storm in nh",
+  "title": "Risk of river flooding stays high after Christmas Eve storm in NH",
+  "title_normalized": "risk of river flooding stays high after christmas eve storm in nh",
   "canonical_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZHczbmdRbFd5OGdQeTR5U00xSmpmWU5KSFpadmtQTEtpTDZ3ZFB2RFp1cE92OV9HcjNPa2JwSFZicjgta2ZzRXVWdXk2MDJ1SjFudXpWOU5BRzQ2aEtRbmcyLWc1S082MmhCdXNfcHhtWTk2UkFDZUlfWGRBdnRmMUlB?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZHczbmdRbFd5OGdQeTR5U00xSmpmWU5KSFpadmtQTEtpTDZ3ZFB2RFp1cE92OV9HcjNPa2JwSFZicjgta2ZzRXVWdXk2MDJ1SjFudXpWOU5BRzQ2aEtRbmcyLWc1S082MmhCdXNfcHhtWTk2UkFDZUlfWGRBdnRmMUlB?oc=5",
   "url_hash": "d98c64b502e5c657a95fdbee7ccb96e6dac16ae6a3dbedcfc5b590ee16f44d5f",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "9b5df3d2c00b9c3b62dd30eb2de8e4c2e393f5a6e5a535566046e17369cc434b",
+  "content_hash": "8c0098d73c4fefcb851e517b990e8ef3354a78690452a7bcaca2546526b24e99",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "e3aa3606-9edc-54e8-a760-54bd9f6c8124",
   "first_seen_at": "2026-12-23T23:04:16.174Z",
   "last_seen_at": "2026-12-25T17:50:22.520Z",
   "seen_count": 3,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T23:02:16.008Z",
   "created_at": "2026-12-23T23:04:16.174Z",
-  "updated_at": "2026-12-25T17:50:22.520Z"
+  "updated_at": "2026-12-25T23:02:16.008Z"
 }

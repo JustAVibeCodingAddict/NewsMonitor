@@ -1,7 +1,7 @@
 {
   "id": "0bbf7297-7c21-49e7-8b73-2a650837e524",
-  "title": "UK records its mildest Christmas Day morning on record",
-  "title_normalized": "uk records its mildest christmas day morning on record",
+  "title": "UK sees one of its mildest Christmas Days on record",
+  "title_normalized": "uk sees one of its mildest christmas days on record",
   "canonical_url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo",
   "original_url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
   "url_hash": "9b0f704a0728dfec3a1f1678f98107443ec7b5d748b7609bae19ee5f84a0774e",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "c63d5df096e5698b0a27660f3dd131cba5b5bd3bb9c83b1c2cf0f2f95f00fe8d",
+  "content_hash": "acba467bd0d5ebb7d4d31279c76217c725cfcf4a0f6c8d63849195eb72dc9e07",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "d53103d7-8e96-5425-8742-20c3963c66b0",
   "first_seen_at": "2026-12-25T10:42:34.460Z",
   "last_seen_at": "2026-12-25T10:42:34.460Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T23:02:16.250Z",
   "created_at": "2026-12-25T10:42:34.460Z",
-  "updated_at": "2026-12-25T10:42:34.460Z"
+  "updated_at": "2026-12-25T23:02:16.250Z"
 }

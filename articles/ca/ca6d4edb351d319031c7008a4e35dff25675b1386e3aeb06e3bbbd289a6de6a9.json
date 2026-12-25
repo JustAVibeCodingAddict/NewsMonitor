@@ -1,7 +1,7 @@
 {
   "id": "3cad047c-4db3-4c6b-ad0b-809720d54ac3",
-  "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-  "title_normalized": "us storms leave over 200 000 without power and travel disrupted on christmas day",
+  "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+  "title_normalized": "us storms leave thousands without power and travel disrupted on christmas day",
   "canonical_url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
   "original_url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
   "url_hash": "ca6d4edb351d319031c7008a4e35dff25675b1386e3aeb06e3bbbd289a6de6a9",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "c2973609a7ff3137d5e0be239624daeba8d8c4fa85a3db1202420270c9fcda07",
+  "content_hash": "325659dc8f8c92721e94463481e12d075f8b346841a89c83fe9e124715471e2f",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "105f23b4-ffff-575c-a763-dbda213c3fc8",
   "first_seen_at": "2026-12-25T17:50:22.809Z",
   "last_seen_at": "2026-12-25T17:50:22.809Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T23:02:16.250Z",
   "created_at": "2026-12-25T17:50:22.809Z",
-  "updated_at": "2026-12-25T17:50:22.809Z"
+  "updated_at": "2026-12-25T23:02:16.250Z"
 }

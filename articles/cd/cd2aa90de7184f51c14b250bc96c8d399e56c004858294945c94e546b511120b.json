@@ -1,7 +1,7 @@
 {
   "id": "4286fcf3-4088-4434-b0b0-63f03c3186b3",
-  "title": "Yemen's Ras Isa port hit in air attack, Houthis say two killed in Saudi strike",
-  "title_normalized": "yemen s ras isa port hit in air attack houthis say two killed in saudi strike",
+  "title": "Houthis say Saudi attack on Yemen's Ras Isa port killed two, vessel struck off Saudi Arabia",
+  "title_normalized": "houthis say saudi attack on yemen s ras isa port killed two vessel struck off saudi arabia",
   "canonical_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CRkVFQ051MWVhMFZqalJsVjVIQTc1ZFFYRjh4dnJrbjJlLWlJWE9NS2FjWVhoajdDdXpOSVJqelZiVDltSXpaZU5Qbml1VEh5dnpYS2lvSU5rbzRz?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CRkVFQ051MWVhMFZqalJsVjVIQTc1ZFFYRjh4dnJrbjJlLWlJWE9NS2FjWVhoajdDdXpOSVJqelZiVDltSXpaZU5Qbml1VEh5dnpYS2lvSU5rbzRz?oc=5",
   "url_hash": "cd2aa90de7184f51c14b250bc96c8d399e56c004858294945c94e546b511120b",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "38c7c72ba50247a82c160325995baf1467f1529a2793d522df1b5d0dfa75ef07",
+  "content_hash": "20614a46269a087e133d365e9d48b6ab14ce8c58e386b2469223ca5d96a01894",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "105f23b4-ffff-575c-a763-dbda213c3fc8",
   "first_seen_at": "2026-12-25T17:50:22.163Z",
   "last_seen_at": "2026-12-25T17:50:22.163Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T23:02:15.761Z",
   "created_at": "2026-12-25T17:50:22.163Z",
-  "updated_at": "2026-12-25T17:50:22.163Z"
+  "updated_at": "2026-12-25T23:02:15.761Z"
 }

@@ -1,0 +1,24 @@
+{
+  "id": "600b75a0-ed3a-4a12-87e5-7847e2716710",
+  "name": "Cruise Addicts",
+  "domain": "cruiseaddicts.com",
+  "base_url": "https://cruiseaddicts.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "da4fe6d8-f747-52e5-9fdd-9393ff5141d8"
+  },
+  "created_at": "2026-12-25T23:02:15.459Z",
+  "updated_at": "2026-12-25T23:02:15.459Z"
+}

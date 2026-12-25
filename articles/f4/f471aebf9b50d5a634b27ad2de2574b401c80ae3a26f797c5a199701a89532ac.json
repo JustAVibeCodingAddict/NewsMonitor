@@ -1,7 +1,7 @@
 {
   "id": "1f3320d4-93f2-41ea-b6f7-2d03bd17f259",
-  "title": "Sudan's military says RSF crossed border from Ethiopia and fighting continues",
-  "title_normalized": "sudan s military says rsf crossed border from ethiopia and fighting continues",
+  "title": "Sudan's military and rival RSF battle near Ethiopian border",
+  "title_normalized": "sudan s military and rival rsf battle near ethiopian border",
   "canonical_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
   "url_hash": "f471aebf9b50d5a634b27ad2de2574b401c80ae3a26f797c5a199701a89532ac",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "e787d4626866db9dddb758d740fe030ab6127eadcc605727304e01051d6d4ddf",
+  "content_hash": "149dfbad7a5c6187545e5735a21559286387c433e71a9682bc29b287e8fc433c",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "d53103d7-8e96-5425-8742-20c3963c66b0",
   "first_seen_at": "2026-12-25T10:42:33.674Z",
   "last_seen_at": "2026-12-25T10:42:33.674Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T23:02:15.761Z",
   "created_at": "2026-12-25T10:42:33.674Z",
-  "updated_at": "2026-12-25T10:42:33.674Z"
+  "updated_at": "2026-12-25T23:02:15.761Z"
 }

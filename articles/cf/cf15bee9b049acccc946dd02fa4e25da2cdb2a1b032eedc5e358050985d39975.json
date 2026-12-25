@@ -1,7 +1,7 @@
 {
   "id": "e82e6fa3-75aa-437b-a898-deef46d6fa6e",
-  "title": "Defesa Civil emite alertas de alto risco para temporais em Rosário do Sul e Santa Maria",
-  "title_normalized": "defesa civil emite alertas de alto risco para temporais em rosario do sul e santa maria",
+  "title": "Defesa Civil emite alerta \"cell broadcast\" para tempestade em Santana da Boa Vista; Santa Maria e Rosário do Sul têm risco alto de temporais",
+  "title_normalized": "defesa civil emite alerta cell broadcast para tempestade em santana da boa vista santa maria e rosario do sul tem risco alto de temporais",
   "canonical_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPYkNPQUpxcU9CT3MwdmlpX0VVX2IzMDJEX1JadklybndpN3JscnBuTTY4TTRld2V3c1NfWXVSbk52bWFBM243eThITjVJczAwOGRzX0tITXlBdG1BMzczb1VqR0ZpRkNEV1AxUzZsWDJLN0RMbzVuYjVTLVlqTjdha193U3NfOEZvX2xOVE9BREw4LVpFck5JNFBvSGxBZlk1eTJ2Ml9yZktzSkhoWi16YzM0SW5VRTVzMHFDVFc0TGJneHBkV2dydnZxbzVlbFhhTW8tb0pkY0M0dThHX2I5dVpHSUtTRjJkVnJoLXZNa18xSjdBN1o5STY5RHVObG1YSHZFek5n?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPYkNPQUpxcU9CT3MwdmlpX0VVX2IzMDJEX1JadklybndpN3JscnBuTTY4TTRld2V3c1NfWXVSbk52bWFBM243eThITjVJczAwOGRzX0tITXlBdG1BMzczb1VqR0ZpRkNEV1AxUzZsWDJLN0RMbzVuYjVTLVlqTjdha193U3NfOEZvX2xOVE9BREw4LVpFck5JNFBvSGxBZlk1eTJ2Ml9yZktzSkhoWi16YzM0SW5VRTVzMHFDVFc0TGJneHBkV2dydnZxbzVlbFhhTW8tb0pkY0M0dThHX2I5dVpHSUtTRjJkVnJoLXZNa18xSjdBN1o5STY5RHVObG1YSHZFek5n?oc=5",
   "url_hash": "cf15bee9b049acccc946dd02fa4e25da2cdb2a1b032eedc5e358050985d39975",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "87cac01112dfafd2a8d9815c7ef41316608fbad22a52320d900f47cf078afd02",
+  "content_hash": "589d4af947844546d6c54463eb50ecfe6d3b115c192c4ab27a87ea3c2a547892",
   "first_collector": "googleNews",
   "first_query_key": "des-pt",
   "first_run_id": "105f23b4-ffff-575c-a763-dbda213c3fc8",
   "first_seen_at": "2026-12-25T17:50:22.469Z",
   "last_seen_at": "2026-12-25T17:50:22.469Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T23:02:16.008Z",
   "created_at": "2026-12-25T17:50:22.469Z",
-  "updated_at": "2026-12-25T17:50:22.469Z"
+  "updated_at": "2026-12-25T23:02:16.008Z"
 }

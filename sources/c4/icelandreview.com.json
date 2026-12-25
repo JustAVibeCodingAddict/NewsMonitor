@@ -1,0 +1,24 @@
+{
+  "id": "7d8c911f-9ec2-46b9-a370-f58e4f5dc08a",
+  "name": "Iceland Review",
+  "domain": "icelandreview.com",
+  "base_url": "https://icelandreview.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-en",
+    "run_id": "da4fe6d8-f747-52e5-9fdd-9393ff5141d8"
+  },
+  "created_at": "2026-12-25T23:02:15.494Z",
+  "updated_at": "2026-12-25T23:02:15.494Z"
+}

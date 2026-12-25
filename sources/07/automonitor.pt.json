@@ -1,0 +1,24 @@
+{
+  "id": "0ce325df-1ece-4e52-a69e-78ea49d30f49",
+  "name": "automonitor",
+  "domain": "automonitor.pt",
+  "base_url": "https://automonitor.pt/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-pt",
+    "run_id": "da4fe6d8-f747-52e5-9fdd-9393ff5141d8"
+  },
+  "created_at": "2026-12-25T23:02:15.514Z",
+  "updated_at": "2026-12-25T23:02:15.514Z"
+}

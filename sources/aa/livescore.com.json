@@ -1,0 +1,24 @@
+{
+  "id": "18ce4584-0f7b-4e67-99e4-ffa9a3fc8ff6",
+  "name": "LiveScore",
+  "domain": "livescore.com",
+  "base_url": "https://livescore.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-en",
+    "run_id": "da4fe6d8-f747-52e5-9fdd-9393ff5141d8"
+  },
+  "created_at": "2026-12-25T23:02:15.531Z",
+  "updated_at": "2026-12-25T23:02:15.531Z"
+}

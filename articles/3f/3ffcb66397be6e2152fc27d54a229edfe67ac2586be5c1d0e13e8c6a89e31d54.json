@@ -1,7 +1,7 @@
 {
   "id": "394559c5-bd8f-4ce0-8074-330781b91880",
-  "title": "UPDATE: Flood warning still in effect for much of Northern NH through Christmas Day",
-  "title_normalized": "update flood warning still in effect for much of northern nh through christmas day",
+  "title": "UPDATE: Rivers across NH remain high, with flood watch in effect through Christmas",
+  "title_normalized": "update rivers across nh remain high with flood watch in effect through christmas",
   "canonical_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbC1RS3Z3R3BXd1ZZaTg3Um9wSktVMi1jZHF2RktDTnJGeV9acWloLTN5YmdlclRTX01hUVpNNGdVUnRCNk96SDBCSDY3U2hLWjRVZkVWTG5BTHp4S2FHaVhnNk1jQmQteEhTYVV5WW5iV1lTQmR5d1dicVZ3RWZOVVhTTTdESFNjLVpTRGd4d2dGSE5LNThyTHNLbnZXS2ZrcjRjVXgwekhLV0FnaDZsS3pHa1Q0MUVRUlBpMkZMNlBubG9PVTdLWmRR?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbC1RS3Z3R3BXd1ZZaTg3Um9wSktVMi1jZHF2RktDTnJGeV9acWloLTN5YmdlclRTX01hUVpNNGdVUnRCNk96SDBCSDY3U2hLWjRVZkVWTG5BTHp4S2FHaVhnNk1jQmQteEhTYVV5WW5iV1lTQmR5d1dicVZ3RWZOVVhTTTdESFNjLVpTRGd4d2dGSE5LNThyTHNLbnZXS2ZrcjRjVXgwekhLV0FnaDZsS3pHa1Q0MUVRUlBpMkZMNlBubG9PVTdLWmRR?oc=5",
   "url_hash": "3ffcb66397be6e2152fc27d54a229edfe67ac2586be5c1d0e13e8c6a89e31d54",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "d913687803876cd7af52c943de10a7166ec6e26a054b48bfac37dd928fe6a3db",
+  "content_hash": "37e06978013fbdbfec2123eeec6c7ac1d51f0a3f7481c2d9cf3177ba66394785",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "105f23b4-ffff-575c-a763-dbda213c3fc8",
   "first_seen_at": "2026-12-25T17:50:22.520Z",
   "last_seen_at": "2026-12-25T17:50:22.520Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-25T23:02:16.008Z",
   "created_at": "2026-12-25T17:50:22.520Z",
-  "updated_at": "2026-12-25T17:50:22.520Z"
+  "updated_at": "2026-12-25T23:02:16.008Z"
 }
