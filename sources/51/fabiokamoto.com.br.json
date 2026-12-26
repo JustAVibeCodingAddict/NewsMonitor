@@ -1,0 +1,24 @@
+{
+  "id": "690cd2eb-cdd0-47ff-bbbc-ee7c7f158055",
+  "name": "Blog do Fabio Kamoto",
+  "domain": "fabiokamoto.com.br",
+  "base_url": "https://fabiokamoto.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-pt",
+    "run_id": "aaeeca75-4cac-56ac-97a8-7c61effa1b3d"
+  },
+  "created_at": "2026-12-26T03:06:33.423Z",
+  "updated_at": "2026-12-26T03:06:33.423Z"
+}

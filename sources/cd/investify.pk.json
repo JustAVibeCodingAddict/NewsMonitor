@@ -1,0 +1,24 @@
+{
+  "id": "5e2dd99e-8b7e-4b19-829e-3c30c7506162",
+  "name": "Investify",
+  "domain": "investify.pk",
+  "base_url": "https://investify.pk/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-en",
+    "run_id": "aaeeca75-4cac-56ac-97a8-7c61effa1b3d"
+  },
+  "created_at": "2026-12-26T03:06:33.363Z",
+  "updated_at": "2026-12-26T03:06:33.363Z"
+}

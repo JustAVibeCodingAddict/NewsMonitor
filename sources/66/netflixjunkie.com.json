@@ -1,0 +1,24 @@
+{
+  "id": "c7e451af-5b5f-4054-ba0c-acc5bde27b0b",
+  "name": "Netflix Junkie",
+  "domain": "netflixjunkie.com",
+  "base_url": "https://netflixjunkie.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-en",
+    "run_id": "aaeeca75-4cac-56ac-97a8-7c61effa1b3d"
+  },
+  "created_at": "2026-12-26T03:06:33.457Z",
+  "updated_at": "2026-12-26T03:06:33.457Z"
+}

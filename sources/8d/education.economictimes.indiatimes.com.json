@@ -1,0 +1,24 @@
+{
+  "id": "d135357c-472f-4b4b-8730-b2f7b6eceb9d",
+  "name": "ET Education",
+  "domain": "education.economictimes.indiatimes.com",
+  "base_url": "https://education.economictimes.indiatimes.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "aaeeca75-4cac-56ac-97a8-7c61effa1b3d"
+  },
+  "created_at": "2026-12-26T03:06:33.418Z",
+  "updated_at": "2026-12-26T03:06:33.418Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "0f04ed4a-5db7-46f3-9305-7d293a7f0f14",
-  "title": "A Russian military aircraft is suspected ‌of violating Finnish airspace, according to the country's defence ministry.",
-  "title_normalized": "a russian military aircraft is suspected ‌of violating finnish airspace according to the country s defence ministry",
+  "title": "Russian military aircraft suspected ‌of violating Finnish airspace",
+  "title_normalized": "russian military aircraft suspected ‌of violating finnish airspace",
   "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZXo4LXlaeTJmQk5sOE9zSmNyWUxTSFZCRWVudUQxVHV1SXpoc0sxYXQ0YldGN0xUSGltLWNfTXBHZUgwRWJkbE00U2FhbW0tMEZQcHZMcFZkTXBMcFZrQ0lXeHFLRV9CRFMwOEtrcFBOb05pZjBRV2xDci1GTXE1OThucXNkTDJqM3hwSHdEYkNpcjFsdDdBU2wwZUdhaHR5VVY0?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZXo4LXlaeTJmQk5sOE9zSmNyWUxTSFZCRWVudUQxVHV1SXpoc0sxYXQ0YldGN0xUSGltLWNfTXBHZUgwRWJkbE00U2FhbW0tMEZQcHZMcFZkTXBMcFZrQ0lXeHFLRV9CRFMwOEtrcFBOb05pZjBRV2xDci1GTXE1OThucXNkTDJqM3hwSHdEYkNpcjFsdDdBU2wwZUdhaHR5VVY0?oc=5",
   "url_hash": "0242c25b928ffdf14fb561b41636841331749b2de1ecf3788bf1a7c6fa4149eb",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "327b9bd8f8f3e2cd396ee2570f5e4dc4996b750ab29c0368659a22c152562384",
+  "content_hash": "7039c6503feb25434324f875baa4b345c7ffb58848a16852580d01fed4382b8d",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "da4fe6d8-f747-52e5-9fdd-9393ff5141d8",
   "first_seen_at": "2026-12-25T23:02:15.761Z",
-  "last_seen_at": "2026-12-25T23:02:15.761Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-26T03:06:33.686Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T03:06:33.686Z",
   "created_at": "2026-12-25T23:02:15.761Z",
-  "updated_at": "2026-12-25T23:02:15.761Z"
+  "updated_at": "2026-12-26T03:06:33.686Z"
 }

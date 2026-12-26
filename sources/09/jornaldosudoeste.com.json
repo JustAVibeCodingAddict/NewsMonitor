@@ -1,0 +1,24 @@
+{
+  "id": "cbe58a97-2954-4180-9af8-4e87a54acead",
+  "name": "www.jornaldosudoeste.com",
+  "domain": "jornaldosudoeste.com",
+  "base_url": "https://jornaldosudoeste.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-pt",
+    "run_id": "aaeeca75-4cac-56ac-97a8-7c61effa1b3d"
+  },
+  "created_at": "2026-12-26T03:06:33.451Z",
+  "updated_at": "2026-12-26T03:06:33.451Z"
+}

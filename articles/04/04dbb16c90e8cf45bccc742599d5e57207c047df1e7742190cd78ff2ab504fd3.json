@@ -1,7 +1,7 @@
 {
   "id": "b06a845e-977c-41f7-9180-713cc068219b",
-  "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-  "title_normalized": "christmas truce between russia and ukraine ends with no reports of major strikes",
+  "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+  "title_normalized": "russia launches missile attack on kyiv after christmas ceasefire expires",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
   "original_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
   "url_hash": "04dbb16c90e8cf45bccc742599d5e57207c047df1e7742190cd78ff2ab504fd3",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "dabe5b1aa3ef8c499487bb14109206d485a27af73b63cb8bb90f43e7a12b0cf5",
+  "content_hash": "c74b143f7791d98dbbbce172b59f856a9e5095d457f0625959d064a6218a9cff",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "da4fe6d8-f747-52e5-9fdd-9393ff5141d8",
   "first_seen_at": "2026-12-25T23:02:16.250Z",
-  "last_seen_at": "2026-12-25T23:02:16.250Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-26T03:06:34.187Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T03:06:34.187Z",
   "created_at": "2026-12-25T23:02:16.250Z",
-  "updated_at": "2026-12-25T23:02:16.250Z"
+  "updated_at": "2026-12-26T03:06:34.187Z"
 }

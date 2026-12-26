@@ -1,7 +1,7 @@
 {
   "id": "c4095967-0f43-4002-a0b5-2033e0b876d4",
-  "title": "Temperatures drop as flood warning remains in effect",
-  "title_normalized": "temperatures drop as flood warning remains in effect",
+  "title": "Temperatures drop ahead of brighter weekend, Monday storm",
+  "title_normalized": "temperatures drop ahead of brighter weekend monday storm",
   "canonical_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR3ozRVJCTW9XQ0p1OURFM0JndzJIU0dSX2lnS2xJeEV5R21ETUZQVjd5bzJ6d082Zk91d2JpQUdkY3I2VXZLWHZ2VXFGb3gyOHRISzhETzdKc0ZHcVRzR2lzNnNNaTAzSllHWVdZR3FKTTBubnpQQms4TGs1bDlHZU9nTFF4YWQ1NkRUTW9aQWo0M0xCcmR3?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR3ozRVJCTW9XQ0p1OURFM0JndzJIU0dSX2lnS2xJeEV5R21ETUZQVjd5bzJ6d082Zk91d2JpQUdkY3I2VXZLWHZ2VXFGb3gyOHRISzhETzdKc0ZHcVRzR2lzNnNNaTAzSllHWVdZR3FKTTBubnpQQms4TGs1bDlHZU9nTFF4YWQ1NkRUTW9aQWo0M0xCcmR3?oc=5",
   "url_hash": "be64dd7273f091c9aa9fba480718779c8db1b57fd90ef8421bc8a3036ed0acd8",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "9a7dd382e49917c5d06aea3c85cc69a73a50c69499c7b06a8f4c0e73c2c71d98",
+  "content_hash": "f5f24b19606aa5574957bbbf21bc80dfc463352558349edd9e01ceee70382c8e",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "d53103d7-8e96-5425-8742-20c3963c66b0",
   "first_seen_at": "2026-12-25T10:42:34.087Z",
-  "last_seen_at": "2026-12-25T10:42:34.087Z",
-  "seen_count": 1,
-  "revision_count": 2,
-  "content_changed_at": "2026-12-25T23:02:16.008Z",
+  "last_seen_at": "2026-12-26T03:06:33.982Z",
+  "seen_count": 2,
+  "revision_count": 3,
+  "content_changed_at": "2026-12-26T03:06:33.982Z",
   "created_at": "2026-12-25T10:42:34.087Z",
-  "updated_at": "2026-12-25T23:02:16.008Z"
+  "updated_at": "2026-12-26T03:06:33.982Z"
 }

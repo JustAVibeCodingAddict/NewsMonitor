@@ -1,7 +1,7 @@
 {
   "id": "13df516b-687a-4b40-8e04-229c36a24337",
-  "title": "Winter storm pulls away from Mass., but flooding, power outages still plague New England",
-  "title_normalized": "winter storm pulls away from mass but flooding power outages still plague new england",
+  "title": "Flooding leads to evacuations and emergency shelters across New England",
+  "title_normalized": "flooding leads to evacuations and emergency shelters across new england",
   "canonical_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOGFrd0tNSEFsakQyRXQwWEhNNnV1MFo3dEtfWU9BdHRhbm5jTlpzcHV2UUYtajdhUDVoUkpORnlUeUg5Tk5xcE9CM2pMSDBsWkJSQ3pWanVINXRLZGxRZ0JjMkdiY0lieHpEZV9teEt5bkl4eExfSWxrWDZONGNMRjJwb25VSUljbzZFNkJn?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOGFrd0tNSEFsakQyRXQwWEhNNnV1MFo3dEtfWU9BdHRhbm5jTlpzcHV2UUYtajdhUDVoUkpORnlUeUg5Tk5xcE9CM2pMSDBsWkJSQ3pWanVINXRLZGxRZ0JjMkdiY0lieHpEZV9teEt5bkl4eExfSWxrWDZONGNMRjJwb25VSUljbzZFNkJn?oc=5",
   "url_hash": "df701a0d21d29d0d4cddc2cb8de309f76110783beb4135ae102bc4d76515dc42",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "21bd565f3dbbf1a1e7cf6c9d7d0bbd37e98c1dc2e2232caa9f9399c5393ed131",
+  "content_hash": "6c2fa79776d2c9a0900dc15fcc22b8b629c8b2b6d2172cc672107619e5104017",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "105f23b4-ffff-575c-a763-dbda213c3fc8",
   "first_seen_at": "2026-12-25T17:50:22.520Z",
-  "last_seen_at": "2026-12-25T17:50:22.520Z",
-  "seen_count": 1,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-25T23:02:16.008Z",
+  "last_seen_at": "2026-12-26T03:06:33.982Z",
+  "seen_count": 2,
+  "revision_count": 2,
+  "content_changed_at": "2026-12-26T03:06:33.982Z",
   "created_at": "2026-12-25T17:50:22.520Z",
-  "updated_at": "2026-12-25T23:02:16.008Z"
+  "updated_at": "2026-12-26T03:06:33.982Z"
 }

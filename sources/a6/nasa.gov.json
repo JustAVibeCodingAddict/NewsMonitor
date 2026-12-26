@@ -11,8 +11,8 @@
   "language": "en",
   "is_primary_source": true,
   "enabled": true,
-  "consecutive_failures": 7,
-  "last_checked_at": "2026-12-25T22:59:45.094Z",
+  "consecutive_failures": 8,
+  "last_checked_at": "2026-12-26T03:05:19.649Z",
   "last_successful_fetch_at": "2026-12-24T03:21:04.680Z",
   "metadata": {
     "seed": true,
@@ -20,5 +20,5 @@
     "excerpt_allowed": false
   },
   "created_at": "2026-12-01T04:48:02.867Z",
-  "updated_at": "2026-12-25T23:02:16.353Z"
+  "updated_at": "2026-12-26T03:06:34.403Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "6e3589a8-3fac-4b4d-a06e-4af61cff4c60",
-  "title": "Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends",
-  "title_normalized": "russia launches ballistic missiles at kyiv shortly after christmas ceasefire ends",
+  "title": "Russian missiles strike residential building, critical infrastructure in Kyiv shortly after Christmas ceasefire ends",
+  "title_normalized": "russian missiles strike residential building critical infrastructure in kyiv shortly after christmas ceasefire ends",
   "canonical_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYS1HZDFMR3dnM3NYMU91bFBJWkR4V014U2cya1JKb0hXdFdRTzlLZ00tcjFuUDZaTnAzMzJmYWoyOGJnRHFSeW9VV1p2WWNPSFA1Y0wtSXRHQ1BjWWZSNjByMjhxSEtmWFlURXlWeVA0WENkX1czMTRKLW05YjVZZ04xUzk1TC02Y3NKRDVwRU0zTzYteDdTZlFXUEliV2hUamNUdU9YOFNrV01zNnc?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYS1HZDFMR3dnM3NYMU91bFBJWkR4V014U2cya1JKb0hXdFdRTzlLZ00tcjFuUDZaTnAzMzJmYWoyOGJnRHFSeW9VV1p2WWNPSFA1Y0wtSXRHQ1BjWWZSNjByMjhxSEtmWFlURXlWeVA0WENkX1czMTRKLW05YjVZZ04xUzk1TC02Y3NKRDVwRU0zTzYteDdTZlFXUEliV2hUamNUdU9YOFNrV01zNnc?oc=5",
   "url_hash": "d7fed929797f80dd768d0d2b7907d650dd426e3d35b2fe9086fe9037e95d57d1",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "1e4645f6f60541f9df046887745380e79f776dcee4bde4ee401fc9fb38a9b49e",
+  "content_hash": "df3a6a5fc56f69e2ef923ec76280933d42a50a80c44041467782bec2fb181e60",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "da4fe6d8-f747-52e5-9fdd-9393ff5141d8",
   "first_seen_at": "2026-12-25T23:02:15.761Z",
-  "last_seen_at": "2026-12-25T23:02:15.761Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-26T03:06:33.686Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T03:06:33.686Z",
   "created_at": "2026-12-25T23:02:15.761Z",
-  "updated_at": "2026-12-25T23:02:15.761Z"
+  "updated_at": "2026-12-26T03:06:33.686Z"
 }
