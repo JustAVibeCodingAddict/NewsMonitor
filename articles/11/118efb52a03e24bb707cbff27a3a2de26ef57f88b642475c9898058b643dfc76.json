@@ -1,7 +1,7 @@
 {
   "id": "4e2dde6c-96fe-4da5-a0cf-13a233a7a019",
-  "title": "Navio de guerra dos EUA é avistado na costa de Cuba em meio a temor de ação militar",
-  "title_normalized": "navio de guerra dos eua e avistado na costa de cuba em meio a temor de acao militar",
+  "title": "EUA movimentam aviões-tanque para bases próximas a Cuba; navio de guerra é avistado na costa da ilha",
+  "title_normalized": "eua movimentam avioes tanque para bases proximas a cuba navio de guerra e avistado na costa da ilha",
   "canonical_url": "https://www1.folha.uol.com.br/mundo/2026/12/navio-de-guerra-dos-eua-e-avistado-na-costa-de-cuba-em-meio-a-temor-de-acao-militar.shtml",
   "original_url": "https://www1.folha.uol.com.br/mundo/2026/12/navio-de-guerra-dos-eua-e-avistado-na-costa-de-cuba-em-meio-a-temor-de-acao-militar.shtml",
   "url_hash": "118efb52a03e24bb707cbff27a3a2de26ef57f88b642475c9898058b643dfc76",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "29bd0046e8ce0c003e6dafa520dd077fa20ba1ecac2e528da2ff23bda808e5c6",
+  "content_hash": "9395fba936cdaf6d44701d35f608a7345855a7600eb48552372e0ed73a50cb4f",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "e75283a2-3515-54d8-b3b3-b95a2935a0bd",
   "first_seen_at": "2026-12-26T16:29:14.472Z",
   "last_seen_at": "2026-12-26T16:29:14.472Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T20:57:39.227Z",
   "created_at": "2026-12-26T16:29:14.472Z",
-  "updated_at": "2026-12-26T16:29:14.472Z"
+  "updated_at": "2026-12-26T20:57:39.227Z"
 }

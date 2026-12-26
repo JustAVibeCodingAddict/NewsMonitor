@@ -1,7 +1,7 @@
 {
   "id": "05a2e304-6937-4d3b-82b7-48062334ba36",
-  "title": "Another strong storm to bring more rain, wind to Mass.",
-  "title_normalized": "another strong storm to bring more rain wind to mass",
+  "title": "Weather alert: Strong storm to bring downpours on Monday",
+  "title_normalized": "weather alert strong storm to bring downpours on monday",
   "canonical_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNzlyUEZSWlYtTUZLSk9ZMmtSU2tLZzRiamV5NVZyUE9vSjNzNXdaeGM5RUNJTGszUWpaWHpxUFFLc0VwY2cyem8wWHlTV2ZEUmo0UDVpcnAzLXMzRFMwTTktVmxTektFWl9hdlZjY3RtZXNBZks4TERvN0cwaHRHcVlkaUlXYkNYZTdtcC0xRnZBV2M3?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNzlyUEZSWlYtTUZLSk9ZMmtSU2tLZzRiamV5NVZyUE9vSjNzNXdaeGM5RUNJTGszUWpaWHpxUFFLc0VwY2cyem8wWHlTV2ZEUmo0UDVpcnAzLXMzRFMwTTktVmxTektFWl9hdlZjY3RtZXNBZks4TERvN0cwaHRHcVlkaUlXYkNYZTdtcC0xRnZBV2M3?oc=5",
   "url_hash": "6e3b2872cc83e1d3be8ac3358cfb6f752561a057da5ba8f8842b1cedd728cbbb",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "cd164f94dbe867d7b886d1594759115773c6923fffc0ead002c19332133a3f44",
+  "content_hash": "be3e6ec927bd45d90985a9e116f02fe2a9dbfa76039c5407f03e1f6ce65ae6e2",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "1c255db7-47c1-51d0-80e1-84a488e3e85f",
   "first_seen_at": "2026-12-26T10:09:36.682Z",
   "last_seen_at": "2026-12-26T10:09:36.682Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T20:57:38.951Z",
   "created_at": "2026-12-26T10:09:36.682Z",
-  "updated_at": "2026-12-26T10:09:36.682Z"
+  "updated_at": "2026-12-26T20:57:38.951Z"
 }

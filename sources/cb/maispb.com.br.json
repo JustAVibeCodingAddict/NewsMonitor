@@ -1,0 +1,24 @@
+{
+  "id": "95717c38-3556-4761-8d07-dff02bfd6ba3",
+  "name": "MaisPB",
+  "domain": "maispb.com.br",
+  "base_url": "https://maispb.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-pt",
+    "run_id": "0a96b46a-4692-5866-a6bd-fc5d4522235e"
+  },
+  "created_at": "2026-12-26T20:57:38.436Z",
+  "updated_at": "2026-12-26T20:57:38.436Z"
+}

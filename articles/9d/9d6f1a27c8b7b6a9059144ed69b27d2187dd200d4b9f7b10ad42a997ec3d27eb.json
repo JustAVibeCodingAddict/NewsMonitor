@@ -1,7 +1,7 @@
 {
   "id": "4bfb19ed-b0e5-4fbb-9f51-399a34669a07",
-  "title": "Lake County under a flood advisory until Saturday midday caused by excessive downpours",
-  "title_normalized": "lake county under a flood advisory until saturday midday caused by excessive downpours",
+  "title": "UPDATE: Flood advisory previously issued for Lake County will expire at 11 a.m.",
+  "title_normalized": "update flood advisory previously issued for lake county will expire at 11 a m",
   "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50RmFaeWhudHRSNElzdDZyQk5wOEF3RE5HLXpGemRrYmtZZXQ3SjVLN1NUaHN2X2ZTQVVQNEVGMWltMXdLUElJVUdjeDhvSkwtNXVFM0dTSDl3d0h4RTRKcDRVbUZfQkV4aU1PSW9iMA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50RmFaeWhudHRSNElzdDZyQk5wOEF3RE5HLXpGemRrYmtZZXQ3SjVLN1NUaHN2X2ZTQVVQNEVGMWltMXdLUElJVUdjeDhvSkwtNXVFM0dTSDl3d0h4RTRKcDRVbUZfQkV4aU1PSW9iMA?oc=5",
   "url_hash": "9d6f1a27c8b7b6a9059144ed69b27d2187dd200d4b9f7b10ad42a997ec3d27eb",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "003a1d81c7783084fd9ccc6c8f4cc4551739e448dad82a7d175e16e90a0185fe",
+  "content_hash": "85c33d3d1c32f5c7ac66d5ac5510ec374b334c458196c2f072223a0b0012cb28",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "e75283a2-3515-54d8-b3b3-b95a2935a0bd",
   "first_seen_at": "2026-12-26T16:29:14.266Z",
   "last_seen_at": "2026-12-26T16:29:14.266Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T20:57:38.951Z",
   "created_at": "2026-12-26T16:29:14.266Z",
-  "updated_at": "2026-12-26T16:29:14.266Z"
+  "updated_at": "2026-12-26T20:57:38.951Z"
 }

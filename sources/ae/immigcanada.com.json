@@ -1,0 +1,24 @@
+{
+  "id": "23974fc0-5cf6-46c8-900b-3dd32fa7757d",
+  "name": "ImmigCanada Immigration Consulting Services",
+  "domain": "immigcanada.com",
+  "base_url": "https://immigcanada.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "dir-en",
+    "run_id": "0a96b46a-4692-5866-a6bd-fc5d4522235e"
+  },
+  "created_at": "2026-12-26T20:57:38.492Z",
+  "updated_at": "2026-12-26T20:57:38.492Z"
+}

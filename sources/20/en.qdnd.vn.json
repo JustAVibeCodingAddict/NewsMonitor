@@ -1,0 +1,24 @@
+{
+  "id": "9ace7b2e-4eb5-4fbd-bc8b-7e65e32050cd",
+  "name": "en.qdnd.vn",
+  "domain": "en.qdnd.vn",
+  "base_url": "https://en.qdnd.vn/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-en",
+    "run_id": "0a96b46a-4692-5866-a6bd-fc5d4522235e"
+  },
+  "created_at": "2026-12-26T20:57:38.367Z",
+  "updated_at": "2026-12-26T20:57:38.367Z"
+}

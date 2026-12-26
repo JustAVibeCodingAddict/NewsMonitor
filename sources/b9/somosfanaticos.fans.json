@@ -1,0 +1,24 @@
+{
+  "id": "213486c6-c80b-4156-b990-067f36d669b8",
+  "name": "Somos Fanáticos",
+  "domain": "somosfanaticos.fans",
+  "base_url": "https://somosfanaticos.fans/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-pt",
+    "run_id": "0a96b46a-4692-5866-a6bd-fc5d4522235e"
+  },
+  "created_at": "2026-12-26T20:57:38.446Z",
+  "updated_at": "2026-12-26T20:57:38.446Z"
+}

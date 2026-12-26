@@ -1,0 +1,24 @@
+{
+  "id": "2123425e-b13e-42c8-ba32-67ecd7e6fa24",
+  "name": "Desportivo Transmontano",
+  "domain": "desportivotransmontano.sapo.pt",
+  "base_url": "https://desportivotransmontano.sapo.pt/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-pt",
+    "run_id": "0a96b46a-4692-5866-a6bd-fc5d4522235e"
+  },
+  "created_at": "2026-12-26T20:57:38.473Z",
+  "updated_at": "2026-12-26T20:57:38.473Z"
+}

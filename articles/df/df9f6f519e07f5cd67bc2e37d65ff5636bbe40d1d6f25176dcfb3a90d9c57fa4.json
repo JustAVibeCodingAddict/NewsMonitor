@@ -1,7 +1,7 @@
 {
   "id": "9b6aa15f-c097-4abd-8147-f7b52a8b5a95",
-  "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-  "title_normalized": "us storms leave thousands without power and travel disrupted on christmas day",
+  "title": "US storm continues to disrupt holiday travel",
+  "title_normalized": "us storm continues to disrupt holiday travel",
   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4WUxvdkR5YWswc1k1MlFTcjdzdk83eWwxNG9pRmRKRlNBcUE4Q2pvZ3A2NFhOUlJsckFtc0JoT3pxYzg2bjgybmRSX251Mm5NRk11b1I0NnJsNmM?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4WUxvdkR5YWswc1k1MlFTcjdzdk83eWwxNG9pRmRKRlNBcUE4Q2pvZ3A2NFhOUlJsckFtc0JoT3pxYzg2bjgybmRSX251Mm5NRk11b1I0NnJsNmM?oc=5",
   "url_hash": "df9f6f519e07f5cd67bc2e37d65ff5636bbe40d1d6f25176dcfb3a90d9c57fa4",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "325659dc8f8c92721e94463481e12d075f8b346841a89c83fe9e124715471e2f",
+  "content_hash": "086e3eb7865a6a75cb7d965abb7ae0b266e72f0fbae74a08bb2a000c2b7866a8",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "da4fe6d8-f747-52e5-9fdd-9393ff5141d8",
   "first_seen_at": "2026-12-25T23:02:16.093Z",
   "last_seen_at": "2026-12-26T03:06:33.982Z",
   "seen_count": 2,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-26T03:06:33.982Z",
+  "revision_count": 2,
+  "content_changed_at": "2026-12-26T20:57:38.951Z",
   "created_at": "2026-12-25T23:02:16.093Z",
-  "updated_at": "2026-12-26T03:06:33.982Z"
+  "updated_at": "2026-12-26T20:57:38.951Z"
 }
