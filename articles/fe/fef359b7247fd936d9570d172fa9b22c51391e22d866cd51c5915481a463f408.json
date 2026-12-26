@@ -1,7 +1,7 @@
 {
   "id": "dcfe6232-deb9-4909-9463-5b532907487e",
-  "title": "Flood warning issued for Hertford County until early Saturday morning",
-  "title_normalized": "flood warning issued for hertford county until early saturday morning",
+  "title": "UPDATE: Flood warning issued for Hertford County until further notice",
+  "title_normalized": "update flood warning issued for hertford county until further notice",
   "canonical_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IQ3dSWHAtV1VWeTJxN0ppa3VpRWtFbWZqNTlUMXBackxiYTFhTEdSUGJJZWhuaUV4S0dhZTA1ZWpjdkg3WElWWUlXMW5BRGlTNFZKSXZCa193cWtpNEZGbE1jM05RYjhndk1yc0pjZTQwUGo3YnpDMElGNFNWZw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IQ3dSWHAtV1VWeTJxN0ppa3VpRWtFbWZqNTlUMXBackxiYTFhTEdSUGJJZWhuaUV4S0dhZTA1ZWpjdkg3WElWWUlXMW5BRGlTNFZKSXZCa193cWtpNEZGbE1jM05RYjhndk1yc0pjZTQwUGo3YnpDMElGNFNWZw?oc=5",
   "url_hash": "fef359b7247fd936d9570d172fa9b22c51391e22d866cd51c5915481a463f408",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "c3f7f8566542f18361a2017b0f6fd39413c221df57074a02b50624cdb461eb86",
+  "content_hash": "c016ae4b5da4fbb4934db3b39c58c6f548e8fbc8d7e087646ba5996690ae1ed6",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "aaeeca75-4cac-56ac-97a8-7c61effa1b3d",
   "first_seen_at": "2026-12-26T03:06:33.982Z",
   "last_seen_at": "2026-12-26T03:06:33.982Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T10:09:36.682Z",
   "created_at": "2026-12-26T03:06:33.982Z",
-  "updated_at": "2026-12-26T03:06:33.982Z"
+  "updated_at": "2026-12-26T10:09:36.682Z"
 }

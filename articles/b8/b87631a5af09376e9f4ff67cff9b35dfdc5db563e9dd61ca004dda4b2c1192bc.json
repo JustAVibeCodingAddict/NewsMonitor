@@ -1,7 +1,7 @@
 {
   "id": "75ed6ef2-c393-4f90-af33-b02d74b3cf29",
-  "title": "Montgomery County announces $20 million investment to expand health care access",
-  "title_normalized": "montgomery county announces 20 million investment to expand health care access",
+  "title": "Montgomery Co. announces $20 million investment to expand health care access for uninsured",
+  "title_normalized": "montgomery co announces 20 million investment to expand health care access for uninsured",
   "canonical_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYWdXSVFQVV9EVk8tbW11dm1LT2haNF83eFVZZEdGZkVjd3RyUTZ4X050MkpIejJFdFdXQVdTWHBzNjFuX2V5ejJjMWFyUUZrdXZTQTR2dHJkTTQ2cU5xb3VpYUVzdnB3Zzl3dXY4UGdaOXFyVXNaRi00MG0wamw0d3hxekhtV25ySkM0amZuRk4yLXU1WUo4SEotMWJVTV9kbXBxa2w3NUJLWVFlMC10dTd4Yw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYWdXSVFQVV9EVk8tbW11dm1LT2haNF83eFVZZEdGZkVjd3RyUTZ4X050MkpIejJFdFdXQVdTWHBzNjFuX2V5ejJjMWFyUUZrdXZTQTR2dHJkTTQ2cU5xb3VpYUVzdnB3Zzl3dXY4UGdaOXFyVXNaRi00MG0wamw0d3hxekhtV25ySkM0amZuRk4yLXU1WUo4SEotMWJVTV9kbXBxa2w3NUJLWVFlMC10dTd4Yw?oc=5",
   "url_hash": "b87631a5af09376e9f4ff67cff9b35dfdc5db563e9dd61ca004dda4b2c1192bc",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "137cefbe527f0cb0df9a7764fd02e8fe587e0bd8cd93e55d8fd2e926556e3f4e",
+  "content_hash": "0b12b33cf825d2560d08a46fe18e388e36026c9c205892c6aa7f53b147b19398",
   "first_collector": "googleNews",
   "first_query_key": "sau-en",
   "first_run_id": "da4fe6d8-f747-52e5-9fdd-9393ff5141d8",
   "first_seen_at": "2026-12-25T23:02:15.946Z",
   "last_seen_at": "2026-12-26T03:06:33.899Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T10:09:36.570Z",
   "created_at": "2026-12-25T23:02:15.946Z",
-  "updated_at": "2026-12-26T03:06:33.899Z"
+  "updated_at": "2026-12-26T10:09:36.570Z"
 }

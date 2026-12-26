@@ -1,7 +1,7 @@
 {
   "id": "74575c51-15d7-47d8-baa5-b9491abe00f4",
-  "title": "Incêndio em casa de repouso deixa mortos em SC",
-  "title_normalized": "incendio em casa de repouso deixa mortos em sc",
+  "title": "Sobe para 14 número de vítimas de incêndio em casa de repouso em SC",
+  "title_normalized": "sobe para 14 numero de vitimas de incendio em casa de repouso em sc",
   "canonical_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjNEd2hDSVhRWWljTjdpbFdTVTRaTGtaS2ptRURmZ0ZCV3pGNWMyOHEwVWF4Q01nQXBTT1F6bkJUNDFuNGtnT0QxSVZmcElKTHVFMUtiSXlOTW5KbG9OVTg2M2pfRlUtdHo5MWhkYU1wTHRtRE01ZmhDN3JDaVlEUTBiZWlKSFRCTlZieFlFb1pvUHA4YmtFbFBXRk02c29HV2Q2WlJDNlZZWXk1WEFGZG9MS3Z3ZXQ4?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjNEd2hDSVhRWWljTjdpbFdTVTRaTGtaS2ptRURmZ0ZCV3pGNWMyOHEwVWF4Q01nQXBTT1F6bkJUNDFuNGtnT0QxSVZmcElKTHVFMUtiSXlOTW5KbG9OVTg2M2pfRlUtdHo5MWhkYU1wTHRtRE01ZmhDN3JDaVlEUTBiZWlKSFRCTlZieFlFb1pvUHA4YmtFbFBXRk02c29HV2Q2WlJDNlZZWXk1WEFGZG9MS3Z3ZXQ4?oc=5",
   "url_hash": "4f56206c837431a6997296cdc590ef723ab5387c9b7b6ff25e4c57cdf463ed2b",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "0e0da92f2b6d1f3f83015e4e4d25271d65436883508e1fc4ad675ab2f6e5c0db",
+  "content_hash": "6400f5ad8eac262dc61e056cfb1580e0e8544cb95f0affbd76b3902134161a08",
   "first_collector": "googleNews",
   "first_query_key": "des-pt",
   "first_run_id": "aaeeca75-4cac-56ac-97a8-7c61effa1b3d",
   "first_seen_at": "2026-12-26T03:06:33.982Z",
   "last_seen_at": "2026-12-26T03:06:33.982Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T10:09:36.625Z",
   "created_at": "2026-12-26T03:06:33.982Z",
-  "updated_at": "2026-12-26T03:06:33.982Z"
+  "updated_at": "2026-12-26T10:09:36.625Z"
 }

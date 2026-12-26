@@ -1,0 +1,24 @@
+{
+  "id": "bb34a887-5adf-41cc-a3e5-4262925ff9af",
+  "name": "Vodacom Soccer",
+  "domain": "vodacomsoccer.com",
+  "base_url": "https://vodacomsoccer.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-en",
+    "run_id": "1c255db7-47c1-51d0-80e1-84a488e3e85f"
+  },
+  "created_at": "2026-12-26T10:09:36.105Z",
+  "updated_at": "2026-12-26T10:09:36.105Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "fb172d56-08a8-4f70-a425-ceef18021feb",
-  "title": "Tecnologia: Ataque expõe dados de 860 mil viajantes",
-  "title_normalized": "tecnologia ataque expoe dados de 860 mil viajantes",
+  "title": "Tecnologia: Ataque expõe dados de 860 mil viajantes Invasão ao sistema de declarações alfandegárias da Coreia do Sul expôs informações pessoais; autoridades investigam suspeita de uso de inteligência artificial",
+  "title_normalized": "tecnologia ataque expoe dados de 860 mil viajantes invasao ao sistema de declaracoes alfandegarias da coreia do sul expos informacoes pessoais autoridades investigam suspeita de uso de inteligencia artificial",
   "canonical_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSVR1VGNDOGpiRFpDd2hVT1Jkb1RvYTJ0WW9yNGNHRTAtdVVCb2RmeU9WOFdiRlZCZ1JNRWhZSTc4ZlFOMVE0QmtISjB3ek1WY25ya1p0U3MxT3NSMi1rY3lpcHhFVWI0eWpvRU5oQXFoMFJxM3BsMGNQNDlpX0VKYkFyVXo1LTZ1ODBEZndkeUVCQTZBRzlmWnVweDBtUnpFMGxURTZ3?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSVR1VGNDOGpiRFpDd2hVT1Jkb1RvYTJ0WW9yNGNHRTAtdVVCb2RmeU9WOFdiRlZCZ1JNRWhZSTc4ZlFOMVE0QmtISjB3ek1WY25ya1p0U3MxT3NSMi1rY3lpcHhFVWI0eWpvRU5oQXFoMFJxM3BsMGNQNDlpX0VKYkFyVXo1LTZ1ODBEZndkeUVCQTZBRzlmWnVweDBtUnpFMGxURTZ3?oc=5",
   "url_hash": "eefe1697df829e70323999bc70f410b971dcc419dd6c47282d588b5d05f80d0e",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "b0077aecfdc2def585691fbb7364da5467b18f24ec32caf8731f88d224392046",
+  "content_hash": "2addfa8bb38cafc7d29e9bb0ba2300d1a79d0cbe75c0bb9a7ed1094904ddba20",
   "first_collector": "googleNews",
   "first_query_key": "con-pt",
   "first_run_id": "aaeeca75-4cac-56ac-97a8-7c61effa1b3d",
   "first_seen_at": "2026-12-26T03:06:33.613Z",
   "last_seen_at": "2026-12-26T03:06:33.613Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T10:09:36.317Z",
   "created_at": "2026-12-26T03:06:33.613Z",
-  "updated_at": "2026-12-26T03:06:33.613Z"
+  "updated_at": "2026-12-26T10:09:36.317Z"
 }

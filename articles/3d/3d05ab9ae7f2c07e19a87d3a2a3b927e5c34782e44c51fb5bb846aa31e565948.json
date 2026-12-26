@@ -1,7 +1,7 @@
 {
   "id": "e9ad406b-d1de-47dc-9a6a-3dd0d34f4703",
-  "title": "Saiba quais UBSs oferecem o programa Academia da Saúde - Secretaria Municipal da Saúde - Prefeitura",
-  "title_normalized": "saiba quais ubss oferecem o programa academia da saude secretaria municipal da saude prefeitura",
+  "title": "Saiba quais UBSs oferecem o programa Academia da Saúde",
+  "title_normalized": "saiba quais ubss oferecem o programa academia da saude",
   "canonical_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFdkSlV0QnI5dFphNVFGOVZPWTJoejVCUG44YjV5S0hiUE1rajcxcFB2VUxaa2lSbGQweC1SdEJ1NGQ3dXktWjMwYmpOTk53eVgzNzlndTFoXzJJcTYwUVg3eTF5Y25mVlB1bWM2dkVLNC1aTl9oNTBsRjVEVk81V2NzenZPTFM3a2t5OHpaLTJsWFloSXJ3UHBucnl5a056SnJnQw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFdkSlV0QnI5dFphNVFGOVZPWTJoejVCUG44YjV5S0hiUE1rajcxcFB2VUxaa2lSbGQweC1SdEJ1NGQ3dXktWjMwYmpOTk53eVgzNzlndTFoXzJJcTYwUVg3eTF5Y25mVlB1bWM2dkVLNC1aTl9oNTBsRjVEVk81V2NzenZPTFM3a2t5OHpaLTJsWFloSXJ3UHBucnl5a056SnJnQw?oc=5",
   "url_hash": "3d05ab9ae7f2c07e19a87d3a2a3b927e5c34782e44c51fb5bb846aa31e565948",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "da17dd976da338de1e41cc44d75ad88c5a70588fd340d394ec49232e7f74e51e",
+  "content_hash": "1fa5314489d8d62bf7206b299cb29f8ba3cdbb73c4d7ba0da76a1000c6394313",
   "first_collector": "googleNews",
   "first_query_key": "sau-pt",
   "first_run_id": "105f23b4-ffff-575c-a763-dbda213c3fc8",
   "first_seen_at": "2026-12-25T17:50:22.329Z",
-  "last_seen_at": "2026-12-25T17:50:22.329Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-26T10:09:36.517Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T10:09:36.517Z",
   "created_at": "2026-12-25T17:50:22.329Z",
-  "updated_at": "2026-12-25T17:50:22.329Z"
+  "updated_at": "2026-12-26T10:09:36.517Z"
 }

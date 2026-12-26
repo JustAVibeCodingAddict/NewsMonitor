@@ -1,7 +1,7 @@
 {
   "id": "2c04f9dd-2a20-458b-a734-d9a5b4ed5455",
-  "title": "Kataib Hezbollah reivindica ataque à base dos EUA no Kuwait",
-  "title_normalized": "kataib hezbollah reivindica ataque a base dos eua no kuwait",
+  "title": "Kataib Hezbollah reivindica ataque à base dos EUA no Kuwait após ofensiva no Iraque",
+  "title_normalized": "kataib hezbollah reivindica ataque a base dos eua no kuwait apos ofensiva no iraque",
   "canonical_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRENKaE01M3Y4QXNZWGZpNjV4bGVtZWZVX1lnckhtcWtILVVPMml4MXhoTTJfVjhTSDhLYUFuTXJsZ0tKaV9vY29pTzF6WWZQZFhoUVVCN01Zam9ib1phbDlXaUtNakYzN3E1N2xGTjVhd3VoTEVxcnJOZ2VwcVVnb2twYVRCZHV1S3NBc0ZBVl9ERy1jeGs5aVliZWhHM3cybmpaREZmTVJ6S2ZneGVZ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRENKaE01M3Y4QXNZWGZpNjV4bGVtZWZVX1lnckhtcWtILVVPMml4MXhoTTJfVjhTSDhLYUFuTXJsZ0tKaV9vY29pTzF6WWZQZFhoUVVCN01Zam9ib1phbDlXaUtNakYzN3E1N2xGTjVhd3VoTEVxcnJOZ2VwcVVnb2twYVRCZHV1S3NBc0ZBVl9ERy1jeGs5aVliZWhHM3cybmpaREZmTVJ6S2ZneGVZ?oc=5",
   "url_hash": "bddffc5e04c43794ac6ba86a491db2e94e65d9b70ef398058fc19b83a1d4516a",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "eb3d7f288d9e884610d60155a9948f777c9e94f5e007246fb5815ad79c3522e0",
+  "content_hash": "7d36d06f9396ec95e78b42ae5b4291ad4ca2f36d2102ae3f761e83cc69b6f70f",
   "first_collector": "googleNews",
   "first_query_key": "con-pt",
   "first_run_id": "aaeeca75-4cac-56ac-97a8-7c61effa1b3d",
   "first_seen_at": "2026-12-26T03:06:33.613Z",
   "last_seen_at": "2026-12-26T03:06:33.613Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T10:09:36.317Z",
   "created_at": "2026-12-26T03:06:33.613Z",
-  "updated_at": "2026-12-26T03:06:33.613Z"
+  "updated_at": "2026-12-26T10:09:36.317Z"
 }

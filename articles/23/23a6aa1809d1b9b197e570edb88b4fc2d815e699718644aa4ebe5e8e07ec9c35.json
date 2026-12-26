@@ -1,7 +1,7 @@
 {
   "id": "318f5743-e416-434d-a2d7-850bf71acc7b",
-  "title": "Connecticut storm recovery: Flood alerts, power outages linger on Christmas",
-  "title_normalized": "connecticut storm recovery flood alerts power outages linger on christmas",
+  "title": "Connecticut storm recovery: Flood alerts, power outages linger on Christmas night",
+  "title_normalized": "connecticut storm recovery flood alerts power outages linger on christmas night",
   "canonical_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYVl6Vnl0TzF5cXNzM3p4UTVGZmktWGxVZXVBc3V0VnZpUFdwaTBvMlF1S0JrVFlBalZsa20zdjFISXFjalVEYkR5UFFRWlNuM3BCbkNzTVVuWXZWNDVXWm1QOF82MV9fTnA2eGlyTHpOVWRBVGVqQ3RzQUZDYkxZaURXSTc4TGtIUzhLeTZveTB3cExOMXFiMFNxLXllWUFw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYVl6Vnl0TzF5cXNzM3p4UTVGZmktWGxVZXVBc3V0VnZpUFdwaTBvMlF1S0JrVFlBalZsa20zdjFISXFjalVEYkR5UFFRWlNuM3BCbkNzTVVuWXZWNDVXWm1QOF82MV9fTnA2eGlyTHpOVWRBVGVqQ3RzQUZDYkxZaURXSTc4TGtIUzhLeTZveTB3cExOMXFiMFNxLXllWUFw?oc=5",
   "url_hash": "23a6aa1809d1b9b197e570edb88b4fc2d815e699718644aa4ebe5e8e07ec9c35",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "c2ece4b455ca637a6a556b3c63406b1dea78b221dc43cfbc301fc2c87df38bce",
+  "content_hash": "59804513ed8d9fc743d954f195517c06eb43655656c8fbc57c3ee1e6cdb5ce2d",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "105f23b4-ffff-575c-a763-dbda213c3fc8",
   "first_seen_at": "2026-12-25T17:50:22.520Z",
-  "last_seen_at": "2026-12-25T17:50:22.520Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-26T10:09:36.682Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T10:09:36.682Z",
   "created_at": "2026-12-25T17:50:22.520Z",
-  "updated_at": "2026-12-25T17:50:22.520Z"
+  "updated_at": "2026-12-26T10:09:36.682Z"
 }

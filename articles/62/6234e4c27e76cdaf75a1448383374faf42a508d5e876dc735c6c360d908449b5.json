@@ -1,7 +1,7 @@
 {
   "id": "caf528dd-690d-4dea-8bb4-f34083d7abfd",
-  "title": "Incêndio atinge lar de idosos em Santa Catarina e deixa 13 mortos",
-  "title_normalized": "incendio atinge lar de idosos em santa catarina e deixa 13 mortos",
+  "title": "Incêndio atinge lar de idosos em Santa Catarina e deixa 14 mortos",
+  "title_normalized": "incendio atinge lar de idosos em santa catarina e deixa 14 mortos",
   "canonical_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN1RNamJWenFpMEUtN3pmTXZGQzVud3FwQTBBWk1XbVc2SmFDdUFoRHNQTlprNWhxOEN6bUtMX2ZJc1ZBbWNBOEtoVmh2RHNaUUdMeVMyVGRVaWVwTXN4NEgydWU5X3BmYkw4ZjFaM2h0dGVfdG1CSF9Wem5GakRPOG5LQ0l2QnFDUjNkOFVpbi1uX1dnQTEybTBENEZmeWFkVHk0V05kYTMxakxubUFuYWk1alJCZHl1TmNNZ2ZTR0JkZjhaejhkcDdDbTlUbjZDdmZwVEJuSVNoMTJqV3pnb19DTDg?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN1RNamJWenFpMEUtN3pmTXZGQzVud3FwQTBBWk1XbVc2SmFDdUFoRHNQTlprNWhxOEN6bUtMX2ZJc1ZBbWNBOEtoVmh2RHNaUUdMeVMyVGRVaWVwTXN4NEgydWU5X3BmYkw4ZjFaM2h0dGVfdG1CSF9Wem5GakRPOG5LQ0l2QnFDUjNkOFVpbi1uX1dnQTEybTBENEZmeWFkVHk0V05kYTMxakxubUFuYWk1alJCZHl1TmNNZ2ZTR0JkZjhaejhkcDdDbTlUbjZDdmZwVEJuSVNoMTJqV3pnb19DTDg?oc=5",
   "url_hash": "6234e4c27e76cdaf75a1448383374faf42a508d5e876dc735c6c360d908449b5",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "c32de0aabe0136d2ebdf241e442991769a0448f572155513d42885e1dd80322a",
+  "content_hash": "6cbce180ca63bb51ba7bb6504d278422700092973968e145f400c9838702ac34",
   "first_collector": "googleNews",
   "first_query_key": "des-pt",
   "first_run_id": "aaeeca75-4cac-56ac-97a8-7c61effa1b3d",
   "first_seen_at": "2026-12-26T03:06:33.982Z",
   "last_seen_at": "2026-12-26T03:06:33.982Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T10:09:36.625Z",
   "created_at": "2026-12-26T03:06:33.982Z",
-  "updated_at": "2026-12-26T03:06:33.982Z"
+  "updated_at": "2026-12-26T10:09:36.625Z"
 }

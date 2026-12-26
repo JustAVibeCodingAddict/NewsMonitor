@@ -1,0 +1,24 @@
+{
+  "id": "4215be6f-aab8-458e-a505-f274830b4942",
+  "name": "Portal GOV.SI",
+  "domain": "gov.si",
+  "base_url": "https://gov.si/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "1c255db7-47c1-51d0-80e1-84a488e3e85f"
+  },
+  "created_at": "2026-12-26T10:09:36.056Z",
+  "updated_at": "2026-12-26T10:09:36.056Z"
+}

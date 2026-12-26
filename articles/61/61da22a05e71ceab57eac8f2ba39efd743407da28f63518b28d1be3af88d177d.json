@@ -1,7 +1,7 @@
 {
   "id": "33122bd4-f881-42fb-a303-b381a6d23e99",
-  "title": "Cross-Country Storm Disrupts Christmas Travel—And More Storms Are On the Way",
-  "title_normalized": "cross country storm disrupts christmas travel and more storms are on the way",
+  "title": "Cross-Country Storm Disrupts Christmas Travel—And More Bad Weather Is On the Way",
+  "title_normalized": "cross country storm disrupts christmas travel and more bad weather is on the way",
   "canonical_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNV1pBNENLWVRWVXR4bWdadTRyNmktR0NXczlocGZBNWpRQkM5bGZGWkNsNXBwOEhqR1dpNTd1MFRrV0ZLV0dJTjJvZVJCR25kSzdYQTdfVk9kQTN3bjBTLWVIZ1AtY0phUVFnWk9LVWNXSHdaY1RN?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNV1pBNENLWVRWVXR4bWdadTRyNmktR0NXczlocGZBNWpRQkM5bGZGWkNsNXBwOEhqR1dpNTd1MFRrV0ZLV0dJTjJvZVJCR25kSzdYQTdfVk9kQTN3bjBTLWVIZ1AtY0phUVFnWk9LVWNXSHdaY1RN?oc=5",
   "url_hash": "61da22a05e71ceab57eac8f2ba39efd743407da28f63518b28d1be3af88d177d",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "2459e05670038689de668ada8b8cdf973d92a65d9804f25de10d14a0620869fe",
+  "content_hash": "9cfe2f5582d84faeebd067d70a4a6af120e103bc38c896ec0cbb6c27a29b5b30",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "da4fe6d8-f747-52e5-9fdd-9393ff5141d8",
   "first_seen_at": "2026-12-25T23:02:16.008Z",
-  "last_seen_at": "2026-12-25T23:02:16.008Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-26T10:09:36.682Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T10:09:36.682Z",
   "created_at": "2026-12-25T23:02:16.008Z",
-  "updated_at": "2026-12-25T23:02:16.008Z"
+  "updated_at": "2026-12-26T10:09:36.682Z"
 }
