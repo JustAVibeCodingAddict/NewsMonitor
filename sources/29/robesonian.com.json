@@ -1,0 +1,24 @@
+{
+  "id": "a6dacfa8-3f16-4193-aeed-0ef688f783dc",
+  "name": "Robesonian",
+  "domain": "robesonian.com",
+  "base_url": "https://robesonian.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "e75283a2-3515-54d8-b3b3-b95a2935a0bd"
+  },
+  "created_at": "2026-12-26T16:29:13.746Z",
+  "updated_at": "2026-12-26T16:29:13.746Z"
+}

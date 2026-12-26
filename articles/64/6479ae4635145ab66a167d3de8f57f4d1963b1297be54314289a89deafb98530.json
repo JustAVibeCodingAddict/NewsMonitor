@@ -1,7 +1,7 @@
 {
   "id": "193bb12c-e078-42f7-a7ea-39847e35b963",
-  "title": "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
-  "title_normalized": "ukraine war live at least one killed in russian missiles strikes on kyiv as christmas truce ends",
+  "title": "Ukraine war live: Russian strikes on Kyiv leave more than 3,000 residential buildings without heat",
+  "title_normalized": "ukraine war live russian strikes on kyiv leave more than 3 000 residential buildings without heat",
   "canonical_url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
   "original_url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
   "url_hash": "6479ae4635145ab66a167d3de8f57f4d1963b1297be54314289a89deafb98530",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "d5b585836f2d76a95937809efcbb80d955023fce829e64f5d79d994cca12d859",
+  "content_hash": "bb8e850e20e9542da2064db6f049a70a1e95cd48d61e8aa88df0aa5853f7aaea",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "1c255db7-47c1-51d0-80e1-84a488e3e85f",
   "first_seen_at": "2026-12-26T10:09:36.920Z",
   "last_seen_at": "2026-12-26T10:09:36.920Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T16:29:14.513Z",
   "created_at": "2026-12-26T10:09:36.920Z",
-  "updated_at": "2026-12-26T10:09:36.920Z"
+  "updated_at": "2026-12-26T16:29:14.513Z"
 }

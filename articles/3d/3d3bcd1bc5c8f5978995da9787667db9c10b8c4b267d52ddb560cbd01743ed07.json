@@ -1,7 +1,7 @@
 {
   "id": "e37bfd0c-b44f-4d17-a22e-d249a94ba02b",
-  "title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
-  "title_normalized": "squeezable stretchable and hard to get hold of the year of the squishy",
+  "title": "Squeezable and stretchable - the year of the squishy",
+  "title_normalized": "squeezable and stretchable the year of the squishy",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o",
   "original_url": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o?at_medium=RSS&at_campaign=rss",
   "url_hash": "3d3bcd1bc5c8f5978995da9787667db9c10b8c4b267d52ddb560cbd01743ed07",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "a202f1c82d4a4375f265f895848c23285bd7cac9075e697d487f40f75c97c435",
+  "content_hash": "21298a2b03cb5feab71e966b8871c9e15129c75b5a7dfd5e35434a26ecb7f4f1",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "aaeeca75-4cac-56ac-97a8-7c61effa1b3d",
   "first_seen_at": "2026-12-26T03:06:34.187Z",
   "last_seen_at": "2026-12-26T03:06:34.187Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T16:29:14.472Z",
   "created_at": "2026-12-26T03:06:34.187Z",
-  "updated_at": "2026-12-26T03:06:34.187Z"
+  "updated_at": "2026-12-26T16:29:14.472Z"
 }

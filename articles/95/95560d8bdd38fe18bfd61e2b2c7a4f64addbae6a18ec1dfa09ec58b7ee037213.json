@@ -1,7 +1,7 @@
 {
   "id": "59dcbf1d-096e-493d-98b6-2d8388761cff",
-  "title": "Live - Tehran says no serious ceasefire talks underway with US",
-  "title_normalized": "live tehran says no serious ceasefire talks underway with us",
+  "title": "Tehran says no serious ceasefire talks underway with US",
+  "title_normalized": "tehran says no serious ceasefire talks underway with us",
   "canonical_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQbkRZNmNpNGdaTUNid24yWFNUQWRZRlh5Zkk1YXRKaFNMM3VKczJaUGt6N3k0SkZHRkdhcmlKSEtVcEZISk1qQzBKbkNPM0x1bUZSNDViZ2pHNzlRSnc?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQbkRZNmNpNGdaTUNid24yWFNUQWRZRlh5Zkk1YXRKaFNMM3VKczJaUGt6N3k0SkZHRkdhcmlKSEtVcEZISk1qQzBKbkNPM0x1bUZSNDViZ2pHNzlRSnc?oc=5",
   "url_hash": "95560d8bdd38fe18bfd61e2b2c7a4f64addbae6a18ec1dfa09ec58b7ee037213",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "29e4c81dba0333e55d209ac9d8f8707c0dbce621a03e268e276c70a0e44d4c8c",
+  "content_hash": "582bc868606e7e8d6f6f96a8858dd86bdf230bc99bddc18c8be7c41cf67105e7",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "1c255db7-47c1-51d0-80e1-84a488e3e85f",
   "first_seen_at": "2026-12-26T10:09:36.317Z",
   "last_seen_at": "2026-12-26T10:09:36.317Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T16:29:13.987Z",
   "created_at": "2026-12-26T10:09:36.317Z",
-  "updated_at": "2026-12-26T10:09:36.317Z"
+  "updated_at": "2026-12-26T16:29:13.987Z"
 }

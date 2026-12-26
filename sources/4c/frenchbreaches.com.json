@@ -1,0 +1,24 @@
+{
+  "id": "27f17d61-358c-4cee-928d-b7d0b8c01293",
+  "name": "FrenchBreaches",
+  "domain": "frenchbreaches.com",
+  "base_url": "https://frenchbreaches.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-en",
+    "run_id": "e75283a2-3515-54d8-b3b3-b95a2935a0bd"
+  },
+  "created_at": "2026-12-26T16:29:13.704Z",
+  "updated_at": "2026-12-26T16:29:13.704Z"
+}

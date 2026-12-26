@@ -1,7 +1,7 @@
 {
   "id": "1c5ab3dc-9586-4e01-b6fb-e1cb888c6d32",
-  "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-  "title_normalized": "keep the labels and sell it straight away how to make money from unwanted christmas presents",
+  "title": "How to make money from unwanted Christmas presents",
+  "title_normalized": "how to make money from unwanted christmas presents",
   "canonical_url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo",
   "original_url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
   "url_hash": "d9a236ece9cf9a9b54132fe3acad26a1a70cadf60ada2c17d1d12aab8136e92c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "8322b81ac284f4f1f65ae6097b7c6278ce5a848e73fb9de7d0889c6e268b6bd0",
+  "content_hash": "6edf1834c14e4147fd08a18d5fb8e3df5d278b50840f7c1b818235042bf9b52c",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "71abf83f-0402-5718-aaf3-9d35dfec9a6d",
   "first_seen_at": "2026-12-21T02:13:45.367Z",
   "last_seen_at": "2026-12-26T10:09:36.892Z",
   "seen_count": 3,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T16:29:14.472Z",
   "created_at": "2026-12-21T02:13:45.367Z",
-  "updated_at": "2026-12-26T10:09:36.892Z"
+  "updated_at": "2026-12-26T16:29:14.472Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "6bbad69e-8601-47ad-abe8-9dfb18eb13e9",
-  "title": "A little bear came out of a wildfire with all four paws burned. Then he left his bandages alone and let his paws heal",
-  "title_normalized": "a little bear came out of a wildfire with all four paws burned then he left his bandages alone and let his paws heal",
+  "title": "A little bear came out of a wildfire with all four paws burned. Then he nearly quadrupled his weight and went back to the wild",
+  "title_normalized": "a little bear came out of a wildfire with all four paws burned then he nearly quadrupled his weight and went back to the wild",
   "canonical_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVHItVnJsS2tRU1NDMWNNZE5DcnZPcXFjUjZjZDdEWUFVb3dKZlVWckFQYmFjU0hWNGpiY3F6SnBEMTlhOEhmR2xNd2NCdVY4S09NNGpBdDRGM2FQcE1LaVo4UmJ4YlpGRkNVczZsYjlXZE5RQUFLc1RVSW1JMEMtdDNwRm5IRFRCLVFXVzh3azFHMHc?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVHItVnJsS2tRU1NDMWNNZE5DcnZPcXFjUjZjZDdEWUFVb3dKZlVWckFQYmFjU0hWNGpiY3F6SnBEMTlhOEhmR2xNd2NCdVY4S09NNGpBdDRGM2FQcE1LaVo4UmJ4YlpGRkNVczZsYjlXZE5RQUFLc1RVSW1JMEMtdDNwRm5IRFRCLVFXVzh3azFHMHc?oc=5",
   "url_hash": "03dec4422bcc96bd20f911f6cfe453096f801ab5e12a6da25583ec80b79d2585",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "5bb01f8cf15a77c035a5696c67881a52e1bc0f647ae8d1cf0f5d8d8dd0538da9",
+  "content_hash": "f69a66b29e98ed1d54ccfdcddd93fef4531efb55710b9add6cdb9ed14f428b25",
   "first_collector": "googleNews",
   "first_query_key": "amb-en",
   "first_run_id": "aaeeca75-4cac-56ac-97a8-7c61effa1b3d",
   "first_seen_at": "2026-12-26T03:06:33.899Z",
   "last_seen_at": "2026-12-26T03:06:33.899Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T16:29:14.229Z",
   "created_at": "2026-12-26T03:06:33.899Z",
-  "updated_at": "2026-12-26T03:06:33.899Z"
+  "updated_at": "2026-12-26T16:29:14.229Z"
 }

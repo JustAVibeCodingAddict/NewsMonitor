@@ -1,7 +1,7 @@
 {
   "id": "e95dd91c-5e8e-4688-ab06-60d20f87925f",
-  "title": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
-  "title_normalized": "russia hammers kyiv minutes after cease fire ends",
+  "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+  "title_normalized": "russia hammers kyiv after christmas cease fire ends",
   "canonical_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYWlFa0xLYkN0ejhkMDNIaGJfUmdVcVZtaXJ4Wmo5TktiWXQtdkJjUzQ3RE9zQ2NDQ2xzdmtOWVRtdWlEUHFqOXNWNFB1M0ZwaDdsNkYtZTFuZVZmYWRDSmVIcWFQQmFUYVhIZ196RW44S0lkM2kyQU85OVdwd3BmNDJ6Y3o?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYWlFa0xLYkN0ejhkMDNIaGJfUmdVcVZtaXJ4Wmo5TktiWXQtdkJjUzQ3RE9zQ2NDQ2xzdmtOWVRtdWlEUHFqOXNWNFB1M0ZwaDdsNkYtZTFuZVZmYWRDSmVIcWFQQmFUYVhIZ196RW44S0lkM2kyQU85OVdwd3BmNDJ6Y3o?oc=5",
   "url_hash": "124986de1f31719046d0cb0822eb1d76c0ee1353d95990cb89fd94674ad57d1e",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "7bcffbc9b6c9b65f2ade1a327f5fbbe776639ebe4a92a758a8825acee5d4845e",
+  "content_hash": "d606f709220f0d3451c677233945b63024987a86b767e1d50c6d09306c38c629",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "1c255db7-47c1-51d0-80e1-84a488e3e85f",
   "first_seen_at": "2026-12-26T10:09:36.317Z",
   "last_seen_at": "2026-12-26T10:09:36.317Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T16:29:13.987Z",
   "created_at": "2026-12-26T10:09:36.317Z",
-  "updated_at": "2026-12-26T10:09:36.317Z"
+  "updated_at": "2026-12-26T16:29:13.987Z"
 }

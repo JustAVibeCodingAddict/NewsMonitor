@@ -1,7 +1,7 @@
 {
   "id": "b2fffbca-7000-41f7-b028-3f63e3903fb1",
-  "title": "Wind storm could bring gusts to 65 mph and power outages to Cascade foothills",
-  "title_normalized": "wind storm could bring gusts to 65 mph and power outages to cascade foothills",
+  "title": "Wind storm brings 60 mph gusts to Cascade foothills, leaving over 75,000 without power",
+  "title_normalized": "wind storm brings 60 mph gusts to cascade foothills leaving over 75 000 without power",
   "canonical_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV2FjUGVhU3A2U0F6R2taZzlEcHJDODB0d2pKQ3JENEJ1RWFjekJqeWFVNVdWMGNNRXYzUXJWRWQ4YTdzU210QVh2dVlkMUdHVjgxWlZ4LTNGU2FIbE9GREk3R1ZqaTVyRnp6WjB4YmpuU1JoQVprN3NsZ3c5Qkkyckd6dTI0MzBLN2NKTWJKMElRU1lZQ2phdEdCN2ZHbzJsZ2JVemNzSHpDWDBpbkE?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV2FjUGVhU3A2U0F6R2taZzlEcHJDODB0d2pKQ3JENEJ1RWFjekJqeWFVNVdWMGNNRXYzUXJWRWQ4YTdzU210QVh2dVlkMUdHVjgxWlZ4LTNGU2FIbE9GREk3R1ZqaTVyRnp6WjB4YmpuU1JoQVprN3NsZ3c5Qkkyckd6dTI0MzBLN2NKTWJKMElRU1lZQ2phdEdCN2ZHbzJsZ2JVemNzSHpDWDBpbkE?oc=5",
   "url_hash": "901606fa10bc1077d505ba66c21e5b1053d359001870d86e8649bfbd82bd23c9",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "34393c8433656c5b9a58faf8d15904f72f0fbe959b897c38dd3ffb226c4c9f31",
+  "content_hash": "04e86e77782a34907edf3275ed85be4bc6299149e48f766ce9bdde1167700556",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "aaeeca75-4cac-56ac-97a8-7c61effa1b3d",
   "first_seen_at": "2026-12-26T03:06:33.982Z",
   "last_seen_at": "2026-12-26T03:06:33.982Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T16:29:14.266Z",
   "created_at": "2026-12-26T03:06:33.982Z",
-  "updated_at": "2026-12-26T03:06:33.982Z"
+  "updated_at": "2026-12-26T16:29:14.266Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "c3b76b1d-2e8c-467c-a594-28a16448d70a",
-  "title": "Springer Nature Hit by Cybersecurity Incident",
-  "title_normalized": "springer nature hit by cybersecurity incident",
+  "title": "Springer Nature investigates cybersecurity incident as Nature and its other journals go offline",
+  "title_normalized": "springer nature investigates cybersecurity incident as nature and its other journals go offline",
   "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT2hLTXJXaTFxVWhvMEQ3M0FuX3YtdDNkLVNRX2tQMmcyTElfYXNjTkdHXzFHbXhncGVQYjVSeGFqU1FVZTBIZW5EckF2ckZtM0dBZ1d6aUFZbHp5ZHR1UlZqbENublRsXzFDQ2pMV1VLdDdyRS1aZW5FSHI3T0h2VkR2UmdpWkNoZ1lqMnlkNElEVlIxb0E?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT2hLTXJXaTFxVWhvMEQ3M0FuX3YtdDNkLVNRX2tQMmcyTElfYXNjTkdHXzFHbXhncGVQYjVSeGFqU1FVZTBIZW5EckF2ckZtM0dBZ1d6aUFZbHp5ZHR1UlZqbENublRsXzFDQ2pMV1VLdDdyRS1aZW5FSHI3T0h2VkR2UmdpWkNoZ1lqMnlkNElEVlIxb0E?oc=5",
   "url_hash": "0af5b5c8426a9b0b345727e922cf7145db16d53cd8022ec892a7f09673e4bdbf",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "0cc95ce3d38945518150424200f2f0b342f4b45e20c070138d908c417b4552c1",
+  "content_hash": "41ba0ce84ba9dc5976a565b30cc8c790253956af5ab579fbf1ba6e182f71bb3b",
   "first_collector": "googleNews",
   "first_query_key": "tec-en",
   "first_run_id": "1c255db7-47c1-51d0-80e1-84a488e3e85f",
   "first_seen_at": "2026-12-26T10:09:36.430Z",
   "last_seen_at": "2026-12-26T10:09:36.430Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T16:29:14.046Z",
   "created_at": "2026-12-26T10:09:36.430Z",
-  "updated_at": "2026-12-26T10:09:36.430Z"
+  "updated_at": "2026-12-26T16:29:14.046Z"
 }

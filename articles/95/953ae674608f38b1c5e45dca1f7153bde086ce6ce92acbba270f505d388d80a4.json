@@ -1,7 +1,7 @@
 {
   "id": "4e30df27-4da8-4f2b-8c00-fb23f7bac3c5",
-  "title": "Indústria tem maior nível preocupação em 40 anos, diz presidente da Fiemg",
-  "title_normalized": "industria tem maior nivel preocupacao em 40 anos diz presidente da fiemg",
+  "title": "Indústria tem maior nível de preocupação em 40 anos, diz Fiemg",
+  "title_normalized": "industria tem maior nivel de preocupacao em 40 anos diz fiemg",
   "canonical_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU2RBclFYR25PQUVhTFpKSEpWN3NFSkNrcFdXVV9aOVNDMWRSNEhDMkJ4S2tXSVBpLXhOUWN3Rnc5RU42MnQxcXFQclJkZ1lQV2JjMVZhNnRBOUYzSE5YOFNQVGNaMjlZaW5uV2hKSDJvRWNLNENxRS1EaVVRZlRYMzZkdlpCN0dFeG5xdVJTX0otcGJFT3NQZkJ1cEx1RWxsMGx5ZVF6V2k0OG1mcFJVZEVLOW94Q2M?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU2RBclFYR25PQUVhTFpKSEpWN3NFSkNrcFdXVV9aOVNDMWRSNEhDMkJ4S2tXSVBpLXhOUWN3Rnc5RU42MnQxcXFQclJkZ1lQV2JjMVZhNnRBOUYzSE5YOFNQVGNaMjlZaW5uV2hKSDJvRWNLNENxRS1EaVVRZlRYMzZkdlpCN0dFeG5xdVJTX0otcGJFT3NQZkJ1cEx1RWxsMGx5ZVF6V2k0OG1mcFJVZEVLOW94Q2M?oc=5",
   "url_hash": "953ae674608f38b1c5e45dca1f7153bde086ce6ce92acbba270f505d388d80a4",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "8e393af08f689fa1713653851b6dddcdf4f6610f9274be9e16c47706656fc7f3",
+  "content_hash": "b09d3c5adc8a723a408aaf7fa7c994e398339e2c4c49286909d00438ba70d021",
   "first_collector": "googleNews",
   "first_query_key": "pol-pt",
   "first_run_id": "1c255db7-47c1-51d0-80e1-84a488e3e85f",
   "first_seen_at": "2026-12-26T10:09:36.127Z",
   "last_seen_at": "2026-12-26T10:09:36.127Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-26T16:29:13.872Z",
   "created_at": "2026-12-26T10:09:36.127Z",
-  "updated_at": "2026-12-26T10:09:36.127Z"
+  "updated_at": "2026-12-26T16:29:13.872Z"
 }
