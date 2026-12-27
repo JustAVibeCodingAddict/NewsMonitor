@@ -1,0 +1,24 @@
+{
+  "id": "0a7ad956-e6c2-436e-9e8e-b14c1bbd4c4e",
+  "name": "Itiruçu Online",
+  "domain": "itirucuonline.com",
+  "base_url": "https://itirucuonline.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-pt",
+    "run_id": "de801faa-1c68-5c88-adf4-663e4039fe53"
+  },
+  "created_at": "2026-12-27T00:54:18.445Z",
+  "updated_at": "2026-12-27T00:54:18.445Z"
+}

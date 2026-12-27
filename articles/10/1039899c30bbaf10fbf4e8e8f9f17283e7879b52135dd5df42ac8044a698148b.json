@@ -1,7 +1,7 @@
 {
   "id": "9b916e8e-45ba-4c01-8f7c-38cbd70bb7d6",
-  "title": "Storm tracker map: Where it’s raining in the Bay Area",
-  "title_normalized": "storm tracker map where it s raining in the bay area",
+  "title": "Storm tracker map: Where it’s raining in the Bay Area, plus warnings for floods and tornado",
+  "title_normalized": "storm tracker map where it s raining in the bay area plus warnings for floods and tornado",
   "canonical_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nVFlnM1BXMTFmZko3OS1jQnAxVzdoYjVGelVmZHhCQUdnWXp0X0hzS3UtS0RWQlN5TENRaDYzNzhxVDl4U3FiUi1heEhNRHBZRFRSOEt3WnR2YXQ4X29JQ0RKMHdJZGNsa0pV?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nVFlnM1BXMTFmZko3OS1jQnAxVzdoYjVGelVmZHhCQUdnWXp0X0hzS3UtS0RWQlN5TENRaDYzNzhxVDl4U3FiUi1heEhNRHBZRFRSOEt3WnR2YXQ4X29JQ0RKMHdJZGNsa0pV?oc=5",
   "url_hash": "1039899c30bbaf10fbf4e8e8f9f17283e7879b52135dd5df42ac8044a698148b",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "7d4abeb34f737d129ab6e167f4a59455f95c2c2ef9acc6277b5ce75448b070f2",
+  "content_hash": "08efc93e58b50589bc6d0bac5874011b9fc2b860d1ff41ccb373553760b75324",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "0a96b46a-4692-5866-a6bd-fc5d4522235e",
   "first_seen_at": "2026-12-26T20:57:38.951Z",
-  "last_seen_at": "2026-12-26T20:57:38.951Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-27T00:54:19.110Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-27T00:54:19.110Z",
   "created_at": "2026-12-26T20:57:38.951Z",
-  "updated_at": "2026-12-26T20:57:38.951Z"
+  "updated_at": "2026-12-27T00:54:19.110Z"
 }

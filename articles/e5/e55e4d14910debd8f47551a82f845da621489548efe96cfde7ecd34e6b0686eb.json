@@ -1,7 +1,7 @@
 {
   "id": "e42a8eb6-51c8-4fdc-90bc-2940313af95e",
-  "title": "Delaware could get 4 inches of rain days after Christmas Eve storm",
-  "title_normalized": "delaware could get 4 inches of rain days after christmas eve storm",
+  "title": "Delaware could get 3 inches of rain days after Christmas Eve storm",
+  "title_normalized": "delaware could get 3 inches of rain days after christmas eve storm",
   "canonical_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS2NpcGt3SXRVSUt6YjJmUFdMYUcyaVlrSi1wclhfWjF0WHl0dzFEUHFMU2Z2SFRYaktCcTM2X3VrcEE2RmhoV2pxWnN5amM3M21qTDVoeXhUM3l0cG9QLXZFeEhnNklIbVhsXzFkN3dEOFVpOW9zWHJ1WlBrb0hhbElJT2p1dnQwTXFsZ0V4X3lZUE1vdzlaOW9uaUFhbG9sS1pBak9tLWgyeEJyamh6YVhkLVh3MWstNjNPd29pS3BXVGV3aHA5TjRmUQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS2NpcGt3SXRVSUt6YjJmUFdMYUcyaVlrSi1wclhfWjF0WHl0dzFEUHFMU2Z2SFRYaktCcTM2X3VrcEE2RmhoV2pxWnN5amM3M21qTDVoeXhUM3l0cG9QLXZFeEhnNklIbVhsXzFkN3dEOFVpOW9zWHJ1WlBrb0hhbElJT2p1dnQwTXFsZ0V4X3lZUE1vdzlaOW9uaUFhbG9sS1pBak9tLWgyeEJyamh6YVhkLVh3MWstNjNPd29pS3BXVGV3aHA5TjRmUQ?oc=5",
   "url_hash": "e55e4d14910debd8f47551a82f845da621489548efe96cfde7ecd34e6b0686eb",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "a85d8c8929213f9d8a5c7e514deff14debcecbcf9a0adc395e1ef61d7a4150d2",
+  "content_hash": "02256059b47d5fb717d8f4fdb2da810152edc52ae9f02dbc8460983b4648d7c1",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "0a96b46a-4692-5866-a6bd-fc5d4522235e",
   "first_seen_at": "2026-12-26T20:57:39.029Z",
-  "last_seen_at": "2026-12-26T20:57:39.029Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-27T00:54:19.027Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-27T00:54:19.027Z",
   "created_at": "2026-12-26T20:57:39.029Z",
-  "updated_at": "2026-12-26T20:57:39.029Z"
+  "updated_at": "2026-12-27T00:54:19.027Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "ee59ba99-c01e-46b1-9e92-b8a615086f96",
-  "title": "Dois morrem em ação policial em Santana; um deles é adolescente investigado por morte de mulher",
-  "title_normalized": "dois morrem em acao policial em santana um deles e adolescente investigado por morte de mulher",
+  "title": "Ação policial no AP deixa 4 mortos; entre eles, adolescente investigado por morte de mulher",
+  "title_normalized": "acao policial no ap deixa 4 mortos entre eles adolescente investigado por morte de mulher",
   "canonical_url": "https://g1.globo.com/ap/amapa/noticia/2026/12/26/dois-morrem-em-acao-policial-em-santana-um-deles-e-adolescente-investigado-por-morte-de-mulher.ghtml",
   "original_url": "https://g1.globo.com/ap/amapa/noticia/2026/12/26/dois-morrem-em-acao-policial-em-santana-um-deles-e-adolescente-investigado-por-morte-de-mulher.ghtml",
   "url_hash": "f171e6bf9199912d96ea935492d2ce5a20e2be3b90327a9b9c2df8d51c833edc",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "eed4c25e3d6e9e99f1910a1d07bc7f2c309abedb2d6a16335395cd5f1bcc5daa",
+  "content_hash": "8f7d33b3b51146071a8fc02f77ca5fcd0baf744b8525844582bcb27d345e507c",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "0a96b46a-4692-5866-a6bd-fc5d4522235e",
   "first_seen_at": "2026-12-26T20:57:39.227Z",
-  "last_seen_at": "2026-12-26T20:57:39.227Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-27T00:54:19.388Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-27T00:54:19.388Z",
   "created_at": "2026-12-26T20:57:39.227Z",
-  "updated_at": "2026-12-26T20:57:39.227Z"
+  "updated_at": "2026-12-27T00:54:19.388Z"
 }

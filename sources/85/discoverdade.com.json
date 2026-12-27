@@ -1,0 +1,24 @@
+{
+  "id": "e9561706-7d91-453c-aa2b-3c679fa53b73",
+  "name": "Discover Dade",
+  "domain": "discoverdade.com",
+  "base_url": "https://discoverdade.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "des-en",
+    "run_id": "de801faa-1c68-5c88-adf4-663e4039fe53"
+  },
+  "created_at": "2026-12-27T00:54:18.432Z",
+  "updated_at": "2026-12-27T00:54:18.432Z"
+}
