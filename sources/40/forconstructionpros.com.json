@@ -1,0 +1,24 @@
+{
+  "id": "a48ca191-5540-48d9-a367-4a858fea70e5",
+  "name": "For Construction Pros",
+  "domain": "forconstructionpros.com",
+  "base_url": "https://forconstructionpros.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "e158e452-6b95-54e3-b078-9f9cf016c8c2"
+  },
+  "created_at": "2026-12-27T14:41:19.259Z",
+  "updated_at": "2026-12-27T14:41:19.259Z"
+}

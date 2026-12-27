@@ -1,7 +1,7 @@
 {
   "id": "c824db72-c575-4330-9c47-0509d8912317",
-  "title": "Coastal flood advisory affecting Big Sur and San Francisco County until Tuesday evening",
-  "title_normalized": "coastal flood advisory affecting big sur and san francisco county until tuesday evening",
+  "title": "UPDATE: Coastal flood advisory active for Big Sur and San Francisco County until Tuesday evening",
+  "title_normalized": "update coastal flood advisory active for big sur and san francisco county until tuesday evening",
   "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rSXh6bG5hRDljMVR6WVJXM21SX3VDZkRQSDVkQjhTTTl2Z0NXTmhDX0ttUFFJR2dsOV93ekdPSTFwYkppcENhMzk2YlM2c3FLVTE0Rm9JcTlBZTlVS00yampYQVBZSHd1dWVDX1VvNA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rSXh6bG5hRDljMVR6WVJXM21SX3VDZkRQSDVkQjhTTTl2Z0NXTmhDX0ttUFFJR2dsOV93ekdPSTFwYkppcENhMzk2YlM2c3FLVTE0Rm9JcTlBZTlVS00yampYQVBZSHd1dWVDX1VvNA?oc=5",
   "url_hash": "2eb9b5897afbea4a2dcdef31873d6d25e3b3f4fb942d47f38736fc9c4ffb1bd8",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "023fd5d45581ec5a1a71f0b2fa047d408e0a87d357bda4ee788732d1796a809f",
+  "content_hash": "6d5b434fa2a84d99162f07ef6ddb9e812f28ea3eaaf758bdf15a392889f217e3",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "ddf663b0-4fe4-5e05-b353-0f311fb66fdf",
   "first_seen_at": "2026-12-27T07:20:36.647Z",
   "last_seen_at": "2026-12-27T07:20:36.647Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-27T14:41:19.672Z",
   "created_at": "2026-12-27T07:20:36.647Z",
-  "updated_at": "2026-12-27T07:20:36.647Z"
+  "updated_at": "2026-12-27T14:41:19.672Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "3cb08c82-1153-45d5-b132-cf2d3f5a3eb3",
-  "title": "Live Northern California storm impact updates: Sierra chain controls; Valley wind advisory",
-  "title_normalized": "live northern california storm impact updates sierra chain controls valley wind advisory",
+  "title": "Live Northern California storm impact updates: Sierra spinouts; Valley flood advisory",
+  "title_normalized": "live northern california storm impact updates sierra spinouts valley flood advisory",
   "canonical_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0VNUWxiZUpRZGxpZlljTG5DT1VlTlNqNmxQWkNZMmE4UnhVX1RfWFVqVnQ2UkdUdTktU0RGMUdUYTVVYnBQRnNWckM5ZEg2N1BLVlBVM1Fmd3hRY2huWEo0enBlS1JsX19sU1RoQjBpUnRKRVJrdHVMWVJjdVFjOWtOcHlvYnRUd2tNZFU1REQtc0RO?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0VNUWxiZUpRZGxpZlljTG5DT1VlTlNqNmxQWkNZMmE4UnhVX1RfWFVqVnQ2UkdUdTktU0RGMUdUYTVVYnBQRnNWckM5ZEg2N1BLVlBVM1Fmd3hRY2huWEo0enBlS1JsX19sU1RoQjBpUnRKRVJrdHVMWVJjdVFjOWtOcHlvYnRUd2tNZFU1REQtc0RO?oc=5",
   "url_hash": "e25ea122c1085872bf9a646bfb96ff74809fdb9f5e96a93773309a637868a5e8",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "111c12fcec5ffda56ba9e499537182b7d6165d8f937cea22077d4c18dc3f70b3",
+  "content_hash": "006d074214113eff9f1bd3f1e5ed09d32e1be918e8c81f4675de039b8e2bd9f1",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "da4fe6d8-f747-52e5-9fdd-9393ff5141d8",
   "first_seen_at": "2026-12-25T23:02:16.093Z",
-  "last_seen_at": "2026-12-26T03:06:33.982Z",
-  "seen_count": 2,
-  "revision_count": 2,
-  "content_changed_at": "2026-12-26T20:57:38.951Z",
+  "last_seen_at": "2026-12-27T14:41:19.672Z",
+  "seen_count": 3,
+  "revision_count": 3,
+  "content_changed_at": "2026-12-27T14:41:19.672Z",
   "created_at": "2026-12-25T23:02:16.093Z",
-  "updated_at": "2026-12-26T20:57:38.951Z"
+  "updated_at": "2026-12-27T14:41:19.672Z"
 }

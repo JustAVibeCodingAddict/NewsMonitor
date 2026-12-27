@@ -1,0 +1,38 @@
+{
+  "id": "c281a194-992c-4d8a-ba34-8aea2f362632",
+  "run_id": "e158e452-6b95-54e3-b078-9f9cf016c8c2",
+  "collector": "googleNews",
+  "status": "partial",
+  "started_at": "2026-12-27T14:40:03.729Z",
+  "finished_at": "2026-12-27T14:41:19.179Z",
+  "duration_ms": 75450,
+  "http_requests": 26,
+  "documents_received": 2220,
+  "documents_valid": 2220,
+  "documents_invalid": 0,
+  "articles_inserted": 1269,
+  "articles_updated": 45,
+  "articles_changed": 22,
+  "sources_created": 63,
+  "error_code": "ERR_HTTP_429",
+  "error_message": "1 escopo(s) com falha; primeira: HTTP 429 em news.google.com",
+  "metrics": {
+    "queries_available": 24,
+    "queries_succeeded": 23,
+    "queries_failed": 1,
+    "queries_waiting": 0,
+    "queries_not_started_deadline": 0,
+    "items_over_limit": 0,
+    "invalid_by_reason": {},
+    "out_of_window": 0,
+    "future_dates": 0,
+    "documents_over_run_limit": 0,
+    "failures": [
+      {
+        "scope_key": "query:cie-en",
+        "code": "ERR_HTTP_429",
+        "message": "HTTP 429 em news.google.com"
+      }
+    ]
+  }
+}

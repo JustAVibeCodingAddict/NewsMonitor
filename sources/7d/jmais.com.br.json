@@ -1,0 +1,24 @@
+{
+  "id": "80c1b425-400c-4b54-97b0-fe8607207a28",
+  "name": "JMais",
+  "domain": "jmais.com.br",
+  "base_url": "https://jmais.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-pt",
+    "run_id": "e158e452-6b95-54e3-b078-9f9cf016c8c2"
+  },
+  "created_at": "2026-12-27T14:41:19.237Z",
+  "updated_at": "2026-12-27T14:41:19.237Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "4342aea1-c4ce-475a-998d-ea9415048b89",
-  "title": "US flexes military muscle amid talk of potential Cuba attack",
-  "title_normalized": "us flexes military muscle amid talk of potential cuba attack",
+  "title": "US flexes military muscle as Trump weighs potential Cuba attack",
+  "title_normalized": "us flexes military muscle as trump weighs potential cuba attack",
   "canonical_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hNFdKUEpUTEUwQmpCY3R2TldvdkFqTTJwd1ZWek9oUFBUS2QwWk5TZm9sdWNqWndWR2JBdmM3Q1lxYUJKajVyV0ZqM0hJVmZJWWptSkJqVElpc3NFc3kzZkNaUUVVYkE?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hNFdKUEpUTEUwQmpCY3R2TldvdkFqTTJwd1ZWek9oUFBUS2QwWk5TZm9sdWNqWndWR2JBdmM3Q1lxYUJKajVyV0ZqM0hJVmZJWWptSkJqVElpc3NFc3kzZkNaUUVVYkE?oc=5",
   "url_hash": "4e6cb1b0a67dcb62231c604a8f54a71b80abe97d85214143711c91a91b3b0111",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "47426132ac228c6722ab5db4831a9e2c8bed1793a9b4d273f39803bf9d709151",
+  "content_hash": "14b53a5ccdccd75e35dee2c13910a18306630ad6dcae61d2b106fc62107b2334",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "0a96b46a-4692-5866-a6bd-fc5d4522235e",
   "first_seen_at": "2026-12-26T20:57:38.701Z",
   "last_seen_at": "2026-12-27T00:54:18.727Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-27T14:41:19.455Z",
   "created_at": "2026-12-26T20:57:38.701Z",
-  "updated_at": "2026-12-27T00:54:18.727Z"
+  "updated_at": "2026-12-27T14:41:19.455Z"
 }
