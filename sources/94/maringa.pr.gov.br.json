@@ -1,0 +1,24 @@
+{
+  "id": "9d0323e9-72f7-4c74-97a7-fc3e9f123557",
+  "name": "Prefeitura do Município de Maringá",
+  "domain": "maringa.pr.gov.br",
+  "base_url": "https://maringa.pr.gov.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "des-pt",
+    "run_id": "1765a040-93e2-5ee5-93e1-1c230221b4b3"
+  },
+  "created_at": "2026-12-27T19:51:58.089Z",
+  "updated_at": "2026-12-27T19:51:58.089Z"
+}

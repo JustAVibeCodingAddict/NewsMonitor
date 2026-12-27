@@ -1,0 +1,24 @@
+{
+  "id": "52376813-854c-47be-b57e-969a83c87231",
+  "name": "Teddington Nub News",
+  "domain": "teddington.nub.news",
+  "base_url": "https://teddington.nub.news/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-en",
+    "run_id": "1765a040-93e2-5ee5-93e1-1c230221b4b3"
+  },
+  "created_at": "2026-12-27T19:51:58.111Z",
+  "updated_at": "2026-12-27T19:51:58.111Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "feac06e4-f623-4d5e-a4c7-d6edc9edc913",
-  "title": "Ao menos 9 morrem em tumulto antes de show de rapper francês nos Camarões",
-  "title_normalized": "ao menos 9 morrem em tumulto antes de show de rapper frances nos camaroes",
+  "title": "Ao menos 21 morrem em tumulto antes de show de rapper francês nos Camarões",
+  "title_normalized": "ao menos 21 morrem em tumulto antes de show de rapper frances nos camaroes",
   "canonical_url": "https://www1.folha.uol.com.br/mundo/2026/12/ao-menos-9-morrem-em-tumulto-antes-de-show-de-rapper-frances-nos-camaroes.shtml",
   "original_url": "https://www1.folha.uol.com.br/mundo/2026/12/ao-menos-9-morrem-em-tumulto-antes-de-show-de-rapper-frances-nos-camaroes.shtml",
   "url_hash": "88052d549e92c7aef125608e53406055e3faaa3a7a34674a699eea93f1fd9fc3",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "ad535f1aed6c82e22695f26d72355e81a9965a6520de099709749b1f32ebf874",
+  "content_hash": "feece2df3ef0b71ec2b8e92a6ba574131d3bdc2309ae25fc05f1acd0f838dcd2",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "ddf663b0-4fe4-5e05-b353-0f311fb66fdf",
   "first_seen_at": "2026-12-27T07:20:36.897Z",
   "last_seen_at": "2026-12-27T07:20:36.897Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-27T19:51:58.813Z",
   "created_at": "2026-12-27T07:20:36.897Z",
-  "updated_at": "2026-12-27T07:20:36.897Z"
+  "updated_at": "2026-12-27T19:51:58.813Z"
 }

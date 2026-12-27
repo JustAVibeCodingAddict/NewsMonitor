@@ -1,7 +1,7 @@
 {
   "id": "2cbabc46-42e8-4e72-a7b0-f135d2acfc8d",
-  "title": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
-  "title_normalized": "senior hezbollah commander killed in israeli strike on lebanon",
+  "title": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
+  "title_normalized": "israel strikes civilian homes in lebanon after senior hezbollah commander killed in israeli attack",
   "canonical_url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
   "original_url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
   "url_hash": "a384773c321011f84f9708de39c302332bc6ad04768d009426cde7b75b82836c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "8b24e8d0bd08db05b82bc15f02635b836c3a5aef80b91b509f56744ce41f1d02",
+  "content_hash": "7934eabef283292330ed73bf5a7de6ca3d5161e154e7982a924be57901ae4b28",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "ddf663b0-4fe4-5e05-b353-0f311fb66fdf",
   "first_seen_at": "2026-12-27T07:20:36.897Z",
   "last_seen_at": "2026-12-27T07:20:36.897Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-27T19:51:58.775Z",
   "created_at": "2026-12-27T07:20:36.897Z",
-  "updated_at": "2026-12-27T07:20:36.897Z"
+  "updated_at": "2026-12-27T19:51:58.775Z"
 }

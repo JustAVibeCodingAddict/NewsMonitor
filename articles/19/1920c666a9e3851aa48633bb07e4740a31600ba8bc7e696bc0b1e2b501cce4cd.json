@@ -1,7 +1,7 @@
 {
   "id": "b2c2cb7d-7a3e-4a22-b434-91362f1d719c",
-  "title": "US warship spotted off Cuba, Cuban president promeses he will not surrender",
-  "title_normalized": "us warship spotted off cuba cuban president promeses he will not surrender",
+  "title": "US warship spotted off Cuba, Cuban president promises he will not surrender",
+  "title_normalized": "us warship spotted off cuba cuban president promises he will not surrender",
   "canonical_url": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
   "original_url": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
   "url_hash": "1920c666a9e3851aa48633bb07e4740a31600ba8bc7e696bc0b1e2b501cce4cd",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "92b5d6a4e59e2be89fc717386c6e59c798a873ec5687352a7177ded2e9dbe1d4",
+  "content_hash": "7326bf2a7568394a1b0950873965a10866673931cf94c26a1ed80052d41a9200",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "e158e452-6b95-54e3-b078-9f9cf016c8c2",
   "first_seen_at": "2026-12-27T14:41:19.826Z",
   "last_seen_at": "2026-12-27T14:41:19.826Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-27T19:51:58.813Z",
   "created_at": "2026-12-27T14:41:19.826Z",
-  "updated_at": "2026-12-27T14:41:19.826Z"
+  "updated_at": "2026-12-27T19:51:58.813Z"
 }

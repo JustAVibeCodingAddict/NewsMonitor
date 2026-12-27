@@ -1,0 +1,24 @@
+{
+  "id": "10a7bd89-0d4f-4351-bc4c-fc54e06ca3a2",
+  "name": "Brainerd Dispatch",
+  "domain": "brainerddispatch.com",
+  "base_url": "https://brainerddispatch.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "1765a040-93e2-5ee5-93e1-1c230221b4b3"
+  },
+  "created_at": "2026-12-27T19:51:58.080Z",
+  "updated_at": "2026-12-27T19:51:58.080Z"
+}

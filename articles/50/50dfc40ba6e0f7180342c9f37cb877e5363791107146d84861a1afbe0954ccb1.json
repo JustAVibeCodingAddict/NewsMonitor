@@ -1,7 +1,7 @@
 {
   "id": "0eac8fec-1159-43a8-8e2a-c969f009cc87",
-  "title": "Incêndio em casa de repouso deixa cinco feridos na zona leste de São Paulo",
-  "title_normalized": "incendio em casa de repouso deixa cinco feridos na zona leste de sao paulo",
+  "title": "Incêndio em casa de repouso mata idosa e deixa quatro feridas na zona leste de SP",
+  "title_normalized": "incendio em casa de repouso mata idosa e deixa quatro feridas na zona leste de sp",
   "canonical_url": "https://www1.folha.uol.com.br/cotidiano/2026/12/incendio-em-casa-de-repouso-deixa-cinco-feridos-na-zona-leste-de-sao-paulo.shtml",
   "original_url": "https://www1.folha.uol.com.br/cotidiano/2026/12/incendio-em-casa-de-repouso-deixa-cinco-feridos-na-zona-leste-de-sao-paulo.shtml",
   "url_hash": "50dfc40ba6e0f7180342c9f37cb877e5363791107146d84861a1afbe0954ccb1",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "82133d0c2f36b1ad2d19df4dec9665b73acf692133d378ce3fa7cc6a5bafbb64",
+  "content_hash": "9c2a323e55a982f70afc25f7a18a60e4d91bc8dd83b2f4042bab5b2a5d221dbf",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "e158e452-6b95-54e3-b078-9f9cf016c8c2",
   "first_seen_at": "2026-12-27T14:41:19.795Z",
   "last_seen_at": "2026-12-27T14:41:19.795Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-27T19:51:58.813Z",
   "created_at": "2026-12-27T14:41:19.795Z",
-  "updated_at": "2026-12-27T14:41:19.795Z"
+  "updated_at": "2026-12-27T19:51:58.813Z"
 }
