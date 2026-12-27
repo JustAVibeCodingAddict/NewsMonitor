@@ -1,0 +1,24 @@
+{
+  "id": "9c343268-92f7-4405-a8b8-b5a825668453",
+  "name": "The Connexion",
+  "domain": "connexionfrance.com",
+  "base_url": "https://connexionfrance.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-en",
+    "run_id": "ddf663b0-4fe4-5e05-b353-0f311fb66fdf"
+  },
+  "created_at": "2026-12-27T07:20:36.012Z",
+  "updated_at": "2026-12-27T07:20:36.012Z"
+}

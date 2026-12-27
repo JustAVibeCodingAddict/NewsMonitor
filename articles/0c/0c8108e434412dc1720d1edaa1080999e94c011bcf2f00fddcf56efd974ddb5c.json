@@ -1,7 +1,7 @@
 {
   "id": "91ad86ab-616e-4b20-b007-99f8a719b18e",
-  "title": "Large Research Publisher Offline Due To Major Cyber Attack",
-  "title_normalized": "large research publisher offline due to major cyber attack",
+  "title": "Large Research Publisher Offline Due To Cybersecurity Incident",
+  "title_normalized": "large research publisher offline due to cybersecurity incident",
   "canonical_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNME54S3d5NldDbExaaFg4dEg5UGptay12UjFjRjRvY1B6c3FTcGwzREpWZDRURUxHZzdHT3BXUTBWa0puYVlheGZVdUM2UU1YMlI2a1N1M240SUdHZmlKdnpiaEI1OFZDV2pfQzVyRXFFLVJTdHY2cEZodk9hWFBScWxBOTVWZjN6TDhpY1FxTUpEZWtHMWlScUZLM1RHa0daVXVEUU5nd2tYSTEzNFBnTEtXUGFpUQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNME54S3d5NldDbExaaFg4dEg5UGptay12UjFjRjRvY1B6c3FTcGwzREpWZDRURUxHZzdHT3BXUTBWa0puYVlheGZVdUM2UU1YMlI2a1N1M240SUdHZmlKdnpiaEI1OFZDV2pfQzVyRXFFLVJTdHY2cEZodk9hWFBScWxBOTVWZjN6TDhpY1FxTUpEZWtHMWlScUZLM1RHa0daVXVEUU5nd2tYSTEzNFBnTEtXUGFpUQ?oc=5",
   "url_hash": "0c8108e434412dc1720d1edaa1080999e94c011bcf2f00fddcf56efd974ddb5c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "94074af873f954d3096dc8975937e28448ea09a031e6ad2fa63103dc3f7b024d",
+  "content_hash": "3d35b3c5097268fb4f6ccb498e0ccb4015b521c9e94dba96bf910d16d405c003",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "0a96b46a-4692-5866-a6bd-fc5d4522235e",
   "first_seen_at": "2026-12-26T20:57:38.701Z",
   "last_seen_at": "2026-12-27T00:54:18.727Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-27T07:20:36.376Z",
   "created_at": "2026-12-26T20:57:38.701Z",
-  "updated_at": "2026-12-27T00:54:18.727Z"
+  "updated_at": "2026-12-27T07:20:36.376Z"
 }

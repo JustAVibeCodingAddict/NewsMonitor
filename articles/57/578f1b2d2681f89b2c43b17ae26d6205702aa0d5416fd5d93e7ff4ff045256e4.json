@@ -1,7 +1,7 @@
 {
   "id": "a0eed321-fee5-4c79-88e2-be72acb44832",
-  "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
-  "title_normalized": "israel hits military target near beirut in worst breach of june ceasefire",
+  "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+  "title_normalized": "hezbollah says top commander killed in israeli strike near beirut",
   "canonical_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOGZDYXpWX0JhUjg3UndfNkVRblRVQXAybXgxRzA1UEpkX2YyTkR3OURwX0hsUzgya09pTTE4dmh6Z3J1aWQzUks4MC02UXI3RzBtbjhDYU85Ny14aHFjNzIwZTNLbHdrdmZRRG1VTVNOZ18tMlFaMXRwdFFXdTB0aVRMRE1jME9WSDVGcGp5amhPeG5fbzAycEVQZ1ZPWjJGLUZWZG1tcUpkSG01TGJ6VF94T2xDVlUxX1JN?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOGZDYXpWX0JhUjg3UndfNkVRblRVQXAybXgxRzA1UEpkX2YyTkR3OURwX0hsUzgya09pTTE4dmh6Z3J1aWQzUks4MC02UXI3RzBtbjhDYU85Ny14aHFjNzIwZTNLbHdrdmZRRG1VTVNOZ18tMlFaMXRwdFFXdTB0aVRMRE1jME9WSDVGcGp5amhPeG5fbzAycEVQZ1ZPWjJGLUZWZG1tcUpkSG01TGJ6VF94T2xDVlUxX1JN?oc=5",
   "url_hash": "578f1b2d2681f89b2c43b17ae26d6205702aa0d5416fd5d93e7ff4ff045256e4",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "c4595d177427629e7decc34d1d1ec2138b9135e403f5ab614abf11647e3dd334",
+  "content_hash": "ebac18fd48f148f848a7499974d497de500a79454e4a68f38267c07ffdc58ac5",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "de801faa-1c68-5c88-adf4-663e4039fe53",
   "first_seen_at": "2026-12-27T00:54:18.727Z",
   "last_seen_at": "2026-12-27T00:54:18.727Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-27T07:20:36.304Z",
   "created_at": "2026-12-27T00:54:18.727Z",
-  "updated_at": "2026-12-27T00:54:18.727Z"
+  "updated_at": "2026-12-27T07:20:36.304Z"
 }

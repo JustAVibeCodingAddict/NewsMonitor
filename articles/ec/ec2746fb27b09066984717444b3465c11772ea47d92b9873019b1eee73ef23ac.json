@@ -1,7 +1,7 @@
 {
   "id": "799ccd07-13bc-46fe-8b86-3c39d2ea49fc",
-  "title": "Thousands of Connecticut power outages remain after Christmas Eve storm",
-  "title_normalized": "thousands of connecticut power outages remain after christmas eve storm",
+  "title": "Most Connecticut power outages restored after Christmas Eve storm",
+  "title_normalized": "most connecticut power outages restored after christmas eve storm",
   "canonical_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRk5jSFJJMjhMVkdaNWVBTTkzMHdhNXVZNWtSY1F4aTVsbmwxYWptMDFqUklURE5uOVUxNHI4MUtvNkpjLXJIMkZGR1dPSDZsOFE1X3JOY25XZ1B6ZDJydGJBTnA3RUk2UXA5Ml9iR1dQUktXcXJoZnZiTEJxNUxoZmd6TlRWRHVxcmFWclA1VTZab09uZGlRSEtPLVFmVks4YjR0THh6cjNFWTI2dEE?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRk5jSFJJMjhMVkdaNWVBTTkzMHdhNXVZNWtSY1F4aTVsbmwxYWptMDFqUklURE5uOVUxNHI4MUtvNkpjLXJIMkZGR1dPSDZsOFE1X3JOY25XZ1B6ZDJydGJBTnA3RUk2UXA5Ml9iR1dQUktXcXJoZnZiTEJxNUxoZmd6TlRWRHVxcmFWclA1VTZab09uZGlRSEtPLVFmVks4YjR0THh6cjNFWTI2dEE?oc=5",
   "url_hash": "ec2746fb27b09066984717444b3465c11772ea47d92b9873019b1eee73ef23ac",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "ea0f4a5592344aadf9176adea08a66a6c63be73f34b4ddc8efb7d981836588a9",
+  "content_hash": "927fac781812ddea614347c3547cc471c2fd43129a1f11d06fcaeefc376a1341",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "af0d8ec4-5c41-522e-87d8-417f105e0a3a",
   "first_seen_at": "2026-12-25T03:12:17.289Z",
   "last_seen_at": "2026-12-27T00:54:19.027Z",
   "seen_count": 2,
-  "revision_count": 2,
-  "content_changed_at": "2026-12-27T00:54:19.027Z",
+  "revision_count": 3,
+  "content_changed_at": "2026-12-27T07:20:36.647Z",
   "created_at": "2026-12-25T03:12:17.289Z",
-  "updated_at": "2026-12-27T00:54:19.027Z"
+  "updated_at": "2026-12-27T07:20:36.647Z"
 }

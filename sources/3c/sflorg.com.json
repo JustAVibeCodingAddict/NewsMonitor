@@ -1,0 +1,24 @@
+{
+  "id": "76679588-6533-40dc-b1ee-9753da42db8f",
+  "name": "Scientific Frontline",
+  "domain": "sflorg.com",
+  "base_url": "https://sflorg.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-en",
+    "run_id": "ddf663b0-4fe4-5e05-b353-0f311fb66fdf"
+  },
+  "created_at": "2026-12-27T07:20:36.036Z",
+  "updated_at": "2026-12-27T07:20:36.036Z"
+}

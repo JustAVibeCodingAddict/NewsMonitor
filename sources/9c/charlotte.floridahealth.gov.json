@@ -1,0 +1,24 @@
+{
+  "id": "12b08a4c-f084-4cf6-9f55-c8783a26457c",
+  "name": "Florida Department of Health in Charlotte County (.gov)",
+  "domain": "charlotte.floridahealth.gov",
+  "base_url": "https://charlotte.floridahealth.gov/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "ddf663b0-4fe4-5e05-b353-0f311fb66fdf"
+  },
+  "created_at": "2026-12-27T07:20:36.003Z",
+  "updated_at": "2026-12-27T07:20:36.003Z"
+}

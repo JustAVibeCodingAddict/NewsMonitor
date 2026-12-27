@@ -1,0 +1,24 @@
+{
+  "id": "25182957-6264-4415-b896-8db7c4e9da5a",
+  "name": "1st Ohio Battery",
+  "domain": "1stohiobattery.com",
+  "base_url": "https://1stohiobattery.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-en",
+    "run_id": "ddf663b0-4fe4-5e05-b353-0f311fb66fdf"
+  },
+  "created_at": "2026-12-27T07:20:36.040Z",
+  "updated_at": "2026-12-27T07:20:36.040Z"
+}

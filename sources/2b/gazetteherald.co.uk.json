@@ -1,0 +1,24 @@
+{
+  "id": "7d3ea1c4-8fd0-4b4c-ab84-1e78ba939cee",
+  "name": "gazetteherald",
+  "domain": "gazetteherald.co.uk",
+  "base_url": "https://gazetteherald.co.uk/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-en",
+    "run_id": "ddf663b0-4fe4-5e05-b353-0f311fb66fdf"
+  },
+  "created_at": "2026-12-27T07:20:36.018Z",
+  "updated_at": "2026-12-27T07:20:36.018Z"
+}

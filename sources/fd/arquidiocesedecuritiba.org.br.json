@@ -1,0 +1,24 @@
+{
+  "id": "0cb3a81d-ba0c-4a46-8802-0c3e5ff5470d",
+  "name": "Arquidiocese de Curitiba",
+  "domain": "arquidiocesedecuritiba.org.br",
+  "base_url": "https://arquidiocesedecuritiba.org.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-pt",
+    "run_id": "ddf663b0-4fe4-5e05-b353-0f311fb66fdf"
+  },
+  "created_at": "2026-12-27T07:20:35.983Z",
+  "updated_at": "2026-12-27T07:20:35.983Z"
+}

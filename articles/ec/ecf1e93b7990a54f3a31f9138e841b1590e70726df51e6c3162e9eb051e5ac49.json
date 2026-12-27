@@ -1,7 +1,7 @@
 {
   "id": "d6c1d100-1f30-49b9-99a7-0d2c6a136ada",
-  "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-  "title_normalized": "hezbollah s top military commander targeted in air strike israel says",
+  "title": "Hezbollah's top military commander killed in Israeli air strike",
+  "title_normalized": "hezbollah s top military commander killed in israeli air strike",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
   "original_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
   "url_hash": "ecf1e93b7990a54f3a31f9138e841b1590e70726df51e6c3162e9eb051e5ac49",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "97aa8fda0ebd23b0b069eb278a7faf541347e36b02b7477d4079cdbd13cd0cca",
+  "content_hash": "0c8677a1e841efcfcda5770bf2a1aacac6eea2bd61ba929c9503312a022e3844",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "de801faa-1c68-5c88-adf4-663e4039fe53",
   "first_seen_at": "2026-12-27T00:54:19.294Z",
   "last_seen_at": "2026-12-27T00:54:19.294Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-27T07:20:36.897Z",
   "created_at": "2026-12-27T00:54:19.294Z",
-  "updated_at": "2026-12-27T00:54:19.294Z"
+  "updated_at": "2026-12-27T07:20:36.897Z"
 }

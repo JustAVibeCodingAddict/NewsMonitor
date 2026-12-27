@@ -1,7 +1,7 @@
 {
   "id": "9398efe2-6d1e-4c34-940f-33879279d696",
-  "title": "UPDATE: Flood advisory for Alameda and Contra Costa counties predicted to expire at 3:45 p.m.",
-  "title_normalized": "update flood advisory for alameda and contra costa counties predicted to expire at 3 45 p m",
+  "title": "UPDATE: Flood advisory for California forecast to expire at 6:15 p.m.",
+  "title_normalized": "update flood advisory for california forecast to expire at 6 15 p m",
   "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjS0Y1dDJOZTRPQkRsbjcyTnFfcTJuUURVbWYyVGs0bThPV1pOSzl1bnNmcHZhLUNKLWdiZHRmbmpNaVlHTVN6dzBiaFNnbEZNMklDOHRYLUVpbzkyakxEZXJQanhjQWdPOUR3c2JhQQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjS0Y1dDJOZTRPQkRsbjcyTnFfcTJuUURVbWYyVGs0bThPV1pOSzl1bnNmcHZhLUNKLWdiZHRmbmpNaVlHTVN6dzBiaFNnbEZNMklDOHRYLUVpbzkyakxEZXJQanhjQWdPOUR3c2JhQQ?oc=5",
   "url_hash": "a1830f949b724e6da534720183785b5a570c94691775e5511e9589e0b3e4dfc6",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "2b1a2af3e477913467f02f00daaf7576b5a527a8ec03f85123a47c286a6892eb",
+  "content_hash": "2ca012d82ba78fe28c14a3fd83ab6ae9ec79df9d571f3736d2979a46e0221a92",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "de801faa-1c68-5c88-adf4-663e4039fe53",
   "first_seen_at": "2026-12-27T00:54:19.027Z",
   "last_seen_at": "2026-12-27T00:54:19.027Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-27T07:20:36.647Z",
   "created_at": "2026-12-27T00:54:19.027Z",
-  "updated_at": "2026-12-27T00:54:19.027Z"
+  "updated_at": "2026-12-27T07:20:36.647Z"
 }

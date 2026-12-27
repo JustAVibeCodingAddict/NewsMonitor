@@ -1,7 +1,7 @@
 {
   "id": "feb0c6dc-4a82-46d4-a3a5-047fb49f546f",
-  "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
-  "title_normalized": "israel hits military target near beirut in worst breach of june ceasefire",
+  "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+  "title_normalized": "hezbollah says top commander killed in israeli strike near beirut",
   "canonical_url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
   "original_url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
   "url_hash": "e31d59641e03b1ba53b147d9143d966769c4f5ed74ea8e48c866a9745d18030e",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "c4595d177427629e7decc34d1d1ec2138b9135e403f5ab614abf11647e3dd334",
+  "content_hash": "ebac18fd48f148f848a7499974d497de500a79454e4a68f38267c07ffdc58ac5",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "de801faa-1c68-5c88-adf4-663e4039fe53",
   "first_seen_at": "2026-12-27T00:54:19.294Z",
   "last_seen_at": "2026-12-27T00:54:19.294Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-27T07:20:36.897Z",
   "created_at": "2026-12-27T00:54:19.294Z",
-  "updated_at": "2026-12-27T00:54:19.294Z"
+  "updated_at": "2026-12-27T07:20:36.897Z"
 }

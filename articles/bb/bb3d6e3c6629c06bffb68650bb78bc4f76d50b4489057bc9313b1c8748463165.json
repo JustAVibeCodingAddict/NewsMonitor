@@ -1,7 +1,7 @@
 {
   "id": "d08a512f-d2c7-40e4-b137-0770bf673318",
-  "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-  "title_normalized": "hezbollah s top military commander targeted in air strike israel says",
+  "title": "Hezbollah's top military commander killed in Israeli air strike",
+  "title_normalized": "hezbollah s top military commander killed in israeli air strike",
   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk?oc=5",
   "url_hash": "bb3d6e3c6629c06bffb68650bb78bc4f76d50b4489057bc9313b1c8748463165",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "97aa8fda0ebd23b0b069eb278a7faf541347e36b02b7477d4079cdbd13cd0cca",
+  "content_hash": "0c8677a1e841efcfcda5770bf2a1aacac6eea2bd61ba929c9503312a022e3844",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "de801faa-1c68-5c88-adf4-663e4039fe53",
   "first_seen_at": "2026-12-27T00:54:18.727Z",
   "last_seen_at": "2026-12-27T00:54:18.727Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-27T07:20:36.304Z",
   "created_at": "2026-12-27T00:54:18.727Z",
-  "updated_at": "2026-12-27T00:54:18.727Z"
+  "updated_at": "2026-12-27T07:20:36.304Z"
 }
