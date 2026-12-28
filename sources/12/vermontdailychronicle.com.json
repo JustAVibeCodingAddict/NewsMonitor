@@ -1,0 +1,24 @@
+{
+  "id": "c91a6cc6-845c-4a99-b17d-38f3e709e168",
+  "name": "Vermont Daily Chronicle",
+  "domain": "vermontdailychronicle.com",
+  "base_url": "https://vermontdailychronicle.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "9fddd7a3-3844-570b-aaa4-b4c46ec81f48"
+  },
+  "created_at": "2026-12-28T17:55:04.905Z",
+  "updated_at": "2026-12-28T17:55:04.905Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "6e6ffcce-f3b7-4890-9510-f56fdece8502",
+  "name": "starofmysore.com",
+  "domain": "starofmysore.com",
+  "base_url": "https://starofmysore.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "IN",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "cie-en",
+    "run_id": "9fddd7a3-3844-570b-aaa4-b4c46ec81f48"
+  },
+  "created_at": "2026-12-28T17:55:04.713Z",
+  "updated_at": "2026-12-28T17:55:04.713Z"
+}

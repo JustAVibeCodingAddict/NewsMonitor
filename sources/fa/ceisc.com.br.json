@@ -1,0 +1,24 @@
+{
+  "id": "460ccfca-0270-4ed4-b33b-0f1fb16dcdf8",
+  "name": "Ceisc",
+  "domain": "ceisc.com.br",
+  "base_url": "https://ceisc.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-pt",
+    "run_id": "9fddd7a3-3844-570b-aaa4-b4c46ec81f48"
+  },
+  "created_at": "2026-12-28T17:55:04.883Z",
+  "updated_at": "2026-12-28T17:55:04.883Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "0c916950-a87e-4706-93b9-35aefe3eaeae",
+  "name": "Sindsep-DF",
+  "domain": "sindsep-df.com.br",
+  "base_url": "https://sindsep-df.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-pt",
+    "run_id": "9fddd7a3-3844-570b-aaa4-b4c46ec81f48"
+  },
+  "created_at": "2026-12-28T17:55:04.930Z",
+  "updated_at": "2026-12-28T17:55:04.930Z"
+}

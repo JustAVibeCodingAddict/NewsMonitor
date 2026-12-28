@@ -1,7 +1,7 @@
 {
   "id": "9092ab15-8855-4417-9906-0cd168da8d41",
-  "title": "Potential nor'easter could cause another holiday travel headache",
-  "title_normalized": "potential nor easter could cause another holiday travel headache",
+  "title": "Nor'easter bringing snow, rain and gusty winds could cause a holiday travel headache. Maps show its track.",
+  "title_normalized": "nor easter bringing snow rain and gusty winds could cause a holiday travel headache maps show its track",
   "canonical_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnVlMGdobXluTlUzdDFMLURCdjc5ODgxOU5QOEN5TnRITUR3bl9wUTg3TUY1cnFXTW0zbmVPWTIwbU5TUVJhanZzWVZkOXVuc0lzRjRUaVYzUzhmTUM5bk90WGdLa2RJeFhTemp5emVhWXdHeDltdll5c3RYam1SX2RuWGdLUTJYTFU4b0JTTmxzWFE?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnVlMGdobXluTlUzdDFMLURCdjc5ODgxOU5QOEN5TnRITUR3bl9wUTg3TUY1cnFXTW0zbmVPWTIwbU5TUVJhanZzWVZkOXVuc0lzRjRUaVYzUzhmTUM5bk90WGdLa2RJeFhTemp5emVhWXdHeDltdll5c3RYam1SX2RuWGdLUTJYTFU4b0JTTmxzWFE?oc=5",
   "url_hash": "00069f35ea847088f2d4c6543670311c25a224c6df842ce8fd33da6d6a0ae261",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "4f7764d5b545c58a48c0a391688ebc799864c2a9b48f916efde5ae1818a33116",
+  "content_hash": "a792561d208df6dc7a694897f603262209baf64c3e3a616dfe0131538d868878",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "de801faa-1c68-5c88-adf4-663e4039fe53",
   "first_seen_at": "2026-12-27T00:54:19.027Z",
-  "last_seen_at": "2026-12-27T00:54:19.027Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-28T17:55:05.546Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-28T17:55:05.546Z",
   "created_at": "2026-12-27T00:54:19.027Z",
-  "updated_at": "2026-12-27T00:54:19.027Z"
+  "updated_at": "2026-12-28T17:55:05.546Z"
 }

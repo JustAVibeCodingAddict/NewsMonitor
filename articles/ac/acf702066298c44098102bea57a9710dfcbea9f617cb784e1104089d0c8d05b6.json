@@ -1,7 +1,7 @@
 {
   "id": "c292885d-696a-44b8-8708-494fa642171b",
-  "title": "You don't need a receipt - your rights to return Christmas presents",
-  "title_normalized": "you don t need a receipt your rights to return christmas presents",
+  "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+  "title_normalized": "i m not a size 10 your rights to return christmas presents",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro",
   "original_url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
   "url_hash": "acf702066298c44098102bea57a9710dfcbea9f617cb784e1104089d0c8d05b6",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "d912c54cb6f7dc6aa59a10c97515330f0cfea39aa87e3d1c5943fb1c2e5ee2c1",
+  "content_hash": "f2c1bb1189f1acb28c33e308c92d32744b4bf8fa35517dd1fac9e1b08260181a",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "bd018884-ff84-5eee-8e96-d88d50dccd58",
   "first_seen_at": "2026-12-28T06:47:27.325Z",
   "last_seen_at": "2026-12-28T06:47:27.325Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-28T17:55:05.806Z",
   "created_at": "2026-12-28T06:47:27.325Z",
-  "updated_at": "2026-12-28T06:47:27.325Z"
+  "updated_at": "2026-12-28T17:55:05.806Z"
 }

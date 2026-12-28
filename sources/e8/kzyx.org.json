@@ -1,0 +1,24 @@
+{
+  "id": "7b7f84a2-36ed-43db-8b55-2bd8be43ff85",
+  "name": "KZYX",
+  "domain": "kzyx.org",
+  "base_url": "https://kzyx.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "9fddd7a3-3844-570b-aaa4-b4c46ec81f48"
+  },
+  "created_at": "2026-12-28T17:55:04.939Z",
+  "updated_at": "2026-12-28T17:55:04.939Z"
+}
