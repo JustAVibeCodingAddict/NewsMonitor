@@ -1,0 +1,24 @@
+{
+  "id": "f6dbbbd5-b46f-4822-a125-debf60a7d98c",
+  "name": "RS Notícia",
+  "domain": "rsnoticia.com.br",
+  "base_url": "https://rsnoticia.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-pt",
+    "run_id": "bd018884-ff84-5eee-8e96-d88d50dccd58"
+  },
+  "created_at": "2026-12-28T06:47:26.376Z",
+  "updated_at": "2026-12-28T06:47:26.376Z"
+}

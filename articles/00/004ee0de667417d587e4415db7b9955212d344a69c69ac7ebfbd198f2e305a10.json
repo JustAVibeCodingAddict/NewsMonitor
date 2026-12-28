@@ -1,7 +1,7 @@
 {
   "id": "87b00649-4170-487e-b1f2-832f8b3dde9c",
-  "title": "Bombeiros tentam retirar corpo de colega recém-formado morto em incêndio no Rio",
-  "title_normalized": "bombeiros tentam retirar corpo de colega recem formado morto em incendio no rio",
+  "title": "Bombeiros tentam localizar colega recém-formado desaparecido em incêndio no Rio",
+  "title_normalized": "bombeiros tentam localizar colega recem formado desaparecido em incendio no rio",
   "canonical_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQTlFanI1UE50ZGU5Q1dIZXg4Y0Z2b3RIdkFENXlicGV4MW9CZzh1cnJkR1Z3OVJWWlFEX1QxczY1TXZYZHN5MjRORGVLVm9iZ2dqTDRXX1dmcmRhTmd3Wmt3Sk1Nd2w2eVZ3STJTWjYtLW1OU2M4aG5CNW1SaC1UVXZMLXY5VHE5ZnlHeFZZcEFRcTNqazloX2ZtNW9QMUQyMlFXS2ZMNnVkbHo2LWpiamhSdG4wZTNDY3QtNENfaWtCLWdZamExcHR0WGlfQ0tVSVM3S3o4ekpXOXPSAeoBQVVfeXFMUDJsVHdOZlhyWFhNWGRqQUxjc2pxN0hFWkRGQUJtcjh6c0N4aEtOT1pJanE3X1k3VXFOVmtGYUlBSU9nbG1aamh5bkhtMGhxZHF0T21FcmV6N0lIb2JYdHhYeEE3UjBDb0l6LXdodHQ2VkFBcVhnUlRXR2F2UEo3bWw5MmFLVjB1c3Y5N3k1ZEE3eEprYUxtSEpkV1ZCRDdLTDk5dXlfWjVZZ1hUYWpkbkZXWDVwRHg1clZiTjBGMDR2c1V3ZFROQUxScXAyeG1RUDdENHdYbkYyYVNvZEJSaXNQTThLa2tCM1NR?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQTlFanI1UE50ZGU5Q1dIZXg4Y0Z2b3RIdkFENXlicGV4MW9CZzh1cnJkR1Z3OVJWWlFEX1QxczY1TXZYZHN5MjRORGVLVm9iZ2dqTDRXX1dmcmRhTmd3Wmt3Sk1Nd2w2eVZ3STJTWjYtLW1OU2M4aG5CNW1SaC1UVXZMLXY5VHE5ZnlHeFZZcEFRcTNqazloX2ZtNW9QMUQyMlFXS2ZMNnVkbHo2LWpiamhSdG4wZTNDY3QtNENfaWtCLWdZamExcHR0WGlfQ0tVSVM3S3o4ekpXOXPSAeoBQVVfeXFMUDJsVHdOZlhyWFhNWGRqQUxjc2pxN0hFWkRGQUJtcjh6c0N4aEtOT1pJanE3X1k3VXFOVmtGYUlBSU9nbG1aamh5bkhtMGhxZHF0T21FcmV6N0lIb2JYdHhYeEE3UjBDb0l6LXdodHQ2VkFBcVhnUlRXR2F2UEo3bWw5MmFLVjB1c3Y5N3k1ZEE3eEprYUxtSEpkV1ZCRDdLTDk5dXlfWjVZZ1hUYWpkbkZXWDVwRHg1clZiTjBGMDR2c1V3ZFROQUxScXAyeG1RUDdENHdYbkYyYVNvZEJSaXNQTThLa2tCM1NR?oc=5",
   "url_hash": "004ee0de667417d587e4415db7b9955212d344a69c69ac7ebfbd198f2e305a10",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "c18986ce90fdf0fe741b130df663c88329c6fe9044d640f2db791fbd96bd7b19",
+  "content_hash": "277af313cc31f9a967f642f3111c71f951ba3cbebe1c4b0481ef55a3a67639d7",
   "first_collector": "googleNews",
   "first_query_key": "des-pt",
   "first_run_id": "1765a040-93e2-5ee5-93e1-1c230221b4b3",
   "first_seen_at": "2026-12-27T19:51:58.533Z",
-  "last_seen_at": "2026-12-27T19:51:58.533Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-28T06:47:27.083Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-28T06:47:27.083Z",
   "created_at": "2026-12-27T19:51:58.533Z",
-  "updated_at": "2026-12-27T19:51:58.533Z"
+  "updated_at": "2026-12-28T06:47:27.083Z"
 }

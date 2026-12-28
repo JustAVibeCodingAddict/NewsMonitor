@@ -1,7 +1,7 @@
 {
   "id": "4a752bc5-b552-4cc0-8732-e261dfabf6b7",
-  "title": "Alerta de saúde em Santiago do Chile, por Taroa Zúñiga Silva",
-  "title_normalized": "alerta de saude em santiago do chile por taroa zuniga silva",
+  "title": "Alerta de saúde em Santiago: da privatização da água ao desastre, por Taroa Zúñiga Silva",
+  "title_normalized": "alerta de saude em santiago da privatizacao da agua ao desastre por taroa zuniga silva",
   "canonical_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTVE4VUU4LUZOSDNUWlZXcS1kWjdYSkdGMW5CR1pvcmdpU1F3V0czR2VuODd1UkRrdzRHY3lTR0JidEZVSFQ5Zk5IbWdzeTY4clhsRkZvbm5nYVhXMUhxa0w3M3A2QUZ6OGE2djRtLXhSR0toN0otZU1mdVVSaEFuZ3pDeFltVWM2eEs3eXRQUkstUEVqeTB4MjlvcVZfMS1WZVE?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTVE4VUU4LUZOSDNUWlZXcS1kWjdYSkdGMW5CR1pvcmdpU1F3V0czR2VuODd1UkRrdzRHY3lTR0JidEZVSFQ5Zk5IbWdzeTY4clhsRkZvbm5nYVhXMUhxa0w3M3A2QUZ6OGE2djRtLXhSR0toN0otZU1mdVVSaEFuZ3pDeFltVWM2eEs3eXRQUkstUEVqeTB4MjlvcVZfMS1WZVE?oc=5",
   "url_hash": "a9f4709c0e154ba138e4696431d9eac6cd83c4a43f4386a722cc74d3fbba90d5",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "eaa63b030fb902e66a7504b58e6b9dffd5ab7f512775020717a477bfecf6408a",
+  "content_hash": "d4b4ca0b46f42678dbe6030a768505bf9df69d7f93fc46c304ee429e0aa8a62a",
   "first_collector": "googleNews",
   "first_query_key": "sau-pt",
   "first_run_id": "3c2e0abd-b07c-5a79-ab2f-4febe5b6662e",
   "first_seen_at": "2026-12-27T23:59:38.767Z",
-  "last_seen_at": "2026-12-27T23:59:38.767Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-28T06:47:26.951Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-28T06:47:26.951Z",
   "created_at": "2026-12-27T23:59:38.767Z",
-  "updated_at": "2026-12-27T23:59:38.767Z"
+  "updated_at": "2026-12-28T06:47:26.951Z"
 }

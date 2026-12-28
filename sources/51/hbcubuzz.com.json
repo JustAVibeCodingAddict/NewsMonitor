@@ -1,0 +1,24 @@
+{
+  "id": "d25c9c8f-c8d6-4eb2-aafc-f02fbb06d244",
+  "name": "HBCU Buzz",
+  "domain": "hbcubuzz.com",
+  "base_url": "https://hbcubuzz.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-en",
+    "run_id": "bd018884-ff84-5eee-8e96-d88d50dccd58"
+  },
+  "created_at": "2026-12-28T06:47:26.331Z",
+  "updated_at": "2026-12-28T06:47:26.331Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "b318b101-abcf-4e4f-9aa0-23d15237e542",
-  "title": "Incêndio em casa de repouso deixa cinco feridos na zona leste de São Paulo",
-  "title_normalized": "incendio em casa de repouso deixa cinco feridos na zona leste de sao paulo",
+  "title": "Incêndio em casa de repouso deixa uma idosa morta e quatro feridos em SP",
+  "title_normalized": "incendio em casa de repouso deixa uma idosa morta e quatro feridos em sp",
   "canonical_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSHJDcUZjUE1UcHlWSGZLdnA5YVNzUTh6b1RlVFNnMEFnTXcwMTVxZUlpcFAtSnpiZlVuNURVcmlqbGl1Nzk2QWNhQzBuZmIxWmZhRS1kQ08wTDd4MUlLaTZWblFuWEczOElBWHczQzZ3ZlNGRkRuendIN3pmcWNLcVpBajR5LXJ5RzhoYTc0VEVULUtvRERSQzloS0tMaFJoSWRGQ3VVRkpDU2R5WmxJV0FEZ3lnZl9COFdwakl4eDQ3czA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSHJDcUZjUE1UcHlWSGZLdnA5YVNzUTh6b1RlVFNnMEFnTXcwMTVxZUlpcFAtSnpiZlVuNURVcmlqbGl1Nzk2QWNhQzBuZmIxWmZhRS1kQ08wTDd4MUlLaTZWblFuWEczOElBWHczQzZ3ZlNGRkRuendIN3pmcWNLcVpBajR5LXJ5RzhoYTc0VEVULUtvRERSQzloS0tMaFJoSWRGQ3VVRkpDU2R5WmxJV0FEZ3lnZl9COFdwakl4eDQ3czA?oc=5",
   "url_hash": "a76da7766696f934b5d2e1b2709d144cc58224dffa10231809126430e277114c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "82133d0c2f36b1ad2d19df4dec9665b73acf692133d378ce3fa7cc6a5bafbb64",
+  "content_hash": "e6427008fe59ef12737df91404a6ea595c39decb91c2e963c2fb23a44d5f0592",
   "first_collector": "googleNews",
   "first_query_key": "des-pt",
   "first_run_id": "e158e452-6b95-54e3-b078-9f9cf016c8c2",
   "first_seen_at": "2026-12-27T14:41:19.624Z",
-  "last_seen_at": "2026-12-27T14:41:19.624Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-28T06:47:27.083Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-28T06:47:27.083Z",
   "created_at": "2026-12-27T14:41:19.624Z",
-  "updated_at": "2026-12-27T14:41:19.624Z"
+  "updated_at": "2026-12-28T06:47:27.083Z"
 }

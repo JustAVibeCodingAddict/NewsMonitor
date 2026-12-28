@@ -1,7 +1,7 @@
 {
   "id": "eb061bf6-d0ee-43cf-85d7-bcab4f142688",
-  "title": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
-  "title_normalized": "queensland tropical low downgraded and now unlikely to form first cyclone of season",
+  "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
+  "title_normalized": "cyclone threat passes as heavy rain lashes far north queensland",
   "canonical_url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
   "original_url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
   "url_hash": "362be84d7ec7a7f270b3fdbb6a4c0710bd52e39ff7c87fc5312cb4af543a2ed4",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "099e16f518d900d858a1f7b9b1018f3f58bc771d32fc4c8c2caa5fc49a22bb81",
+  "content_hash": "00cfdf40e6072383276b8c2c643d14cacaa433db9c8e17ad33d6f6b15311a571",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "3c2e0abd-b07c-5a79-ab2f-4febe5b6662e",
   "first_seen_at": "2026-12-27T23:59:38.980Z",
-  "last_seen_at": "2026-12-27T23:59:38.980Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-28T06:47:27.325Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-28T06:47:27.325Z",
   "created_at": "2026-12-27T23:59:38.980Z",
-  "updated_at": "2026-12-27T23:59:38.980Z"
+  "updated_at": "2026-12-28T06:47:27.325Z"
 }

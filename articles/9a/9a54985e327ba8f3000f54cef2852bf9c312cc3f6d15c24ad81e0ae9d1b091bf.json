@@ -1,7 +1,7 @@
 {
   "id": "33a270ca-56ab-4955-9c18-293798e87bfe",
-  "title": "Astronautas fazem segunda caminhada espacial para reparos na estação espacial",
-  "title_normalized": "astronautas fazem segunda caminhada espacial para reparos na estacao espacial",
+  "title": "Astronautas fazem segunda caminhada espacial para reparos na ISS",
+  "title_normalized": "astronautas fazem segunda caminhada espacial para reparos na iss",
   "canonical_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQnVCTXJDcVBMQXk3bGhmSGFIdHZXTXJXTXVmOFNac2tDUElzX2VXbG1feXlmNEtlaURqa3kzWVJibnduTDdSNTR2S0pKazI4a1A0dEpOdnlTQ3c2UWY5ZHRoS3NLY2k4LTFIdlFUU3hVZ0Q4aHM2R3VoeldoVzdFNnpiNTlNSEVydnVvZjlFcnEwdmFObnR4LU1uZjVLd2YzMnFnRWNCblotbWw3aDVXMFVaZTFsTkxWMC02WVVmdlh3UkF2S3A2aA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQnVCTXJDcVBMQXk3bGhmSGFIdHZXTXJXTXVmOFNac2tDUElzX2VXbG1feXlmNEtlaURqa3kzWVJibnduTDdSNTR2S0pKazI4a1A0dEpOdnlTQ3c2UWY5ZHRoS3NLY2k4LTFIdlFUU3hVZ0Q4aHM2R3VoeldoVzdFNnpiNTlNSEVydnVvZjlFcnEwdmFObnR4LU1uZjVLd2YzMnFnRWNCblotbWw3aDVXMFVaZTFsTkxWMC02WVVmdlh3UkF2S3A2aA?oc=5",
   "url_hash": "9a54985e327ba8f3000f54cef2852bf9c312cc3f6d15c24ad81e0ae9d1b091bf",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "7f9b403d3f044a56d15c35b01af85e1dc1db38b323cab43c4fe7495a374109c9",
+  "content_hash": "9df4eb5cd1493827342c35f41fff647636eac960e7351c7b944ce8bbdcb73101",
   "first_collector": "googleNews",
   "first_query_key": "cie-pt",
   "first_run_id": "1765a040-93e2-5ee5-93e1-1c230221b4b3",
   "first_seen_at": "2026-12-27T19:51:58.599Z",
-  "last_seen_at": "2026-12-27T19:51:58.599Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-28T06:47:27.141Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-28T06:47:27.141Z",
   "created_at": "2026-12-27T19:51:58.599Z",
-  "updated_at": "2026-12-27T19:51:58.599Z"
+  "updated_at": "2026-12-28T06:47:27.141Z"
 }

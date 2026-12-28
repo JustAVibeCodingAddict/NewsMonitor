@@ -1,7 +1,7 @@
 {
   "id": "6516c169-d579-4e2f-8da9-c6f685cda039",
-  "title": "High Sierra placed under a winter storm watch from Tuesday to Saturday",
-  "title_normalized": "high sierra placed under a winter storm watch from tuesday to saturday",
+  "title": "UPDATE: High Sierra placed under a winter storm watch from Tuesday to Saturday",
+  "title_normalized": "update high sierra placed under a winter storm watch from tuesday to saturday",
   "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HbUJqcmhYU29VRjJ1Wmxza05ELV93cVoxSFM3bFAxbGVMX1Y2cGtmNXVPalRzM1I1TkJTZ01LWHZnamxVd1JKN1g3ajdhNzNhbENSRlU3XzNkWXJiQ3dPVVRDVUYtX1FEWWlJMjMtaw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HbUJqcmhYU29VRjJ1Wmxza05ELV93cVoxSFM3bFAxbGVMX1Y2cGtmNXVPalRzM1I1TkJTZ01LWHZnamxVd1JKN1g3ajdhNzNhbENSRlU3XzNkWXJiQ3dPVVRDVUYtX1FEWWlJMjMtaw?oc=5",
   "url_hash": "fa69e2d7492c609a59b5e50e2f40a8bd2a7858dea5d95f9bd3f2dbb5bb7759e8",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "2f186838ee67dd721832c3f910ef7b1f40c98bb5bf5588cf5dc04c6440592dfa",
+  "content_hash": "141f6c5dd8be4149c5fcc1801dba87e19aaca706744f74473a4e366999257294",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "3c2e0abd-b07c-5a79-ab2f-4febe5b6662e",
   "first_seen_at": "2026-12-27T23:59:38.877Z",
-  "last_seen_at": "2026-12-27T23:59:38.877Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-28T06:47:27.083Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-28T06:47:27.083Z",
   "created_at": "2026-12-27T23:59:38.877Z",
-  "updated_at": "2026-12-27T23:59:38.877Z"
+  "updated_at": "2026-12-28T06:47:27.083Z"
 }
