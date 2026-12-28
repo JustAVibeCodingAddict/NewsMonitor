@@ -1,7 +1,7 @@
 {
   "id": "4b2b0a31-f346-4976-afd5-3ac8ab456af4",
-  "title": "Atleta Lelê Villar é libertada de prisão na Rússia e está em voo para Vitória",
-  "title_normalized": "atleta lele villar e libertada de prisao na russia e esta em voo para vitoria",
+  "title": "Atleta Lelê Villar é libertada de prisão na Rússia e chega a Vitória",
+  "title_normalized": "atleta lele villar e libertada de prisao na russia e chega a vitoria",
   "canonical_url": "https://www1.folha.uol.com.br/mundo/2026/12/atleta-lele-villar-e-libertada-de-prisao-na-russia-e-esta-em-voo-para-vitoria.shtml",
   "original_url": "https://www1.folha.uol.com.br/mundo/2026/12/atleta-lele-villar-e-libertada-de-prisao-na-russia-e-esta-em-voo-para-vitoria.shtml",
   "url_hash": "c62526e71aec25da9860a8aed7e83c0aea2bcffbd1e6ee7aa815164618e1125d",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "8c7f7e833695d02e96bfd2bb0270161d0d2cedd6dff4d2db7b617312b93b6497",
+  "content_hash": "ab008912feac1a2c58f686a6fbe1b4aeb86b8ce392a0b433056814edd98c9c5a",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "1765a040-93e2-5ee5-93e1-1c230221b4b3",
   "first_seen_at": "2026-12-27T19:51:58.775Z",
   "last_seen_at": "2026-12-27T19:51:58.775Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-27T23:59:38.980Z",
   "created_at": "2026-12-27T19:51:58.775Z",
-  "updated_at": "2026-12-27T19:51:58.775Z"
+  "updated_at": "2026-12-27T23:59:38.980Z"
 }

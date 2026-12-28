@@ -1,7 +1,7 @@
 {
   "id": "c34c53b8-3c5e-43de-8026-d34b7dc09e1e",
-  "title": "Polls close in Serbia's presidential election with student-backed candidate seen as favorite",
-  "title_normalized": "polls close in serbia s presidential election with student backed candidate seen as favorite",
+  "title": "Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+  "title_normalized": "serbia s student movement declares victory of candidate radomir saicic in presidential election",
   "canonical_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdW42bHVTQ3ppVjBKbVA1WEtpVGxWYkU5QkVPS09ZM09qT05kUS0teVN1U2YySEVXakdMeWNPR29YbkM4VkZFa0dRVHk3QkpPUHJ2cWFWZmdaQXBpNktGZVF6bkROT1U5Zk16VFY0bWV5UzViV2Z4dWVsVldXVS1sTkwyMnotS2pmR2lGTzMwU18zT016Q0VfTkRDemNZU0d1dDJKc2c3Q0szM1dCX3hXc0dpWGxyc3k4UjFYNm5ERXRIX21uTkJ3QWRua3FOYkJfWmc?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdW42bHVTQ3ppVjBKbVA1WEtpVGxWYkU5QkVPS09ZM09qT05kUS0teVN1U2YySEVXakdMeWNPR29YbkM4VkZFa0dRVHk3QkpPUHJ2cWFWZmdaQXBpNktGZVF6bkROT1U5Zk16VFY0bWV5UzViV2Z4dWVsVldXVS1sTkwyMnotS2pmR2lGTzMwU18zT016Q0VfTkRDemNZU0d1dDJKc2c3Q0szM1dCX3hXc0dpWGxyc3k4UjFYNm5ERXRIX21uTkJ3QWRua3FOYkJfWmc?oc=5",
   "url_hash": "be22617fe5b1b8cd2d16b4f857a7fd450c165cee34521dbced289a4683a78e05",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "9b656c32959b80293d84cead3f075c69a53185a79280ef1fa76824b3e8418835",
+  "content_hash": "a9f961a7a495ba6037d1c588aea875e9fd657fd8dca27447eea2124838f91883",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "1765a040-93e2-5ee5-93e1-1c230221b4b3",
   "first_seen_at": "2026-12-27T19:51:58.120Z",
   "last_seen_at": "2026-12-27T19:51:58.120Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-27T23:59:38.557Z",
   "created_at": "2026-12-27T19:51:58.120Z",
-  "updated_at": "2026-12-27T19:51:58.120Z"
+  "updated_at": "2026-12-27T23:59:38.557Z"
 }

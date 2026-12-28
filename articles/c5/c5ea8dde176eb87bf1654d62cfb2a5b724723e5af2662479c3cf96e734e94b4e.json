@@ -1,7 +1,7 @@
 {
   "id": "2c6f276e-b75a-471e-9dd7-ab4eeec8e358",
-  "title": "Polls close in Serbia's presidential election with student-backed candidate seen as favorite",
-  "title_normalized": "polls close in serbia s presidential election with student backed candidate seen as favorite",
+  "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+  "title_normalized": "serbia s student movement declares victory of candidate radomir saicic in presidential election",
   "canonical_url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
   "original_url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
   "url_hash": "c5ea8dde176eb87bf1654d62cfb2a5b724723e5af2662479c3cf96e734e94b4e",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "9b656c32959b80293d84cead3f075c69a53185a79280ef1fa76824b3e8418835",
+  "content_hash": "a9f961a7a495ba6037d1c588aea875e9fd657fd8dca27447eea2124838f91883",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "1765a040-93e2-5ee5-93e1-1c230221b4b3",
   "first_seen_at": "2026-12-27T19:51:58.813Z",
   "last_seen_at": "2026-12-27T19:51:58.813Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-27T23:59:38.996Z",
   "created_at": "2026-12-27T19:51:58.813Z",
-  "updated_at": "2026-12-27T19:51:58.813Z"
+  "updated_at": "2026-12-27T23:59:38.996Z"
 }

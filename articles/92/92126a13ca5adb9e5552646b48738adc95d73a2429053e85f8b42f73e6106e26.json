@@ -1,7 +1,7 @@
 {
   "id": "16373072-dbfd-4857-8209-7df86c6851d9",
-  "title": "São Gonçalo autoriza R$ 25,99 milhões extras para a saúde",
-  "title_normalized": "sao goncalo autoriza r 25 99 milhoes extras para a saude",
+  "title": "São Gonçalo autoriza mais R$ 25,99 milhões para o Fundo Municipal de Saúde",
+  "title_normalized": "sao goncalo autoriza mais r 25 99 milhoes para o fundo municipal de saude",
   "canonical_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaTNSU3ZVaF9pRkRmclpoTDNBMTNicU93NTIzY1pOUi1uNjZadERlUldiVmhtSG9yOXBZdzlLQXBnTXFJSFNwWDFXWDdoMTE3UWpXT05Qd21wWDhYM3JSMGRuNzBuZjJGejlVLVM4cllscTVlMW0xX1JDNHhHVGlKbTJLMURiY0U3Q1dNbGo3LU1sRTRiWERlX3E3dTcxSmJXTmpPSEYtSlJyOGo3Q2E0?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaTNSU3ZVaF9pRkRmclpoTDNBMTNicU93NTIzY1pOUi1uNjZadERlUldiVmhtSG9yOXBZdzlLQXBnTXFJSFNwWDFXWDdoMTE3UWpXT05Qd21wWDhYM3JSMGRuNzBuZjJGejlVLVM4cllscTVlMW0xX1JDNHhHVGlKbTJLMURiY0U3Q1dNbGo3LU1sRTRiWERlX3E3dTcxSmJXTmpPSEYtSlJyOGo3Q2E0?oc=5",
   "url_hash": "92126a13ca5adb9e5552646b48738adc95d73a2429053e85f8b42f73e6106e26",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "cbc806e08d0dbb43fa917ffd11d0c831d6b77c7985a143e3875461baa7733d45",
+  "content_hash": "86b63d98043b30f4c5cac2b4540eb7ba677d88dbff56635f752961238ea05d47",
   "first_collector": "googleNews",
   "first_query_key": "sau-pt",
   "first_run_id": "1765a040-93e2-5ee5-93e1-1c230221b4b3",
   "first_seen_at": "2026-12-27T19:51:58.412Z",
   "last_seen_at": "2026-12-27T19:51:58.412Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-27T23:59:38.803Z",
   "created_at": "2026-12-27T19:51:58.412Z",
-  "updated_at": "2026-12-27T19:51:58.412Z"
+  "updated_at": "2026-12-27T23:59:38.803Z"
 }

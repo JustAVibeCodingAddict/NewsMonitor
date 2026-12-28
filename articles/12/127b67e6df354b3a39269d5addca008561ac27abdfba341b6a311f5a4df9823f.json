@@ -1,7 +1,7 @@
 {
   "id": "1361ec10-fa35-490b-96eb-6a7e7931fb39",
-  "title": "Winter storm watch issued for Northern California from Tuesday to Saturday",
-  "title_normalized": "winter storm watch issued for northern california from tuesday to saturday",
+  "title": "UPDATE: Winter storm watch issued for Northern California from Tuesday to Saturday",
+  "title_normalized": "update winter storm watch issued for northern california from tuesday to saturday",
   "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZeGFncnc2dW11TnRwVkxDWTdBVVFtLVktVGtTMFpqOTh1QzR0ZkEwX29EaWc3UjdhSGZicjE5SHZtenRPZ2dUeGpuczc5bENqWXJKZUN1dTVZRmtGOVZZS19jdGVvWVVVcFVZWjhGNA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZeGFncnc2dW11TnRwVkxDWTdBVVFtLVktVGtTMFpqOTh1QzR0ZkEwX29EaWc3UjdhSGZicjE5SHZtenRPZ2dUeGpuczc5bENqWXJKZUN1dTVZRmtGOVZZS19jdGVvWVVVcFVZWjhGNA?oc=5",
   "url_hash": "127b67e6df354b3a39269d5addca008561ac27abdfba341b6a311f5a4df9823f",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "709faa229608a962aa8a34ffb4954227cf01e587339848f1333a46558ff41c83",
+  "content_hash": "0a71792fec8869cd3ed56718663c89016a3c3bcf1fe62bdab34a6dd5609cfab7",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "1765a040-93e2-5ee5-93e1-1c230221b4b3",
   "first_seen_at": "2026-12-27T19:51:58.599Z",
   "last_seen_at": "2026-12-27T19:51:58.599Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-27T23:59:38.877Z",
   "created_at": "2026-12-27T19:51:58.599Z",
-  "updated_at": "2026-12-27T19:51:58.599Z"
+  "updated_at": "2026-12-27T23:59:38.877Z"
 }

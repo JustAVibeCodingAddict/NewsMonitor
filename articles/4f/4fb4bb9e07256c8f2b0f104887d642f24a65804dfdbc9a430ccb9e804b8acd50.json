@@ -1,7 +1,7 @@
 {
   "id": "5fefa813-2c48-4d0e-8e98-495e431568f7",
-  "title": "Astronautas fazem segunda caminhada espacial para reparos na estação espacial",
-  "title_normalized": "astronautas fazem segunda caminhada espacial para reparos na estacao espacial",
+  "title": "Astronautas fazem segunda caminhada espacial para reparos na ISS",
+  "title_normalized": "astronautas fazem segunda caminhada espacial para reparos na iss",
   "canonical_url": "https://www1.folha.uol.com.br/ciencia/2026/12/astronautas-fazem-segunda-caminhada-espacial-para-reparos-na-estacao-espacial.shtml",
   "original_url": "https://www1.folha.uol.com.br/ciencia/2026/12/astronautas-fazem-segunda-caminhada-espacial-para-reparos-na-estacao-espacial.shtml",
   "url_hash": "4fb4bb9e07256c8f2b0f104887d642f24a65804dfdbc9a430ccb9e804b8acd50",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "7f9b403d3f044a56d15c35b01af85e1dc1db38b323cab43c4fe7495a374109c9",
+  "content_hash": "9df4eb5cd1493827342c35f41fff647636eac960e7351c7b944ce8bbdcb73101",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "1765a040-93e2-5ee5-93e1-1c230221b4b3",
   "first_seen_at": "2026-12-27T19:51:58.775Z",
   "last_seen_at": "2026-12-27T19:51:58.775Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-27T23:59:38.980Z",
   "created_at": "2026-12-27T19:51:58.775Z",
-  "updated_at": "2026-12-27T19:51:58.775Z"
+  "updated_at": "2026-12-27T23:59:38.980Z"
 }

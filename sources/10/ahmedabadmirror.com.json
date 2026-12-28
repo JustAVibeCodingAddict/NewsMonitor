@@ -1,0 +1,24 @@
+{
+  "id": "2fb21876-4251-404c-b062-78b37ab0b795",
+  "name": "Ahmedabad Mirror",
+  "domain": "ahmedabadmirror.com",
+  "base_url": "https://ahmedabadmirror.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-en",
+    "run_id": "3c2e0abd-b07c-5a79-ab2f-4febe5b6662e"
+  },
+  "created_at": "2026-12-27T23:59:38.543Z",
+  "updated_at": "2026-12-27T23:59:38.543Z"
+}

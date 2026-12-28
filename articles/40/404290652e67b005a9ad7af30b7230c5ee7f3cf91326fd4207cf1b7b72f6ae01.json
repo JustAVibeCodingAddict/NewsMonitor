@@ -1,7 +1,7 @@
 {
   "id": "ce2cf3c1-b728-4cfd-98ac-badae80d4d9e",
-  "title": "Serbians head to the polls as voting gets underway in presidential election",
-  "title_normalized": "serbians head to the polls as voting gets underway in presidential election",
+  "title": "Polls close in Serbia vote boycotted by Vučić's party after student movement victory",
+  "title_normalized": "polls close in serbia vote boycotted by vucic s party after student movement victory",
   "canonical_url": "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election",
   "original_url": "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election",
   "url_hash": "404290652e67b005a9ad7af30b7230c5ee7f3cf91326fd4207cf1b7b72f6ae01",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "6b0b979d8e095f303767b190ee7c8e4706eb2b691c86375d87669eb04356165d",
+  "content_hash": "6cd138331f518c794f7e70a4ea1aa72204c4e2f451f69e254e620f92ef56de08",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "e158e452-6b95-54e3-b078-9f9cf016c8c2",
   "first_seen_at": "2026-12-27T14:41:19.795Z",
   "last_seen_at": "2026-12-27T14:41:19.795Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-27T23:59:38.980Z",
   "created_at": "2026-12-27T14:41:19.795Z",
-  "updated_at": "2026-12-27T14:41:19.795Z"
+  "updated_at": "2026-12-27T23:59:38.980Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "9cae9dec-eaaa-422c-9410-fd914b29b9c8",
-  "title": "Powerful nor’easter threatens East Coast with flooding, damaging winds and heavy snow",
-  "title_normalized": "powerful nor easter threatens east coast with flooding damaging winds and heavy snow",
+  "title": "Powerful nor’easter threatens millions with flooding, heavy snow and damaging winds Monday",
+  "title_normalized": "powerful nor easter threatens millions with flooding heavy snow and damaging winds monday",
   "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmxKdFM5TjNqdm8wckxvRmZZdkQ1TS1uTjJDYUFTb1BzemxoQVlkUXQ4bUNablMyWXNJZEs5Wjl2OUN5VGpZcjhUOXJhWDlRSDJNU0t4a0tUblAwaDYxS3Fka0JJNngxSnFVYWh0S0dKNXhzNW56M2VPak5seGEwTnNEbVdnZ0dWVDVvU1NSRkJHZFBoX2tBMVZn?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmxKdFM5TjNqdm8wckxvRmZZdkQ1TS1uTjJDYUFTb1BzemxoQVlkUXQ4bUNablMyWXNJZEs5Wjl2OUN5VGpZcjhUOXJhWDlRSDJNU0t4a0tUblAwaDYxS3Fka0JJNngxSnFVYWh0S0dKNXhzNW56M2VPak5seGEwTnNEbVdnZ0dWVDVvU1NSRkJHZFBoX2tBMVZn?oc=5",
   "url_hash": "3aca69c5c7d297547d03e265cbe578e43265b1710d7ffb739b6158bfd70c7439",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "842824eb73ba6f4336c47e96b8ad6f7826b620ce4146c29410286860d0241d12",
+  "content_hash": "933284150ac2b8dc51e72cf239214d93f60f2025aec2b4b90880d0ffb1f76f30",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "1765a040-93e2-5ee5-93e1-1c230221b4b3",
   "first_seen_at": "2026-12-27T19:51:58.599Z",
   "last_seen_at": "2026-12-27T19:51:58.599Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-27T23:59:38.877Z",
   "created_at": "2026-12-27T19:51:58.599Z",
-  "updated_at": "2026-12-27T19:51:58.599Z"
+  "updated_at": "2026-12-27T23:59:38.877Z"
 }

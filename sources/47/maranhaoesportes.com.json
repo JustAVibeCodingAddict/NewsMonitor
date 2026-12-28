@@ -1,0 +1,24 @@
+{
+  "id": "b93cc5c4-1dd2-40bb-994f-9731f2e1997b",
+  "name": "Maranhão Esportes",
+  "domain": "maranhaoesportes.com",
+  "base_url": "https://maranhaoesportes.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-pt",
+    "run_id": "3c2e0abd-b07c-5a79-ab2f-4febe5b6662e"
+  },
+  "created_at": "2026-12-27T23:59:38.545Z",
+  "updated_at": "2026-12-27T23:59:38.545Z"
+}
