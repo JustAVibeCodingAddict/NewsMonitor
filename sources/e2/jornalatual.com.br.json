@@ -1,0 +1,24 @@
+{
+  "id": "76068875-6c59-4d72-8a14-212e2355773d",
+  "name": "Jornal Atual",
+  "domain": "jornalatual.com.br",
+  "base_url": "https://jornalatual.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-pt",
+    "run_id": "c027f91a-5579-534a-96d7-05bb72f8f9eb"
+  },
+  "created_at": "2026-12-29T18:07:31.921Z",
+  "updated_at": "2026-12-29T18:07:31.921Z"
+}

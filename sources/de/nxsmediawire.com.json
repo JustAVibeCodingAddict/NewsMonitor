@@ -1,0 +1,24 @@
+{
+  "id": "c9ba7600-4a27-4759-8594-5bb9aec66904",
+  "name": "https://www.nxsmediawire.com/",
+  "domain": "nxsmediawire.com",
+  "base_url": "https://nxsmediawire.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "des-en",
+    "run_id": "c027f91a-5579-534a-96d7-05bb72f8f9eb"
+  },
+  "created_at": "2026-12-29T18:07:31.898Z",
+  "updated_at": "2026-12-29T18:07:31.898Z"
+}

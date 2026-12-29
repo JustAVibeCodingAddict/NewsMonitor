@@ -1,0 +1,24 @@
+{
+  "id": "a8e01726-c82c-42b2-bfef-696fa2e93ebc",
+  "name": "vox.gi",
+  "domain": "vox.gi",
+  "base_url": "https://vox.gi/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "GI",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "soc-en",
+    "run_id": "c027f91a-5579-534a-96d7-05bb72f8f9eb"
+  },
+  "created_at": "2026-12-29T18:07:31.750Z",
+  "updated_at": "2026-12-29T18:07:31.750Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "55ac36ef-87ff-4a33-90be-c9d6673c38c0",
+  "name": "fenlandcitizen.co.uk",
+  "domain": "fenlandcitizen.co.uk",
+  "base_url": "https://fenlandcitizen.co.uk/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "GB",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "soc-en",
+    "run_id": "c027f91a-5579-534a-96d7-05bb72f8f9eb"
+  },
+  "created_at": "2026-12-29T18:07:31.766Z",
+  "updated_at": "2026-12-29T18:07:31.766Z"
+}

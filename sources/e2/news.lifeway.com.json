@@ -1,0 +1,24 @@
+{
+  "id": "9acdac25-403e-43a9-8807-d95a73116311",
+  "name": "Lifeway Newsroom",
+  "domain": "news.lifeway.com",
+  "base_url": "https://news.lifeway.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "c027f91a-5579-534a-96d7-05bb72f8f9eb"
+  },
+  "created_at": "2026-12-29T18:07:31.885Z",
+  "updated_at": "2026-12-29T18:07:31.885Z"
+}

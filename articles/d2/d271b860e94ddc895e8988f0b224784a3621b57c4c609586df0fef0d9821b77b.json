@@ -1,7 +1,7 @@
 {
   "id": "436f7fbf-9b16-4258-bc52-0fbb0857059a",
-  "title": "Saúde prevê calor extremo em dez municípios e severo em mais de 720",
-  "title_normalized": "saude preve calor extremo em dez municipios e severo em mais de 720",
+  "title": "Saúde prevê calor extremo em dez municípios e severo em mais de 720 | Brasil",
+  "title_normalized": "saude preve calor extremo em dez municipios e severo em mais de 720 brasil",
   "canonical_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ29OMkdEM0xmOXcxODZxRHNLaC1reEJxal9Ebm1FTzl5QnJYUUFKUEVEdmZzZ0FmQWJJb3pVd1d0ZFpHc08wem9hLU9DcXlkdHY4NzhUZFgtOWd0QmE5TG9zTUhXOUhXMU9uRTI0ZHRRZDFmd0RiMmJVQVIwakk1SDA1RVJHRW1OU1dwTkZkcXFKMUVHUkhnRXlwQmd5OVpBLWUzNTJETFBWR2lLV1pNWldZX1o3UDE4WUd1OWJHMDU?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ29OMkdEM0xmOXcxODZxRHNLaC1reEJxal9Ebm1FTzl5QnJYUUFKUEVEdmZzZ0FmQWJJb3pVd1d0ZFpHc08wem9hLU9DcXlkdHY4NzhUZFgtOWd0QmE5TG9zTUhXOUhXMU9uRTI0ZHRRZDFmd0RiMmJVQVIwakk1SDA1RVJHRW1OU1dwTkZkcXFKMUVHUkhnRXlwQmd5OVpBLWUzNTJETFBWR2lLV1pNWldZX1o3UDE4WUd1OWJHMDU?oc=5",
   "url_hash": "d271b860e94ddc895e8988f0b224784a3621b57c4c609586df0fef0d9821b77b",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "748a5d5bb33d7a7a12610e1fcd44df956846515de62f7ce37a006934c19d891b",
+  "content_hash": "c21b0dabf427bda14df7d831da6747cff0b79fba2b9cee9fe7749c2123570c37",
   "first_collector": "googleNews",
   "first_query_key": "sau-pt",
   "first_run_id": "3b6b52d6-6ae8-5363-8a06-74314695599b",
   "first_seen_at": "2026-12-29T09:42:51.896Z",
   "last_seen_at": "2026-12-29T09:42:51.896Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-29T18:07:32.210Z",
   "created_at": "2026-12-29T09:42:51.896Z",
-  "updated_at": "2026-12-29T09:42:51.896Z"
+  "updated_at": "2026-12-29T18:07:32.210Z"
 }

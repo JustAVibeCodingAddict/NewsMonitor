@@ -1,7 +1,7 @@
 {
   "id": "0e3866d4-0d50-4bc6-b9d2-446305776766",
-  "title": "Conselho de Segurança fará reunião de emergência sobre Cuba",
-  "title_normalized": "conselho de seguranca fara reuniao de emergencia sobre cuba",
+  "title": "Conselho de Segurança fará reunião de emergência sobre ataque dos EUA a Cuba",
+  "title_normalized": "conselho de seguranca fara reuniao de emergencia sobre ataque dos eua a cuba",
   "canonical_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc3I1Nml1ejdyQThaMERVQjFTU2NQM3hxNWZQWTJpVmxCX3dUQk1scnNkaTNpZ3dGbDBUbFJBOFlDa181ai1PUzR6d0dienhOeUdkWllRMlF1OFhPWENJc1FPX2Mzd3ctY1BsNEppcjRiWm0xREZCX2FlZjk1SDJsYUpHMGRreVF2X01TS3dKbnE0aE5DcUFWaU1ZX3pvaGJ2R0x6NHhWajlfTmVyNGFsMW8zZS1YcUtLVVE?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc3I1Nml1ejdyQThaMERVQjFTU2NQM3hxNWZQWTJpVmxCX3dUQk1scnNkaTNpZ3dGbDBUbFJBOFlDa181ai1PUzR6d0dienhOeUdkWllRMlF1OFhPWENJc1FPX2Mzd3ctY1BsNEppcjRiWm0xREZCX2FlZjk1SDJsYUpHMGRreVF2X01TS3dKbnE0aE5DcUFWaU1ZX3pvaGJ2R0x6NHhWajlfTmVyNGFsMW8zZS1YcUtLVVE?oc=5",
   "url_hash": "b8e464208542b9eb6244199d16ef6e1ace84ff5336b508576b8455e9a853611e",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "DE",
   "excerpt": null,
-  "content_hash": "a0fe605b4535d6d274f55375ba88bd6ac72103565652c38133260a08fc9c73b7",
+  "content_hash": "da463a21675f1cb84f02c64434cdd36e22c2bf2b4ee2acd992bff50c132b08dd",
   "first_collector": "googleNews",
   "first_query_key": "con-pt",
   "first_run_id": "3b6b52d6-6ae8-5363-8a06-74314695599b",
   "first_seen_at": "2026-12-29T09:42:51.768Z",
   "last_seen_at": "2026-12-29T09:42:51.768Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-29T18:07:32.082Z",
   "created_at": "2026-12-29T09:42:51.768Z",
-  "updated_at": "2026-12-29T09:42:51.768Z"
+  "updated_at": "2026-12-29T18:07:32.082Z"
 }

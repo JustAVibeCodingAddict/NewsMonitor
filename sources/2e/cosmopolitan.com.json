@@ -1,0 +1,24 @@
+{
+  "id": "2085ba60-21e3-4d6b-af03-ef490e8bfa08",
+  "name": "cosmopolitan.com",
+  "domain": "cosmopolitan.com",
+  "base_url": "https://cosmopolitan.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "US",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "soc-en",
+    "run_id": "c027f91a-5579-534a-96d7-05bb72f8f9eb"
+  },
+  "created_at": "2026-12-29T18:07:31.738Z",
+  "updated_at": "2026-12-29T18:07:31.738Z"
+}

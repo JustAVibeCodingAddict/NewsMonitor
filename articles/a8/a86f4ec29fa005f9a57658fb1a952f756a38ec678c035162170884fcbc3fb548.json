@@ -1,7 +1,7 @@
 {
   "id": "122d885e-2057-41ec-9021-4d1cea84bfc4",
-  "title": "UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes – live",
-  "title_normalized": "uk can t support us attack on cuba as trump threatens further strikes live",
+  "title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
+  "title_normalized": "us doubles down on claim cuba attack was to protect american homeland as un chief russia and china condemn strikes live",
   "canonical_url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
   "original_url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
   "url_hash": "a86f4ec29fa005f9a57658fb1a952f756a38ec678c035162170884fcbc3fb548",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "fd7f1ae36462f8494f939c1ee6877826d6b8056b0ec3cecf7fa6747dbdd88458",
+  "content_hash": "7d47737f4a996f2f17fd4a4de838463831ff33857c6268e70e76451b84ba93b3",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "3b6b52d6-6ae8-5363-8a06-74314695599b",
   "first_seen_at": "2026-12-29T09:42:52.173Z",
   "last_seen_at": "2026-12-29T09:42:52.173Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-29T18:07:32.487Z",
   "created_at": "2026-12-29T09:42:52.173Z",
-  "updated_at": "2026-12-29T09:42:52.173Z"
+  "updated_at": "2026-12-29T18:07:32.487Z"
 }

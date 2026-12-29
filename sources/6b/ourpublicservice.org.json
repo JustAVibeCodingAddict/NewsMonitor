@@ -1,0 +1,24 @@
+{
+  "id": "7fea3cde-1b32-435b-8820-664c35666024",
+  "name": "Partnership for Public Service",
+  "domain": "ourpublicservice.org",
+  "base_url": "https://ourpublicservice.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "c027f91a-5579-534a-96d7-05bb72f8f9eb"
+  },
+  "created_at": "2026-12-29T18:07:31.838Z",
+  "updated_at": "2026-12-29T18:07:31.838Z"
+}
