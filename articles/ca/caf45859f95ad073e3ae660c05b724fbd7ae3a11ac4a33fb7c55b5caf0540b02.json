@@ -1,7 +1,7 @@
 {
   "id": "74702c88-ece4-41f2-9079-ed622e7e4751",
-  "title": "Leverkusen apartment building collapse leaves at least two dead",
-  "title_normalized": "leverkusen apartment building collapse leaves at least two dead",
+  "title": "Search continues for missing after building collapse in Germany leaves two dead",
+  "title_normalized": "search continues for missing after building collapse in germany leaves two dead",
   "canonical_url": "https://www.euronews.com/2026/12/28/leverkusen-apartment-building-collapse-leaves-at-least-two-dead",
   "original_url": "https://www.euronews.com/2026/12/28/leverkusen-apartment-building-collapse-leaves-at-least-two-dead",
   "url_hash": "caf45859f95ad073e3ae660c05b724fbd7ae3a11ac4a33fb7c55b5caf0540b02",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "d6c7762a9b793ac846942320082db3abc6c9738d0fb2fa6540d5ac325679c677",
+  "content_hash": "366432524b1a6b2a60554ba9baa09f0916ce2d4ca56353a0c54815623ec5621c",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "69cb8d62-a697-5f53-ac8e-b921fb8ae4ea",
   "first_seen_at": "2026-12-29T01:59:51.582Z",
   "last_seen_at": "2026-12-29T01:59:51.582Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-29T09:42:52.173Z",
   "created_at": "2026-12-29T01:59:51.582Z",
-  "updated_at": "2026-12-29T01:59:51.582Z"
+  "updated_at": "2026-12-29T09:42:52.173Z"
 }

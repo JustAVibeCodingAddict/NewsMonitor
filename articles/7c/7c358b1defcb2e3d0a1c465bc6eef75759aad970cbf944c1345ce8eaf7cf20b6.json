@@ -1,7 +1,7 @@
 {
   "id": "5dc159e8-039f-42b2-a74e-b54090ae49a6",
-  "title": "Nor’easter batters region, knocking out power to more than 100,000 in Mass.",
-  "title_normalized": "nor easter batters region knocking out power to more than 100 000 in mass",
+  "title": "Nor’easter batters region, knocking out power to more more than 190,000 in Mass. and N.H.",
+  "title_normalized": "nor easter batters region knocking out power to more more than 190 000 in mass and n h",
   "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTNoV0N5UFBKU2dJazFqOEJMcnhuanRXRFNlS0ZwSHA1anZ5QmNnTnFsWTl2VEsxTUtLOWVFXzNtLURxVU5wMmFRdndzcVByY3h2SGM4cEVFN2kxaXlYcVphUWhGRkNoejVEZG9XRDhhaFMtdllPQ0EzVkEzRlAxbDFLSFNoRmpSS053d1JDcw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTNoV0N5UFBKU2dJazFqOEJMcnhuanRXRFNlS0ZwSHA1anZ5QmNnTnFsWTl2VEsxTUtLOWVFXzNtLURxVU5wMmFRdndzcVByY3h2SGM4cEVFN2kxaXlYcVphUWhGRkNoejVEZG9XRDhhaFMtdllPQ0EzVkEzRlAxbDFLSFNoRmpSS053d1JDcw?oc=5",
   "url_hash": "7c358b1defcb2e3d0a1c465bc6eef75759aad970cbf944c1345ce8eaf7cf20b6",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "f655d7608c7e0bf0b46e1a3dd93dc286f6c0c1ff7bedb0c6e77fa817bd6c2245",
+  "content_hash": "cd27e432990b410e9a75bf7f838bb17d07b47efa8463fc2edaa74c572721ae6d",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "69cb8d62-a697-5f53-ac8e-b921fb8ae4ea",
   "first_seen_at": "2026-12-29T01:59:51.143Z",
   "last_seen_at": "2026-12-29T01:59:51.143Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-29T09:42:51.984Z",
   "created_at": "2026-12-29T01:59:51.143Z",
-  "updated_at": "2026-12-29T01:59:51.143Z"
+  "updated_at": "2026-12-29T09:42:51.984Z"
 }

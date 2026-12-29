@@ -1,7 +1,7 @@
 {
   "id": "16f10649-44b6-4a50-9b4d-38e5740b62dc",
-  "title": "Sudan clashes with Ethiopia over RSF cross border attacks",
-  "title_normalized": "sudan clashes with ethiopia over rsf cross border attacks",
+  "title": "Sudan hits out at Ethiopia over RSF cross-border attacks",
+  "title_normalized": "sudan hits out at ethiopia over rsf cross border attacks",
   "canonical_url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
   "original_url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
   "url_hash": "8f3a85b39c99e897a914edf707439792fb1ce819d3af100678590c3d61562fe3",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "7448713980af0f738ae7bc95024b38c4022025e5b17962c252b4d3c121ea5170",
+  "content_hash": "4e18baa5900fc56286f2b18d01abd22434d7082e0dea6fa9b312582e792af87a",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "69cb8d62-a697-5f53-ac8e-b921fb8ae4ea",
   "first_seen_at": "2026-12-29T01:59:51.698Z",
   "last_seen_at": "2026-12-29T01:59:51.698Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-29T09:42:52.219Z",
   "created_at": "2026-12-29T01:59:51.698Z",
-  "updated_at": "2026-12-29T01:59:51.698Z"
+  "updated_at": "2026-12-29T09:42:52.219Z"
 }

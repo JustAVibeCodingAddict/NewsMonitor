@@ -1,0 +1,24 @@
+{
+  "id": "71f9b96d-f713-4c82-b838-18edab3255d7",
+  "name": "MyStateline",
+  "domain": "mystateline.com",
+  "base_url": "https://mystateline.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-en",
+    "run_id": "3b6b52d6-6ae8-5363-8a06-74314695599b"
+  },
+  "created_at": "2026-12-29T09:42:51.601Z",
+  "updated_at": "2026-12-29T09:42:51.601Z"
+}

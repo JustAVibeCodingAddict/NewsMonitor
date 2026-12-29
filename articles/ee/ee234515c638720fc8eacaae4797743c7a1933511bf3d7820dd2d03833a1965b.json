@@ -1,7 +1,7 @@
 {
   "id": "a89e6585-e8ee-4548-8af5-7e6add7d4e1a",
-  "title": "'I feel cheated' – the human cost of losing local hospital care",
-  "title_normalized": "i feel cheated the human cost of losing local hospital care",
+  "title": "I travelled six hours a day by bus to watch my husband die",
+  "title_normalized": "i travelled six hours a day by bus to watch my husband die",
   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DSHJJOGxXeTdiaUFTS3ZTTVU4NWZDbXE0NGdjQmVrWEhWNHNuN0dGVmZ0cDZ2M0J4OUNYTHliQXRjcEM5S0NlMkhPcDlTUVFLVDFZdWluUXBVdFE?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DSHJJOGxXeTdiaUFTS3ZTTVU4NWZDbXE0NGdjQmVrWEhWNHNuN0dGVmZ0cDZ2M0J4OUNYTHliQXRjcEM5S0NlMkhPcDlTUVFLVDFZdWluUXBVdFE?oc=5",
   "url_hash": "ee234515c638720fc8eacaae4797743c7a1933511bf3d7820dd2d03833a1965b",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "0cfa7b7bc9a58c32c06fe7972e302136537e27b6c7814f75d31186dd6c05b76c",
+  "content_hash": "23ed17b78f6efd0459f94b5d3b9f48cca7727dcb7a973996ab88b45c552a0048",
   "first_collector": "googleNews",
   "first_query_key": "sau-en",
   "first_run_id": "69cb8d62-a697-5f53-ac8e-b921fb8ae4ea",
   "first_seen_at": "2026-12-29T01:59:50.921Z",
   "last_seen_at": "2026-12-29T01:59:50.921Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-29T09:42:51.896Z",
   "created_at": "2026-12-29T01:59:50.921Z",
-  "updated_at": "2026-12-29T01:59:50.921Z"
+  "updated_at": "2026-12-29T09:42:51.896Z"
 }

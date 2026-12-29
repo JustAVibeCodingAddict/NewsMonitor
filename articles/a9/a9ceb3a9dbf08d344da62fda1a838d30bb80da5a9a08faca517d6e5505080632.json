@@ -1,7 +1,7 @@
 {
   "id": "7c3f0370-4ca0-4f59-88b8-fe5549ac8b1c",
-  "title": "As imagens da destruição do bombardeio americano",
-  "title_normalized": "as imagens da destruicao do bombardeio americano",
+  "title": "As imagens da destruição causada pelo bombardeio dos EUA em Cuba",
+  "title_normalized": "as imagens da destruicao causada pelo bombardeio dos eua em cuba",
   "canonical_url": "https://www.bbc.com/portuguese/articles/cqn88xd3g954o",
   "original_url": "https://www.bbc.com/portuguese/articles/cqn88xd3g954o?at_medium=RSS&at_campaign=rss",
   "url_hash": "a9ceb3a9dbf08d344da62fda1a838d30bb80da5a9a08faca517d6e5505080632",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "8513262545626840542d5d0c8d3d87825482608a092254054507130bff4af8a2",
+  "content_hash": "5f85e74458c9f4a0f84d5447acdc236c06480162190bc0f79c1e32a0b5bec397",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "9fddd7a3-3844-570b-aaa4-b4c46ec81f48",
   "first_seen_at": "2026-12-28T17:55:05.850Z",
   "last_seen_at": "2026-12-29T01:59:51.809Z",
   "seen_count": 2,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-29T01:59:51.809Z",
+  "revision_count": 2,
+  "content_changed_at": "2026-12-29T09:42:52.219Z",
   "created_at": "2026-12-28T17:55:05.850Z",
-  "updated_at": "2026-12-29T01:59:51.809Z"
+  "updated_at": "2026-12-29T09:42:52.219Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "85efc61c-7c5a-4ada-bfdb-ae756c77f5b1",
-  "title": "I travelled six hours a day to watch my husband die",
-  "title_normalized": "i travelled six hours a day to watch my husband die",
+  "title": "I travelled six hours a day by bus to watch my husband die",
+  "title_normalized": "i travelled six hours a day by bus to watch my husband die",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o",
   "original_url": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o?at_medium=RSS&at_campaign=rss",
   "url_hash": "86d268f87ea4a682b7fe13d3276435c052c54b33bc2ec2201d731b52102bcade",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "772a233dc9810660a285026d3baaa6a1f2707710660747c908d571e793baa789",
+  "content_hash": "23ed17b78f6efd0459f94b5d3b9f48cca7727dcb7a973996ab88b45c552a0048",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "69cb8d62-a697-5f53-ac8e-b921fb8ae4ea",
   "first_seen_at": "2026-12-29T01:59:51.582Z",
   "last_seen_at": "2026-12-29T01:59:51.582Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-29T09:42:52.173Z",
   "created_at": "2026-12-29T01:59:51.582Z",
-  "updated_at": "2026-12-29T01:59:51.582Z"
+  "updated_at": "2026-12-29T09:42:52.173Z"
 }

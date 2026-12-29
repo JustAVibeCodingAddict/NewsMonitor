@@ -1,7 +1,7 @@
 {
   "id": "f53536fd-9c78-4e54-9644-0b1ef875e8b3",
-  "title": "'Cuba libre': a festa no bairro Little Havana, em Miami, após ataque dos EUA",
-  "title_normalized": "cuba libre a festa no bairro little havana em miami apos ataque dos eua",
+  "title": "'São 68 anos da mesma ditadura': cubanos-americanos celebram em Miami após ataque dos EUA a Cuba",
+  "title_normalized": "sao 68 anos da mesma ditadura cubanos americanos celebram em miami apos ataque dos eua a cuba",
   "canonical_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XaUlOdWduOV9fVGJ1d0trVHVBZ2pZWTN5bU5UVnEyYUhfeWkweTR5a0EzTmNjWHlGbDM5LTdGdWoxaE44UFpwdVl4b0JiT2NHQ2JoUEFubm5EWFBBenRZ0gFkQVVfeXFMTVBzR0x3Q09nVXAwV0VTdms5WjdtX29tVFMwdmpndlBEMkkxN2RseFBXdXpLa0RkLVBGT3VwWVlER1hTOGdFTUNndllLVWtoZncxV2JTUWFEMG95YjZQb21zYmNqQw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XaUlOdWduOV9fVGJ1d0trVHVBZ2pZWTN5bU5UVnEyYUhfeWkweTR5a0EzTmNjWHlGbDM5LTdGdWoxaE44UFpwdVl4b0JiT2NHQ2JoUEFubm5EWFBBenRZ0gFkQVVfeXFMTVBzR0x3Q09nVXAwV0VTdms5WjdtX29tVFMwdmpndlBEMkkxN2RseFBXdXpLa0RkLVBGT3VwWVlER1hTOGdFTUNndllLVWtoZncxV2JTUWFEMG95YjZQb21zYmNqQw?oc=5",
   "url_hash": "deffd10c223d873abb86ffddedbb5861ff4accf3bff0bcb9a6be64310b2b5060",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "3bd6bcd126bc663d8bb4043210550fa74103c79f93db4a1936e59c31e3bd4103",
+  "content_hash": "6dc48a4166d4d4b3aefb202c5fff9e0870b4f2b7d0a1d9dcf0b7dcf18d964103",
   "first_collector": "googleNews",
   "first_query_key": "con-pt",
   "first_run_id": "69cb8d62-a697-5f53-ac8e-b921fb8ae4ea",
   "first_seen_at": "2026-12-29T01:59:50.582Z",
   "last_seen_at": "2026-12-29T01:59:50.582Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-29T09:42:51.768Z",
   "created_at": "2026-12-29T01:59:50.582Z",
-  "updated_at": "2026-12-29T01:59:50.582Z"
+  "updated_at": "2026-12-29T09:42:51.768Z"
 }

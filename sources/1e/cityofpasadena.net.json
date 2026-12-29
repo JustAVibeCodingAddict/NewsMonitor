@@ -1,0 +1,24 @@
+{
+  "id": "31f555bf-d0e2-43a6-97c7-ecfac220054c",
+  "name": "City of Pasadena",
+  "domain": "cityofpasadena.net",
+  "base_url": "https://cityofpasadena.net/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "3b6b52d6-6ae8-5363-8a06-74314695599b"
+  },
+  "created_at": "2026-12-29T09:42:51.567Z",
+  "updated_at": "2026-12-29T09:42:51.567Z"
+}

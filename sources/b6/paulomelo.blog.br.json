@@ -1,0 +1,24 @@
+{
+  "id": "1e9af925-22ea-4f39-9623-6ba46723c01b",
+  "name": "Blog do PAULO MELO",
+  "domain": "paulomelo.blog.br",
+  "base_url": "https://paulomelo.blog.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-pt",
+    "run_id": "3b6b52d6-6ae8-5363-8a06-74314695599b"
+  },
+  "created_at": "2026-12-29T09:42:51.540Z",
+  "updated_at": "2026-12-29T09:42:51.540Z"
+}

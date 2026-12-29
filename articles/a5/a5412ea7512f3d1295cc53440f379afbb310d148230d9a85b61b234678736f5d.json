@@ -1,7 +1,7 @@
 {
   "id": "77850e2a-5446-4399-8781-96a42067bd09",
-  "title": "Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C",
-  "title_normalized": "catastrophic fire danger in victoria and south australia as melbourne forecast to hit 41c",
+  "title": "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds",
+  "title_normalized": "widespread power outages in victorian tourism hotspots as bushfire danger makes way for wild winds",
   "canonical_url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
   "original_url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
   "url_hash": "a5412ea7512f3d1295cc53440f379afbb310d148230d9a85b61b234678736f5d",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "f40637de1f560adc0797b465ede8eb42b6a7db6439d222b6c7636d2f11a03d17",
+  "content_hash": "88caa70dca1a678d342472ee275987c99673da1c11db079cd318b63b7a4048ac",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "69cb8d62-a697-5f53-ac8e-b921fb8ae4ea",
   "first_seen_at": "2026-12-29T01:59:51.582Z",
   "last_seen_at": "2026-12-29T01:59:51.582Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-29T09:42:52.173Z",
   "created_at": "2026-12-29T01:59:51.582Z",
-  "updated_at": "2026-12-29T01:59:51.582Z"
+  "updated_at": "2026-12-29T09:42:52.173Z"
 }

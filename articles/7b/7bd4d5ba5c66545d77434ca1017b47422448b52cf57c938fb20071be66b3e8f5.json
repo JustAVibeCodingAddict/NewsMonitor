@@ -1,7 +1,7 @@
 {
   "id": "c4488da3-e22a-4475-bcb8-f8de9b913625",
-  "title": "Powerful storms bringing heavy rain and snow to east and west US coasts",
-  "title_normalized": "powerful storms bringing heavy rain and snow to east and west us coasts",
+  "title": "At least three killed as powerful storm batters US east coast",
+  "title_normalized": "at least three killed as powerful storm batters us east coast",
   "canonical_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UVFNScGdnRG5CdzVpUkg3OHQySjBlTElHYjhham1LTlU0OGY5bldxZG0tX1p5R1BDVkhGQmZGSGN0cU5YU1NMWTZFQm02V090aURVSmRiU0NpZnpxWFlnSFNwSkk5dlhnMVZoRHN2ZmtablprUUdMYW9JRzh1blE?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UVFNScGdnRG5CdzVpUkg3OHQySjBlTElHYjhham1LTlU0OGY5bldxZG0tX1p5R1BDVkhGQmZGSGN0cU5YU1NMWTZFQm02V090aURVSmRiU0NpZnpxWFlnSFNwSkk5dlhnMVZoRHN2ZmtablprUUdMYW9JRzh1blE?oc=5",
   "url_hash": "7bd4d5ba5c66545d77434ca1017b47422448b52cf57c938fb20071be66b3e8f5",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "54430a5296e74c71caceb0f53161c17ab31b2a0383fa537fe07daab16176fff7",
+  "content_hash": "2b45593d0d542df4bbeee2115116638c7ba2e9090f10bf866647bd3cb1c38a7c",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "9fddd7a3-3844-570b-aaa4-b4c46ec81f48",
   "first_seen_at": "2026-12-28T17:55:05.546Z",
-  "last_seen_at": "2026-12-28T17:55:05.546Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-29T09:42:51.984Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-29T09:42:51.984Z",
   "created_at": "2026-12-28T17:55:05.546Z",
-  "updated_at": "2026-12-28T17:55:05.546Z"
+  "updated_at": "2026-12-29T09:42:51.984Z"
 }
