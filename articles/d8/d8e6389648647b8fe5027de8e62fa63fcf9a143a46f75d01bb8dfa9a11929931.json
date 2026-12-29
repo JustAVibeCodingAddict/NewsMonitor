@@ -1,7 +1,7 @@
 {
   "id": "7c42227e-9307-487b-afe3-088055677cfc",
-  "title": "Paul considering retirement after defeat by Doumbe",
-  "title_normalized": "paul considering retirement after defeat by doumbe",
+  "title": "Jake Paul considering retirement after knockout defeat on Christmas Eve",
+  "title_normalized": "jake paul considering retirement after knockout defeat on christmas eve",
   "canonical_url": "https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o",
   "original_url": "https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o?at_medium=RSS&at_campaign=rss",
   "url_hash": "d8e6389648647b8fe5027de8e62fa63fcf9a143a46f75d01bb8dfa9a11929931",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "b8b3bec0b734b3f21184b97d4e838eb8284691dc9bec3a8be38d74023bf6af4e",
+  "content_hash": "032fdd26627bcf3d4a8bcbb35fce3b56e63c36be4741db2bfae17ad54d57d4bd",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "9fddd7a3-3844-570b-aaa4-b4c46ec81f48",
   "first_seen_at": "2026-12-28T17:55:05.806Z",
-  "last_seen_at": "2026-12-28T17:55:05.806Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-29T01:59:51.582Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-29T01:59:51.582Z",
   "created_at": "2026-12-28T17:55:05.806Z",
-  "updated_at": "2026-12-28T17:55:05.806Z"
+  "updated_at": "2026-12-29T01:59:51.582Z"
 }

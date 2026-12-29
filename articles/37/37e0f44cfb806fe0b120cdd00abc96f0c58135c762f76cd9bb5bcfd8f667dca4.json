@@ -1,7 +1,7 @@
 {
   "id": "5af5f613-c7fe-45ae-a395-9476f09701cc",
-  "title": "UK 'concerned' after US military strike on Cuba",
-  "title_normalized": "uk concerned after us military strike on cuba",
+  "title": "US strike on Cuba bypasses international rule of law, say MPs",
+  "title_normalized": "us strike on cuba bypasses international rule of law say mps",
   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yYWh5YlV6czBvVGpzNGtHTnhyYnBZWkFtcm11N2IxcUM3amxYSFowbFBEZXBxdEpGMFd0YndfNzB3VHpaS3JBaG5Wa1JkSnFwYlF0Nmw4MWd6Y00?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yYWh5YlV6czBvVGpzNGtHTnhyYnBZWkFtcm11N2IxcUM3amxYSFowbFBEZXBxdEpGMFd0YndfNzB3VHpaS3JBaG5Wa1JkSnFwYlF0Nmw4MWd6Y00?oc=5",
   "url_hash": "37e0f44cfb806fe0b120cdd00abc96f0c58135c762f76cd9bb5bcfd8f667dca4",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "746c8a138e435141777b51b78e424de105d417509f2f8dd6de447e17f889e0ac",
+  "content_hash": "55808b198086333f4cb59369f6f856a47e79a18bf54f59a3c078404b0c6e67d6",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "9fddd7a3-3844-570b-aaa4-b4c46ec81f48",
   "first_seen_at": "2026-12-28T17:55:05.222Z",
-  "last_seen_at": "2026-12-28T17:55:05.222Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-29T01:59:50.582Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-29T01:59:50.582Z",
   "created_at": "2026-12-28T17:55:05.222Z",
-  "updated_at": "2026-12-28T17:55:05.222Z"
+  "updated_at": "2026-12-29T01:59:50.582Z"
 }

@@ -1,0 +1,24 @@
+{
+  "id": "43aceb13-c7ce-453f-b5e9-76eca8466fb7",
+  "name": "The Source - Bend, Oregon",
+  "domain": "bendsource.com",
+  "base_url": "https://bendsource.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-en",
+    "run_id": "69cb8d62-a697-5f53-ac8e-b921fb8ae4ea"
+  },
+  "created_at": "2026-12-29T01:59:50.208Z",
+  "updated_at": "2026-12-29T01:59:50.208Z"
+}

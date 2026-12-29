@@ -1,7 +1,7 @@
 {
   "id": "a6a79ee5-a69f-437b-9149-fd79a6008910",
-  "title": "🔴 Live: Cuba poses 'no threat' to US, island's foreign ministry says after strikes",
-  "title_normalized": "live cuba poses no threat to us island s foreign ministry says after strikes",
+  "title": "🔴 Follow live: Trump holds press conference after US military strikes on Havana",
+  "title_normalized": "follow live trump holds press conference after us military strikes on havana",
   "canonical_url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
   "original_url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
   "url_hash": "8a4cd97c89faf4f6c69378162bad7b8f635a788aa34fca924c43b8f363cf8426",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "70b75662630558dfe365a8264758ec6e2a4b329cb222396e8ef26d32661b5bb0",
+  "content_hash": "3457beed97081182dfc270fbe624a86bd19c18311dd9562a44cdec8ce49d1b3a",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "9fddd7a3-3844-570b-aaa4-b4c46ec81f48",
   "first_seen_at": "2026-12-28T17:55:05.850Z",
-  "last_seen_at": "2026-12-28T17:55:05.850Z",
-  "seen_count": 1,
-  "revision_count": 3,
-  "content_changed_at": "2026-12-28T17:55:05.850Z",
+  "last_seen_at": "2026-12-29T01:59:51.698Z",
+  "seen_count": 2,
+  "revision_count": 5,
+  "content_changed_at": "2026-12-29T01:59:51.698Z",
   "created_at": "2026-12-28T17:55:05.850Z",
-  "updated_at": "2026-12-28T17:55:05.850Z"
+  "updated_at": "2026-12-29T01:59:51.698Z"
 }

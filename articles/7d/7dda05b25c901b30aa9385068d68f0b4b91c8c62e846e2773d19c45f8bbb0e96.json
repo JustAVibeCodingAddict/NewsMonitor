@@ -1,7 +1,7 @@
 {
   "id": "8842d850-4e43-4e07-a4f6-356b7b49bc33",
-  "title": "Senadores pregam diálogo após ataque dos EUA a Cuba",
-  "title_normalized": "senadores pregam dialogo apos ataque dos eua a cuba",
+  "title": "Presidente da CRE prega diálogo após ataque dos EUA a Cuba",
+  "title_normalized": "presidente da cre prega dialogo apos ataque dos eua a cuba",
   "canonical_url": "https://www12.senado.leg.br/noticias/materias/2026/12/28/senadores-pregam-dialogo-apos-ataque-dos-eua-a-cuba",
   "original_url": "https://www12.senado.leg.br/noticias/materias/2026/12/28/senadores-pregam-dialogo-apos-ataque-dos-eua-a-cuba",
   "url_hash": "7dda05b25c901b30aa9385068d68f0b4b91c8c62e846e2773d19c45f8bbb0e96",
@@ -13,16 +13,16 @@
   "language": "pt",
   "language_basis": "metadata",
   "publisher_country": "BR",
-  "excerpt": "Diante do ataque aéreo dos Estados Unidos à Cuba nesta segunda-feira (28), o presidente da Comissão de Relações Exteriores e Defesa Nacional (CRE), senador Nelsinho Trad (PSD-MS), informou que vai conversar com parlamentares dos EUA em busca de mais informações. Ele disse que há espaço para a diplomacia parlamentar contribuir para a defesa da paz e da estabilidade regional. — Pretendo recorrer aos canais de diálogo que estabelecemos durante nossa missão do Tarifaço em Washington, especialmente",
-  "content_hash": "abdda5e074168d2f94fe02c5148b2470db6e465d828814d2bee1084c8217d5bf",
+  "excerpt": "Diante do ataque aéreo dos Estados Unidos a Cuba nesta segunda-feira (28), o presidente da Comissão de Relações Exteriores e Defesa Nacional (CRE), senador Nelsinho Trad (PSD-MS), informou que vai conversar com parlamentares dos EUA em busca de mais informações. Ele disse que há espaço para a diplomacia parlamentar contribuir para a defesa da paz e da estabilidade regional. — Pretendo recorrer aos canais de diálogo que estabelecemos durante nossa missão do Tarifaço em Washington, especialmente",
+  "content_hash": "759ddc362734170f76164bae46371bb6b44ee39dddb40d98cfc061f3bffda1da",
   "first_collector": "officialSources",
   "first_query_key": null,
   "first_run_id": "9fddd7a3-3844-570b-aaa4-b4c46ec81f48",
   "first_seen_at": "2026-12-28T17:55:05.930Z",
-  "last_seen_at": "2026-12-28T17:55:05.930Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-29T01:59:51.848Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-29T01:59:51.848Z",
   "created_at": "2026-12-28T17:55:05.930Z",
-  "updated_at": "2026-12-28T17:55:05.930Z"
+  "updated_at": "2026-12-29T01:59:51.848Z"
 }

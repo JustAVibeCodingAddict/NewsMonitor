@@ -1,0 +1,24 @@
+{
+  "id": "b88fbeb4-8e0c-41f6-a8b4-88bd0a7c1c22",
+  "name": "yourdailyjournal.com",
+  "domain": "yourdailyjournal.com",
+  "base_url": "https://yourdailyjournal.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "US",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "con-en",
+    "run_id": "69cb8d62-a697-5f53-ac8e-b921fb8ae4ea"
+  },
+  "created_at": "2026-12-29T01:59:49.743Z",
+  "updated_at": "2026-12-29T01:59:49.743Z"
+}

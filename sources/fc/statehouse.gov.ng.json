@@ -1,0 +1,24 @@
+{
+  "id": "e3455f90-1f62-4dce-bb74-deaaea118439",
+  "name": "statehouse.gov.ng",
+  "domain": "statehouse.gov.ng",
+  "base_url": "https://statehouse.gov.ng/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "NG",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "eco-en",
+    "run_id": "69cb8d62-a697-5f53-ac8e-b921fb8ae4ea"
+  },
+  "created_at": "2026-12-29T01:59:49.671Z",
+  "updated_at": "2026-12-29T01:59:49.671Z"
+}

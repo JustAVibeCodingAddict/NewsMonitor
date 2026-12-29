@@ -1,7 +1,7 @@
 {
   "id": "8fa6a12b-1781-4a3e-868b-79e141fc4ba0",
-  "title": "Trump says US launched military strikes on Cuba as Havana vows to defend itself",
-  "title_normalized": "trump says us launched military strikes on cuba as havana vows to defend itself",
+  "title": "Trump defends US military strikes on Cuba, warns against retaliation",
+  "title_normalized": "trump defends us military strikes on cuba warns against retaliation",
   "canonical_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY2ZZVjIzbHlkUG5CWUtRdnV3bzc3bzctVlNzMk5ZaE4zcEczcC1abi1MaElLd0NGbEN1bUZlYmswLV9YUDk3NG9ET2xKMDVWeU16alNnVE9ocDNaQW4xVlFMbUxTQkVEQnpIRVZQTW55SzhKVXRBRHctNzlqTW1faThfRkNpRlFNMFhtaUV6d0M?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY2ZZVjIzbHlkUG5CWUtRdnV3bzc3bzctVlNzMk5ZaE4zcEczcC1abi1MaElLd0NGbEN1bUZlYmswLV9YUDk3NG9ET2xKMDVWeU16alNnVE9ocDNaQW4xVlFMbUxTQkVEQnpIRVZQTW55SzhKVXRBRHctNzlqTW1faThfRkNpRlFNMFhtaUV6d0M?oc=5",
   "url_hash": "78144a417ee7208f0c12b3157f20d6aa100a2da457b66be0ecaecf0a5dfdb9da",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "d4dd6b9fed0c8848929bb898466976958fc121071dd2484a9d0850b6815860a3",
+  "content_hash": "12d93e79efa1e3a18ecac8af0940db036a98a5b380fa41f8ffb3c6783f0b38fb",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "9fddd7a3-3844-570b-aaa4-b4c46ec81f48",
   "first_seen_at": "2026-12-28T17:55:05.222Z",
-  "last_seen_at": "2026-12-28T17:55:05.222Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-29T01:59:50.582Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-29T01:59:50.582Z",
   "created_at": "2026-12-28T17:55:05.222Z",
-  "updated_at": "2026-12-28T17:55:05.222Z"
+  "updated_at": "2026-12-29T01:59:50.582Z"
 }

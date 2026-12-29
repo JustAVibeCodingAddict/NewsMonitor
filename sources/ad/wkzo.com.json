@@ -1,0 +1,24 @@
+{
+  "id": "b2185aa5-224f-41d7-ad2e-94e48b17fc2c",
+  "name": "wkzo.com",
+  "domain": "wkzo.com",
+  "base_url": "https://wkzo.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "US",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "con-en",
+    "run_id": "69cb8d62-a697-5f53-ac8e-b921fb8ae4ea"
+  },
+  "created_at": "2026-12-29T01:59:49.747Z",
+  "updated_at": "2026-12-29T01:59:49.747Z"
+}

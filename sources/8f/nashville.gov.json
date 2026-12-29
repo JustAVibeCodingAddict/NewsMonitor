@@ -1,0 +1,24 @@
+{
+  "id": "678b1f82-5522-45d0-8b2a-4f973932f27e",
+  "name": "Nashville.gov",
+  "domain": "nashville.gov",
+  "base_url": "https://nashville.gov/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "soc-en",
+    "run_id": "69cb8d62-a697-5f53-ac8e-b921fb8ae4ea"
+  },
+  "created_at": "2026-12-29T01:59:50.126Z",
+  "updated_at": "2026-12-29T01:59:50.126Z"
+}

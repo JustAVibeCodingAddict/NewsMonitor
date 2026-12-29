@@ -1,7 +1,7 @@
 {
   "id": "46e81a36-4e83-45fa-8737-50f80652a6e8",
-  "title": "Storm updates: Rainfall nears 2 inches, winds gust over 50 mph; snow snarls I-81",
-  "title_normalized": "storm updates rainfall nears 2 inches winds gust over 50 mph snow snarls i 81",
+  "title": "Storm updates: Rain and wind to taper after record rainfall, gusts over 55 mph; snow pastes mountains",
+  "title_normalized": "storm updates rain and wind to taper after record rainfall gusts over 55 mph snow pastes mountains",
   "canonical_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWkdHYnNoeDRoZUxkUGxtaHJpSDlCUXVQd092SWV0N1ZXSVdDaVR3R2VsY0FjcWlWdEpzY2hVSlJMcTc2YWdvdWx0VjJMdERBS3ZSOFdqUGRxVWFfX2NCSFNqTFBGbGtYMlJNZUM4ZlZvRmxSQ1ZCTGkxOWNkajFtcDlkZHd2bDQxMjRlQ1JJckdWVlBrRGtYQ2hJdlhPU1E?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWkdHYnNoeDRoZUxkUGxtaHJpSDlCUXVQd092SWV0N1ZXSVdDaVR3R2VsY0FjcWlWdEpzY2hVSlJMcTc2YWdvdWx0VjJMdERBS3ZSOFdqUGRxVWFfX2NCSFNqTFBGbGtYMlJNZUM4ZlZvRmxSQ1ZCTGkxOWNkajFtcDlkZHd2bDQxMjRlQ1JJckdWVlBrRGtYQ2hJdlhPU1E?oc=5",
   "url_hash": "8ed357c039dd702e2d95b6f7eee402caad65940bc7c11e78d04a198f238cc51a",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "506b61f38693e47e3f4d3eb41abbe9093286a035a4907bf232060ad88633904e",
+  "content_hash": "0a48b9abf73353005abc9dd566e2e1464219b92bc7ee93a3757941c5c93e4884",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "9fddd7a3-3844-570b-aaa4-b4c46ec81f48",
   "first_seen_at": "2026-12-28T17:55:05.546Z",
-  "last_seen_at": "2026-12-28T17:55:05.546Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-29T01:59:51.143Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-29T01:59:51.143Z",
   "created_at": "2026-12-28T17:55:05.546Z",
-  "updated_at": "2026-12-28T17:55:05.546Z"
+  "updated_at": "2026-12-29T01:59:51.143Z"
 }
