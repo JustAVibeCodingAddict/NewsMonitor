@@ -1,7 +1,7 @@
 {
   "id": "6e274991-a9d8-4501-970e-f743bd72c7fe",
-  "title": "Ibovespa ganha força com Petrobras e bancos; dólar fica parado no penúltimo pregão do ano",
-  "title_normalized": "ibovespa ganha forca com petrobras e bancos dolar fica parado no penultimo pregao do ano",
+  "title": "Ibovespa sobe e retoma os 168 mil pontos no penúltimo pregão do ano; dólar fica de lado",
+  "title_normalized": "ibovespa sobe e retoma os 168 mil pontos no penultimo pregao do ano dolar fica de lado",
   "canonical_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GSVhXcjVLdlFvclNFRXAxRDF2Y01XSE9EQzUwY1RHZTZoa0JyeUJUbUdiYmhXU0FDejNLQXpFRXNWVGtTUlltZVk3RDk4b1JIWElDR3g4R0NNQVFqaGZhczBXbGJwNHp6V0E0?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GSVhXcjVLdlFvclNFRXAxRDF2Y01XSE9EQzUwY1RHZTZoa0JyeUJUbUdiYmhXU0FDejNLQXpFRXNWVGtTUlltZVk3RDk4b1JIWElDR3g4R0NNQVFqaGZhczBXbGJwNHp6V0E0?oc=5",
   "url_hash": "6973a71ab028702f00d6f225070f882521d3574463b9eed0a6b61b327f9f044a",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "43fb56c8c21c9c6de84445b430bf8bc28a51c7e7ab9ed1563935014a9b61204e",
+  "content_hash": "173c6bae835124592f3104db5275400743c5bbafefe61de3f295e8b0521b0c75",
   "first_collector": "googleNews",
   "first_query_key": "eco-pt",
   "first_run_id": "c027f91a-5579-534a-96d7-05bb72f8f9eb",
   "first_seen_at": "2026-12-29T18:07:31.990Z",
   "last_seen_at": "2026-12-29T18:07:31.990Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-29T23:44:31.585Z",
   "created_at": "2026-12-29T18:07:31.990Z",
-  "updated_at": "2026-12-29T18:07:31.990Z"
+  "updated_at": "2026-12-29T23:44:31.585Z"
 }

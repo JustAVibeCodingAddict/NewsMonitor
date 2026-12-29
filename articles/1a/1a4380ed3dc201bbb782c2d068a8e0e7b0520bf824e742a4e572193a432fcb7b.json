@@ -1,7 +1,7 @@
 {
   "id": "c5fae46a-bb5a-465c-b698-8f6cb457128b",
-  "title": "Bunting sends Barney packing as Chisnall wins again",
-  "title_normalized": "bunting sends barney packing as chisnall wins again",
+  "title": "Electric Cross ends Greaves' dream run",
+  "title_normalized": "electric cross ends greaves dream run",
   "canonical_url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo",
   "original_url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
   "url_hash": "1a4380ed3dc201bbb782c2d068a8e0e7b0520bf824e742a4e572193a432fcb7b",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "0d0b5dc03991421e59691242307261855fb3b2d4ba8076ea876dce78afea9746",
+  "content_hash": "663485e6c6b364e5740ba8b17b4b4187297943eba3982d9226e2ffac6f03d3cf",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "c027f91a-5579-534a-96d7-05bb72f8f9eb",
   "first_seen_at": "2026-12-29T18:07:32.487Z",
   "last_seen_at": "2026-12-29T18:07:32.487Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 2,
+  "content_changed_at": "2026-12-29T23:44:32.493Z",
   "created_at": "2026-12-29T18:07:32.487Z",
-  "updated_at": "2026-12-29T18:07:32.487Z"
+  "updated_at": "2026-12-29T23:44:32.493Z"
 }

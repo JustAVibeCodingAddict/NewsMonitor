@@ -1,0 +1,24 @@
+{
+  "id": "ee49c2f9-c838-4517-ae0d-bce301a74a27",
+  "name": "AERO Magazine",
+  "domain": "aeromagazine.uol.com.br",
+  "base_url": "https://aeromagazine.uol.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-pt",
+    "run_id": "826cb3fd-b532-5f16-9548-89076709e921"
+  },
+  "created_at": "2026-12-29T23:44:31.423Z",
+  "updated_at": "2026-12-29T23:44:31.423Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "01ba2e0d-dd9b-4298-b8e7-a6ba4d893977",
+  "name": "Rio Grande Sun",
+  "domain": "riograndesun.com",
+  "base_url": "https://riograndesun.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "amb-en",
+    "run_id": "826cb3fd-b532-5f16-9548-89076709e921"
+  },
+  "created_at": "2026-12-29T23:44:31.383Z",
+  "updated_at": "2026-12-29T23:44:31.383Z"
+}

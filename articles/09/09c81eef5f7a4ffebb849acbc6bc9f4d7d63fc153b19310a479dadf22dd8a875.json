@@ -1,7 +1,7 @@
 {
   "id": "70221178-0878-4f09-ae41-9ffd839743bb",
-  "title": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
-  "title_normalized": "russian strikes on ukraine s zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
+  "title": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
+  "title_normalized": "russian strikes on ukraine s zaporizhzhia kill several ahead of second holiday ceasefire",
   "canonical_url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
   "original_url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
   "url_hash": "09c81eef5f7a4ffebb849acbc6bc9f4d7d63fc153b19310a479dadf22dd8a875",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "11717ce15f7ea41d90a294b05d4bf4bc39d15e681931162b0c8fc026018cb234",
+  "content_hash": "8d73b2e286699ff92ffee5c4ee002fa3deda1b48ddfbc81697472ac12799334a",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "c027f91a-5579-534a-96d7-05bb72f8f9eb",
   "first_seen_at": "2026-12-29T18:07:32.520Z",
   "last_seen_at": "2026-12-29T18:07:32.520Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-29T23:44:32.540Z",
   "created_at": "2026-12-29T18:07:32.520Z",
-  "updated_at": "2026-12-29T18:07:32.520Z"
+  "updated_at": "2026-12-29T23:44:32.540Z"
 }

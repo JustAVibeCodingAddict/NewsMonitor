@@ -1,7 +1,7 @@
 {
   "id": "3e2c8468-bbfb-42dc-ad7e-75a60780c354",
-  "title": "Astronauts conduct third spacewalk to fix International Space Station cooling system",
-  "title_normalized": "astronauts conduct third spacewalk to fix international space station cooling system",
+  "title": "Two astronauts successfully replace International Space Station cooling pump",
+  "title_normalized": "two astronauts successfully replace international space station cooling pump",
   "canonical_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump",
   "original_url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump",
   "url_hash": "e28da5edfe22fb1d101e7c9b3aeedf850a54d20c3a93264ada5dd3e6091bd448",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "5cb1c2fd2bcb918cf6809b0787f554369bd3ee7c51ac702b6d5b742b4604c76f",
+  "content_hash": "d2e1c3158bb8bfb9032a27cf3b9c993e776f6d8b198a731cf8df8cd81d83c455",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "c027f91a-5579-534a-96d7-05bb72f8f9eb",
   "first_seen_at": "2026-12-29T18:07:32.487Z",
   "last_seen_at": "2026-12-29T18:07:32.487Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-29T23:44:32.493Z",
   "created_at": "2026-12-29T18:07:32.487Z",
-  "updated_at": "2026-12-29T18:07:32.487Z"
+  "updated_at": "2026-12-29T23:44:32.493Z"
 }

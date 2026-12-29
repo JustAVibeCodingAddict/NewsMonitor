@@ -1,7 +1,7 @@
 {
   "id": "cac103e4-74f2-426c-9e74-04b8d495a9ad",
-  "title": "Lula comunica troca no comando do Banco do Brasil e diz querer reorganizar bancos públicos",
-  "title_normalized": "lula comunica troca no comando do banco do brasil e diz querer reorganizar bancos publicos",
+  "title": "Lula troca comando do Banco do Brasil e diz querer reorganizar bancos públicos",
+  "title_normalized": "lula troca comando do banco do brasil e diz querer reorganizar bancos publicos",
   "canonical_url": "https://www1.folha.uol.com.br/mercado/2026/12/lula-comunica-troca-no-banco-do-brasil-e-diz-querer-reorganizar-bancos-publicos.shtml",
   "original_url": "https://www1.folha.uol.com.br/mercado/2026/12/lula-comunica-troca-no-banco-do-brasil-e-diz-querer-reorganizar-bancos-publicos.shtml",
   "url_hash": "facb66d855c1e025080e1de0e45c3d89fb76ef54a11c21c8c69916465dc8f230",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "17e16b36313075836440be5df5232d3aee85bf544487d87a928c6872db7fe9ad",
+  "content_hash": "fa3c36cf2c8b070bf1e7358a55146754a035646cfcc41fb839c90e49348c064d",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "c027f91a-5579-534a-96d7-05bb72f8f9eb",
   "first_seen_at": "2026-12-29T18:07:32.520Z",
   "last_seen_at": "2026-12-29T18:07:32.520Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-29T23:44:32.540Z",
   "created_at": "2026-12-29T18:07:32.520Z",
-  "updated_at": "2026-12-29T18:07:32.520Z"
+  "updated_at": "2026-12-29T23:44:32.540Z"
 }

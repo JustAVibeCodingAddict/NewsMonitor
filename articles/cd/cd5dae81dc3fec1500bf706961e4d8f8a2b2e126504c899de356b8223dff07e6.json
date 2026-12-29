@@ -1,7 +1,7 @@
 {
   "id": "ded76959-1631-4efd-9047-18afba94d20d",
-  "title": "A Dramatic U.S. Attack, but Cuba Has Already Suffered a Year of Crisis",
-  "title_normalized": "a dramatic u s attack but cuba has already suffered a year of crisis",
+  "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
+  "title_normalized": "u s attack on cuba comes after year of economic crisis and blackouts",
   "canonical_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc09HNk5CczdrcmI5VFNNeldoa2xSazR6VWs1M2ZiaE1GRmtudzV5bmNRdjVyU0c4S1JIZkFIdXlyczN6bUhjbHNXZ3NacEtpRWs0X1RkSEhGbk1sVllwb2hUT1lOZ2wwaVUzSXJNOEtwR0k4WjhXTmdyU2hma1pWNVZHRnZMWmplWjNpVEt1bExSUXNX?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc09HNk5CczdrcmI5VFNNeldoa2xSazR6VWs1M2ZiaE1GRmtudzV5bmNRdjVyU0c4S1JIZkFIdXlyczN6bUhjbHNXZ3NacEtpRWs0X1RkSEhGbk1sVllwb2hUT1lOZ2wwaVUzSXJNOEtwR0k4WjhXTmdyU2hma1pWNVZHRnZMWmplWjNpVEt1bExSUXNX?oc=5",
   "url_hash": "cd5dae81dc3fec1500bf706961e4d8f8a2b2e126504c899de356b8223dff07e6",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "dc979d5d4d79112ad4ea36792c0c33f87dfb77cf3ef9da5737a5b35a8dfb8f9d",
+  "content_hash": "5127a4f8a43ab39019824e751d03b6e73b290b54f78dda3c1ab1c0cf4754ab51",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "c027f91a-5579-534a-96d7-05bb72f8f9eb",
   "first_seen_at": "2026-12-29T18:07:32.082Z",
   "last_seen_at": "2026-12-29T18:07:32.082Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-29T23:44:31.585Z",
   "created_at": "2026-12-29T18:07:32.082Z",
-  "updated_at": "2026-12-29T18:07:32.082Z"
+  "updated_at": "2026-12-29T23:44:31.585Z"
 }

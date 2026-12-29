@@ -1,14 +1,14 @@
 {
   "collector": "rss",
   "scope_key": "source:756631fe-7e7a-475d-933a-1a11ea328ffb",
-  "last_attempt_at": "2026-12-29T18:06:08.976Z",
-  "last_success_at": "2026-12-29T18:06:08.976Z",
-  "last_item_published_at": "2026-12-29T17:58:00.000Z",
-  "etag": "02402b0bb67ebe2e8c3acf6ac0732916",
-  "last_modified": "Tue, 29 Dec 2026 18:01:47 GMT",
+  "last_attempt_at": "2026-12-29T23:43:17.919Z",
+  "last_success_at": "2026-12-29T23:43:17.919Z",
+  "last_item_published_at": "2026-12-29T23:36:42.000Z",
+  "etag": "809f1a610562752e3be1f78827ff8322",
+  "last_modified": "Tue, 29 Dec 2026 23:40:43 GMT",
   "cursor": null,
   "consecutive_failures": 0,
   "next_eligible_at": null,
   "last_error_code": null,
-  "updated_at": "2026-12-29T18:06:08.976Z"
+  "updated_at": "2026-12-29T23:43:17.919Z"
 }

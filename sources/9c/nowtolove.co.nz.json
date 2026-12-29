@@ -1,0 +1,24 @@
+{
+  "id": "8c64337f-4103-42a0-a930-645fc822af09",
+  "name": "Now to Love NZ",
+  "domain": "nowtolove.co.nz",
+  "base_url": "https://nowtolove.co.nz/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-en",
+    "run_id": "826cb3fd-b532-5f16-9548-89076709e921"
+  },
+  "created_at": "2026-12-29T23:44:31.467Z",
+  "updated_at": "2026-12-29T23:44:31.467Z"
+}

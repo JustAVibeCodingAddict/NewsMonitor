@@ -1,0 +1,24 @@
+{
+  "id": "9c521edf-8b18-4c2d-897f-7a2cb282092e",
+  "name": "hojemacau.com.mo",
+  "domain": "hojemacau.com.mo",
+  "base_url": "https://hojemacau.com.mo/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "MO",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "cie-pt-gdelt",
+    "run_id": "826cb3fd-b532-5f16-9548-89076709e921"
+  },
+  "created_at": "2026-12-29T23:44:31.093Z",
+  "updated_at": "2026-12-29T23:44:31.093Z"
+}

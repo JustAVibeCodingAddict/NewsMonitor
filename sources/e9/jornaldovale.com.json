@@ -1,0 +1,24 @@
+{
+  "id": "ff6b06cc-035f-409c-8691-aa54821f1f5f",
+  "name": "JORNAL DO VALE",
+  "domain": "jornaldovale.com",
+  "base_url": "https://jornaldovale.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-pt",
+    "run_id": "826cb3fd-b532-5f16-9548-89076709e921"
+  },
+  "created_at": "2026-12-29T23:44:31.431Z",
+  "updated_at": "2026-12-29T23:44:31.431Z"
+}
