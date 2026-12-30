@@ -1,7 +1,7 @@
 {
   "id": "7ad36b38-f347-4aeb-a372-12d2a83747a2",
-  "title": "U.N. Ambassador Mike Waltz addresses Cuba strike in remarks to United Nations",
-  "title_normalized": "u n ambassador mike waltz addresses cuba strike in remarks to united nations",
+  "title": "Ambassador Mike Waltz addresses Cuba strike in remarks to United Nations",
+  "title_normalized": "ambassador mike waltz addresses cuba strike in remarks to united nations",
   "canonical_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGllVTRHUTY5dWlUR050VHYxTzJCakVWNVloYUh6TXpmMkN2UjcxRWtMVWZNVF9md3VVVEw5cmt3anBBaGxDUVpiUVg3YjR1LUdBTFptNWY3a3VadmFsQktoSS1oOTQya3Z3ZFNoNnh5NnkyQnk5cDJWZjlSY1BWcEZIQVZObTdpVU1sSGlaaFV5NzF2MUhkVE4wWEJSdkVhOGh1VXdPZ0IxZ2o2UkFrM09SdzRwZzhYZ0Ew?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGllVTRHUTY5dWlUR050VHYxTzJCakVWNVloYUh6TXpmMkN2UjcxRWtMVWZNVF9md3VVVEw5cmt3anBBaGxDUVpiUVg3YjR1LUdBTFptNWY3a3VadmFsQktoSS1oOTQya3Z3ZFNoNnh5NnkyQnk5cDJWZjlSY1BWcEZIQVZObTdpVU1sSGlaaFV5NzF2MUhkVE4wWEJSdkVhOGh1VXdPZ0IxZ2o2UkFrM09SdzRwZzhYZ0Ew?oc=5",
   "url_hash": "3b89618c7ac37b86b971f4433ef405b082e88ea0490a2d0132daac6274b3f318",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "d177f84d4e9d1a068c3576e8ac570e0e3980b35dac78c093ded49d6d906fd7e0",
+  "content_hash": "9da77bbd6665e77f873a2c1741e9f262b71b5b6f0c56b3a7837e101febef4030",
   "first_collector": "googleNews",
   "first_query_key": "dir-en",
   "first_run_id": "c027f91a-5579-534a-96d7-05bb72f8f9eb",
   "first_seen_at": "2026-12-29T18:07:32.438Z",
-  "last_seen_at": "2026-12-29T18:07:32.438Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-30T06:39:11.168Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-30T06:39:11.168Z",
   "created_at": "2026-12-29T18:07:32.438Z",
-  "updated_at": "2026-12-29T18:07:32.438Z"
+  "updated_at": "2026-12-30T06:39:11.168Z"
 }

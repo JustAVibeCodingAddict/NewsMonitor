@@ -1,0 +1,24 @@
+{
+  "id": "31713b71-e42c-4548-8a13-df85af2df7bb",
+  "name": "Racine County Eye",
+  "domain": "racinecountyeye.com",
+  "base_url": "https://racinecountyeye.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "2a5a58ca-ab9b-58fc-8616-4763ff333fc1"
+  },
+  "created_at": "2026-12-30T06:39:10.379Z",
+  "updated_at": "2026-12-30T06:39:10.379Z"
+}

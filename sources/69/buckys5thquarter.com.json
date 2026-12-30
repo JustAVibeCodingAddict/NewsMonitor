@@ -1,0 +1,24 @@
+{
+  "id": "24c4409b-7f09-4580-b0d8-da8175adb629",
+  "name": "Bucky's 5th Quarter",
+  "domain": "buckys5thquarter.com",
+  "base_url": "https://buckys5thquarter.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-en",
+    "run_id": "2a5a58ca-ab9b-58fc-8616-4763ff333fc1"
+  },
+  "created_at": "2026-12-30T06:39:10.438Z",
+  "updated_at": "2026-12-30T06:39:10.438Z"
+}

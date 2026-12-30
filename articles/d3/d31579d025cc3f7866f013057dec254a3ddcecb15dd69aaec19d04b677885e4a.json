@@ -1,7 +1,7 @@
 {
   "id": "c38d7386-68e1-45a2-bcf1-b57e26f81b29",
-  "title": "The Rose Parade faces a ‘life-threatening’ storm, but organizers don’t plan to postpone",
-  "title_normalized": "the rose parade faces a life threatening storm but organizers don t plan to postpone",
+  "title": "Rose Parade faces a 'life-threatening' storm. Officials say they will decide on plans within 24 hours",
+  "title_normalized": "rose parade faces a life threatening storm officials say they will decide on plans within 24 hours",
   "canonical_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLY0E1cnc2UUFDbVlQcTc5ZHhrdVgyYVJKRHY0VGRsRE9zSlVVZTZwRU1NaVlfNmNXTU5UNS1hVDB2WjdoMUtWVmRJUlo2aXl4MTBodG9UVFUwS2NnTTlVclhCYmtlQ2pTOHM3MGMwNzZpcTI2SWRfNm91WXNiRVU?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLY0E1cnc2UUFDbVlQcTc5ZHhrdVgyYVJKRHY0VGRsRE9zSlVVZTZwRU1NaVlfNmNXTU5UNS1hVDB2WjdoMUtWVmRJUlo2aXl4MTBodG9UVFUwS2NnTTlVclhCYmtlQ2pTOHM3MGMwNzZpcTI2SWRfNm91WXNiRVU?oc=5",
   "url_hash": "d31579d025cc3f7866f013057dec254a3ddcecb15dd69aaec19d04b677885e4a",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "72a0da69fe12393f60b8cca2db79f0e3542823f75314a249e2ca89f518170f0c",
+  "content_hash": "cef34f74f887417033f3e832b1ce94d8c265a30d34e76095fa5d0edd99883071",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "826cb3fd-b532-5f16-9548-89076709e921",
   "first_seen_at": "2026-12-29T23:44:32.177Z",
-  "last_seen_at": "2026-12-29T23:44:32.177Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-30T06:39:10.993Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-30T06:39:10.993Z",
   "created_at": "2026-12-29T23:44:32.177Z",
-  "updated_at": "2026-12-29T23:44:32.177Z"
+  "updated_at": "2026-12-30T06:39:10.993Z"
 }

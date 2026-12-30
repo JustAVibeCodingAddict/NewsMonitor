@@ -1,7 +1,7 @@
 {
   "id": "b992d3eb-38ce-4318-b3a6-c5d6f484d0ec",
-  "title": "Del Norte and Humboldt counties placed under a flood advisory early Tuesday evening",
-  "title_normalized": "del norte and humboldt counties placed under a flood advisory early tuesday evening",
+  "title": "UPDATE: Flood advisory previously issued for Del Norte and Humboldt counties will expire at 7 p.m.",
+  "title_normalized": "update flood advisory previously issued for del norte and humboldt counties will expire at 7 p m",
   "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBNE9sM2VKZHBCc1puNlJxVllKcU1OYWhQTmF5QUROMTY2UVJwWUk5SnhRdzJNZ2lsQy1DTG9uNlQzTklXREpUempLV05ZYWZBLVpncTdJOHpYcVJKXzIybzZDRjc1cGdYaUIzUG5Hcw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBNE9sM2VKZHBCc1puNlJxVllKcU1OYWhQTmF5QUROMTY2UVJwWUk5SnhRdzJNZ2lsQy1DTG9uNlQzTklXREpUempLV05ZYWZBLVpncTdJOHpYcVJKXzIybzZDRjc1cGdYaUIzUG5Hcw?oc=5",
   "url_hash": "80bf71dacce8d8ca428994d9dfe8c194b0edd49e6e784e3562bebfb2164c6233",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "4f5396172d56e9ace81f9c1da286507e4c0d4074826a4b67e6a0e8ec91b22ee3",
+  "content_hash": "24283cebb842bffcb8dc39c164d166d68094d305713360004bd8a9754e0099af",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "826cb3fd-b532-5f16-9548-89076709e921",
   "first_seen_at": "2026-12-29T23:44:32.177Z",
-  "last_seen_at": "2026-12-29T23:44:32.177Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-30T06:39:10.993Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-30T06:39:10.993Z",
   "created_at": "2026-12-29T23:44:32.177Z",
-  "updated_at": "2026-12-29T23:44:32.177Z"
+  "updated_at": "2026-12-30T06:39:10.993Z"
 }

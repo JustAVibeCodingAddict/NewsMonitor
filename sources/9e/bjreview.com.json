@@ -1,0 +1,24 @@
+{
+  "id": "c96f2b68-e057-4c5b-8f39-8c7aa20d9236",
+  "name": "bjreview.com",
+  "domain": "bjreview.com",
+  "base_url": "https://bjreview.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "CN",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "dir-en",
+    "run_id": "2a5a58ca-ab9b-58fc-8616-4763ff333fc1"
+  },
+  "created_at": "2026-12-30T06:39:10.271Z",
+  "updated_at": "2026-12-30T06:39:10.271Z"
+}

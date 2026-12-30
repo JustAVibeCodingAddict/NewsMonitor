@@ -1,7 +1,7 @@
 {
   "id": "d3399e9e-7854-42d7-a4bc-f53b096496f4",
-  "title": "Banner Health portal down amid denial it's related to UA cyberattack",
-  "title_normalized": "banner health portal down amid denial it s related to ua cyberattack",
+  "title": "Banner Health portal down amid denial it's related to U of A cyberattack",
+  "title_normalized": "banner health portal down amid denial it s related to u of a cyberattack",
   "canonical_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV25hLUVvZ041bnRRSnB3TjVlejk5SlM4YUpJRUNBZTg5TFFPOUZ4YURibW9jVVNqcGZTYU1wNFFhTHZEcTk3TTZra2J5SUdvNmZWMEZMd2NiQmJLTlJEX2VzeWdpcVN3alJHMEN2WlBVTmQtcWZjRy1MUjE4WXdJZVVjR0JDQU82Umt0eWZjSFBSa2s4UUNlVEFNODUtelYxX29MVzhn?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV25hLUVvZ041bnRRSnB3TjVlejk5SlM4YUpJRUNBZTg5TFFPOUZ4YURibW9jVVNqcGZTYU1wNFFhTHZEcTk3TTZra2J5SUdvNmZWMEZMd2NiQmJLTlJEX2VzeWdpcVN3alJHMEN2WlBVTmQtcWZjRy1MUjE4WXdJZVVjR0JDQU82Umt0eWZjSFBSa2s4UUNlVEFNODUtelYxX29MVzhn?oc=5",
   "url_hash": "32e07507703f8356999f7accf95de2c0f5cbe260c30112d0584fcfde54fd1d6a",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "ff50663b2ca20c3f6af88c92195595103166ee0c01c92723c25c297f178ad8d5",
+  "content_hash": "c571d51c00e1f7468f2424a3278ffab4fe20f57830f84bac37b14b4b38b81293",
   "first_collector": "googleNews",
   "first_query_key": "sau-en",
   "first_run_id": "826cb3fd-b532-5f16-9548-89076709e921",
   "first_seen_at": "2026-12-29T23:44:32.018Z",
-  "last_seen_at": "2026-12-29T23:44:32.018Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-30T06:39:10.863Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-30T06:39:10.863Z",
   "created_at": "2026-12-29T23:44:32.018Z",
-  "updated_at": "2026-12-29T23:44:32.018Z"
+  "updated_at": "2026-12-30T06:39:10.863Z"
 }

@@ -1,0 +1,24 @@
+{
+  "id": "d71d2ce9-9eb9-4c44-a9ab-1047f695ae35",
+  "name": "55krc.iheart.com",
+  "domain": "55krc.iheart.com",
+  "base_url": "https://55krc.iheart.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "US",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "dir-en",
+    "run_id": "2a5a58ca-ab9b-58fc-8616-4763ff333fc1"
+  },
+  "created_at": "2026-12-30T06:39:10.270Z",
+  "updated_at": "2026-12-30T06:39:10.270Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "211115b8-7d27-43e4-8a6b-1f5236aaca09",
-  "title": "NH sees new flood watch; forecast calls for heavy rain, wet snow, outages likely",
-  "title_normalized": "nh sees new flood watch forecast calls for heavy rain wet snow outages likely",
+  "title": "Thousands still without power in NH after nor'easter storm",
+  "title_normalized": "thousands still without power in nh after nor easter storm",
   "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWnpWOHJoSFFGX2s4azdNWWZfZXFSQlhDclVtUXVkR1V1MGQxXzFWejVqOGpjTHNWV2UtQXhGR24tTlB5R2psRkZNb29uTzl0SVBLOWRyc2pod25EZGVsTjUyV09UOWhUYVdxM2tHcUNyNHUzYXRzNWpZZzJXdkFNNldQUk9lRVptdXJ3enFwWV9VbXhYZk5teVdR?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWnpWOHJoSFFGX2s4azdNWWZfZXFSQlhDclVtUXVkR1V1MGQxXzFWejVqOGpjTHNWV2UtQXhGR24tTlB5R2psRkZNb29uTzl0SVBLOWRyc2pod25EZGVsTjUyV09UOWhUYVdxM2tHcUNyNHUzYXRzNWpZZzJXdkFNNldQUk9lRVptdXJ3enFwWV9VbXhYZk5teVdR?oc=5",
   "url_hash": "f9552a131031cb4e1975a5aa73b2fd8b042340283ae65b0d876c38f332fff390",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "207c86f3c65b601f0c683e20c68bfd83d31f88aac94c15019103ad46cfd11334",
+  "content_hash": "306fdd6bafeca8b8801761f3f5a11cf51b22d4a21fef0445280d79e2ddd22327",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "9fddd7a3-3844-570b-aaa4-b4c46ec81f48",
   "first_seen_at": "2026-12-28T17:55:05.546Z",
-  "last_seen_at": "2026-12-28T17:55:05.546Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-30T06:39:10.993Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-30T06:39:10.993Z",
   "created_at": "2026-12-28T17:55:05.546Z",
-  "updated_at": "2026-12-28T17:55:05.546Z"
+  "updated_at": "2026-12-30T06:39:10.993Z"
 }

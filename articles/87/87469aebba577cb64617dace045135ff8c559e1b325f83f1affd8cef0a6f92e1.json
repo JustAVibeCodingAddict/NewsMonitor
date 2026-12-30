@@ -1,7 +1,7 @@
 {
   "id": "a217e7b9-3d81-471c-8ba0-44356e1ad524",
-  "title": "Driver dies after car erupts in flames on Sydney Habour Bridge",
-  "title_normalized": "driver dies after car erupts in flames on sydney habour bridge",
+  "title": "Driver dies after car erupts in flames on Sydney Harbour Bridge",
+  "title_normalized": "driver dies after car erupts in flames on sydney harbour bridge",
   "canonical_url": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
   "original_url": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
   "url_hash": "87469aebba577cb64617dace045135ff8c559e1b325f83f1affd8cef0a6f92e1",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "08ea2257bbdb156ad3eb20a57bcba0333c4ee2afdb929712aeb41080507dc729",
+  "content_hash": "8678a0b05e19aba8a215b5e2fd25ef9b4c4faf72d2d8f72c64a615584de2d0af",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "826cb3fd-b532-5f16-9548-89076709e921",
   "first_seen_at": "2026-12-29T23:44:32.493Z",
-  "last_seen_at": "2026-12-29T23:44:32.493Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-30T06:39:11.244Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-30T06:39:11.244Z",
   "created_at": "2026-12-29T23:44:32.493Z",
-  "updated_at": "2026-12-29T23:44:32.493Z"
+  "updated_at": "2026-12-30T06:39:11.244Z"
 }

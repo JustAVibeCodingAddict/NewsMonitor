@@ -1,7 +1,7 @@
 {
   "id": "4a5b17cd-f7ae-430d-91f2-5fee8359f28a",
-  "title": "Monterey County issues evacuation warnings ahead of storm flooding threat",
-  "title_normalized": "monterey county issues evacuation warnings ahead of storm flooding threat",
+  "title": "Santa Cruz County issued evacuation orders as storms threaten flooding",
+  "title_normalized": "santa cruz county issued evacuation orders as storms threaten flooding",
   "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzdqN0huenZCLS0zbVgxcE0tVVMxOHB1Nnh3STlCbVNObmQxM2ZUbUVOY1FPeXlNczJ5amFyQWhrSkZGTWdfZ0pLd0ZTNDIwRmdVQXFXM3lfSW50cTJsMU1ybk1tRHFFa3hhOWJ5dUZrZGZYR29rVVlZdUVTTHN5NUE1NktGNXhnR2huTXdYMk1jZnI3bTFrSnNPaw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzdqN0huenZCLS0zbVgxcE0tVVMxOHB1Nnh3STlCbVNObmQxM2ZUbUVOY1FPeXlNczJ5amFyQWhrSkZGTWdfZ0pLd0ZTNDIwRmdVQXFXM3lfSW50cTJsMU1ybk1tRHFFa3hhOWJ5dUZrZGZYR29rVVlZdUVTTHN5NUE1NktGNXhnR2huTXdYMk1jZnI3bTFrSnNPaw?oc=5",
   "url_hash": "2a0a9b5c7994a79b11c3f06492661020aeb4e4612428c38469d3071a1762d74d",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "0963a05e89e6cb17f5acbcf6a9d8e3e6db904943d23056b16db080e072593c1b",
+  "content_hash": "21a09f7c0ecc786720be79b6b5dbbf0fe0d02f2d481fbf6e59c9fedc02ee3a41",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "826cb3fd-b532-5f16-9548-89076709e921",
   "first_seen_at": "2026-12-29T23:44:32.177Z",
-  "last_seen_at": "2026-12-29T23:44:32.177Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-30T06:39:10.993Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-30T06:39:10.993Z",
   "created_at": "2026-12-29T23:44:32.177Z",
-  "updated_at": "2026-12-29T23:44:32.177Z"
+  "updated_at": "2026-12-30T06:39:10.993Z"
 }

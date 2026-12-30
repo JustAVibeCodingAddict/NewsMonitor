@@ -1,0 +1,24 @@
+{
+  "id": "be86cac9-19b4-44e4-900d-b0151d07ae9e",
+  "name": "Dalton Daily Citizen",
+  "domain": "daltoncitizen.com",
+  "base_url": "https://daltoncitizen.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "eco-en",
+    "run_id": "2a5a58ca-ab9b-58fc-8616-4763ff333fc1"
+  },
+  "created_at": "2026-12-30T06:39:10.386Z",
+  "updated_at": "2026-12-30T06:39:10.386Z"
+}

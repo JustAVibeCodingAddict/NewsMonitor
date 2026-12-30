@@ -1,0 +1,24 @@
+{
+  "id": "f37f598b-9218-4305-8530-962a7c0b7a13",
+  "name": "kogo.iheart.com",
+  "domain": "kogo.iheart.com",
+  "base_url": "https://kogo.iheart.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "US",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "dir-en",
+    "run_id": "2a5a58ca-ab9b-58fc-8616-4763ff333fc1"
+  },
+  "created_at": "2026-12-30T06:39:10.277Z",
+  "updated_at": "2026-12-30T06:39:10.277Z"
+}

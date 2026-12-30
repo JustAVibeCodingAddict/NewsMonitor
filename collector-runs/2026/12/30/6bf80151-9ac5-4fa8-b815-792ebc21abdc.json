@@ -1,0 +1,36 @@
+{
+  "id": "6bf80151-9ac5-4fa8-b815-792ebc21abdc",
+  "run_id": "2a5a58ca-ab9b-58fc-8616-4763ff333fc1",
+  "collector": "officialSources",
+  "status": "succeeded",
+  "started_at": "2026-12-30T06:37:47.959Z",
+  "finished_at": "2026-12-30T06:37:52.976Z",
+  "duration_ms": 5017,
+  "http_requests": 5,
+  "documents_received": 65,
+  "documents_valid": 55,
+  "documents_invalid": 0,
+  "articles_inserted": 4,
+  "articles_updated": 51,
+  "articles_changed": 0,
+  "sources_created": 0,
+  "error_code": null,
+  "error_message": null,
+  "metrics": {
+    "feeds_selected": 5,
+    "feeds_succeeded": 5,
+    "feeds_not_modified": 0,
+    "feeds_failed": 0,
+    "feeds_waiting": 0,
+    "feeds_not_started_deadline": 0,
+    "items_over_limit": 0,
+    "stale_feeds": [
+      "bcb.gov.br"
+    ],
+    "invalid_by_reason": {},
+    "out_of_window": 10,
+    "future_dates": 0,
+    "documents_over_run_limit": 0,
+    "failures": []
+  }
+}
