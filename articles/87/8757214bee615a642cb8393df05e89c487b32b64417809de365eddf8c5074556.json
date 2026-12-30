@@ -1,7 +1,7 @@
 {
   "id": "ddff5d72-01f2-4e75-a3bc-3d92cba4652a",
-  "title": "Flash flood warning for Alameda and Contra Costa counties until early Wednesday",
-  "title_normalized": "flash flood warning for alameda and contra costa counties until early wednesday",
+  "title": "UPDATE: Flash flood warning affecting Santa Cruz County Wednesday morning",
+  "title_normalized": "update flash flood warning affecting santa cruz county wednesday morning",
   "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFZHNhZnZLbjZ0TTZCeG5RcGJEaTUzNDJQOEZxemNMd0RDbVFrR1lkRjZ5UXFwNVo2aTFOVVYxNXRqeGk3YmRuaWhSRVg4cDdHMVZSQTdVNms5cFluY3lRcUtnRDhIdmpzWG1qZWI0NA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFZHNhZnZLbjZ0TTZCeG5RcGJEaTUzNDJQOEZxemNMd0RDbVFrR1lkRjZ5UXFwNVo2aTFOVVYxNXRqeGk3YmRuaWhSRVg4cDdHMVZSQTdVNms5cFluY3lRcUtnRDhIdmpzWG1qZWI0NA?oc=5",
   "url_hash": "8757214bee615a642cb8393df05e89c487b32b64417809de365eddf8c5074556",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "1e54c0b78efc8a7544b0b81e7dff3381a55aad38c8ee0e04184af5d397c00ce0",
+  "content_hash": "dacee5d4e6425a6cdb1996e97ac796987d4b5e63d967e4a301acd356acc45258",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "2a5a58ca-ab9b-58fc-8616-4763ff333fc1",
   "first_seen_at": "2026-12-30T06:39:10.993Z",
   "last_seen_at": "2026-12-30T06:39:10.993Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-30T15:17:22.786Z",
   "created_at": "2026-12-30T06:39:10.993Z",
-  "updated_at": "2026-12-30T06:39:10.993Z"
+  "updated_at": "2026-12-30T15:17:22.786Z"
 }

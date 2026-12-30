@@ -1,0 +1,24 @@
+{
+  "id": "f1fad13a-6b38-46a5-bd32-4b31c302b8b1",
+  "name": "www.boasaude.com.br",
+  "domain": "boasaude.com.br",
+  "base_url": "https://boasaude.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-pt",
+    "run_id": "c9546f73-f8a0-53f9-b28d-67dd874ef771"
+  },
+  "created_at": "2026-12-30T15:17:22.447Z",
+  "updated_at": "2026-12-30T15:17:22.447Z"
+}

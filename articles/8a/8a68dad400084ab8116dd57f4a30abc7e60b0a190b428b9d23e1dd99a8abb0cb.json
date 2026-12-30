@@ -16,7 +16,7 @@
   "excerpt": null,
   "content_hash": "38b84e8173a2beaf342dc638e29b4ea24f8a51d8f15cccf7bf379bcb256af772",
   "first_collector": "rss",
-  "first_query_key": null,
+  "first_query_key": "eco-pt-gdelt",
   "first_run_id": "826cb3fd-b532-5f16-9548-89076709e921",
   "first_seen_at": "2026-12-29T23:44:32.540Z",
   "last_seen_at": "2026-12-30T06:39:11.308Z",
@@ -24,5 +24,5 @@
   "revision_count": 0,
   "content_changed_at": null,
   "created_at": "2026-12-29T23:44:32.540Z",
-  "updated_at": "2026-12-30T06:39:11.308Z"
+  "updated_at": "2026-12-30T15:17:22.346Z"
 }

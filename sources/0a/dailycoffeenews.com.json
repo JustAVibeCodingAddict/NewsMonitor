@@ -1,0 +1,24 @@
+{
+  "id": "29ff1b32-80aa-4a00-aac4-d7c46c52e0e2",
+  "name": "Daily Coffee News by Roast Magazine",
+  "domain": "dailycoffeenews.com",
+  "base_url": "https://dailycoffeenews.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-en",
+    "run_id": "c9546f73-f8a0-53f9-b28d-67dd874ef771"
+  },
+  "created_at": "2026-12-30T15:17:22.452Z",
+  "updated_at": "2026-12-30T15:17:22.452Z"
+}

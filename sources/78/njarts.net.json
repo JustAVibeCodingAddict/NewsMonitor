@@ -1,0 +1,24 @@
+{
+  "id": "f0274e30-b817-47e8-980d-7eebcfa03003",
+  "name": "NJArts.net",
+  "domain": "njarts.net",
+  "base_url": "https://njarts.net/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "des-en",
+    "run_id": "c9546f73-f8a0-53f9-b28d-67dd874ef771"
+  },
+  "created_at": "2026-12-30T15:17:22.443Z",
+  "updated_at": "2026-12-30T15:17:22.443Z"
+}

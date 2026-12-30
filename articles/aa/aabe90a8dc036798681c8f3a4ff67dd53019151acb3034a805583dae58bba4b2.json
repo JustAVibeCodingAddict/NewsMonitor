@@ -1,7 +1,7 @@
 {
   "id": "fe9e3195-f524-4235-a9aa-1533a2b025fa",
-  "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
-  "title_normalized": "trump likely violating constitution with truth social posts fed to wall street judge finds",
+  "title": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
+  "title_normalized": "trump probably violating constitution with truth social posts fed to wall street judge finds",
   "canonical_url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
   "original_url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
   "url_hash": "aabe90a8dc036798681c8f3a4ff67dd53019151acb3034a805583dae58bba4b2",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "b852770592654d9c53bdf595e7d38c262049309bff1b9a37f824ae426fbe31a7",
+  "content_hash": "4d36055c310c6b8a5b0de2a8e2be69c5f02663b23a1bb863a3b30e567ca52449",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "826cb3fd-b532-5f16-9548-89076709e921",
   "first_seen_at": "2026-12-29T23:44:32.493Z",
   "last_seen_at": "2026-12-30T06:39:11.244Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-30T15:17:22.909Z",
   "created_at": "2026-12-29T23:44:32.493Z",
-  "updated_at": "2026-12-30T06:39:11.244Z"
+  "updated_at": "2026-12-30T15:17:22.909Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "d0ec8b9d-adcd-4fdf-8560-1900cc9d074a",
-  "title": "EPTV 1 Campinas ao vivo",
-  "title_normalized": "eptv 1 campinas ao vivo",
+  "title": "Assista ao EPTV 1 Campinas ao vivo",
+  "title_normalized": "assista ao eptv 1 campinas ao vivo",
   "canonical_url": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-1-ao-vivo.ghtml",
   "original_url": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-1-ao-vivo.ghtml",
   "url_hash": "ec031c14130bf8a8bc76eb4a3445cc747a84d1175239bac98025179a9f6728b0",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "996b9afb32bad9cb361c1d3d47050114cbeb5aede753f0582f629fa963095130",
+  "content_hash": "db9e9d251963b8e87f07fc5138cbc6768c84187b2924942b0579b3ee27007d59",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "11f58d3a-6942-5e54-9261-1f247d2e9ad0",
   "first_seen_at": "2026-12-08T15:35:19.046Z",
-  "last_seen_at": "2026-12-09T14:58:41.900Z",
-  "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-30T15:17:22.953Z",
+  "seen_count": 3,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-30T15:17:22.953Z",
   "created_at": "2026-12-08T15:35:19.046Z",
-  "updated_at": "2026-12-09T14:58:41.900Z"
+  "updated_at": "2026-12-30T15:17:22.953Z"
 }

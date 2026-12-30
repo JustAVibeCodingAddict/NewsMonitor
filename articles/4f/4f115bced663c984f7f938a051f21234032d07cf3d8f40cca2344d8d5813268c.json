@@ -1,7 +1,7 @@
 {
   "id": "e0cd40a9-da4f-4038-844b-606069b1477b",
-  "title": "Explosions rock Ukraine's capital as Russia fires missiles ahead of New Year truce",
-  "title_normalized": "explosions rock ukraine s capital as russia fires missiles ahead of new year truce",
+  "title": "Russia fired over 50 missiles at Ukraine, Zelenskyy says and warns of more attacks",
+  "title_normalized": "russia fired over 50 missiles at ukraine zelenskyy says and warns of more attacks",
   "canonical_url": "https://www.euronews.com/2026/12/30/explosions-rock-ukraines-capital-as-russia-fires-missiles-ahead-of-new-year-truce",
   "original_url": "https://www.euronews.com/2026/12/30/explosions-rock-ukraines-capital-as-russia-fires-missiles-ahead-of-new-year-truce",
   "url_hash": "4f115bced663c984f7f938a051f21234032d07cf3d8f40cca2344d8d5813268c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "41b21386f1b37c2f4e64399ddaf6267b4da3b931ab11affb35578dec2d92dd41",
+  "content_hash": "bf76f553621c0f2c6bd3f90bf2edb286fef467e89dfc7fd71955d900bb0fd675",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "2a5a58ca-ab9b-58fc-8616-4763ff333fc1",
   "first_seen_at": "2026-12-30T06:39:11.244Z",
   "last_seen_at": "2026-12-30T06:39:11.244Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-30T15:17:22.909Z",
   "created_at": "2026-12-30T06:39:11.244Z",
-  "updated_at": "2026-12-30T06:39:11.244Z"
+  "updated_at": "2026-12-30T15:17:22.909Z"
 }

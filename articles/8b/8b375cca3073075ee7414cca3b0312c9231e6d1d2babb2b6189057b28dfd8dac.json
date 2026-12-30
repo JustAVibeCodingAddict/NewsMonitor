@@ -1,7 +1,7 @@
 {
   "id": "c69bf9ee-c19d-4b4c-bda6-f372e8d254c0",
-  "title": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
-  "title_normalized": "exclusive trump was briefed on israeli intelligence asserting a cuba drone threat sources say",
+  "title": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say",
+  "title_normalized": "exclusive trump saw israeli intelligence suggesting cuba threat sources say",
   "canonical_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
   "url_hash": "8b375cca3073075ee7414cca3b0312c9231e6d1d2babb2b6189057b28dfd8dac",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "a52348e755474e825d2d9e4b0254d4980da55095de9197f18ecc046b19bbd40c",
+  "content_hash": "c0242d1fb0133e8b1498a21b924f3558533a9f1f3f7401ffaf7fc8bbc90745e1",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "826cb3fd-b532-5f16-9548-89076709e921",
   "first_seen_at": "2026-12-29T23:44:31.491Z",
   "last_seen_at": "2026-12-30T06:39:10.447Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-30T15:17:22.471Z",
   "created_at": "2026-12-29T23:44:31.491Z",
-  "updated_at": "2026-12-30T06:39:10.447Z"
+  "updated_at": "2026-12-30T15:17:22.471Z"
 }

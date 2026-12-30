@@ -1,0 +1,24 @@
+{
+  "id": "5276f968-32a6-40dc-9ac4-fefb397ea63d",
+  "name": "topnews.com.br",
+  "domain": "topnews.com.br",
+  "base_url": "https://topnews.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "BR",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "eco-pt-gdelt",
+    "run_id": "c9546f73-f8a0-53f9-b28d-67dd874ef771"
+  },
+  "created_at": "2026-12-30T15:17:22.275Z",
+  "updated_at": "2026-12-30T15:17:22.275Z"
+}

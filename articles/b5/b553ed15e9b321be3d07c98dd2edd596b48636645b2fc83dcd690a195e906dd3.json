@@ -16,7 +16,7 @@
   "excerpt": "Foram confirmadas as presenças de 26 autoridades internacionais, incluindo chefes de Estado e de governo",
   "content_hash": "e3156e3dc6e36c9b73a88b0ceecf1723a39984ff0956f2b0c5b606341b815cb4",
   "first_collector": "officialSources",
-  "first_query_key": null,
+  "first_query_key": "eco-pt-gdelt",
   "first_run_id": "826cb3fd-b532-5f16-9548-89076709e921",
   "first_seen_at": "2026-12-29T23:44:32.635Z",
   "last_seen_at": "2026-12-30T06:39:11.397Z",
@@ -24,5 +24,5 @@
   "revision_count": 0,
   "content_changed_at": null,
   "created_at": "2026-12-29T23:44:32.635Z",
-  "updated_at": "2026-12-30T06:39:11.397Z"
+  "updated_at": "2026-12-30T15:17:22.346Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "12880e65-08c3-471d-9cbd-819d5e4f05a8",
-  "title": "Why has the US struck Cuba and what do we know so far?",
-  "title_normalized": "why has the us struck cuba and what do we know so far",
+  "title": "What reasons are US leaders giving for Cuba strikes?",
+  "title_normalized": "what reasons are us leaders giving for cuba strikes",
   "canonical_url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
   "original_url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
   "url_hash": "b6806b4f3c772bb296c8fa7ddd78033002fe54fbe2e1037e642d91b9399e43e7",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "f92ea4eeaa274212ea324139296859447e0680332bd94d661ee2e6581673ebe6",
+  "content_hash": "8fa43d3b0bd8f97801e8078bfe053016f9dc14c0fe5afa2449f6ccf7bdc66116",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "9fddd7a3-3844-570b-aaa4-b4c46ec81f48",
   "first_seen_at": "2026-12-28T17:55:05.806Z",
-  "last_seen_at": "2026-12-29T01:59:51.582Z",
-  "seen_count": 2,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-29T09:42:52.173Z",
+  "last_seen_at": "2026-12-30T15:17:22.909Z",
+  "seen_count": 3,
+  "revision_count": 2,
+  "content_changed_at": "2026-12-30T15:17:22.909Z",
   "created_at": "2026-12-28T17:55:05.806Z",
-  "updated_at": "2026-12-29T09:42:52.173Z"
+  "updated_at": "2026-12-30T15:17:22.909Z"
 }
