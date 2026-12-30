@@ -1,7 +1,7 @@
 {
   "id": "ca1b3d7b-d286-4df4-91a6-6bee3a623e40",
-  "title": "Ukraine hit by huge missile and drone attack on eve of new year ceasefire",
-  "title_normalized": "ukraine hit by huge missile and drone attack on eve of new year ceasefire",
+  "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+  "title_normalized": "ukraine hit by huge missile and drone attack shortly before start of ceasefire",
   "canonical_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5",
   "url_hash": "6f132cd4149ab50df0ebe404fd0a9796e2c6b8ba305a3e6f4faba52a57e85e64",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "4c94e6aa093648e535d63f39c9f6f4645f2c5d2e1645be42c4827b1345f20bb0",
+  "content_hash": "47ef0c911411605265f2175fffc0f5afe98ae436a843c38a910999e88658e518",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "c9546f73-f8a0-53f9-b28d-67dd874ef771",
   "first_seen_at": "2026-12-30T15:17:22.585Z",
   "last_seen_at": "2026-12-30T15:17:22.585Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-30T23:46:00.208Z",
   "created_at": "2026-12-30T15:17:22.585Z",
-  "updated_at": "2026-12-30T15:17:22.585Z"
+  "updated_at": "2026-12-30T23:46:00.208Z"
 }

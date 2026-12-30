@@ -1,0 +1,24 @@
+{
+  "id": "1351586b-660f-4e62-b617-33221a0cec68",
+  "name": "Brotherhood of Locomotive Engineers and Trainmen",
+  "domain": "blet.org",
+  "base_url": "https://blet.org/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pol-en",
+    "run_id": "26c54272-8f96-5ec7-ae06-3106cb03a85d"
+  },
+  "created_at": "2026-12-30T23:45:59.816Z",
+  "updated_at": "2026-12-30T23:45:59.816Z"
+}

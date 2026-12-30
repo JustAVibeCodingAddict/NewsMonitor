@@ -1,7 +1,7 @@
 {
   "id": "98a2748f-ed55-4b0f-88ef-065657e8f257",
-  "title": "Prediction market bets on US attack on Cuba draw scrutiny over possible leaks",
-  "title_normalized": "prediction market bets on us attack on cuba draw scrutiny over possible leaks",
+  "title": "Polymarket bets on US attack on Cuba raise suspicions of military leaks",
+  "title_normalized": "polymarket bets on us attack on cuba raise suspicions of military leaks",
   "canonical_url": "https://www.euronews.com/2026/12/30/prediction-market-bets-on-us-attack-on-cuba-draw-scrutiny-over-possible-leaks",
   "original_url": "https://www.euronews.com/2026/12/30/prediction-market-bets-on-us-attack-on-cuba-draw-scrutiny-over-possible-leaks",
   "url_hash": "5e68ce344286ffbc150b05358593229ebb6d8ed3259352eb1e1c72b5a1d8c4b2",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "18a3ee59385631a1701c8729aea02286a61ab3178bee88b1f3c1ba289341c84b",
+  "content_hash": "9f3dc31e04944cb4fa6e098f2bd69ea72b4fb692f5644e5ff64bafc7a1f39cb6",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "c9546f73-f8a0-53f9-b28d-67dd874ef771",
   "first_seen_at": "2026-12-30T15:17:22.909Z",
   "last_seen_at": "2026-12-30T15:17:22.909Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-30T23:46:00.807Z",
   "created_at": "2026-12-30T15:17:22.909Z",
-  "updated_at": "2026-12-30T15:17:22.909Z"
+  "updated_at": "2026-12-30T23:46:00.807Z"
 }

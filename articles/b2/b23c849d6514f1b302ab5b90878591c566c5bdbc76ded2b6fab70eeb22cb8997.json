@@ -1,7 +1,7 @@
 {
   "id": "680ef064-69f8-4bf0-a49b-0e9a5ce4860c",
-  "title": "Dólar abre em queda no último pregão de 2026",
-  "title_normalized": "dolar abre em queda no ultimo pregao de 2026",
+  "title": "Dólar sobe quase 1% e Bolsa recua no último pregão de 2026",
+  "title_normalized": "dolar sobe quase 1 e bolsa recua no ultimo pregao de 2026",
   "canonical_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ0huWDR5c0FVaVRZZmQ4QU1wVDVlbzd0U0NKMnc1cDZ5TTBGelhab2pELXdCTFNNaHRzRXVvV2k5eDB3ZUppMHdRSGg0elkyNFFmell3RkdSNlV1WTI0ZHBPYkxBRC1IV1g2VEU3TFp6Q0p6MC1GVWpVYXFmeWlES3ZPMTdGWHBwejBpbWZiVURMOElTNVdQQk5wOFQ1M05KZVpzUGxZVXZIOWV1MklKcFlVeWY?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ0huWDR5c0FVaVRZZmQ4QU1wVDVlbzd0U0NKMnc1cDZ5TTBGelhab2pELXdCTFNNaHRzRXVvV2k5eDB3ZUppMHdRSGg0elkyNFFmell3RkdSNlV1WTI0ZHBPYkxBRC1IV1g2VEU3TFp6Q0p6MC1GVWpVYXFmeWlES3ZPMTdGWHBwejBpbWZiVURMOElTNVdQQk5wOFQ1M05KZVpzUGxZVXZIOWV1MklKcFlVeWY?oc=5",
   "url_hash": "b23c849d6514f1b302ab5b90878591c566c5bdbc76ded2b6fab70eeb22cb8997",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "cc097257a9d47a8cc3f40c831df921a915e801975f03b864dd808152271b95a9",
+  "content_hash": "36b96c2ee284914ba999a3843128f7ead8318db220393b8dda9ee7a2dc32a917",
   "first_collector": "googleNews",
   "first_query_key": "eco-pt",
   "first_run_id": "c9546f73-f8a0-53f9-b28d-67dd874ef771",
   "first_seen_at": "2026-12-30T15:17:22.514Z",
   "last_seen_at": "2026-12-30T15:17:22.514Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-30T23:46:00.033Z",
   "created_at": "2026-12-30T15:17:22.514Z",
-  "updated_at": "2026-12-30T15:17:22.514Z"
+  "updated_at": "2026-12-30T23:46:00.033Z"
 }

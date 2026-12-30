@@ -1,7 +1,7 @@
 {
   "id": "3f8c7f57-b2f2-4943-a573-9fdf5c56ea74",
-  "title": "Ukraine hit by huge missile and drone attack on eve of new year ceasefire",
-  "title_normalized": "ukraine hit by huge missile and drone attack on eve of new year ceasefire",
+  "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+  "title_normalized": "ukraine hit by huge missile and drone attack shortly before start of ceasefire",
   "canonical_url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
   "original_url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
   "url_hash": "2585d960b38c867e4a3f290632eadf3d77cc64eac5ed7637050a85b6ad98886b",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "4c94e6aa093648e535d63f39c9f6f4645f2c5d2e1645be42c4827b1345f20bb0",
+  "content_hash": "47ef0c911411605265f2175fffc0f5afe98ae436a843c38a910999e88658e518",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "c9546f73-f8a0-53f9-b28d-67dd874ef771",
   "first_seen_at": "2026-12-30T15:17:22.909Z",
   "last_seen_at": "2026-12-30T15:17:22.909Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-30T23:46:00.807Z",
   "created_at": "2026-12-30T15:17:22.909Z",
-  "updated_at": "2026-12-30T15:17:22.909Z"
+  "updated_at": "2026-12-30T23:46:00.807Z"
 }

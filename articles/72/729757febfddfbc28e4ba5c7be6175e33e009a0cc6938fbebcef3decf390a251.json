@@ -1,7 +1,7 @@
 {
   "id": "34c8cd9e-f58c-44b7-8b19-509fd91bf4aa",
-  "title": "Assista ao JAP1 desta quarta (30)",
-  "title_normalized": "assista ao jap1 desta quarta 30",
+  "title": "Assista ao JAP2 desta quarta (30)",
+  "title_normalized": "assista ao jap2 desta quarta 30",
   "canonical_url": "https://g1.globo.com/ap/ao-vivo/assista-ao-jap2-desta-segunda-28.ghtml",
   "original_url": "https://g1.globo.com/ap/ao-vivo/assista-ao-jap2-desta-segunda-28.ghtml",
   "url_hash": "729757febfddfbc28e4ba5c7be6175e33e009a0cc6938fbebcef3decf390a251",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "06c73e78d8c0fe9efe96617673d07eb413a939244d7917312e18975ec85ef5bc",
+  "content_hash": "40a9f9042c11e7b7d39df4aaac4b69b815881c57f17fe8f4928a15577f433280",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "826cb3fd-b532-5f16-9548-89076709e921",
   "first_seen_at": "2026-12-29T23:44:32.540Z",
   "last_seen_at": "2026-12-30T15:17:22.953Z",
   "seen_count": 2,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-30T15:17:22.953Z",
+  "revision_count": 2,
+  "content_changed_at": "2026-12-30T23:46:00.846Z",
   "created_at": "2026-12-29T23:44:32.540Z",
-  "updated_at": "2026-12-30T15:17:22.953Z"
+  "updated_at": "2026-12-30T23:46:00.846Z"
 }

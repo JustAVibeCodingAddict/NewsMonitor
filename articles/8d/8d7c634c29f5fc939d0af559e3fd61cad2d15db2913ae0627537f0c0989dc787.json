@@ -1,7 +1,7 @@
 {
   "id": "3ab1652a-fdb2-419a-8432-e8793e023267",
-  "title": "Ibovespa tenta fechar 2026 em alta apesar da Petrobras em queda; dólar sobe",
-  "title_normalized": "ibovespa tenta fechar 2026 em alta apesar da petrobras em queda dolar sobe",
+  "title": "Ibovespa sobe 4,3% em 2026, mas 44 ações do índice acumulam queda",
+  "title_normalized": "ibovespa sobe 4 3 em 2026 mas 44 acoes do indice acumulam queda",
   "canonical_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RVW9lZzU2cGpGTE5OY3JSTHc4VExHQmNIR2pGZnozc2wyRXNSNTJKVEkxWDJiZVUxS293WDlfQk9ZUmFkWndMcDAzYzFvMGtOWEVNR1d6dGJMb2VyMFhoMUQ5LTk4VEtrVEVF?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RVW9lZzU2cGpGTE5OY3JSTHc4VExHQmNIR2pGZnozc2wyRXNSNTJKVEkxWDJiZVUxS293WDlfQk9ZUmFkWndMcDAzYzFvMGtOWEVNR1d6dGJMb2VyMFhoMUQ5LTk4VEtrVEVF?oc=5",
   "url_hash": "8d7c634c29f5fc939d0af559e3fd61cad2d15db2913ae0627537f0c0989dc787",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "9cce3dca1f860efd4559587c6767a9c5b145b177dfe366972ea5e4a51cfacabf",
+  "content_hash": "09217d85e36dec8749aeca7790a031c9e586a9743474d7e0e630261429e55dc9",
   "first_collector": "googleNews",
   "first_query_key": "eco-pt",
   "first_run_id": "c9546f73-f8a0-53f9-b28d-67dd874ef771",
   "first_seen_at": "2026-12-30T15:17:22.514Z",
   "last_seen_at": "2026-12-30T15:17:22.514Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-30T23:46:00.033Z",
   "created_at": "2026-12-30T15:17:22.514Z",
-  "updated_at": "2026-12-30T15:17:22.514Z"
+  "updated_at": "2026-12-30T23:46:00.033Z"
 }

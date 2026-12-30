@@ -1,7 +1,7 @@
 {
   "id": "0eca51f7-dfd7-43c1-a310-1adbe15cdcf3",
-  "title": "Corsican crime figure shot dead in French Riviera",
-  "title_normalized": "corsican crime figure shot dead in french riviera",
+  "title": "Corsica crime figure Joseph Menconi shot dead in French Riviera",
+  "title_normalized": "corsica crime figure joseph menconi shot dead in french riviera",
   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XNEFrVVA0RzU1ZnhzT0Y1NDZIVVFvcDRoQ3drRlRYaG1aSl81ejZ0TkY4UUdHeUdIbEd3OGk5dTVmc0VhNHVRSjA2T05zU0pOWmR6ME1acGFON0U?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XNEFrVVA0RzU1ZnhzT0Y1NDZIVVFvcDRoQ3drRlRYaG1aSl81ejZ0TkY4UUdHeUdIbEd3OGk5dTVmc0VhNHVRSjA2T05zU0pOWmR6ME1acGFON0U?oc=5",
   "url_hash": "4e13eaed9ae97f290c0ea84e57079472bf93fe02e8ad546d33fc755f73d91578",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "7df625b0e6d135957fdd4009117cee0b061251a13dc7b089da3e1b51710f44c6",
+  "content_hash": "f0ab34ad5ccdffaa239ee45c71e767ae4a56d9dc83c0ea28b0f78a2276e17395",
   "first_collector": "googleNews",
   "first_query_key": "soc-en",
   "first_run_id": "c9546f73-f8a0-53f9-b28d-67dd874ef771",
   "first_seen_at": "2026-12-30T15:17:22.671Z",
   "last_seen_at": "2026-12-30T15:17:22.671Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-30T23:46:00.413Z",
   "created_at": "2026-12-30T15:17:22.671Z",
-  "updated_at": "2026-12-30T15:17:22.671Z"
+  "updated_at": "2026-12-30T23:46:00.413Z"
 }

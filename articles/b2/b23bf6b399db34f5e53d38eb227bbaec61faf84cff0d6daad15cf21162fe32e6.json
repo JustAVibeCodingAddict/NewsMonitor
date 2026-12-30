@@ -1,7 +1,7 @@
 {
   "id": "59b42407-d942-407a-a978-13a4d00655ed",
-  "title": "Russia and Ukraine exchange 700 prisoners of war ahead of New Year truce",
-  "title_normalized": "russia and ukraine exchange 700 prisoners of war ahead of new year truce",
+  "title": "Russia and Ukraine exchange 700 POWs ahead of New Year truce - with more exchanges planned",
+  "title_normalized": "russia and ukraine exchange 700 pows ahead of new year truce with more exchanges planned",
   "canonical_url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce",
   "original_url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce",
   "url_hash": "b23bf6b399db34f5e53d38eb227bbaec61faf84cff0d6daad15cf21162fe32e6",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "fe664728b4f2a40f9afeadc837afc7f21ea48caac248f13dad41399f426bed77",
+  "content_hash": "9c8e94e34b5bd5ade78bc60496a1bb3783fe3b8f3880786a115c8b4feaaf29e2",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "c9546f73-f8a0-53f9-b28d-67dd874ef771",
   "first_seen_at": "2026-12-30T15:17:22.909Z",
   "last_seen_at": "2026-12-30T15:17:22.909Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-30T23:46:00.807Z",
   "created_at": "2026-12-30T15:17:22.909Z",
-  "updated_at": "2026-12-30T15:17:22.909Z"
+  "updated_at": "2026-12-30T23:46:00.807Z"
 }

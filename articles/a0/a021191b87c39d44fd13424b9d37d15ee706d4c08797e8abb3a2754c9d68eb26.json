@@ -1,7 +1,7 @@
 {
   "id": "3e832898-c3b8-49d4-9e40-59b6524bf828",
-  "title": "Deportation review hearing for mother of Henry Nowak killer",
-  "title_normalized": "deportation review hearing for mother of henry nowak killer",
+  "title": "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
+  "title_normalized": "mother of henry nowak s killer launches legal challenge ahead of deportation",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko",
   "original_url": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko?at_medium=RSS&at_campaign=rss",
   "url_hash": "a021191b87c39d44fd13424b9d37d15ee706d4c08797e8abb3a2754c9d68eb26",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "a67d5f733fd0b6dc1c4194b9b1378574a292c585ce7f73fc092ffd2ffcb13aca",
+  "content_hash": "9d5d994bcccd9b4bd6703a638bfddc86cff47970cb1e6cc915364e7649e8775b",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "c9546f73-f8a0-53f9-b28d-67dd874ef771",
   "first_seen_at": "2026-12-30T15:17:22.909Z",
   "last_seen_at": "2026-12-30T15:17:22.909Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-30T23:46:00.807Z",
   "created_at": "2026-12-30T15:17:22.909Z",
-  "updated_at": "2026-12-30T15:17:22.909Z"
+  "updated_at": "2026-12-30T23:46:00.807Z"
 }
