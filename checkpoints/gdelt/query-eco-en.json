@@ -1,14 +1,14 @@
 {
   "collector": "gdelt",
   "scope_key": "query:eco-en",
-  "last_attempt_at": "2026-12-30T06:38:44.529Z",
+  "last_attempt_at": "2026-12-31T18:50:51.045Z",
   "last_success_at": "2026-12-29T01:58:52.271Z",
   "last_item_published_at": "2026-12-29T01:30:00.000Z",
   "etag": null,
   "last_modified": null,
   "cursor": null,
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "next_eligible_at": null,
   "last_error_code": "ERR_HTTP_429",
-  "updated_at": "2026-12-30T06:38:44.529Z"
+  "updated_at": "2026-12-31T18:50:51.045Z"
 }

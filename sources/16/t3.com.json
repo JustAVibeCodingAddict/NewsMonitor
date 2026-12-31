@@ -1,0 +1,24 @@
+{
+  "id": "e6bdffdb-b3f7-4107-8439-573e3615aae3",
+  "name": "www.t3.com",
+  "domain": "t3.com",
+  "base_url": "https://t3.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-en",
+    "run_id": "811574db-c83c-5ace-a54f-6173cb756085"
+  },
+  "created_at": "2026-12-31T18:51:46.563Z",
+  "updated_at": "2026-12-31T18:51:46.563Z"
+}

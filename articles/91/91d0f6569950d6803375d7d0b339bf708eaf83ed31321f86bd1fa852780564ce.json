@@ -1,7 +1,7 @@
 {
   "id": "6090719d-66a7-4ad8-ae2f-8cc18917dfbf",
-  "title": "Climate change influenced 19 extreme weather events in 2026",
-  "title_normalized": "climate change influenced 19 extreme weather events in 2026",
+  "title": "Climate change influenced majority of extreme weather events studied in 2026",
+  "title_normalized": "climate change influenced majority of extreme weather events studied in 2026",
   "canonical_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVHJWUUVha1V5TVcwdjRoSG5zeEx6UE1WajZMa19JOFBRUTU2M2FEa2psaGFoTHhEMzFxVFRvUFJxelladXZNekRTYms2YWYtUlNibUo4UmpmcjgzLTNvOWJKbVhHM3JiRTYzbmZMUVVNSWk5anlEOUxtTm1CVEhTd0lfNzBkeXdjb204M0Z4a3pIbTRHNmpuTWZibmpuY0U1bWJqdjM5elM3clRFOGRZX3E4NkZRQQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVHJWUUVha1V5TVcwdjRoSG5zeEx6UE1WajZMa19JOFBRUTU2M2FEa2psaGFoTHhEMzFxVFRvUFJxelladXZNekRTYms2YWYtUlNibUo4UmpmcjgzLTNvOWJKbVhHM3JiRTYzbmZMUVVNSWk5anlEOUxtTm1CVEhTd0lfNzBkeXdjb204M0Z4a3pIbTRHNmpuTWZibmpuY0U1bWJqdjM5elM3clRFOGRZX3E4NkZRQQ?oc=5",
   "url_hash": "91d0f6569950d6803375d7d0b339bf708eaf83ed31321f86bd1fa852780564ce",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "a47447fb28f0ff055c88cf43f85e00ccb6b69ef3747dccf62cf0b7ffb68f1169",
+  "content_hash": "a70ab1bfea3bb4efc1375cdd905752691dda8bd3ce761234b9c695821bd15efc",
   "first_collector": "googleNews",
   "first_query_key": "amb-en",
   "first_run_id": "af570499-b575-548a-9b2a-f0b7fb4d3674",
   "first_seen_at": "2026-12-31T11:06:22.814Z",
   "last_seen_at": "2026-12-31T11:06:22.814Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-31T18:51:47.084Z",
   "created_at": "2026-12-31T11:06:22.814Z",
-  "updated_at": "2026-12-31T11:06:22.814Z"
+  "updated_at": "2026-12-31T18:51:47.084Z"
 }

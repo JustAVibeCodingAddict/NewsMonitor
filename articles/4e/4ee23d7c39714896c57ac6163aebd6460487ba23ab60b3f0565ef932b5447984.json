@@ -1,7 +1,7 @@
 {
   "id": "d09936b2-7a1e-4814-bf65-b7471ee86c1d",
-  "title": "A química que fornece as cores dos fogos de artifício do Ano Novo",
-  "title_normalized": "a quimica que fornece as cores dos fogos de artificio do ano novo",
+  "title": "Como funcionam os fogos de artifício do Ano Novo",
+  "title_normalized": "como funcionam os fogos de artificio do ano novo",
   "canonical_url": "https://www.bbc.com/portuguese/articles/c68jj0zx41x0o",
   "original_url": "https://www.bbc.com/portuguese/articles/c68jj0zx41x0o?at_medium=RSS&at_campaign=rss",
   "url_hash": "4ee23d7c39714896c57ac6163aebd6460487ba23ab60b3f0565ef932b5447984",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "f12e7b56593d63195242b405e5bb8ea683f9d81c3642c761557cd90aefdb3efa",
+  "content_hash": "2a336cdfd0e23d4269cfc50ebe2bbd33abbd513fc0abbe4866889bf02e47d843",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "af570499-b575-548a-9b2a-f0b7fb4d3674",
   "first_seen_at": "2026-12-31T11:06:23.353Z",
   "last_seen_at": "2026-12-31T11:06:23.353Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-31T18:51:47.448Z",
   "created_at": "2026-12-31T11:06:23.353Z",
-  "updated_at": "2026-12-31T11:06:23.353Z"
+  "updated_at": "2026-12-31T18:51:47.448Z"
 }

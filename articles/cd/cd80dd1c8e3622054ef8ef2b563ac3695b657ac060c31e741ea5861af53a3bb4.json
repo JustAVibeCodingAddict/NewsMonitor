@@ -1,7 +1,7 @@
 {
   "id": "6442c3b5-52b7-4ea1-aab4-2498362926a8",
-  "title": "San Francisco and San Mateo counties under a flood advisory early Thursday morning",
-  "title_normalized": "san francisco and san mateo counties under a flood advisory early thursday morning",
+  "title": "UPDATE: Flood advisory in place for San Francisco and San Mateo counties Thursday morning",
+  "title_normalized": "update flood advisory in place for san francisco and san mateo counties thursday morning",
   "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DYjdvUHQtTkYtZG5ORkM1S19IMEFwcXlmdlllVWxQNTFjNG9VbHUzRklKbTB5QlhFa1hKZTlKajRoa3I2ZF9fNXViZEg0UHQzUVk3ZUN2YzJINmhSdVRHeHhEbFl1RV9Xd2Fyb2o3RQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DYjdvUHQtTkYtZG5ORkM1S19IMEFwcXlmdlllVWxQNTFjNG9VbHUzRklKbTB5QlhFa1hKZTlKajRoa3I2ZF9fNXViZEg0UHQzUVk3ZUN2YzJINmhSdVRHeHhEbFl1RV9Xd2Fyb2o3RQ?oc=5",
   "url_hash": "cd80dd1c8e3622054ef8ef2b563ac3695b657ac060c31e741ea5861af53a3bb4",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "a95fd4f12e517a522dfc93c727b3d8c9af14b1bd3d581636e656e2180c7339d8",
+  "content_hash": "36fbd0b10165f092b3248bab97a5beb3a955f4118675296b49f9c28539606461",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "af570499-b575-548a-9b2a-f0b7fb4d3674",
   "first_seen_at": "2026-12-31T11:06:22.886Z",
   "last_seen_at": "2026-12-31T11:06:22.886Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-31T18:51:47.136Z",
   "created_at": "2026-12-31T11:06:22.886Z",
-  "updated_at": "2026-12-31T11:06:22.886Z"
+  "updated_at": "2026-12-31T18:51:47.136Z"
 }

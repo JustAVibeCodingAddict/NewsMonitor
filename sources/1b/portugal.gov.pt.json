@@ -1,0 +1,24 @@
+{
+  "id": "e974e08f-8da0-46c3-9d46-994bf0edcf71",
+  "name": "XXV Governo Constitucional",
+  "domain": "portugal.gov.pt",
+  "base_url": "https://portugal.gov.pt/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "dir-pt",
+    "run_id": "811574db-c83c-5ace-a54f-6173cb756085"
+  },
+  "created_at": "2026-12-31T18:51:46.570Z",
+  "updated_at": "2026-12-31T18:51:46.570Z"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ede9b02c-4fd6-4885-8c2c-d65849e8abf1",
+  "name": "SuperHiper",
+  "domain": "superhiper.com.br",
+  "base_url": "https://superhiper.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-pt",
+    "run_id": "811574db-c83c-5ace-a54f-6173cb756085"
+  },
+  "created_at": "2026-12-31T18:51:46.552Z",
+  "updated_at": "2026-12-31T18:51:46.552Z"
+}

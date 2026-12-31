@@ -1,0 +1,24 @@
+{
+  "id": "a31e583e-dd53-4dad-845b-3cdde65e28c3",
+  "name": "Imaging Technology News",
+  "domain": "itnonline.com",
+  "base_url": "https://itnonline.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "811574db-c83c-5ace-a54f-6173cb756085"
+  },
+  "created_at": "2026-12-31T18:51:46.492Z",
+  "updated_at": "2026-12-31T18:51:46.492Z"
+}

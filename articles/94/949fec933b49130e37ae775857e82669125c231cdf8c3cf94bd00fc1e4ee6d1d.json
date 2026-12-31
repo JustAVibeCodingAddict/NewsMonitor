@@ -1,7 +1,7 @@
 {
   "id": "eadcb229-c04b-4d57-a18e-bd2ebd006061",
-  "title": "Trump hits refined copper imports with 15% import tariff",
-  "title_normalized": "trump hits refined copper imports with 15 import tariff",
+  "title": "Trump hits refined copper imports with 15% tariff",
+  "title_normalized": "trump hits refined copper imports with 15 tariff",
   "canonical_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
   "url_hash": "949fec933b49130e37ae775857e82669125c231cdf8c3cf94bd00fc1e4ee6d1d",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "dd5e9cddcbe4b54543fac7dbee1f2ad529d45b6d3a56e7ca46528b191fd53017",
+  "content_hash": "df19d6767111db35f11efc006b2edd169e207550a7b9272bb48ac24356bf9fab",
   "first_collector": "googleNews",
   "first_query_key": "geo-en",
   "first_run_id": "af570499-b575-548a-9b2a-f0b7fb4d3674",
   "first_seen_at": "2026-12-31T11:06:22.392Z",
   "last_seen_at": "2026-12-31T11:06:22.392Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-31T18:51:46.747Z",
   "created_at": "2026-12-31T11:06:22.392Z",
-  "updated_at": "2026-12-31T11:06:22.392Z"
+  "updated_at": "2026-12-31T18:51:46.747Z"
 }

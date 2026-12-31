@@ -1,7 +1,7 @@
 {
   "id": "ffc337cd-d02f-43f0-b818-76acf0acfdca",
-  "title": "About 60 feared dead in Kashmir avalanche amid heaviest snowfall in decades",
-  "title_normalized": "about 60 feared dead in kashmir avalanche amid heaviest snowfall in decades",
+  "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+  "title_normalized": "dozens feared dead after avalanche buries kashmir village",
   "canonical_url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
   "original_url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
   "url_hash": "4a73ef52ba5c08bb02bfff3e8779b64b13583dfcf68d3f9fca687b5da4ad5d4f",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "eb3146f054646e343b6b824e8c0c470bf8efa3e74829eb0f54c9146ab996da8b",
+  "content_hash": "4e4fe5edb2dc6fd3fc46b184c664e8159cccbfe925044d1a830d9b19fef19a01",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "af570499-b575-548a-9b2a-f0b7fb4d3674",
   "first_seen_at": "2026-12-31T11:06:23.288Z",
   "last_seen_at": "2026-12-31T11:06:23.288Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-31T18:51:47.401Z",
   "created_at": "2026-12-31T11:06:23.288Z",
-  "updated_at": "2026-12-31T11:06:23.288Z"
+  "updated_at": "2026-12-31T18:51:47.401Z"
 }

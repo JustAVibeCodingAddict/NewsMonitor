@@ -1,0 +1,24 @@
+{
+  "id": "7565e4aa-50b2-4f4b-97b4-60ffd4640cdc",
+  "name": "diariobahia.com.br",
+  "domain": "diariobahia.com.br",
+  "base_url": "https://diariobahia.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-pt",
+    "run_id": "811574db-c83c-5ace-a54f-6173cb756085"
+  },
+  "created_at": "2026-12-31T18:51:46.463Z",
+  "updated_at": "2026-12-31T18:51:46.463Z"
+}

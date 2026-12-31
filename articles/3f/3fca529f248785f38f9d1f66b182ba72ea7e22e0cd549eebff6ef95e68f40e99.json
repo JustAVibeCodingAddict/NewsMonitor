@@ -1,7 +1,7 @@
 {
   "id": "843c3315-d8cc-4199-ab30-541965589e3a",
-  "title": "At least 60 feared killed by avalanche in Indian Kashmir, chief minister says",
-  "title_normalized": "at least 60 feared killed by avalanche in indian kashmir chief minister says",
+  "title": "Avalanche in Indian Kashmir kills at least 65, deputy chief minister says",
+  "title_normalized": "avalanche in indian kashmir kills at least 65 deputy chief minister says",
   "canonical_url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
   "original_url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
   "url_hash": "3fca529f248785f38f9d1f66b182ba72ea7e22e0cd549eebff6ef95e68f40e99",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "7201e64ffcca9c6202f6a7a870ecf610e463524af50488b8c8a03e61501d3ed7",
+  "content_hash": "84247fd47c16814d0b117e054ec671de8e469b479f8fb5feb9f941927bdcf268",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "af570499-b575-548a-9b2a-f0b7fb4d3674",
   "first_seen_at": "2026-12-31T11:06:23.288Z",
   "last_seen_at": "2026-12-31T11:06:23.288Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-31T18:51:47.401Z",
   "created_at": "2026-12-31T11:06:23.288Z",
-  "updated_at": "2026-12-31T11:06:23.288Z"
+  "updated_at": "2026-12-31T18:51:47.401Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "bf883e3a-9d60-421e-ade9-eb377fb2dbed",
-  "title": "Trump reportedly mulling new attacks on Iran",
-  "title_normalized": "trump reportedly mulling new attacks on iran",
+  "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+  "title_normalized": "iran says it is locked and loaded after reports trump is planning large scale attack",
   "canonical_url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
   "original_url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
   "url_hash": "2f4eed8274e40be083f3b54dc2fbe5964504b2a90e17e2ba1fcdc0dbff25a38e",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "5cacbe60b8b8d5be3cb394b06021c7e205ed6a2d0caf6069bb4bd6a61a78e79e",
+  "content_hash": "f0bdc2038d874aa1d6373545e6b9b6f273226d093877d88b035d23c0a35c637c",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "d452e76c-7916-5011-924a-79596f1e249b",
   "first_seen_at": "2026-12-31T02:49:37.414Z",
   "last_seen_at": "2026-12-31T02:49:37.414Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-31T18:51:47.401Z",
   "created_at": "2026-12-31T02:49:37.414Z",
-  "updated_at": "2026-12-31T02:49:37.414Z"
+  "updated_at": "2026-12-31T18:51:47.401Z"
 }

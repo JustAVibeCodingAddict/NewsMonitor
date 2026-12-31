@@ -1,7 +1,7 @@
 {
   "id": "6a5cb7cd-249a-4f8f-af3e-2759c65d3b6a",
-  "title": "Flood advisory in place for Kern County until 3 a.m. Thursday caused by heavy downpours",
-  "title_normalized": "flood advisory in place for kern county until 3 a m thursday caused by heavy downpours",
+  "title": "UPDATE: Flood advisory for Kern County expected to expire at 5:15 a.m.",
+  "title_normalized": "update flood advisory for kern county expected to expire at 5 15 a m",
   "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ncDZMYlFUX04ySzBWTHd5NUt6WHZRaXJfaUZfbWpoTmNOWXR3UWd5al9xb3dIWjhubUd3ODlXYmdOaVN2S1ZWY3pVaTJMMHlQOGVTeGpyRWhIQkJ0QWRKbzJWWXB5aHFRUERFZmdMbw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ncDZMYlFUX04ySzBWTHd5NUt6WHZRaXJfaUZfbWpoTmNOWXR3UWd5al9xb3dIWjhubUd3ODlXYmdOaVN2S1ZWY3pVaTJMMHlQOGVTeGpyRWhIQkJ0QWRKbzJWWXB5aHFRUERFZmdMbw?oc=5",
   "url_hash": "a4b43be119b2daef81b36e16429eeccc5bb52cfdb27ac492b8da434b677e3b4a",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "a6b79f7b43071eef26613e624fec790f8272ad906c5433f4ccbdb775d7a5cc49",
+  "content_hash": "7dbcc5936c4c8292d61ecffcb6c3d9643e21e0fc9d19be3bf75fdac8db94a459",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "af570499-b575-548a-9b2a-f0b7fb4d3674",
   "first_seen_at": "2026-12-31T11:06:22.886Z",
   "last_seen_at": "2026-12-31T11:06:22.886Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-31T18:51:47.136Z",
   "created_at": "2026-12-31T11:06:22.886Z",
-  "updated_at": "2026-12-31T11:06:22.886Z"
+  "updated_at": "2026-12-31T18:51:47.136Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "69a0933b-6238-4664-843c-6217728a9b22",
-  "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
-  "title_normalized": "at least 28 dead and dozens missing after avalanche buries kashmir village",
+  "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+  "title_normalized": "at least 31 dead and dozens missing after avalanche buries kashmir village",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
   "original_url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
   "url_hash": "a08fc77b25e88c197e35edb4b5992bcbafb64892970103e1f826583434282537",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "47d0720c1b6e756c408209bd6e4153a38e29368bcfe30e9504c5c0984bd996c6",
+  "content_hash": "1390e56bf5536be38d4d501e6e12bb8efc17268bb67b3b5cc3662fcc738c9455",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "af570499-b575-548a-9b2a-f0b7fb4d3674",
   "first_seen_at": "2026-12-31T11:06:23.288Z",
   "last_seen_at": "2026-12-31T11:06:23.288Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-31T18:51:47.401Z",
   "created_at": "2026-12-31T11:06:23.288Z",
-  "updated_at": "2026-12-31T11:06:23.288Z"
+  "updated_at": "2026-12-31T18:51:47.401Z"
 }

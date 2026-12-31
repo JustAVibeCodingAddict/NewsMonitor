@@ -1,0 +1,24 @@
+{
+  "id": "fcdc05a4-3df9-4203-8089-6113aa60e157",
+  "name": "Kodiak Daily Mirror",
+  "domain": "kodiakdailymirror.com",
+  "base_url": "https://kodiakdailymirror.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "des-en",
+    "run_id": "811574db-c83c-5ace-a54f-6173cb756085"
+  },
+  "created_at": "2026-12-31T18:51:46.540Z",
+  "updated_at": "2026-12-31T18:51:46.540Z"
+}

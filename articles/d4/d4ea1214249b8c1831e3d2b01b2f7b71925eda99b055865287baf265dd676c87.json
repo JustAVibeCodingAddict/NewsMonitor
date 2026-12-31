@@ -1,7 +1,7 @@
 {
   "id": "419b970b-5dc6-4e19-b131-1f982c6a9e69",
-  "title": "The 6 biggest changes to health screening and treatment this year",
-  "title_normalized": "the 6 biggest changes to health screening and treatment this year",
+  "title": "The 6 biggest changes to medical advice this year",
+  "title_normalized": "the 6 biggest changes to medical advice this year",
   "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTEZpd1h4TUZqVnR0YnBpRzItb3UxNU5KUkRGMlZPTWY2c2c3NjhTYUYzd1ppY3M4bWU3emNLSWV3SXNBXzhOMzdTS05OWWI2ei1VQlFPRUdRc2ZxVkY2eU5LdkszQll1bG1CMllzbkRRTFctZHFNRnJpSVFETXFtODJZanlGdW1odEE0WjE4NkNzT2pWQVRnQXl4Wk9GQktmNVU4S3pUc3FrZw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTEZpd1h4TUZqVnR0YnBpRzItb3UxNU5KUkRGMlZPTWY2c2c3NjhTYUYzd1ppY3M4bWU3emNLSWV3SXNBXzhOMzdTS05OWWI2ei1VQlFPRUdRc2ZxVkY2eU5LdkszQll1bG1CMllzbkRRTFctZHFNRnJpSVFETXFtODJZanlGdW1odEE0WjE4NkNzT2pWQVRnQXl4Wk9GQktmNVU4S3pUc3FrZw?oc=5",
   "url_hash": "d4ea1214249b8c1831e3d2b01b2f7b71925eda99b055865287baf265dd676c87",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "50a708d9d227293ba5620e2a2ff2e9be74e00d8a44b562dafac49c6accb0b911",
+  "content_hash": "d74e02f88f38fabfc024ab4447ce9299acafaa7106a8e7462891278849c2200d",
   "first_collector": "googleNews",
   "first_query_key": "sau-en",
   "first_run_id": "af570499-b575-548a-9b2a-f0b7fb4d3674",
   "first_seen_at": "2026-12-31T11:06:22.727Z",
   "last_seen_at": "2026-12-31T11:06:22.727Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-31T18:51:47.016Z",
   "created_at": "2026-12-31T11:06:22.727Z",
-  "updated_at": "2026-12-31T11:06:22.727Z"
+  "updated_at": "2026-12-31T18:51:47.016Z"
 }

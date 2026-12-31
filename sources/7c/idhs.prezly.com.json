@@ -1,0 +1,24 @@
+{
+  "id": "587e0960-1b3f-4c56-a2cd-4eec54e2b20a",
+  "name": "idhs.prezly.com",
+  "domain": "idhs.prezly.com",
+  "base_url": "https://idhs.prezly.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "811574db-c83c-5ace-a54f-6173cb756085"
+  },
+  "created_at": "2026-12-31T18:51:46.518Z",
+  "updated_at": "2026-12-31T18:51:46.518Z"
+}

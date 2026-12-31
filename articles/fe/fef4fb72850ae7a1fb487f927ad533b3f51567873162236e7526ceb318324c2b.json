@@ -1,7 +1,7 @@
 {
   "id": "0a910c96-1d55-47c8-83e7-609132583314",
-  "title": "Massive winter storm slams Southern California after bringing blizzard conditions to mountains",
-  "title_normalized": "massive winter storm slams southern california after bringing blizzard conditions to mountains",
+  "title": "Massive winter storm drenches Southern California and blizzard conditions hit the mountains",
+  "title_normalized": "massive winter storm drenches southern california and blizzard conditions hit the mountains",
   "canonical_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOckZYanM5R3A1MjZsRzdUQm5oZUJLa05LOEEwVTRLQU5hNTJ3eG5yMUFWSzhpNHM4eWJ4RjZnc2FDdnpOaGRlMlFRcWNoX2dtUTQ4c3o1NFl3VXZQdlJZRFJid2ZwTEJrTnRjNVVIeGcwVDhiZExPdTVIdm51d1pFRTJyNG1yZ1hsbXg0NTd3?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOckZYanM5R3A1MjZsRzdUQm5oZUJLa05LOEEwVTRLQU5hNTJ3eG5yMUFWSzhpNHM4eWJ4RjZnc2FDdnpOaGRlMlFRcWNoX2dtUTQ4c3o1NFl3VXZQdlJZRFJid2ZwTEJrTnRjNVVIeGcwVDhiZExPdTVIdm51d1pFRTJyNG1yZ1hsbXg0NTd3?oc=5",
   "url_hash": "fef4fb72850ae7a1fb487f927ad533b3f51567873162236e7526ceb318324c2b",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "1ee32ec950295a1ed307d51d04976a68459a2378546e579f66bd689c5e8cf43a",
+  "content_hash": "229c0157d8fe35c2707ebc80872b0a01acf1c3e7dc038bb8694e137a42e7137b",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "af570499-b575-548a-9b2a-f0b7fb4d3674",
   "first_seen_at": "2026-12-31T11:06:22.886Z",
   "last_seen_at": "2026-12-31T11:06:22.886Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-31T18:51:47.136Z",
   "created_at": "2026-12-31T11:06:22.886Z",
-  "updated_at": "2026-12-31T11:06:22.886Z"
+  "updated_at": "2026-12-31T18:51:47.136Z"
 }

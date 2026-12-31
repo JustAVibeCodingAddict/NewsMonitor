@@ -1,7 +1,7 @@
 {
   "id": "22c3b3ba-d9b2-46dc-aa64-69dc0ede2d47",
-  "title": "Paraná tem a menor fatia da receita em saúde dos estados",
-  "title_normalized": "parana tem a menor fatia da receita em saude dos estados",
+  "title": "Paraná fecha 2025 com a menor fatia da receita em saúde entre os estados",
+  "title_normalized": "parana fecha 2025 com a menor fatia da receita em saude entre os estados",
   "canonical_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kYkhiVE41dzlNS1FWaTdDTW9xdGVlRTI4MHNKZ24zMDFpWUZEWTVtSEVodHZGRmFuN2tGWmZrZkhKWUh3RWNKNk5abTdBLW91S3FTX19KZ2dTQVpnQVN6NUxneTZVUQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kYkhiVE41dzlNS1FWaTdDTW9xdGVlRTI4MHNKZ24zMDFpWUZEWTVtSEVodHZGRmFuN2tGWmZrZkhKWUh3RWNKNk5abTdBLW91S3FTX19KZ2dTQVpnQVN6NUxneTZVUQ?oc=5",
   "url_hash": "1f30dc629acfdd14f244f306e1cebb61dc05fc42d02adf154fed3a1c2588a0c5",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "ef5938aaf91ed62a90fc2f7c6607da34e2f2b31d51be288d094f90af2ce2b462",
+  "content_hash": "ffd5fd112f286062b910347f422a71f691f8c54eea60e927277ff7f16873736f",
   "first_collector": "googleNews",
   "first_query_key": "sau-pt",
   "first_run_id": "af570499-b575-548a-9b2a-f0b7fb4d3674",
   "first_seen_at": "2026-12-31T11:06:22.727Z",
   "last_seen_at": "2026-12-31T11:06:22.727Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-31T18:51:47.016Z",
   "created_at": "2026-12-31T11:06:22.727Z",
-  "updated_at": "2026-12-31T11:06:22.727Z"
+  "updated_at": "2026-12-31T18:51:47.016Z"
 }

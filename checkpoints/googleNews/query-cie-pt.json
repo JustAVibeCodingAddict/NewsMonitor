@@ -1,8 +1,8 @@
 {
   "collector": "googleNews",
   "scope_key": "query:cie-pt",
-  "last_attempt_at": "2026-12-31T11:06:04.143Z",
-  "last_success_at": "2026-12-31T11:06:04.143Z",
+  "last_attempt_at": "2026-12-31T18:51:28.381Z",
+  "last_success_at": "2026-12-31T18:51:28.381Z",
   "last_item_published_at": null,
   "etag": null,
   "last_modified": null,
@@ -10,5 +10,5 @@
   "consecutive_failures": 0,
   "next_eligible_at": null,
   "last_error_code": null,
-  "updated_at": "2026-12-31T11:06:04.143Z"
+  "updated_at": "2026-12-31T18:51:28.381Z"
 }
