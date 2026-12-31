@@ -1,0 +1,24 @@
+{
+  "id": "2cec0ed0-0554-4e33-966b-ec3e51309ab4",
+  "name": "armidaleexpress.com.au",
+  "domain": "armidaleexpress.com.au",
+  "base_url": "https://armidaleexpress.com.au/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "AU",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "amb-en",
+    "run_id": "d452e76c-7916-5011-924a-79596f1e249b"
+  },
+  "created_at": "2026-12-31T02:49:35.907Z",
+  "updated_at": "2026-12-31T02:49:35.907Z"
+}

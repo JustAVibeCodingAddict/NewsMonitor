@@ -1,7 +1,7 @@
 {
   "id": "4bf3a62c-4c5b-46cd-9943-8c5018fb8ca5",
-  "title": "Black and Asian women significantly less likely to have successful IVF, study finds",
-  "title_normalized": "black and asian women significantly less likely to have successful ivf study finds",
+  "title": "UK study finds Black and Asian women much less likely to have successful IVF",
+  "title_normalized": "uk study finds black and asian women much less likely to have successful ivf",
   "canonical_url": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
   "original_url": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
   "url_hash": "3f382ba5f7dd2650a20ead3068a74c7e85ab7c4cb82501896c8b9c3916aa1dc2",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "055e1f1453a7409e23c8a3d56b07833b7de8d8ac7692ce2a24c294ae5be06269",
+  "content_hash": "95121a3a57e3c9ba12cac10cb1056e3d0871e3080c9ae1b12c923f1a918c891a",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "26c54272-8f96-5ec7-ae06-3106cb03a85d",
   "first_seen_at": "2026-12-30T23:46:00.807Z",
-  "last_seen_at": "2026-12-30T23:46:00.807Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-31T02:49:37.414Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-31T02:49:37.414Z",
   "created_at": "2026-12-30T23:46:00.807Z",
-  "updated_at": "2026-12-30T23:46:00.807Z"
+  "updated_at": "2026-12-31T02:49:37.414Z"
 }

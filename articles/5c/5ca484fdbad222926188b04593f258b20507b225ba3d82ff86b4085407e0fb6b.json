@@ -1,7 +1,7 @@
 {
   "id": "a2d4008c-2db7-45bb-9096-74dc84773f09",
-  "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-  "title_normalized": "california reels from another winter storm as new year s parade faces uncertainty",
+  "title": "California's Rose Parade postponed for first time ever over relentless storm",
+  "title_normalized": "california s rose parade postponed for first time ever over relentless storm",
   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtN0xzelhSSzZlSTMxeFIwVGdHMmE0MGI4NkdBUUhWZGR5Zy1hXzQ1MFlMaXphbUQ0bExVdW9zdzhYTU5YS3NHU0l2WE9XUXNDWlRKWjJZZkJkQVU?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtN0xzelhSSzZlSTMxeFIwVGdHMmE0MGI4NkdBUUhWZGR5Zy1hXzQ1MFlMaXphbUQ0bExVdW9zdzhYTU5YS3NHU0l2WE9XUXNDWlRKWjJZZkJkQVU?oc=5",
   "url_hash": "5ca484fdbad222926188b04593f258b20507b225ba3d82ff86b4085407e0fb6b",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "86316dadc3110ebc36bf15cceb452657d3c8c9ea08fae1233a31a3ac55d15511",
+  "content_hash": "f6af0e94e6f16e99f963c9db83504b02027a69f64eda8cc0e4971e68bab480c7",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "26c54272-8f96-5ec7-ae06-3106cb03a85d",
   "first_seen_at": "2026-12-30T23:46:00.578Z",
-  "last_seen_at": "2026-12-30T23:46:00.578Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-31T02:49:37.177Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-31T02:49:37.177Z",
   "created_at": "2026-12-30T23:46:00.578Z",
-  "updated_at": "2026-12-30T23:46:00.578Z"
+  "updated_at": "2026-12-31T02:49:37.177Z"
 }

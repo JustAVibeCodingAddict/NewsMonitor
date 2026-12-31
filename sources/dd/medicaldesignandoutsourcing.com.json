@@ -1,0 +1,24 @@
+{
+  "id": "0ba19f0a-b86b-43d2-b00e-7c03c64d950e",
+  "name": "Medical Design & Outsourcing",
+  "domain": "medicaldesignandoutsourcing.com",
+  "base_url": "https://medicaldesignandoutsourcing.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "d452e76c-7916-5011-924a-79596f1e249b"
+  },
+  "created_at": "2026-12-31T02:49:36.306Z",
+  "updated_at": "2026-12-31T02:49:36.306Z"
+}

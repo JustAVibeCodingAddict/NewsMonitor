@@ -1,0 +1,24 @@
+{
+  "id": "1f7fb6b9-477c-4b02-996f-30fb85e1dce3",
+  "name": "cnpem.br",
+  "domain": "cnpem.br",
+  "base_url": "https://cnpem.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "BR",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "amb-pt-gdelt",
+    "run_id": "d452e76c-7916-5011-924a-79596f1e249b"
+  },
+  "created_at": "2026-12-31T02:49:35.897Z",
+  "updated_at": "2026-12-31T02:49:35.897Z"
+}

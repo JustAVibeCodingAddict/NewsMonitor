@@ -1,7 +1,7 @@
 {
   "id": "4fef48ba-a730-4a8b-bb6a-81386b21b99a",
-  "title": "Cargo, charter flights return to Havana after US military strikes",
-  "title_normalized": "cargo charter flights return to havana after us military strikes",
+  "title": "Some cargo, charter flights return to Havana after US military strikes",
+  "title_normalized": "some cargo charter flights return to havana after us military strikes",
   "canonical_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV3RLNGd2cmJVYjVVSTVqemxDWjVNSV94Y1lLY296Q1E0OGxWelZVTFdWN3JFdkwwTkhCb3owOFFVR3Q3UkFFTG9pSU1EZlNNWUdHRHVJbjBYajNfTFJjcnc4RFdHUW02SkdUeUVSRVZPbVhIR1d3VlFHNHBiQlJwVTRYU0pKZHVvUEVCUWU1MmoxcFpKcjdkdHV1T1djNTg5UURMMm5LQURNMzZoVUZ5dTRTaXk0N0ZubnJQVkFNazlKRnAxT3ExeU0xWmlSUmtLZEswTURR?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV3RLNGd2cmJVYjVVSTVqemxDWjVNSV94Y1lLY296Q1E0OGxWelZVTFdWN3JFdkwwTkhCb3owOFFVR3Q3UkFFTG9pSU1EZlNNWUdHRHVJbjBYajNfTFJjcnc4RFdHUW02SkdUeUVSRVZPbVhIR1d3VlFHNHBiQlJwVTRYU0pKZHVvUEVCUWU1MmoxcFpKcjdkdHV1T1djNTg5UURMMm5LQURNMzZoVUZ5dTRTaXk0N0ZubnJQVkFNazlKRnAxT3ExeU0xWmlSUmtLZEswTURR?oc=5",
   "url_hash": "8ed1a7c7153864d36741ffd79a9a52a6f7b86d2077557bbf27ff1f9500957849",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "bd310088b11fb346d949fa2779f6cfa3aaa457828548afc829184f72fb361b59",
+  "content_hash": "5ac54a3eb0238e3b0635cf0b5faaf0f1f3c9de537ed24d6a2237ace25bebf550",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "26c54272-8f96-5ec7-ae06-3106cb03a85d",
   "first_seen_at": "2026-12-30T23:46:00.208Z",
-  "last_seen_at": "2026-12-30T23:46:00.208Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-31T02:49:36.681Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-31T02:49:36.681Z",
   "created_at": "2026-12-30T23:46:00.208Z",
-  "updated_at": "2026-12-30T23:46:00.208Z"
+  "updated_at": "2026-12-31T02:49:36.681Z"
 }

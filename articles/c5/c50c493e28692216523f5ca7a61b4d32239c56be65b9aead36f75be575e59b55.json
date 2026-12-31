@@ -16,13 +16,13 @@
   "excerpt": null,
   "content_hash": "4bca52fa6046bcdcfe82f87e3e7d293c19441a09af64c42fc7d2d7f85d670c40",
   "first_collector": "rss",
-  "first_query_key": null,
+  "first_query_key": "cie-pt-gdelt",
   "first_run_id": "26c54272-8f96-5ec7-ae06-3106cb03a85d",
   "first_seen_at": "2026-12-30T23:46:00.846Z",
-  "last_seen_at": "2026-12-30T23:46:00.846Z",
-  "seen_count": 1,
+  "last_seen_at": "2026-12-31T02:49:36.117Z",
+  "seen_count": 2,
   "revision_count": 0,
   "content_changed_at": null,
   "created_at": "2026-12-30T23:46:00.846Z",
-  "updated_at": "2026-12-30T23:46:00.846Z"
+  "updated_at": "2026-12-31T02:49:36.117Z"
 }
