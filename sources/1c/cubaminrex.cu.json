@@ -1,0 +1,24 @@
+{
+  "id": "c8c38af9-271a-4f96-87a5-2dd750608bda",
+  "name": "Ministerio de Relaciones Exteriores de Cuba",
+  "domain": "cubaminrex.cu",
+  "base_url": "https://cubaminrex.cu/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "dir-en",
+    "run_id": "af570499-b575-548a-9b2a-f0b7fb4d3674"
+  },
+  "created_at": "2026-12-31T11:06:22.218Z",
+  "updated_at": "2026-12-31T11:06:22.218Z"
+}

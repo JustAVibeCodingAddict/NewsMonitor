@@ -1,7 +1,7 @@
 {
   "id": "b093d404-1c65-4d89-9e49-c61a189e243d",
-  "title": "L.A. fire survivors prepare for evacuations again, as major storm descends",
-  "title_normalized": "l a fire survivors prepare for evacuations again as major storm descends",
+  "title": "Evacuation orders in effect for hundreds of L.A. fire survivors as major storm descends",
+  "title_normalized": "evacuation orders in effect for hundreds of l a fire survivors as major storm descends",
   "canonical_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQTFNOWFBdDNDMHduekVKbjZmc2hmY3d0S0Q4TzJkMzdTLUVJQ1VjYm9ud0xtZlQtdmFFNURoRzdDcEVjT25SSWU2ZV9vNDhLVUZVVTM2bk9DMlpXWnZfanQ2cUNNYzNMU3dMWWdnN1A4UzdoOXU5TVR3akN3NzgwNlo1bVY5NmREWndQRXFoSGxqNkFxWHMybG5EdHdfWTBQZ2I5UnRWaTB3U2J6bURsczM3UDlzR2pPc3c?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQTFNOWFBdDNDMHduekVKbjZmc2hmY3d0S0Q4TzJkMzdTLUVJQ1VjYm9ud0xtZlQtdmFFNURoRzdDcEVjT25SSWU2ZV9vNDhLVUZVVTM2bk9DMlpXWnZfanQ2cUNNYzNMU3dMWWdnN1A4UzdoOXU5TVR3akN3NzgwNlo1bVY5NmREWndQRXFoSGxqNkFxWHMybG5EdHdfWTBQZ2I5UnRWaTB3U2J6bURsczM3UDlzR2pPc3c?oc=5",
   "url_hash": "f147e84aa1a8e03a8838a5ee04ab2b511791ce9a90164a2fdd08742dd8564d61",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "1403a66f43b4d048ab43d684fd507d631b2336b90f86ba16b7df5fd76cca47bc",
+  "content_hash": "9ec018f0c8e31220353e1b6e1f2685af167f19e64fab2df38ec36becfc754eb6",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "d452e76c-7916-5011-924a-79596f1e249b",
   "first_seen_at": "2026-12-31T02:49:37.177Z",
   "last_seen_at": "2026-12-31T02:49:37.177Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-31T11:06:22.886Z",
   "created_at": "2026-12-31T02:49:37.177Z",
-  "updated_at": "2026-12-31T02:49:37.177Z"
+  "updated_at": "2026-12-31T11:06:22.886Z"
 }

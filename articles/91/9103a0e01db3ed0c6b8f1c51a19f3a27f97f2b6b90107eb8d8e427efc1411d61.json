@@ -1,7 +1,7 @@
 {
   "id": "30587e8a-4354-48dd-b238-61c4864c6123",
-  "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-  "title_normalized": "australian supermarket giant woolworths says cyber attack cost it 647m",
+  "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+  "title_normalized": "woolworths says cyber attack cost the australian supermarket giant 647m",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
   "original_url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
   "url_hash": "9103a0e01db3ed0c6b8f1c51a19f3a27f97f2b6b90107eb8d8e427efc1411d61",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "fe53e26cc20abf5eb7c5cc0f5744b90353228adb7af7374e8490763fb16658be",
+  "content_hash": "0aa4c22f1d41bd1dd5445b8d4c9796b155c845900a177fb50e1b989f4271c1a2",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "d452e76c-7916-5011-924a-79596f1e249b",
   "first_seen_at": "2026-12-31T02:49:37.414Z",
   "last_seen_at": "2026-12-31T02:49:37.414Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-31T11:06:23.288Z",
   "created_at": "2026-12-31T02:49:37.414Z",
-  "updated_at": "2026-12-31T02:49:37.414Z"
+  "updated_at": "2026-12-31T11:06:23.288Z"
 }

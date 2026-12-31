@@ -1,7 +1,7 @@
 {
   "id": "0fe78683-d8fe-4454-9e01-b01590706b9d",
-  "title": "Woolworths announces $1bn in lost sales from cyber-attacks",
-  "title_normalized": "woolworths announces 1bn in lost sales from cyber attacks",
+  "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
+  "title_normalized": "woolworths announces 1bn in lost sales from cyber attacks while david jones pauses gift cards",
   "canonical_url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
   "original_url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
   "url_hash": "89776f88334c24e9612f0f5a52eef4bb689eca2944e8607dfe7bcddba29f752c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "a419d69830e7eec23f5dc7d79874e1f82fd2187675ca295a04e1a9a891bc311c",
+  "content_hash": "7d9564ca73cf323705c8c89858809d1fb287891660550c034d64cea233b5935b",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "d452e76c-7916-5011-924a-79596f1e249b",
   "first_seen_at": "2026-12-31T02:49:37.414Z",
   "last_seen_at": "2026-12-31T02:49:37.414Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-31T11:06:23.288Z",
   "created_at": "2026-12-31T02:49:37.414Z",
-  "updated_at": "2026-12-31T02:49:37.414Z"
+  "updated_at": "2026-12-31T11:06:23.288Z"
 }

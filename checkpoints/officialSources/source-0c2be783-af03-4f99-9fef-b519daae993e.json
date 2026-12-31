@@ -1,14 +1,14 @@
 {
   "collector": "officialSources",
   "scope_key": "source:0c2be783-af03-4f99-9fef-b519daae993e",
-  "last_attempt_at": "2026-12-31T02:47:43.987Z",
-  "last_success_at": "2026-12-31T02:47:43.987Z",
+  "last_attempt_at": "2026-12-31T11:05:12.300Z",
+  "last_success_at": "2026-12-31T11:05:12.300Z",
   "last_item_published_at": "2026-12-30T13:22:45.000Z",
-  "etag": "\"87dea4ca-b852-463a-84a4-7e416a041262\"",
+  "etag": "\"e7aee23f-1a6a-4258-b765-05db36d5ecd9\"",
   "last_modified": null,
   "cursor": null,
   "consecutive_failures": 0,
   "next_eligible_at": null,
   "last_error_code": null,
-  "updated_at": "2026-12-31T02:47:43.987Z"
+  "updated_at": "2026-12-31T11:05:12.300Z"
 }

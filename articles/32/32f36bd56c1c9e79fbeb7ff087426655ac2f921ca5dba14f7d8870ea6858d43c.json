@@ -1,7 +1,7 @@
 {
   "id": "6b39b7b0-4201-44f0-b662-6b67ca6dbcc2",
-  "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
-  "title_normalized": "cuban president vows never to surrender as world leaders condemn trump s airstrikes",
+  "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+  "title_normalized": "cuban president vows never to surrender as us urges americans to consider leaving island",
   "canonical_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWUh6TnFsTEFwUmxBcFpLSnhxTXFvUXI1a2g1cUx1cGIwRngxbEVsUXptYldpU1B2WWJ2X3ZpcTFOUk9uSTNXd1VWQkRoTHlrSDVEZ0phdDVYYmYxNk85T09xQWQ5MDNOV2lweHQ3MVpsMlBCYV8yTGJ2S05iZGlYS1NxQ01acEdZdTVEY3lxSGpXdmsydWpvbGk4VmNBOW5OazZRR2ViQjFtT2k4cDFGd0FVbVJlR0FBNWZzODJZeXR5TnRMRXc?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWUh6TnFsTEFwUmxBcFpLSnhxTXFvUXI1a2g1cUx1cGIwRngxbEVsUXptYldpU1B2WWJ2X3ZpcTFOUk9uSTNXd1VWQkRoTHlrSDVEZ0phdDVYYmYxNk85T09xQWQ5MDNOV2lweHQ3MVpsMlBCYV8yTGJ2S05iZGlYS1NxQ01acEdZdTVEY3lxSGpXdmsydWpvbGk4VmNBOW5OazZRR2ViQjFtT2k4cDFGd0FVbVJlR0FBNWZzODJZeXR5TnRMRXc?oc=5",
   "url_hash": "32f36bd56c1c9e79fbeb7ff087426655ac2f921ca5dba14f7d8870ea6858d43c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "adc5e16f5b876b10504c6fa5c5698b8e6a47aae74ea9475aeaadeddf5c706e22",
+  "content_hash": "ea9584f144eea2731a8b87ac62310ed2668fa8e0bd644f1930a1bc70075d9f4a",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "26c54272-8f96-5ec7-ae06-3106cb03a85d",
   "first_seen_at": "2026-12-30T23:45:59.957Z",
   "last_seen_at": "2026-12-31T02:49:36.368Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-31T11:06:22.220Z",
   "created_at": "2026-12-30T23:45:59.957Z",
-  "updated_at": "2026-12-31T02:49:36.368Z"
+  "updated_at": "2026-12-31T11:06:22.220Z"
 }

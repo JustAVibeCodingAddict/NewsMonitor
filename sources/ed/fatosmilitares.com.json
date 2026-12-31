@@ -1,0 +1,24 @@
+{
+  "id": "7e8e85a6-a7bd-4439-8f50-9a26ed506014",
+  "name": "Fatos Militares",
+  "domain": "fatosmilitares.com",
+  "base_url": "https://fatosmilitares.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-pt",
+    "run_id": "af570499-b575-548a-9b2a-f0b7fb4d3674"
+  },
+  "created_at": "2026-12-31T11:06:22.198Z",
+  "updated_at": "2026-12-31T11:06:22.198Z"
+}

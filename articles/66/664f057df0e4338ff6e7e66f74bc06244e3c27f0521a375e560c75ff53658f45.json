@@ -1,7 +1,7 @@
 {
   "id": "cd1d240e-72ff-4dc8-9a0c-d108db59ac90",
-  "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
-  "title_normalized": "al jazeera cameraman killed in drone strike on hotel in eastern sudan",
+  "title": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan",
+  "title_normalized": "drone attack kills al jazeera cameraman eltayib hassan in sudan",
   "canonical_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemVIUE8xUWJmUmNXQkJlcHlJalJFV3ptbkIyN1VQVzktT1NndF92VTZJNmhpekFPTWpFbFRmMlNOLUtKZC1kamE5QmU2OFNPQVJCSlc3bjdHTmhDMXFUWnhuNVdoa0ppanZ6aXZoZFFxcXlndkk2VWxVN2xEOEhaanNvSEt5YjI1STFzTjluVklyWEhmWGNsNGhqQXg4VXZEOTBsaXBJT2U1aWJnVGNFTNIBtgFBVV95cUxOVFJwXzNuMGVNbXd5WDNuT3FGSlZMbzZ1azZDV1l0bmVnVVFybDJ0YTRiRTRDSlozVGs4MUVaUG8wNDRIdG1jenk0RXBJa3g2bUFWcXJNMVNaTXVremQzbGhIQkIxN3lMTm41RzljTGhBTXY5eDdXbktTbmt6V1d4VWVqbDg3bVU0UGRheWVHcWxtczBLWkVZZlFhZnpmdVBRSmEzZXdTNWlMdVhwY0M2XzRSS1dUZw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemVIUE8xUWJmUmNXQkJlcHlJalJFV3ptbkIyN1VQVzktT1NndF92VTZJNmhpekFPTWpFbFRmMlNOLUtKZC1kamE5QmU2OFNPQVJCSlc3bjdHTmhDMXFUWnhuNVdoa0ppanZ6aXZoZFFxcXlndkk2VWxVN2xEOEhaanNvSEt5YjI1STFzTjluVklyWEhmWGNsNGhqQXg4VXZEOTBsaXBJT2U1aWJnVGNFTNIBtgFBVV95cUxOVFJwXzNuMGVNbXd5WDNuT3FGSlZMbzZ1azZDV1l0bmVnVVFybDJ0YTRiRTRDSlozVGs4MUVaUG8wNDRIdG1jenk0RXBJa3g2bUFWcXJNMVNaTXVremQzbGhIQkIxN3lMTm41RzljTGhBTXY5eDdXbktTbmt6V1d4VWVqbDg3bVU0UGRheWVHcWxtczBLWkVZZlFhZnpmdVBRSmEzZXdTNWlMdVhwY0M2XzRSS1dUZw?oc=5",
   "url_hash": "664f057df0e4338ff6e7e66f74bc06244e3c27f0521a375e560c75ff53658f45",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "485ab44304f5724603b413663284c659a3955ab947168b5f529643598db96ec4",
+  "content_hash": "f8d5dc3da1cf7c5164298369f3d848aff3041e3249e5d802d51bf2184af90aa6",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "d452e76c-7916-5011-924a-79596f1e249b",
   "first_seen_at": "2026-12-31T02:49:36.681Z",
   "last_seen_at": "2026-12-31T02:49:36.681Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-31T11:06:22.474Z",
   "created_at": "2026-12-31T02:49:36.681Z",
-  "updated_at": "2026-12-31T02:49:36.681Z"
+  "updated_at": "2026-12-31T11:06:22.474Z"
 }

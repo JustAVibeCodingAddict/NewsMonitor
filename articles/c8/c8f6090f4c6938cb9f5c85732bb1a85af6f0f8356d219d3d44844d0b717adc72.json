@@ -1,7 +1,7 @@
 {
   "id": "f4610e3d-b247-4b72-907d-041b3c366adb",
-  "title": "Trump signs law banning prediction market bets on war and death",
-  "title_normalized": "trump signs law banning prediction market bets on war and death",
+  "title": "Trump signs ban on war and death bets on prediction markets",
+  "title_normalized": "trump signs ban on war and death bets on prediction markets",
   "canonical_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXlOdXdoZXpYRlRhSE53UWZ1S1RCSE1Hd0xhalYxSnFFaGdjanh3eVlGRDRIZkRrTlF4bDA0aDRYYzVKRWpZdWlNcDgtM1pUT1h1azg1aWhhVThiTXlPN3dPNTZ0bzJQLTV5WVdiZi1VY2FSeG9IeXJ0YndYSmN5cWhR?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXlOdXdoZXpYRlRhSE53UWZ1S1RCSE1Hd0xhalYxSnFFaGdjanh3eVlGRDRIZkRrTlF4bDA0aDRYYzVKRWpZdWlNcDgtM1pUT1h1azg1aWhhVThiTXlPN3dPNTZ0bzJQLTV5WVdiZi1VY2FSeG9IeXJ0YndYSmN5cWhR?oc=5",
   "url_hash": "c8f6090f4c6938cb9f5c85732bb1a85af6f0f8356d219d3d44844d0b717adc72",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "eccd314ef6cefd04e680d7d767a0811809f834a782d0db9080dba93c8f8e872b",
+  "content_hash": "75c42bf210486b1e38dcb78ab374fd82b704242a26b34f4090e26e81ce9641e2",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "26c54272-8f96-5ec7-ae06-3106cb03a85d",
   "first_seen_at": "2026-12-30T23:46:00.208Z",
   "last_seen_at": "2026-12-31T02:49:36.681Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-31T11:06:22.474Z",
   "created_at": "2026-12-30T23:46:00.208Z",
-  "updated_at": "2026-12-31T02:49:36.681Z"
+  "updated_at": "2026-12-31T11:06:22.474Z"
 }

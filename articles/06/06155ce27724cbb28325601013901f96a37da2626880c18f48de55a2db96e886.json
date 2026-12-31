@@ -1,7 +1,7 @@
 {
   "id": "b1d410e5-e5ab-4315-bd8a-74561b6f7b71",
-  "title": "San Francisco Bay Area weather: Timeline of storm bringing heavy rain, strong wind ahead of powerful Level 4 storm; Sierra snow",
-  "title_normalized": "san francisco bay area weather timeline of storm bringing heavy rain strong wind ahead of powerful level 4 storm sierra snow",
+  "title": "San Francisco Bay Area weather: Timeline of Level 2 storm bringing rain, wind and flooding; Sierra snow",
+  "title_normalized": "san francisco bay area weather timeline of level 2 storm bringing rain wind and flooding sierra snow",
   "canonical_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONk1oUlJKb2dvbDRjTUc0VGRyQ3BUWE9TMEFMNGxkZ2JCd3BSWTNrZjlDVEIzbTFxNEdZRnY2NG9UM3lUcDl3Umlqa1pnM0xwZGVhN1h5NFVfaDgzRmpKUGx4TzE1NXpvdjduZjktVUR1S1hEaHNwYnBCOGRmdG1HUnRYWldNN2dwTjRYLU1JSmotM1NFVG94LTVydjBXeVdVcVVReEtxTG9vWFVWSHhCaWlQREh5aEhGZUozem45d09id0pHUjItbzJwT3YwQklhMnYwWjVlRkFtcGVWT2lOWEdn0gHnAUFVX3lxTE1YLURudDdTSTZ4d1BxUm54ZFRWOE1MQmJQS2xXNTUxNEtrQU1MYVctNUZNNGZqMFg4ODMxRE5MTjZpUlI3aWI3UkVfM2FmQng1TjA3YU94VGZKQ05KdkhGVmhsdkpDOVlJcGxLMFZvc1VOQTg0QjNiOWxEQnZQS2h4S194X3hjaXg2WEs0Nld1VkZ5VEVmOFZHcERQMW54RGhockNTa1V0b0VKSGdscmxocHZGbU5IWnlLNTY5SlB1LWFWcktQWUdzd1VOSm95a0NSYUp0SDVEOGhYX3ZXYkRBQWE0NFdyMA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONk1oUlJKb2dvbDRjTUc0VGRyQ3BUWE9TMEFMNGxkZ2JCd3BSWTNrZjlDVEIzbTFxNEdZRnY2NG9UM3lUcDl3Umlqa1pnM0xwZGVhN1h5NFVfaDgzRmpKUGx4TzE1NXpvdjduZjktVUR1S1hEaHNwYnBCOGRmdG1HUnRYWldNN2dwTjRYLU1JSmotM1NFVG94LTVydjBXeVdVcVVReEtxTG9vWFVWSHhCaWlQREh5aEhGZUozem45d09id0pHUjItbzJwT3YwQklhMnYwWjVlRkFtcGVWT2lOWEdn0gHnAUFVX3lxTE1YLURudDdTSTZ4d1BxUm54ZFRWOE1MQmJQS2xXNTUxNEtrQU1MYVctNUZNNGZqMFg4ODMxRE5MTjZpUlI3aWI3UkVfM2FmQng1TjA3YU94VGZKQ05KdkhGVmhsdkpDOVlJcGxLMFZvc1VOQTg0QjNiOWxEQnZQS2h4S194X3hjaXg2WEs0Nld1VkZ5VEVmOFZHcERQMW54RGhockNTa1V0b0VKSGdscmxocHZGbU5IWnlLNTY5SlB1LWFWcktQWUdzd1VOSm95a0NSYUp0SDVEOGhYX3ZXYkRBQWE0NFdyMA?oc=5",
   "url_hash": "06155ce27724cbb28325601013901f96a37da2626880c18f48de55a2db96e886",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "11e2936da1beffd5938d7f99fffa607183c527b427eeb1309d85bfd2a8bdc260",
+  "content_hash": "fada546d78ee9323aba9b222e25ab2842da8c86b72d725ee185eac60891515cc",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "9fddd7a3-3844-570b-aaa4-b4c46ec81f48",
   "first_seen_at": "2026-12-28T17:55:05.546Z",
-  "last_seen_at": "2026-12-29T01:59:51.143Z",
-  "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2026-12-31T11:06:22.886Z",
+  "seen_count": 3,
+  "revision_count": 1,
+  "content_changed_at": "2026-12-31T11:06:22.886Z",
   "created_at": "2026-12-28T17:55:05.546Z",
-  "updated_at": "2026-12-29T01:59:51.143Z"
+  "updated_at": "2026-12-31T11:06:22.886Z"
 }
