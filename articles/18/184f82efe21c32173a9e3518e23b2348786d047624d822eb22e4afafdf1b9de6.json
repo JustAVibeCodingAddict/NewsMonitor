@@ -1,7 +1,7 @@
 {
   "id": "1c5cdbc8-0631-46d6-8616-cd93c2518a48",
-  "title": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
-  "title_normalized": "israeli strikes in gaza kill 15 including two children in grisly start to 2027",
+  "title": "Israeli strikes in Gaza kill at least 18, including two children, in grisly start to 2027",
+  "title_normalized": "israeli strikes in gaza kill at least 18 including two children in grisly start to 2027",
   "canonical_url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
   "original_url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
   "url_hash": "184f82efe21c32173a9e3518e23b2348786d047624d822eb22e4afafdf1b9de6",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "3dd99733d1b3b227bcb4ed919d652e23f46501a2f32925f85eb68f8f6205fc94",
+  "content_hash": "5f8eab5f8c6f5721e8bea6b85b05e26f441ed8cb8b3f312d45d5e7211f9d8a19",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "4b49508f-3b2c-5ea1-a69a-090b3da3e8b5",
   "first_seen_at": "2027-01-01T17:31:39.800Z",
   "last_seen_at": "2027-01-01T17:31:39.800Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T23:46:52.200Z",
   "created_at": "2027-01-01T17:31:39.800Z",
-  "updated_at": "2027-01-01T17:31:39.800Z"
+  "updated_at": "2027-01-01T23:46:52.200Z"
 }

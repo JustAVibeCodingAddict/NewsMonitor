@@ -1,7 +1,7 @@
 {
   "id": "5f5a75a1-7a18-45fe-8442-e72a1d4dcda4",
-  "title": "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike",
-  "title_normalized": "intel agencies brief congress on cuba drone program but didn t assess imminent threat before strike",
+  "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
+  "title_normalized": "us intel agencies brief congress but provide no evidence cuba was planning an imminent drone attack",
   "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPenA2ZWFpbl9CdGVVMmwtRThvWHFvamxySTB1aExOZVBqVXFvakx3Rk1fN2dNaHVIM21pMzlDanZjNWhhM3MzdFlFU0s4MFZQeUVkc1RDdEEtbUMwaTV1Vm1CNmtfZ21BamxQcjRJSXVvRU44Q1U1OElYVmN1ZEFMSWZUUklZU3lSX0hGYg?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPenA2ZWFpbl9CdGVVMmwtRThvWHFvamxySTB1aExOZVBqVXFvakx3Rk1fN2dNaHVIM21pMzlDanZjNWhhM3MzdFlFU0s4MFZQeUVkc1RDdEEtbUMwaTV1Vm1CNmtfZ21BamxQcjRJSXVvRU44Q1U1OElYVmN1ZEFMSWZUUklZU3lSX0hGYg?oc=5",
   "url_hash": "c64c73565b092da1652c5b03105ef0bf8709783b4af709e99d047ba1ab3d6337",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "f8027231c1a80489e044c603cb55d74120c0e99913fffa0eecc5c000968118c2",
+  "content_hash": "004ba0957ea3809263266750ef5821e223f2d67597f3b3989593981e0386e6d6",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "4b49508f-3b2c-5ea1-a69a-090b3da3e8b5",
   "first_seen_at": "2027-01-01T17:31:39.052Z",
   "last_seen_at": "2027-01-01T17:31:39.052Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T23:46:51.613Z",
   "created_at": "2027-01-01T17:31:39.052Z",
-  "updated_at": "2027-01-01T17:31:39.052Z"
+  "updated_at": "2027-01-01T23:46:51.613Z"
 }

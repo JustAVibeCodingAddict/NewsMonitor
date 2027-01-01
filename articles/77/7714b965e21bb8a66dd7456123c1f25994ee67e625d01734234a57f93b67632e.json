@@ -1,7 +1,7 @@
 {
   "id": "4d60fb4b-7739-4990-8ed9-23c832a2918e",
-  "title": "Watch: BBC reports from inside Havana shipyard targeted by US strikes",
-  "title_normalized": "watch bbc reports from inside havana shipyard targeted by us strikes",
+  "title": "Inside the Havana shipyard targeted by US strikes",
+  "title_normalized": "inside the havana shipyard targeted by us strikes",
   "canonical_url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko",
   "original_url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
   "url_hash": "7714b965e21bb8a66dd7456123c1f25994ee67e625d01734234a57f93b67632e",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "31bce15cc3bafd98f4a888725a814284b95f759521d1eaa35b046fafe9d5221a",
+  "content_hash": "bb5b7ae2124e9e02d01b4b3075e951986e8f5bdf880b049d36369e27d998bdf6",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "4b49508f-3b2c-5ea1-a69a-090b3da3e8b5",
   "first_seen_at": "2027-01-01T17:31:39.747Z",
   "last_seen_at": "2027-01-01T17:31:39.747Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T23:46:52.165Z",
   "created_at": "2027-01-01T17:31:39.747Z",
-  "updated_at": "2027-01-01T17:31:39.747Z"
+  "updated_at": "2027-01-01T23:46:52.165Z"
 }

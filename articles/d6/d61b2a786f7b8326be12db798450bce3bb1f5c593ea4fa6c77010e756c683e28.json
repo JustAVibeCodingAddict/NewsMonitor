@@ -1,7 +1,7 @@
 {
   "id": "67de3641-ee29-4b71-8afc-d4f5cab769ca",
-  "title": "UPDATE: Flood warning in place for San Bernardino County from Friday to Monday",
-  "title_normalized": "update flood warning in place for san bernardino county from friday to monday",
+  "title": "UPDATE: Flood warning in place for San Bernardino County until Saturday night",
+  "title_normalized": "update flood warning in place for san bernardino county until saturday night",
   "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81cWVOb1ZMazNkMW1sR3B6X2dRUHdNdzN0RVMxS1lwUTJ2VlhpTlNfczU4c3NYeW05LTVoTGNwVXd3ZE9PT0R5YUtiejNHSHZydUVzak1QUlgwdGZvdnVFcDV0NG1uQU5nVWhySUZ4RQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81cWVOb1ZMazNkMW1sR3B6X2dRUHdNdzN0RVMxS1lwUTJ2VlhpTlNfczU4c3NYeW05LTVoTGNwVXd3ZE9PT0R5YUtiejNHSHZydUVzak1QUlgwdGZvdnVFcDV0NG1uQU5nVWhySUZ4RQ?oc=5",
   "url_hash": "d61b2a786f7b8326be12db798450bce3bb1f5c593ea4fa6c77010e756c683e28",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "23a0c1cd143165299359a05fd72c3ab34de19f0d7681284a70737cd5feda0c62",
+  "content_hash": "4510acc6b7e2336eff47e46b50b5d6b1c5627d5dfeb746741f622333e08ba9e3",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "19ee91af-f325-5fe8-a0c5-477b7a019b04",
   "first_seen_at": "2027-01-01T00:45:30.251Z",
   "last_seen_at": "2027-01-01T00:45:30.251Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T23:46:51.963Z",
   "created_at": "2027-01-01T00:45:30.251Z",
-  "updated_at": "2027-01-01T00:45:30.251Z"
+  "updated_at": "2027-01-01T23:46:51.963Z"
 }

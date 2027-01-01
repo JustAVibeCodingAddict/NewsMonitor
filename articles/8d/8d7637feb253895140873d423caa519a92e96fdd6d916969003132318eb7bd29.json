@@ -1,7 +1,7 @@
 {
   "id": "f1ef06f1-8eb8-43fe-ae25-cf050aa7a7e9",
-  "title": "New warnings after Storm Eric brings strong wind",
-  "title_normalized": "new warnings after storm eric brings strong wind",
+  "title": "New warnings after Storm Eric brings strong winds",
+  "title_normalized": "new warnings after storm eric brings strong winds",
   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwY3RnRVRzSHVOUEhtRnY2SDFfSHhhVjR2RFUtMEZsU01mVDZ4RVRXX0x4RFBEa1pKWDhDaUtNM2YyQlFIYnZ1MjAwd18zTUc3bXlUN2tYUElHTDg?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwY3RnRVRzSHVOUEhtRnY2SDFfSHhhVjR2RFUtMEZsU01mVDZ4RVRXX0x4RFBEa1pKWDhDaUtNM2YyQlFIYnZ1MjAwd18zTUc3bXlUN2tYUElHTDg?oc=5",
   "url_hash": "8d7637feb253895140873d423caa519a92e96fdd6d916969003132318eb7bd29",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "1db5f7671c355a554d7baad1e20e2a87ef270b1dce166693d2e4995f1f4e8fa3",
+  "content_hash": "1f7cbed189d973fdc72485a62e10979eeac46841eeb11804928fac9fb95c47c5",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "518abef6-f088-5402-96bd-df3d0ffdce81",
   "first_seen_at": "2027-01-01T08:28:43.011Z",
   "last_seen_at": "2027-01-01T08:28:43.011Z",
   "seen_count": 1,
-  "revision_count": 1,
-  "content_changed_at": "2027-01-01T17:31:39.547Z",
+  "revision_count": 2,
+  "content_changed_at": "2027-01-01T23:46:51.963Z",
   "created_at": "2027-01-01T08:28:43.011Z",
-  "updated_at": "2027-01-01T17:31:39.547Z"
+  "updated_at": "2027-01-01T23:46:51.963Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "89cde281-f0f8-45c6-a4ea-d33d2bcf6e54",
-  "title": "France hit with travel disruptions as storm Éric brings blast of wind, rain and snow",
-  "title_normalized": "france hit with travel disruptions as storm eric brings blast of wind rain and snow",
+  "title": "France hit with travel disruptions as Storm Eric leaves half a million without power",
+  "title_normalized": "france hit with travel disruptions as storm eric leaves half a million without power",
   "canonical_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVHBDbGJ3NGdTdVY5M0Z1dWZEbjFjZzFPR09pZGR1MVdsUEQzemlkT2ZBUUdjajk1TS1oMXlmNTlnY2lYVUttY2dJMDlROEx6MGNKc2RNdlNmVzdIcm5NLXVOczdhTm91bjJISHVFVGtzWkNxT1VuNWZ3WmZ6Znk2V2JSSmQydzVhb0hqNjRBVXllQ1dzMjFzRTJIcXFaUkJkdFRnZU9JLU1tVmJTekc0dDhZZkF1TjFiY2dQOGxDalprc2JtYnc?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVHBDbGJ3NGdTdVY5M0Z1dWZEbjFjZzFPR09pZGR1MVdsUEQzemlkT2ZBUUdjajk1TS1oMXlmNTlnY2lYVUttY2dJMDlROEx6MGNKc2RNdlNmVzdIcm5NLXVOczdhTm91bjJISHVFVGtzWkNxT1VuNWZ3WmZ6Znk2V2JSSmQydzVhb0hqNjRBVXllQ1dzMjFzRTJIcXFaUkJkdFRnZU9JLU1tVmJTekc0dDhZZkF1TjFiY2dQOGxDalprc2JtYnc?oc=5",
   "url_hash": "fd97e5ddd977e650f5085540b007b11f78b313f71a9a9b3986b644033303bd6e",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "ee42fe1635155162f363074a8e030bab263cfee784c9c85d0d65da670a7ff035",
+  "content_hash": "4cad10019bf11cc1847788c07429007b7ab3ee86e1b6f5a35c70f2547b07eaa9",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "4b49508f-3b2c-5ea1-a69a-090b3da3e8b5",
   "first_seen_at": "2027-01-01T17:31:39.547Z",
   "last_seen_at": "2027-01-01T17:31:39.547Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T23:46:51.963Z",
   "created_at": "2027-01-01T17:31:39.547Z",
-  "updated_at": "2027-01-01T17:31:39.547Z"
+  "updated_at": "2027-01-01T23:46:51.963Z"
 }

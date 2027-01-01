@@ -1,7 +1,7 @@
 {
   "id": "543843fb-6bf8-4562-9753-9c1de6005840",
-  "title": "Portugal é a partir de hoje membro não-permanente do Conselho de Segurança das Nações Unidas",
-  "title_normalized": "portugal e a partir de hoje membro nao permanente do conselho de seguranca das nacoes unidas",
+  "title": "Portugal é membro não-permanente do Conselho de Segurança das Nações Unidas",
+  "title_normalized": "portugal e membro nao permanente do conselho de seguranca das nacoes unidas",
   "canonical_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT211cjRJV1o1Tlk0NU5OelAtN2V4LW01bzRNeFJPbGNPX0pLekNMTzlYNWNrdzVOTlYyWmU4SnpFOS1LMVIxZzJmU2pWLWRXWlhoOHJkejJfX2Q2dlBDcHR0UVBhbzE2QjZjMkVCMDR6MTRjV0FUeUdmWE16Mk9KcXE4V3VuSF81cjFienIxZ1R5cy1BWDVwY0p2TVl4WE0tT29TX29nc2FDTXhNcHhDZ1dlczhzZmhNT0ctbW45bHVhNm5WRkx6UkN0REoxc29w?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT211cjRJV1o1Tlk0NU5OelAtN2V4LW01bzRNeFJPbGNPX0pLekNMTzlYNWNrdzVOTlYyWmU4SnpFOS1LMVIxZzJmU2pWLWRXWlhoOHJkejJfX2Q2dlBDcHR0UVBhbzE2QjZjMkVCMDR6MTRjV0FUeUdmWE16Mk9KcXE4V3VuSF81cjFienIxZ1R5cy1BWDVwY0p2TVl4WE0tT29TX29nc2FDTXhNcHhDZ1dlczhzZmhNT0ctbW45bHVhNm5WRkx6UkN0REoxc29w?oc=5",
   "url_hash": "3e31d476c6f695df5b5b6b221b3ad08ba7906f64a469f6991624d85ba31b2ced",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "eb8852e6e9173259a48a3fd12dd6f75c8d928addc20f2a92df2cba9d19d0eabd",
+  "content_hash": "81d8e8211604fae30c2d1c62960e8356263b7e587dea7da5818ce80a1d6c190c",
   "first_collector": "googleNews",
   "first_query_key": "dir-pt",
   "first_run_id": "4b49508f-3b2c-5ea1-a69a-090b3da3e8b5",
   "first_seen_at": "2027-01-01T17:31:39.690Z",
   "last_seen_at": "2027-01-01T17:31:39.690Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T23:46:52.119Z",
   "created_at": "2027-01-01T17:31:39.690Z",
-  "updated_at": "2027-01-01T17:31:39.690Z"
+  "updated_at": "2027-01-01T23:46:52.119Z"
 }

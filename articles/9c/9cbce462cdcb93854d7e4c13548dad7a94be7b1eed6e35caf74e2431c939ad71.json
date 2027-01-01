@@ -1,7 +1,7 @@
 {
   "id": "017abf00-b9fa-4355-a280-c486e5cbd1a0",
-  "title": "Prolonged winter storm drenches California on New Year's Day",
-  "title_normalized": "prolonged winter storm drenches california on new year s day",
+  "title": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
+  "title_normalized": "winter storm batters california spawns tornadoes cuts power as flooding threatens",
   "canonical_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzBpNlVldndpQU0wUC00WFNjbERZOWh4VjNJbjlkcVZJblJWYmFtQks4aTc0U1Z3SUo5ekU4VVYtVmkxU3c2NEFWWGgzWjdaQXBoc3UyU2JYYU9SMEllNk4tUXQ3UkpYREVROTRNLXBVaFYtQ1Y0MWpQLTY2ajFHcWhSTkVUeGtBZVk2bW9FQXBwM1Bod0thQ0htMGFtbmVuM3RzX2hnaWRNVmhXZnNvRzVpVQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzBpNlVldndpQU0wUC00WFNjbERZOWh4VjNJbjlkcVZJblJWYmFtQks4aTc0U1Z3SUo5ekU4VVYtVmkxU3c2NEFWWGgzWjdaQXBoc3UyU2JYYU9SMEllNk4tUXQ3UkpYREVROTRNLXBVaFYtQ1Y0MWpQLTY2ajFHcWhSTkVUeGtBZVk2bW9FQXBwM1Bod0thQ0htMGFtbmVuM3RzX2hnaWRNVmhXZnNvRzVpVQ?oc=5",
   "url_hash": "9cbce462cdcb93854d7e4c13548dad7a94be7b1eed6e35caf74e2431c939ad71",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "52cd69ddab7c7078e4e4b60bc24ac0a0ddaa344f61c41c98021bd31877a60f0f",
+  "content_hash": "0b6a41db8553e03fb73f92404c120c65bc897c3e4400d248e572b91c0cd91482",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "4b49508f-3b2c-5ea1-a69a-090b3da3e8b5",
   "first_seen_at": "2027-01-01T17:31:39.547Z",
   "last_seen_at": "2027-01-01T17:31:39.547Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T23:46:51.963Z",
   "created_at": "2027-01-01T17:31:39.547Z",
-  "updated_at": "2027-01-01T17:31:39.547Z"
+  "updated_at": "2027-01-01T23:46:51.963Z"
 }

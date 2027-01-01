@@ -1,0 +1,24 @@
+{
+  "id": "2c32ed81-e456-457a-89f2-69228c6c9f94",
+  "name": "Portal Juína Mais",
+  "domain": "juinamais.com.br",
+  "base_url": "https://juinamais.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "geo-pt",
+    "run_id": "0425d887-5cc8-54ee-b069-98c3f972ba7c"
+  },
+  "created_at": "2027-01-01T23:46:51.536Z",
+  "updated_at": "2027-01-01T23:46:51.536Z"
+}

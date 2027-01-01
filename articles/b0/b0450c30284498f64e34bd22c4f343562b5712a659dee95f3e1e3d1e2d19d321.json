@@ -1,7 +1,7 @@
 {
   "id": "1dc59ec5-a917-41e1-9290-7578e8ff07e5",
-  "title": "LA faces highest-level flood risk as relentless storm drenches California",
-  "title_normalized": "la faces highest level flood risk as relentless storm drenches california",
+  "title": "LA, San Diego face highest-level flood risk during relentless storm",
+  "title_normalized": "la san diego face highest level flood risk during relentless storm",
   "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdXk0YlJYMXdLUk1VQzJrelhyaXhkbFptVl9QUDhKTlV4Q29DUlRoV1M2TU5FNF9KN2wyT0gtX3c2cXN2SjRadXdhS2l5OThKamhJeTJsQ1E5REd1ZnpTanlCc013emJUR3k2NE1RRFNMNTZiQzRoTE4xQnpXNnIyZjFRYld5R1NlRWJjQ0Z4aWtXUQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdXk0YlJYMXdLUk1VQzJrelhyaXhkbFptVl9QUDhKTlV4Q29DUlRoV1M2TU5FNF9KN2wyT0gtX3c2cXN2SjRadXdhS2l5OThKamhJeTJsQ1E5REd1ZnpTanlCc013emJUR3k2NE1RRFNMNTZiQzRoTE4xQnpXNnIyZjFRYld5R1NlRWJjQ0Z4aWtXUQ?oc=5",
   "url_hash": "b0450c30284498f64e34bd22c4f343562b5712a659dee95f3e1e3d1e2d19d321",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "62774ac689a8e2f6de3917c543634f4cae13b68dfcf60425812083512de3854e",
+  "content_hash": "61714094ee18b1529175c404b320661d4e92b1657739e2545f8ce28d6cf16e01",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "518abef6-f088-5402-96bd-df3d0ffdce81",
   "first_seen_at": "2027-01-01T08:28:43.011Z",
   "last_seen_at": "2027-01-01T08:28:43.011Z",
   "seen_count": 1,
-  "revision_count": 1,
-  "content_changed_at": "2027-01-01T17:31:39.547Z",
+  "revision_count": 2,
+  "content_changed_at": "2027-01-01T23:46:51.963Z",
   "created_at": "2027-01-01T08:28:43.011Z",
-  "updated_at": "2027-01-01T17:31:39.547Z"
+  "updated_at": "2027-01-01T23:46:51.963Z"
 }

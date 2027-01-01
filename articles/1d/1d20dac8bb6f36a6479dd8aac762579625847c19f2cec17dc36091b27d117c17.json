@@ -1,7 +1,7 @@
 {
   "id": "d962418e-51da-40fa-8d41-0eb028a01945",
-  "title": "Ataques de Israel matam nove pessoas em Gaza no primeiro dia do ano, diz Hamas",
-  "title_normalized": "ataques de israel matam nove pessoas em gaza no primeiro dia do ano diz hamas",
+  "title": "Ataques de Israel matam 20 pessoas em Gaza no primeiro dia do ano, diz Hamas",
+  "title_normalized": "ataques de israel matam 20 pessoas em gaza no primeiro dia do ano diz hamas",
   "canonical_url": "https://www1.folha.uol.com.br/mundo/2027/01/ataques-de-israel-matam-nove-pessoas-em-gaza-no-primeiro-dia-do-ano-diz-hamas.shtml",
   "original_url": "https://www1.folha.uol.com.br/mundo/2027/01/ataques-de-israel-matam-nove-pessoas-em-gaza-no-primeiro-dia-do-ano-diz-hamas.shtml",
   "url_hash": "1d20dac8bb6f36a6479dd8aac762579625847c19f2cec17dc36091b27d117c17",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "0bb5942f1471446d324976e5708a5b720ced22d24588a2f5bae8f60948fc44a6",
+  "content_hash": "75a28110adf976c434d5094df6067c717a56955708a324093d41d343b7265c8f",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "4b49508f-3b2c-5ea1-a69a-090b3da3e8b5",
   "first_seen_at": "2027-01-01T17:31:39.800Z",
   "last_seen_at": "2027-01-01T17:31:39.800Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T23:46:52.200Z",
   "created_at": "2027-01-01T17:31:39.800Z",
-  "updated_at": "2027-01-01T17:31:39.800Z"
+  "updated_at": "2027-01-01T23:46:52.200Z"
 }

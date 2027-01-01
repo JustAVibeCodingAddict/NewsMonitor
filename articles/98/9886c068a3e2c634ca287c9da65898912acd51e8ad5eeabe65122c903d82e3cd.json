@@ -1,7 +1,7 @@
 {
   "id": "9a7a2165-7cb0-49c3-bbb6-987e4e6a9792",
-  "title": "Voyager 1 is sending science data again after a 35-day gap",
-  "title_normalized": "voyager 1 is sending science data again after a 35 day gap",
+  "title": "Voyager 1 returns science data after 1981 records help NASA fix 35-day outage",
+  "title_normalized": "voyager 1 returns science data after 1981 records help nasa fix 35 day outage",
   "canonical_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93cDdxWHlSYjhoSVhYRWFTMGQtbHpleWxJU2ROWk8wbTZuQmdXS3hRdjcyajVfWndYVFF1WFJiS3FuRy1tU29TUVFoOFYyZ2Rjc1V2SG92Qmt4d3ZCNklhc0lMVURVdUEySkJ6ajBOZFVaNlV0c2cydmNTcw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93cDdxWHlSYjhoSVhYRWFTMGQtbHpleWxJU2ROWk8wbTZuQmdXS3hRdjcyajVfWndYVFF1WFJiS3FuRy1tU29TUVFoOFYyZ2Rjc1V2SG92Qmt4d3ZCNklhc0lMVURVdUEySkJ6ajBOZFVaNlV0c2cydmNTcw?oc=5",
   "url_hash": "9886c068a3e2c634ca287c9da65898912acd51e8ad5eeabe65122c903d82e3cd",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "161f677334a4befb39169411ad285868043861466ac0db6c3fe2c0d2b295287b",
+  "content_hash": "c16b6298777453c294651befcd221400e7f8ed11a562d6d1b51fde1a2867737a",
   "first_collector": "googleNews",
   "first_query_key": "cie-en",
   "first_run_id": "4b49508f-3b2c-5ea1-a69a-090b3da3e8b5",
   "first_seen_at": "2027-01-01T17:31:39.609Z",
   "last_seen_at": "2027-01-01T17:31:39.609Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T23:46:52.030Z",
   "created_at": "2027-01-01T17:31:39.609Z",
-  "updated_at": "2027-01-01T17:31:39.609Z"
+  "updated_at": "2027-01-01T23:46:52.030Z"
 }

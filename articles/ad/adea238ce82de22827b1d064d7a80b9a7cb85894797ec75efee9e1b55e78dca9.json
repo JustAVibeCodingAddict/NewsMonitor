@@ -1,7 +1,7 @@
 {
   "id": "e560f026-1292-4f58-984d-f8283ae81b86",
-  "title": "Storm Eric brings snow and ice warnings for parts of UK",
-  "title_normalized": "storm eric brings snow and ice warnings for parts of uk",
+  "title": "Storm Eric brings snow and ice for parts of the UK",
+  "title_normalized": "storm eric brings snow and ice for parts of the uk",
   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XVDVxSkxJVVVNWVF5bTMwbkVUdFdXZmFYRC1Takk3cmNiQW03ejUyNHdwcm1qcDJqVUUxYTVCdkFOVHJ0ZS1pRE5pVkdUdjFQQVczaEtkckhPLVU?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XVDVxSkxJVVVNWVF5bTMwbkVUdFdXZmFYRC1Takk3cmNiQW03ejUyNHdwcm1qcDJqVUUxYTVCdkFOVHJ0ZS1pRE5pVkdUdjFQQVczaEtkckhPLVU?oc=5",
   "url_hash": "adea238ce82de22827b1d064d7a80b9a7cb85894797ec75efee9e1b55e78dca9",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "5b96356bf1454d1156da0387a967d494c43ba936c2e409b14277e2df3dadf3c6",
+  "content_hash": "1cb13c2b7fc70219b007d1fbf4d87cfd57ebd51a4fe325952946c2e78004ee02",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "4b49508f-3b2c-5ea1-a69a-090b3da3e8b5",
   "first_seen_at": "2027-01-01T17:31:39.547Z",
   "last_seen_at": "2027-01-01T17:31:39.547Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T23:46:51.963Z",
   "created_at": "2027-01-01T17:31:39.547Z",
-  "updated_at": "2027-01-01T17:31:39.547Z"
+  "updated_at": "2027-01-01T23:46:51.963Z"
 }

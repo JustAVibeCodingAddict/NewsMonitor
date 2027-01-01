@@ -16,7 +16,7 @@
   "excerpt": null,
   "content_hash": "4caa3ba3b86c99440883dda9317b8d1e6538baf8ea8475dcd80f34345d65cd30",
   "first_collector": "rss",
-  "first_query_key": null,
+  "first_query_key": "cie-pt-gdelt",
   "first_run_id": "518abef6-f088-5402-96bd-df3d0ffdce81",
   "first_seen_at": "2027-01-01T08:28:43.183Z",
   "last_seen_at": "2027-01-01T08:28:43.183Z",
@@ -24,5 +24,5 @@
   "revision_count": 0,
   "content_changed_at": null,
   "created_at": "2027-01-01T08:28:43.183Z",
-  "updated_at": "2027-01-01T08:28:43.183Z"
+  "updated_at": "2027-01-01T23:46:51.415Z"
 }

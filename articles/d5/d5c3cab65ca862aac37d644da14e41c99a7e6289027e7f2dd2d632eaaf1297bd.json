@@ -1,7 +1,7 @@
 {
   "id": "20f210eb-a81b-4eef-9150-642ba7a4e0dd",
-  "title": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
-  "title_normalized": "russian attacks kill six in ukraine during new year ceasefire kyiv says",
+  "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
+  "title_normalized": "russian attacks killed six in ukraine during new year ceasefire kyiv says",
   "canonical_url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o",
   "original_url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
   "url_hash": "d5c3cab65ca862aac37d644da14e41c99a7e6289027e7f2dd2d632eaaf1297bd",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "7bede318e55656c75629d05314270923a48961b437d01b5f4086433b2b31a6c4",
+  "content_hash": "8428d4210fe5a246e21b5e2d75e10690baf6ed4edbc87b4383ea15ff678bf61f",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "4b49508f-3b2c-5ea1-a69a-090b3da3e8b5",
   "first_seen_at": "2027-01-01T17:31:39.747Z",
   "last_seen_at": "2027-01-01T17:31:39.747Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T23:46:52.165Z",
   "created_at": "2027-01-01T17:31:39.747Z",
-  "updated_at": "2027-01-01T17:31:39.747Z"
+  "updated_at": "2027-01-01T23:46:52.165Z"
 }
