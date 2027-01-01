@@ -1,0 +1,24 @@
+{
+  "id": "7c6dc2a9-4953-4db7-b4e2-71049c8241ae",
+  "name": "Cure Parkinson's",
+  "domain": "cureparkinsons.org.uk",
+  "base_url": "https://cureparkinsons.org.uk/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-en",
+    "run_id": "4b49508f-3b2c-5ea1-a69a-090b3da3e8b5"
+  },
+  "created_at": "2027-01-01T17:31:39.039Z",
+  "updated_at": "2027-01-01T17:31:39.039Z"
+}

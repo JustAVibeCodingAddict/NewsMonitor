@@ -1,7 +1,7 @@
 {
   "id": "5b036aea-b467-464d-9442-b25cb1034741",
-  "title": "‘Significant’ operation under way in WA as police hunt for allegedly armed man after person dies",
-  "title_normalized": "significant operation under way in wa as police hunt for allegedly armed man after person dies",
+  "title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
+  "title_normalized": "manhunt under way in wa after woman dies and another hospitalised following alleged attack",
   "canonical_url": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
   "original_url": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
   "url_hash": "589e78a97a41c46c987ad577e17366d90a3321e5ddacbb1e9130d0fecade31b4",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "f43dabcd3863c6aa796001384a1ccb6018cac30c07e635e48c0ad072bcd6e4df",
+  "content_hash": "dae9b1e20c13e389f0242997449f0ea89c0f7fbdd0153b94e444cc1fd6e2aa59",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "518abef6-f088-5402-96bd-df3d0ffdce81",
   "first_seen_at": "2027-01-01T08:28:43.183Z",
   "last_seen_at": "2027-01-01T08:28:43.183Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T17:31:39.747Z",
   "created_at": "2027-01-01T08:28:43.183Z",
-  "updated_at": "2027-01-01T08:28:43.183Z"
+  "updated_at": "2027-01-01T17:31:39.747Z"
 }

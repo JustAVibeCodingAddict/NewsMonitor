@@ -1,7 +1,7 @@
 {
   "id": "e1d6cc75-12bb-444b-b7f1-bfb41ad66e9c",
-  "title": "Stop young people being 'left behind', archbishop to say in new year speech",
-  "title_normalized": "stop young people being left behind archbishop to say in new year speech",
+  "title": "Stop young people being 'left behind', archbishop says in new year speech",
+  "title_normalized": "stop young people being left behind archbishop says in new year speech",
   "canonical_url": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo",
   "original_url": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo?at_medium=RSS&at_campaign=rss",
   "url_hash": "613d289f6f29b842275ed9a96a94091c215cc8bd7824a8b88e9f0aaceb5b4169",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "bb6d2f162a44faafd9add9174869f56823d9b0d0185fbe543973d7ee87e94a45",
+  "content_hash": "331d5c10e764046f97f649cd3394dc51b690bf0234b9d8e9dc21fccdc92e3ae1",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "19ee91af-f325-5fe8-a0c5-477b7a019b04",
   "first_seen_at": "2027-01-01T00:45:30.786Z",
   "last_seen_at": "2027-01-01T00:45:30.786Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T17:31:39.747Z",
   "created_at": "2027-01-01T00:45:30.786Z",
-  "updated_at": "2027-01-01T00:45:30.786Z"
+  "updated_at": "2027-01-01T17:31:39.747Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "239b0890-32c7-48f0-b96e-b514be52553f",
-  "title": "Bitcoin caindo? Trump eleva tarifa de carros do Canadá",
-  "title_normalized": "bitcoin caindo trump eleva tarifa de carros do canada",
+  "title": "Bitcoin caindo? Trump eleva a 35% a tarifa sobre carros do Canadá",
+  "title_normalized": "bitcoin caindo trump eleva a 35 a tarifa sobre carros do canada",
   "canonical_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVWZxMTFvTm1ZVlNaNVg1VmJzby1Sa3dNb21qT0xXQUx3VjhxSEVsRjQtb1FnOG9yaFFBM1FPYmQ5MDFYSkZzUHctOUxsNm4yemd1M09Id2FGWTRXQTZYZ1l1akFGUEplZjQxYjRtN2FfNFlIdWV2aW5xZGdNT2VwcDBJVlRQSEJMS1E?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVWZxMTFvTm1ZVlNaNVg1VmJzby1Sa3dNb21qT0xXQUx3VjhxSEVsRjQtb1FnOG9yaFFBM1FPYmQ5MDFYSkZzUHctOUxsNm4yemd1M09Id2FGWTRXQTZYZ1l1akFGUEplZjQxYjRtN2FfNFlIdWV2aW5xZGdNT2VwcDBJVlRQSEJMS1E?oc=5",
   "url_hash": "c3df2e2167c7637d399b9758900e7c0c98e02a3765427b1128ab012d11b81550",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "96a74f0dcb790bf4e3a93972e6bc65f9686bfdbe7601fc0c731112f9263d417d",
+  "content_hash": "bac7fd088edbeabbc65a6b62c46bd979a69181b450aa7e7ce079c718328b0fe1",
   "first_collector": "googleNews",
   "first_query_key": "geo-pt",
   "first_run_id": "518abef6-f088-5402-96bd-df3d0ffdce81",
   "first_seen_at": "2027-01-01T08:28:42.748Z",
   "last_seen_at": "2027-01-01T08:28:42.748Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T17:31:39.201Z",
   "created_at": "2027-01-01T08:28:42.748Z",
-  "updated_at": "2027-01-01T08:28:42.748Z"
+  "updated_at": "2027-01-01T17:31:39.201Z"
 }

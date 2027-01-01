@@ -1,7 +1,7 @@
 {
   "id": "ddb0c4a7-518a-4ead-9eab-c471fe2e9a53",
-  "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
-  "title_normalized": "businesses must now make it easier to cancel an unwanted subscription here s how",
+  "title": "New consumer rules make it easier to cancel subscriptions",
+  "title_normalized": "new consumer rules make it easier to cancel subscriptions",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo",
   "original_url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
   "url_hash": "ca4f91ef595fbc6aab49b8f56058a0d56bb74c4d6be1676078279d5ceeabe616",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "26b4b963328e5cf4b6fc97d3f161456141018891dde76c60c73269d97cb6ec91",
+  "content_hash": "50a4b264a9d3d4579e8e4d4d73a73855a876f41a723f92b2f36eee9501bddfa8",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "19ee91af-f325-5fe8-a0c5-477b7a019b04",
   "first_seen_at": "2027-01-01T00:45:30.786Z",
   "last_seen_at": "2027-01-01T00:45:30.786Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T17:31:39.747Z",
   "created_at": "2027-01-01T00:45:30.786Z",
-  "updated_at": "2027-01-01T00:45:30.786Z"
+  "updated_at": "2027-01-01T17:31:39.747Z"
 }

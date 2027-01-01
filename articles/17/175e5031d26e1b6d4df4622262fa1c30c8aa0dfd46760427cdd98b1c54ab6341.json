@@ -1,7 +1,7 @@
 {
   "id": "dc018d0f-9b2d-4380-801e-17826eabcf17",
-  "title": "Explosão de bomba caseira mata dois e deixa dois feridos em São Bernardo do Campo",
-  "title_normalized": "explosao de bomba caseira mata dois e deixa dois feridos em sao bernardo do campo",
+  "title": "Explosão de fogos de artifício mata três e deixa um ferido em São Bernardo do Campo (SP)",
+  "title_normalized": "explosao de fogos de artificio mata tres e deixa um ferido em sao bernardo do campo sp",
   "canonical_url": "https://www1.folha.uol.com.br/cotidiano/2027/01/explosao-de-bomba-caseira-mata-dois-e-deixa-dois-feridos-em-sao-bernardo-do-campo.shtml",
   "original_url": "https://www1.folha.uol.com.br/cotidiano/2027/01/explosao-de-bomba-caseira-mata-dois-e-deixa-dois-feridos-em-sao-bernardo-do-campo.shtml",
   "url_hash": "175e5031d26e1b6d4df4622262fa1c30c8aa0dfd46760427cdd98b1c54ab6341",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "e9eb9292a20793181b19c9a7404c1660922f959d67798240694a17fd4ba5945b",
+  "content_hash": "f9fc8ed97163aa49089cdddecbcd07437713e4d7a44c8341f6301a7f2fa7151c",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "518abef6-f088-5402-96bd-df3d0ffdce81",
   "first_seen_at": "2027-01-01T08:28:43.183Z",
   "last_seen_at": "2027-01-01T08:28:43.183Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T17:31:39.800Z",
   "created_at": "2027-01-01T08:28:43.183Z",
-  "updated_at": "2027-01-01T08:28:43.183Z"
+  "updated_at": "2027-01-01T17:31:39.800Z"
 }

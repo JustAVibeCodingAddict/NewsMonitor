@@ -1,7 +1,7 @@
 {
   "id": "c6f5ab99-f2fc-4ccb-9c5a-0c5b7f664b43",
-  "title": "Four things to consider as energy prices soar",
-  "title_normalized": "four things to consider as energy prices soar",
+  "title": "Energy bills are soaring - here are four things you can do",
+  "title_normalized": "energy bills are soaring here are four things you can do",
   "canonical_url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
   "original_url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
   "url_hash": "95abd8a1869bac7df2ea402c1c43f8abcca3a06392c42e4464b3c856fe60911c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "8fccf203e2449c0fdabb5d1c924bbf0d5d5106bbfb63fc62bceec9ef9999f89b",
+  "content_hash": "8695910e853a2c2e792de20d5aa129c696ccc4965d9c8c4605d3984dd4954b45",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "01490632-ddf1-5bcb-9292-8511707d3d9d",
   "first_seen_at": "2026-12-01T04:49:15.939Z",
   "last_seen_at": "2027-01-01T08:28:43.183Z",
   "seen_count": 2,
-  "revision_count": 1,
-  "content_changed_at": "2027-01-01T08:28:43.183Z",
+  "revision_count": 2,
+  "content_changed_at": "2027-01-01T17:31:39.747Z",
   "created_at": "2026-12-01T04:49:15.939Z",
-  "updated_at": "2027-01-01T08:28:43.183Z"
+  "updated_at": "2027-01-01T17:31:39.747Z"
 }

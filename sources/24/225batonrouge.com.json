@@ -1,0 +1,24 @@
+{
+  "id": "9ad0605c-bb60-44aa-a22c-4b4f3713fa4a",
+  "name": "225 Magazine",
+  "domain": "225batonrouge.com",
+  "base_url": "https://225batonrouge.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "cie-en",
+    "run_id": "4b49508f-3b2c-5ea1-a69a-090b3da3e8b5"
+  },
+  "created_at": "2027-01-01T17:31:39.026Z",
+  "updated_at": "2027-01-01T17:31:39.026Z"
+}

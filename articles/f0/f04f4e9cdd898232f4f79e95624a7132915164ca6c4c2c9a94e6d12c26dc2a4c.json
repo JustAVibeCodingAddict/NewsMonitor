@@ -1,7 +1,7 @@
 {
   "id": "fdb49da0-ef30-4dcc-a994-d3ec7a94f90e",
-  "title": "Mega da Virada 2026: acompanhe ao vivo o sorteio no g1",
-  "title_normalized": "mega da virada 2026 acompanhe ao vivo o sorteio no g1",
+  "title": "Mega da Virada 2026: confira os números sorteados",
+  "title_normalized": "mega da virada 2026 confira os numeros sorteados",
   "canonical_url": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
   "original_url": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
   "url_hash": "f04f4e9cdd898232f4f79e95624a7132915164ca6c4c2c9a94e6d12c26dc2a4c",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "29c351e0979cd96dd10f16079cc2bd5f23e7c6d579e025f66c7564876d315d92",
+  "content_hash": "ad02e3961c1ffbb7449e2d788a094511b83be829090727d88c04f21c35ebd442",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "01490632-ddf1-5bcb-9292-8511707d3d9d",
   "first_seen_at": "2026-12-01T04:49:16.020Z",
-  "last_seen_at": "2026-12-31T02:49:37.544Z",
-  "seen_count": 16,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-31T02:49:37.544Z",
+  "last_seen_at": "2027-01-01T17:31:39.800Z",
+  "seen_count": 17,
+  "revision_count": 2,
+  "content_changed_at": "2027-01-01T17:31:39.800Z",
   "created_at": "2026-12-01T04:49:16.020Z",
-  "updated_at": "2026-12-31T02:49:37.544Z"
+  "updated_at": "2027-01-01T17:31:39.800Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "bfed15b6-2e93-4c51-84fa-95a82bbe6986",
-  "title": "Energy bills rise for millions as new price cap kicks in",
-  "title_normalized": "energy bills rise for millions as new price cap kicks in",
+  "title": "Energy bills rise for millions as price cap jumps by 26%",
+  "title_normalized": "energy bills rise for millions as price cap jumps by 26",
   "canonical_url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
   "original_url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
   "url_hash": "48c9ef69301179f7bdbc107ba289f17b7c4d7917a267c6b07d37251b23385f80",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "f7039b5bfe091d02dc3ba89deadbe3bba0f25fe8bb904c7b481a7719cb3d303b",
+  "content_hash": "8720275aea1279dc46e887cd02ef4e6bdb64c4ec25967ad31585fea22cb55e76",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "19ee91af-f325-5fe8-a0c5-477b7a019b04",
   "first_seen_at": "2027-01-01T00:45:30.786Z",
   "last_seen_at": "2027-01-01T00:45:30.786Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T17:31:39.747Z",
   "created_at": "2027-01-01T00:45:30.786Z",
-  "updated_at": "2027-01-01T00:45:30.786Z"
+  "updated_at": "2027-01-01T17:31:39.747Z"
 }

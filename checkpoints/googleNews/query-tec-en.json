@@ -1,8 +1,8 @@
 {
   "collector": "googleNews",
   "scope_key": "query:tec-en",
-  "last_attempt_at": "2027-01-01T08:27:47.527Z",
-  "last_success_at": "2027-01-01T08:27:47.527Z",
+  "last_attempt_at": "2027-01-01T17:30:27.828Z",
+  "last_success_at": "2027-01-01T17:30:27.828Z",
   "last_item_published_at": null,
   "etag": null,
   "last_modified": null,
@@ -10,5 +10,5 @@
   "consecutive_failures": 0,
   "next_eligible_at": null,
   "last_error_code": null,
-  "updated_at": "2027-01-01T08:27:47.527Z"
+  "updated_at": "2027-01-01T17:30:27.828Z"
 }
