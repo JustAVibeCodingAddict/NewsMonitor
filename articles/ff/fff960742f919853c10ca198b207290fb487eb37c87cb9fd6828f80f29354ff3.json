@@ -1,7 +1,7 @@
 {
   "id": "5696a885-4c5d-47da-8672-fb58672e8522",
-  "title": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price | CNN Business",
-  "title_normalized": "trump hits canada with 35 auto tariffs americans are set to pay the price cnn business",
+  "title": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price",
+  "title_normalized": "trump hits canada with 35 auto tariffs americans are set to pay the price",
   "canonical_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0TmRTbl92OFM1VDhFc19oekJPUHVEa2J2Y1Fjd25PSHNKRFI5UW93MkNSUnVpc0ppbUFoRl9TbEVrYWpDMVYyeFdYWC1NcElEb0QyYXVsRzBFb0FXSVpMelJPeVFnZHJVdG1Qam9zTTJLMXpma1lRaldn?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0TmRTbl92OFM1VDhFc19oekJPUHVEa2J2Y1Fjd25PSHNKRFI5UW93MkNSUnVpc0ppbUFoRl9TbEVrYWpDMVYyeFdYWC1NcElEb0QyYXVsRzBFb0FXSVpMelJPeVFnZHJVdG1Qam9zTTJLMXpma1lRaldn?oc=5",
   "url_hash": "fff960742f919853c10ca198b207290fb487eb37c87cb9fd6828f80f29354ff3",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "79c2447f9799e294509f9b26400330c22654cf1b93d580912065ab18d591d941",
+  "content_hash": "f9689b391a3a74c82849109aad6d4e4621e33af70e453e135fbe524323a22608",
   "first_collector": "googleNews",
   "first_query_key": "geo-en",
   "first_run_id": "19ee91af-f325-5fe8-a0c5-477b7a019b04",
   "first_seen_at": "2027-01-01T00:45:29.807Z",
   "last_seen_at": "2027-01-01T00:45:29.807Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T08:28:42.748Z",
   "created_at": "2027-01-01T00:45:29.807Z",
-  "updated_at": "2027-01-01T00:45:29.807Z"
+  "updated_at": "2027-01-01T08:28:42.748Z"
 }

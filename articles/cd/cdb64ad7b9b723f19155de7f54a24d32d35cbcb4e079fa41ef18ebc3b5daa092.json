@@ -1,7 +1,7 @@
 {
   "id": "8af5537d-693b-404b-b316-48a4aa6a96e5",
-  "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-  "title_normalized": "storm eric to bring snow and strong winds in new year as warnings issued for parts of uk",
+  "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+  "title_normalized": "storm eric brings new year s day snow and wind warnings for parts of uk",
   "canonical_url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
   "original_url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
   "url_hash": "cdb64ad7b9b723f19155de7f54a24d32d35cbcb4e079fa41ef18ebc3b5daa092",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "9fb6121a37d8a45be631760a56a8d4df5f0acdccb283d1cabf5bfea372ff70d7",
+  "content_hash": "a260cdbb5543b9853756c53537f2518da7b71bdeb2cfee7404526eba3dc73251",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "811574db-c83c-5ace-a54f-6173cb756085",
   "first_seen_at": "2026-12-31T18:51:47.401Z",
   "last_seen_at": "2027-01-01T00:45:30.786Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T08:28:43.183Z",
   "created_at": "2026-12-31T18:51:47.401Z",
-  "updated_at": "2027-01-01T00:45:30.786Z"
+  "updated_at": "2027-01-01T08:28:43.183Z"
 }

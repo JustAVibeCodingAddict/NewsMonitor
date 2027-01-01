@@ -1,0 +1,24 @@
+{
+  "id": "72503ee7-56d8-4c5a-bb90-06e24daa5953",
+  "name": "correioalentejo.com",
+  "domain": "correioalentejo.com",
+  "base_url": "https://correioalentejo.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "PT",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "geo-pt-gdelt",
+    "run_id": "518abef6-f088-5402-96bd-df3d0ffdce81"
+  },
+  "created_at": "2027-01-01T08:28:42.348Z",
+  "updated_at": "2027-01-01T08:28:42.348Z"
+}

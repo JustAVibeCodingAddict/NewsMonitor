@@ -1,8 +1,8 @@
 {
   "collector": "googleNews",
   "scope_key": "query:dir-pt",
-  "last_attempt_at": "2027-01-01T00:45:23.542Z",
-  "last_success_at": "2027-01-01T00:45:23.542Z",
+  "last_attempt_at": "2027-01-01T08:28:26.562Z",
+  "last_success_at": "2027-01-01T08:28:26.562Z",
   "last_item_published_at": null,
   "etag": null,
   "last_modified": null,
@@ -10,5 +10,5 @@
   "consecutive_failures": 0,
   "next_eligible_at": null,
   "last_error_code": null,
-  "updated_at": "2027-01-01T00:45:23.542Z"
+  "updated_at": "2027-01-01T08:28:26.562Z"
 }

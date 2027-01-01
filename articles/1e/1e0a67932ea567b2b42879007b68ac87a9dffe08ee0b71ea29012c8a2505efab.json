@@ -1,7 +1,7 @@
 {
   "id": "44e6f7a7-affe-40a5-b51a-006dbfd2e20f",
-  "title": "Russia-Ukraine war: New year ceasefire appears to hold",
-  "title_normalized": "russia ukraine war new year ceasefire appears to hold",
+  "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+  "title_normalized": "russia and ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
   "url_hash": "1e0a67932ea567b2b42879007b68ac87a9dffe08ee0b71ea29012c8a2505efab",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "a5cbc29315096bf88541bba564bfbb66f6b60af80dcf28bf59eb1d5f7c1780f1",
+  "content_hash": "4fa503974ca8e56fe496dc7d34eb19f4b4af49b552eebc5d2e4de3422da815a7",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "26c54272-8f96-5ec7-ae06-3106cb03a85d",
   "first_seen_at": "2026-12-30T23:46:00.208Z",
   "last_seen_at": "2027-01-01T00:45:29.887Z",
   "seen_count": 3,
-  "revision_count": 2,
-  "content_changed_at": "2026-12-31T18:51:46.814Z",
+  "revision_count": 3,
+  "content_changed_at": "2027-01-01T08:28:42.798Z",
   "created_at": "2026-12-30T23:46:00.208Z",
-  "updated_at": "2027-01-01T00:45:29.887Z"
+  "updated_at": "2027-01-01T08:28:42.798Z"
 }

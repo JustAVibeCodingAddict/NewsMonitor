@@ -1,0 +1,24 @@
+{
+  "id": "2bdf37cc-c7a6-459f-a297-515e088f22cb",
+  "name": "midiacon.com.br",
+  "domain": "midiacon.com.br",
+  "base_url": "https://midiacon.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": "BR",
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "gdelt",
+    "query_key": "geo-pt-gdelt",
+    "run_id": "518abef6-f088-5402-96bd-df3d0ffdce81"
+  },
+  "created_at": "2027-01-01T08:28:42.326Z",
+  "updated_at": "2027-01-01T08:28:42.326Z"
+}

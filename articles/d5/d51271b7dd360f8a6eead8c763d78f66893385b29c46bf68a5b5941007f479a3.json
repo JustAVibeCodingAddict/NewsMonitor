@@ -1,7 +1,7 @@
 {
   "id": "9f214cbb-dbf8-473a-b2a6-b727f223cf98",
-  "title": "Orange County placed under a flash flood warning early Thursday evening",
-  "title_normalized": "orange county placed under a flash flood warning early thursday evening",
+  "title": "UPDATE: The current flash flood warning for Orange County will be expiring at 5:15 p.m.",
+  "title_normalized": "update the current flash flood warning for orange county will be expiring at 5 15 p m",
   "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jMml4MFZ0YXZnRmM4S1FlWHZYTmdERnVtTkZoNElLT2kxdVpnZjFTOXZucWtKQmRvTjgxOFAzemtJN0hPSHV1cjBnYkllbHNzNm9DUXR6N2g2YXFzSmdCbk1VYnIzcFJPcWx3VnJMZw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jMml4MFZ0YXZnRmM4S1FlWHZYTmdERnVtTkZoNElLT2kxdVpnZjFTOXZucWtKQmRvTjgxOFAzemtJN0hPSHV1cjBnYkllbHNzNm9DUXR6N2g2YXFzSmdCbk1VYnIzcFJPcWx3VnJMZw?oc=5",
   "url_hash": "d51271b7dd360f8a6eead8c763d78f66893385b29c46bf68a5b5941007f479a3",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "2b160caca13dd643e613ba13cf6de71fc03bfc03b5d044246049bd0b83e94da8",
+  "content_hash": "50758f152f8146d6ffc14ace145c62f2b152e87020c3600526845a1cc1b3e33c",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "19ee91af-f325-5fe8-a0c5-477b7a019b04",
   "first_seen_at": "2027-01-01T00:45:30.251Z",
   "last_seen_at": "2027-01-01T00:45:30.251Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T08:28:43.011Z",
   "created_at": "2027-01-01T00:45:30.251Z",
-  "updated_at": "2027-01-01T00:45:30.251Z"
+  "updated_at": "2027-01-01T08:28:43.011Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "23b2ff8d-8597-4b9a-8380-c021dc0adfee",
-  "title": "Defesa Civil emite alerta severo de vendaval em Ituiutaba (MG)",
-  "title_normalized": "defesa civil emite alerta severo de vendaval em ituiutaba mg",
+  "title": "Defesa Civil emite alerta severo de vendaval em Minas Gerais; veja as cidades",
+  "title_normalized": "defesa civil emite alerta severo de vendaval em minas gerais veja as cidades",
   "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT1NsUEtLY2FBZ0plNjl3NzhuQXE3TE1sS2lfN3JZejdZQ2pGajFKU2lSMzJWUVNfNWtVNEltcmpBMm85MnE5R2hoaTJmdzlXWFhESHlyS01VeTVHcDlFZlctQUlfNjd0M0ZucWR3Tko0dFJuVzF5MEVaMFhVamNvSXhxVW4xUm81cm1uUg?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT1NsUEtLY2FBZ0plNjl3NzhuQXE3TE1sS2lfN3JZejdZQ2pGajFKU2lSMzJWUVNfNWtVNEltcmpBMm85MnE5R2hoaTJmdzlXWFhESHlyS01VeTVHcDlFZlctQUlfNjd0M0ZucWR3Tko0dFJuVzF5MEVaMFhVamNvSXhxVW4xUm81cm1uUg?oc=5",
   "url_hash": "0f542d9bdcd6c73aeb20ec7630ec603d65deb3ea0012eee6016305ee33b3d926",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "dfc36eb2dd6e15e61977479f456cf708bcd66cb75a8aea3143445ff75b66ce1c",
+  "content_hash": "5485cca45314ef56a3ddbd6d326e143613c2e2e846ec7ea90ee7dfcd38dcdd30",
   "first_collector": "googleNews",
   "first_query_key": "des-pt",
   "first_run_id": "19ee91af-f325-5fe8-a0c5-477b7a019b04",
   "first_seen_at": "2027-01-01T00:45:30.251Z",
   "last_seen_at": "2027-01-01T00:45:30.251Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T08:28:43.011Z",
   "created_at": "2027-01-01T00:45:30.251Z",
-  "updated_at": "2027-01-01T00:45:30.251Z"
+  "updated_at": "2027-01-01T08:28:43.011Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "0b20e1f0-49d9-4756-91a5-909e73907028",
-  "title": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
-  "title_normalized": "rains hit california as a major atmospheric river storm is set to soak new year s eve",
+  "title": "Rains hit California as a major atmospheric river storm soaks New Year’s Eve",
+  "title_normalized": "rains hit california as a major atmospheric river storm soaks new year s eve",
   "canonical_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWpRRkRDZW9kcGE1ejF5bXdnWDRsUUQzUmEwRi1WWXNpLUVUUkxtamxQSzhVbFVqems5aUpmekJJdFNOWlQ0UmZDeTBOWHVMbjJsczVLQ0tFWTBRLVZlZkxOOVd3aWlFeE5QZUNxQUFvZ05BbFlZWEpicTlxY0JmNEszdV9NRGNVWjJhYUdaMEJWSlJKTUU2bVZjd3JPQUo3dWJ3VDJEY2I5NVR4MXRZ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWpRRkRDZW9kcGE1ejF5bXdnWDRsUUQzUmEwRi1WWXNpLUVUUkxtamxQSzhVbFVqems5aUpmekJJdFNOWlQ0UmZDeTBOWHVMbjJsczVLQ0tFWTBRLVZlZkxOOVd3aWlFeE5QZUNxQUFvZ05BbFlZWEpicTlxY0JmNEszdV9NRGNVWjJhYUdaMEJWSlJKTUU2bVZjd3JPQUo3dWJ3VDJEY2I5NVR4MXRZ?oc=5",
   "url_hash": "2f72d129e5205cd228faf8d0a171e003437adcfe8d2b70320334f3d766619f08",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "735bd5eab32ef2f35f1349f23cb1cdaa089e67f7250978810a10b2e23d1ae099",
+  "content_hash": "243031c657d47412c20d46297accdb2a2fdff4bb822d59a593bec82b8499758f",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "af570499-b575-548a-9b2a-f0b7fb4d3674",
   "first_seen_at": "2026-12-31T11:06:22.886Z",
   "last_seen_at": "2027-01-01T00:45:30.251Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T08:28:43.011Z",
   "created_at": "2026-12-31T11:06:22.886Z",
-  "updated_at": "2027-01-01T00:45:30.251Z"
+  "updated_at": "2027-01-01T08:28:43.011Z"
 }
