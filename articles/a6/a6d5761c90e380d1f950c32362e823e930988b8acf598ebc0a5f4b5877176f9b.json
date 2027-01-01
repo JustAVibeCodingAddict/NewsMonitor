@@ -1,7 +1,7 @@
 {
   "id": "ab6124f4-39b5-49aa-a560-38b4c3d78386",
-  "title": "United Nations enters the New Year 2027 without a Secretary General",
-  "title_normalized": "united nations enters the new year 2027 without a secretary general",
+  "title": "United Nations ushers into the New Year 2027 without a Secretary General",
+  "title_normalized": "united nations ushers into the new year 2027 without a secretary general",
   "canonical_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMlBlVkw4YThEbUc5bVlDdm1BS2g5cDZfTXdkTWNBc0hmTWl0X1NaOHV1MnJ3OVBMYVBfdzVSRTNKeHhUQ196akJlUEtlU2U3bmRGdzN1aF9NNVFSSGd0eEplcDFFZ1JoMk02YzFiTmVpS0x6bTRGYXFBMGZlQ3ctNHRyM1VTZFBkZXlJdDZ0U25WVld4bWU1dVpQRmp5bWdQZEE?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMlBlVkw4YThEbUc5bVlDdm1BS2g5cDZfTXdkTWNBc0hmTWl0X1NaOHV1MnJ3OVBMYVBfdzVSRTNKeHhUQ196akJlUEtlU2U3bmRGdzN1aF9NNVFSSGd0eEplcDFFZ1JoMk02YzFiTmVpS0x6bTRGYXFBMGZlQ3ctNHRyM1VTZFBkZXlJdDZ0U25WVld4bWU1dVpQRmp5bWdQZEE?oc=5",
   "url_hash": "a6d5761c90e380d1f950c32362e823e930988b8acf598ebc0a5f4b5877176f9b",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "bbaee2846d677f2f8c6cdcfeb1d1bcf0f59ee718e3939eb7301ab0aca36bd8b2",
+  "content_hash": "cd3d7c950b2f72c9017277dde9053766a9164119548ec0acabb74bf9a982b057",
   "first_collector": "googleNews",
   "first_query_key": "dir-en",
   "first_run_id": "811574db-c83c-5ace-a54f-6173cb756085",
   "first_seen_at": "2026-12-31T18:51:47.327Z",
-  "last_seen_at": "2026-12-31T18:51:47.327Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2027-01-01T00:45:30.634Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T00:45:30.634Z",
   "created_at": "2026-12-31T18:51:47.327Z",
-  "updated_at": "2026-12-31T18:51:47.327Z"
+  "updated_at": "2027-01-01T00:45:30.634Z"
 }

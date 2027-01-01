@@ -1,7 +1,7 @@
 {
   "id": "dbdc94e8-646c-4d39-ab54-a47e1c5cdf9a",
-  "title": "Emmanuel Macron to deliver final New Year's speech as French president",
-  "title_normalized": "emmanuel macron to deliver final new year s speech as french president",
+  "title": "🔴 Follow live: Macron delivers his final New Year's speech as French president",
+  "title_normalized": "follow live macron delivers his final new year s speech as french president",
   "canonical_url": "https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech",
   "original_url": "https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech",
   "url_hash": "9adba2ab638cfcf18dac6671edc7ae09bd37060ec6497b39eca0803bc0275939",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "FR",
   "excerpt": null,
-  "content_hash": "11f68eef6bdf265a6d23c956f91bee067bd96025dd2035adc859825563e4fe42",
+  "content_hash": "019adba7b706a937e437a85b395ce8c4de2d25df7e3a2d2262030544ebf2afe8",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "811574db-c83c-5ace-a54f-6173cb756085",
   "first_seen_at": "2026-12-31T18:51:47.448Z",
-  "last_seen_at": "2026-12-31T18:51:47.448Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2027-01-01T00:45:30.786Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T00:45:30.786Z",
   "created_at": "2026-12-31T18:51:47.448Z",
-  "updated_at": "2026-12-31T18:51:47.448Z"
+  "updated_at": "2027-01-01T00:45:30.786Z"
 }

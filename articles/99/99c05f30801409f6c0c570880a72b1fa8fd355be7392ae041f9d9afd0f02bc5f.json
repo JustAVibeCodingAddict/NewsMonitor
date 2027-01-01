@@ -1,7 +1,7 @@
 {
   "id": "2f1f8f44-30b3-4280-b487-5dc0cb22ece8",
-  "title": "California storm is a New Year's high risk flood danger for L.A.",
-  "title_normalized": "california storm is a new year s high risk flood danger for l a",
+  "title": "California storm a New Year's high risk flood danger for LA",
+  "title_normalized": "california storm a new year s high risk flood danger for la",
   "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRjBuRVNiSEM0UEF1TWh3TlZCajRWN3JNNktXbWRackhhVzFDSWw1Z2VuandvV3VRZWgxd1diaFJrWVNaYkNySWNEZ2hRQi1kQk9hNEVJcTFURjQ1UjROUnNRb3VYN05VYTVHd2hWd0tfdWhWMU8zSkxCLUQzNjZSaHdMMmppd2M4QXdDOVpMOGZGQQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRjBuRVNiSEM0UEF1TWh3TlZCajRWN3JNNktXbWRackhhVzFDSWw1Z2VuandvV3VRZWgxd1diaFJrWVNaYkNySWNEZ2hRQi1kQk9hNEVJcTFURjQ1UjROUnNRb3VYN05VYTVHd2hWd0tfdWhWMU8zSkxCLUQzNjZSaHdMMmppd2M4QXdDOVpMOGZGQQ?oc=5",
   "url_hash": "99c05f30801409f6c0c570880a72b1fa8fd355be7392ae041f9d9afd0f02bc5f",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "4fb614894394df51c3032edcae12e90274f9d311c85b0cab9fe0ecb229f9d795",
+  "content_hash": "257678456898e171e0ef1a51ae9baa99bf027b1e6dd8b009c96b087aca6cb2c0",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "811574db-c83c-5ace-a54f-6173cb756085",
   "first_seen_at": "2026-12-31T18:51:47.136Z",
-  "last_seen_at": "2026-12-31T18:51:47.136Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2027-01-01T00:45:30.251Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T00:45:30.251Z",
   "created_at": "2026-12-31T18:51:47.136Z",
-  "updated_at": "2026-12-31T18:51:47.136Z"
+  "updated_at": "2027-01-01T00:45:30.251Z"
 }

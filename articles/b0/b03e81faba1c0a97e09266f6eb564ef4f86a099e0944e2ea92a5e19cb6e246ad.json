@@ -1,7 +1,7 @@
 {
   "id": "adc400da-df92-4ea7-8a46-f69a8d17d2ec",
-  "title": "Cuban authorities release dissident arrested shortly after US attack on Havana base",
-  "title_normalized": "cuban authorities release dissident arrested shortly after us attack on havana base",
+  "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
+  "title_normalized": "cuba releases dissident arrested shortly after us attack on havana base",
   "canonical_url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
   "original_url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
   "url_hash": "b03e81faba1c0a97e09266f6eb564ef4f86a099e0944e2ea92a5e19cb6e246ad",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "b1b15ac8f29f1dde2a635700071ee2daa4e402a3485be2e0772724f4c1d30972",
+  "content_hash": "526e1ea5e13d03b985060cda1071774a957a8c801fbcbd0f8c8c5283ed21cece",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "811574db-c83c-5ace-a54f-6173cb756085",
   "first_seen_at": "2026-12-31T18:51:47.401Z",
-  "last_seen_at": "2026-12-31T18:51:47.401Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2027-01-01T00:45:30.715Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T00:45:30.715Z",
   "created_at": "2026-12-31T18:51:47.401Z",
-  "updated_at": "2026-12-31T18:51:47.401Z"
+  "updated_at": "2027-01-01T00:45:30.715Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "76b25b9a-9331-4c01-8d34-59174eb64652",
-  "title": "One million brave the rain for Sydney’s New Year celebrations",
-  "title_normalized": "one million brave the rain for sydney s new year celebrations",
+  "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
+  "title_normalized": "huge crowds brave rain for sydney s new year celebrations as police officer hit by illegal firework",
   "canonical_url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
   "original_url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
   "url_hash": "cb2a6a9cba5817976e765cdd326aaf67baebb4df3ab61ac750bdd03039c5caf2",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "bb13229a206206917fe1be8569a75d2a504216e10bca93b557f22d241629e801",
+  "content_hash": "024e9dc9734a70872231d923db3124bebcf100614894c06afcb2dad76306e60c",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "af570499-b575-548a-9b2a-f0b7fb4d3674",
   "first_seen_at": "2026-12-31T11:06:23.288Z",
-  "last_seen_at": "2026-12-31T11:06:23.288Z",
-  "seen_count": 1,
-  "revision_count": 1,
-  "content_changed_at": "2026-12-31T18:51:47.401Z",
+  "last_seen_at": "2027-01-01T00:45:30.715Z",
+  "seen_count": 2,
+  "revision_count": 2,
+  "content_changed_at": "2027-01-01T00:45:30.715Z",
   "created_at": "2026-12-31T11:06:23.288Z",
-  "updated_at": "2026-12-31T18:51:47.401Z"
+  "updated_at": "2027-01-01T00:45:30.715Z"
 }

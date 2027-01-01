@@ -1,7 +1,7 @@
 {
   "id": "abe0ca8a-7c0d-40dd-af93-bcb3e9c1efe4",
-  "title": "Oil and copper jump as Trump imposes tariffs and Iran speculation grows",
-  "title_normalized": "oil and copper jump as trump imposes tariffs and iran speculation grows",
+  "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
+  "title_normalized": "oil and copper jump as trump imposes tariffs us stocks pull back",
   "canonical_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
   "url_hash": "86b5d7ec24722fcb40fc9b7340634694b3719168664ea1815d2fc29acade08da",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "8691ada67ceb310c8b32e082b6d3299eca8b54fd9c6601579d40c5a9a0e15a39",
+  "content_hash": "bce7ed5adb8a67950e3b9d4a0cedeab9011f45bb89da473115903a38e89f7d2c",
   "first_collector": "googleNews",
   "first_query_key": "geo-en",
   "first_run_id": "811574db-c83c-5ace-a54f-6173cb756085",
   "first_seen_at": "2026-12-31T18:51:46.747Z",
-  "last_seen_at": "2026-12-31T18:51:46.747Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2027-01-01T00:45:29.807Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T00:45:29.807Z",
   "created_at": "2026-12-31T18:51:46.747Z",
-  "updated_at": "2026-12-31T18:51:46.747Z"
+  "updated_at": "2027-01-01T00:45:29.807Z"
 }

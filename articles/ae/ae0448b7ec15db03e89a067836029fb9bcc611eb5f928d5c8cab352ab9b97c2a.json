@@ -1,7 +1,7 @@
 {
   "id": "89a26438-8aef-4aff-9902-005e1478745c",
-  "title": "Rose Parade is postponed as giant storm drenches California",
-  "title_normalized": "rose parade is postponed as giant storm drenches california",
+  "title": "Rose Parade is postponed by a day as giant storm drenches California",
+  "title_normalized": "rose parade is postponed by a day as giant storm drenches california",
   "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZkhQeklaZ0hLSGRIcE1WNWtPbTRXd0pXVVFPRnc0T21wQlZFSkZUSVpmd25TZktUVnhRb195d2d3STQ4ZUxLTFBsOGp6NE9EUTVEY3QyNGdIbTJHRnZ2SVpQN2dJSlVRRmR6bWFZbk42M21fUjVzbHlMa2pfVjZKczNpaXYxeEVSZkU4ZThaZEk0WVBISjFFQ1doTnlxUUNuY0xr?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZkhQeklaZ0hLSGRIcE1WNWtPbTRXd0pXVVFPRnc0T21wQlZFSkZUSVpmd25TZktUVnhRb195d2d3STQ4ZUxLTFBsOGp6NE9EUTVEY3QyNGdIbTJHRnZ2SVpQN2dJSlVRRmR6bWFZbk42M21fUjVzbHlMa2pfVjZKczNpaXYxeEVSZkU4ZThaZEk0WVBISjFFQ1doTnlxUUNuY0xr?oc=5",
   "url_hash": "ae0448b7ec15db03e89a067836029fb9bcc611eb5f928d5c8cab352ab9b97c2a",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "5cbccbe17a3a05bf638ff6353f3d2f197061eec50bfc15cfb6fefa6e68a76fc0",
+  "content_hash": "07717661a58c70710e5ab8ba6d5517ece85b1f2e4f814bbad828550f1e707d35",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "d452e76c-7916-5011-924a-79596f1e249b",
   "first_seen_at": "2026-12-31T02:49:37.177Z",
-  "last_seen_at": "2026-12-31T02:49:37.177Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2027-01-01T00:45:30.251Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-01T00:45:30.251Z",
   "created_at": "2026-12-31T02:49:37.177Z",
-  "updated_at": "2026-12-31T02:49:37.177Z"
+  "updated_at": "2027-01-01T00:45:30.251Z"
 }

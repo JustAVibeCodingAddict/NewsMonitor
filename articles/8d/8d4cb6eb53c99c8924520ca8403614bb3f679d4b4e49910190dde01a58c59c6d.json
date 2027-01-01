@@ -1,7 +1,7 @@
 {
   "id": "d2913859-3b75-495d-a064-8ca6cb19a332",
-  "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-  "title_normalized": "russia and ukraine swap hundreds more prisoners as new year ceasefire under way",
+  "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+  "title_normalized": "russia and ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
   "canonical_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
   "original_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
   "url_hash": "8d4cb6eb53c99c8924520ca8403614bb3f679d4b4e49910190dde01a58c59c6d",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "15748008f022a7b755167c36f19b55bf07038fd69fb011366522f49e03b26cb6",
+  "content_hash": "4fa503974ca8e56fe496dc7d34eb19f4b4af49b552eebc5d2e4de3422da815a7",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "26c54272-8f96-5ec7-ae06-3106cb03a85d",
   "first_seen_at": "2026-12-30T23:46:00.807Z",
-  "last_seen_at": "2026-12-31T02:49:37.414Z",
-  "seen_count": 2,
-  "revision_count": 2,
-  "content_changed_at": "2026-12-31T18:51:47.401Z",
+  "last_seen_at": "2027-01-01T00:45:30.786Z",
+  "seen_count": 3,
+  "revision_count": 3,
+  "content_changed_at": "2027-01-01T00:45:30.786Z",
   "created_at": "2026-12-30T23:46:00.807Z",
-  "updated_at": "2026-12-31T18:51:47.401Z"
+  "updated_at": "2027-01-01T00:45:30.786Z"
 }
