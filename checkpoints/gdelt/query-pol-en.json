@@ -1,14 +1,14 @@
 {
   "collector": "gdelt",
   "scope_key": "query:pol-en",
-  "last_attempt_at": "2026-12-31T18:50:39.249Z",
+  "last_attempt_at": "2027-01-02T14:35:20.476Z",
   "last_success_at": "2026-12-23T17:25:26.913Z",
   "last_item_published_at": "2026-12-23T14:30:00.000Z",
   "etag": null,
   "last_modified": null,
   "cursor": null,
-  "consecutive_failures": 6,
-  "next_eligible_at": "2026-12-31T19:50:51.045Z",
+  "consecutive_failures": 7,
+  "next_eligible_at": "2027-01-02T16:35:33.355Z",
   "last_error_code": "ERR_HTTP_429",
-  "updated_at": "2026-12-31T18:50:39.249Z"
+  "updated_at": "2027-01-02T14:35:20.476Z"
 }

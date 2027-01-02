@@ -1,7 +1,7 @@
 {
   "id": "12a2afaf-4e6a-4aa3-a200-0d71cddf5f66",
-  "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
-  "title_normalized": "middle east crisis live iran s supreme leader mojtaba khamenei reportedly targeted us deploys mother of all bombs in attacks",
+  "title": "Trump to give update after US-Israel strikes on Iran prompt retaliation across the Middle East – live",
+  "title_normalized": "trump to give update after us israel strikes on iran prompt retaliation across the middle east live",
   "canonical_url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
   "original_url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
   "url_hash": "1892d19e19364faf63df8057f5c9cc6f74457851e15da6799f06349ed0c9f6cf",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "5aab5740da4bffa316be4eb3dade1efd797f7c4c022943d565eb907c1b237a66",
+  "content_hash": "59e672c3f967076b9cfcf4d7c6a47b6ba5fc1860e0162480ad2ac7127f348a67",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "0425d887-5cc8-54ee-b069-98c3f972ba7c",
   "first_seen_at": "2027-01-01T23:46:52.165Z",
   "last_seen_at": "2027-01-02T06:33:14.998Z",
   "seen_count": 2,
-  "revision_count": 1,
-  "content_changed_at": "2027-01-02T06:33:14.998Z",
+  "revision_count": 2,
+  "content_changed_at": "2027-01-02T14:36:49.687Z",
   "created_at": "2027-01-01T23:46:52.165Z",
-  "updated_at": "2027-01-02T06:33:14.998Z"
+  "updated_at": "2027-01-02T14:36:49.687Z"
 }

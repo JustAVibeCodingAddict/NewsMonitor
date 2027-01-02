@@ -1,7 +1,7 @@
 {
   "id": "f589124e-2ee3-496b-b095-5f72cec7fb93",
-  "title": "EUA voltam a bombardear o Irã e Trump fala em 'algo raramente visto na era militar moderna'",
-  "title_normalized": "eua voltam a bombardear o ira e trump fala em algo raramente visto na era militar moderna",
+  "title": "EUA atacam o Irã e têm líder supremo como alvo, Teerã diz que 100 morreram e retalia países vizinhos; o que aconteceu até agora",
+  "title_normalized": "eua atacam o ira e tem lider supremo como alvo teera diz que 100 morreram e retalia paises vizinhos o que aconteceu ate agora",
   "canonical_url": "https://www.bbc.com/portuguese/articles/cmd662n1wq4eo",
   "original_url": "https://www.bbc.com/portuguese/articles/cmd662n1wq4eo?at_medium=RSS&at_campaign=rss",
   "url_hash": "fe5b051117d72df004dbef93fd8cce5867192d348a9890deec08c08b8ebcc860",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "c6110046f71ff62b321db4d52055edd00bc3dc9f04fc1e6afdd95b7b45167b51",
+  "content_hash": "03b45c26bfa4fd4f014ec90e32589ebe94d3a5afeef30dfddad1416370a08932",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "2d750854-bb2d-5dec-959e-023735def508",
   "first_seen_at": "2027-01-02T06:33:15.215Z",
   "last_seen_at": "2027-01-02T06:33:15.215Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-02T14:36:49.765Z",
   "created_at": "2027-01-02T06:33:15.215Z",
-  "updated_at": "2027-01-02T06:33:15.215Z"
+  "updated_at": "2027-01-02T14:36:49.765Z"
 }

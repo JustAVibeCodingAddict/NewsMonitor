@@ -1,7 +1,7 @@
 {
   "id": "a691f30c-34da-4a9c-aff0-d1c887d4a5c7",
-  "title": "Ventos fortes derrubam árvores e causam danos à rede elétrica em cidades do oeste paulista",
-  "title_normalized": "ventos fortes derrubam arvores e causam danos a rede eletrica em cidades do oeste paulista",
+  "title": "Ventos fortes derrubam árvores, causam danos à rede elétrica e deixam desalojados em cidades do oeste paulista",
+  "title_normalized": "ventos fortes derrubam arvores causam danos a rede eletrica e deixam desalojados em cidades do oeste paulista",
   "canonical_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNy1NMXNQSFo3cW9JT3dEZXNMY3BFbjdxc0d5MGhWMGszOVhwSmhKVUZzWkdVSDJmVy1nREpPVy1TRkVZcEpYTGJBR0FxUkxSUUx2TWdtMGRDaEd1WWltcG9FSnZfT0p6YjhrVC1oQ3o3UmdmNXhaWFVtUHRBbndDdUZVSVVka3lQQm9EbDBvNm5SVUVEWWpjMDFMeGh6NC1GMWpzS1Ftb1owTjZ4cXlEMUxFX0hxMUM4Y3luN0dIb1ZMdk9qaDFTMWpGRlZVd2s5WV9IQzBLY0tSOG5PUjluTWJuZTE1Y1hESXdzdVBVbDRhdGdjSFJrb2hMSnLSAYsCQVVfeXFMUFNycVlxOWFpeTNVWVJobmdidjNUZDgxbVIzU25TbmQ0cWZYMC1ZNm1yekNxNzJlU0p6UW5idks3UGxrc1RGYmN1NmcyS01TNEl4bnpqQkhmSGZfLTdCWHV6Uk93aFNjbEQ1RmFlb0hnSWxJZWVjZEFkOUdZVnpVZEVCeXd0NC05SnVWZlV5ZnZYNF9WSUlfT2NfaTB4Qy15WUNYVnlSSkc5N0dPUXV3eGhXbXI5V08tWHlpMUFNRnE2ZkViTjlOb1lZSGJqNnA4SW8wTnpqQ1J0UU5jUU94WHlfT2M3bTdPaVFybXd2RHpSeXcxU1gyLXhzZDE1VEthaUJGUzVQRENxWXhj?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNy1NMXNQSFo3cW9JT3dEZXNMY3BFbjdxc0d5MGhWMGszOVhwSmhKVUZzWkdVSDJmVy1nREpPVy1TRkVZcEpYTGJBR0FxUkxSUUx2TWdtMGRDaEd1WWltcG9FSnZfT0p6YjhrVC1oQ3o3UmdmNXhaWFVtUHRBbndDdUZVSVVka3lQQm9EbDBvNm5SVUVEWWpjMDFMeGh6NC1GMWpzS1Ftb1owTjZ4cXlEMUxFX0hxMUM4Y3luN0dIb1ZMdk9qaDFTMWpGRlZVd2s5WV9IQzBLY0tSOG5PUjluTWJuZTE1Y1hESXdzdVBVbDRhdGdjSFJrb2hMSnLSAYsCQVVfeXFMUFNycVlxOWFpeTNVWVJobmdidjNUZDgxbVIzU25TbmQ0cWZYMC1ZNm1yekNxNzJlU0p6UW5idks3UGxrc1RGYmN1NmcyS01TNEl4bnpqQkhmSGZfLTdCWHV6Uk93aFNjbEQ1RmFlb0hnSWxJZWVjZEFkOUdZVnpVZEVCeXd0NC05SnVWZlV5ZnZYNF9WSUlfT2NfaTB4Qy15WUNYVnlSSkc5N0dPUXV3eGhXbXI5V08tWHlpMUFNRnE2ZkViTjlOb1lZSGJqNnA4SW8wTnpqQ1J0UU5jUU94WHlfT2M3bTdPaVFybXd2RHpSeXcxU1gyLXhzZDE1VEthaUJGUzVQRENxWXhj?oc=5",
   "url_hash": "410cdf4ff9ab63842241eb0ab13951d5997d5a21dd6d9674d0aa78678626cc55",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "ad7ec3b10db156492fa52a21164138d3cc77a3509620f4e36d385f66f109bd32",
+  "content_hash": "510846d91c5a4357889f1b8096d4f845523237de84e27fb038fca8c3401fb627",
   "first_collector": "googleNews",
   "first_query_key": "pol-pt",
   "first_run_id": "0425d887-5cc8-54ee-b069-98c3f972ba7c",
   "first_seen_at": "2027-01-01T23:46:51.613Z",
   "last_seen_at": "2027-01-02T06:33:13.710Z",
   "seen_count": 2,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-02T14:36:49.169Z",
   "created_at": "2027-01-01T23:46:51.613Z",
-  "updated_at": "2027-01-02T06:33:13.710Z"
+  "updated_at": "2027-01-02T14:36:49.169Z"
 }

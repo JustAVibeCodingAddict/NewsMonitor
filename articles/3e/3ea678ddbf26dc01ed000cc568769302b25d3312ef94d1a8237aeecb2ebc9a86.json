@@ -1,7 +1,7 @@
 {
   "id": "e5043388-4a46-4aad-bd40-0c8dd9192518",
-  "title": "Donald Trump doubles down on the war that cost him Congress",
-  "title_normalized": "donald trump doubles down on the war that cost him congress",
+  "title": "Donald Trump reignites the war that cost him Congress",
+  "title_normalized": "donald trump reignites the war that cost him congress",
   "canonical_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV0dCeWNsM1VpcW9hOHhieTNxVDU2el9wSVlzcVBDSkhFOFdxZGRkak1DNVFZTlBJWUg4bUJJYUFUTk55WTF1SFZMZ1NGNkltVTNxeEJCakVRNjVIdXNfWVN1bHFBN25GYkVGOHlnZWQ5MDBuN0NXTlpkLUZmQnZ3SjkyUEk?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV0dCeWNsM1VpcW9hOHhieTNxVDU2el9wSVlzcVBDSkhFOFdxZGRkak1DNVFZTlBJWUg4bUJJYUFUTk55WTF1SFZMZ1NGNkltVTNxeEJCakVRNjVIdXNfWVN1bHFBN25GYkVGOHlnZWQ5MDBuN0NXTlpkLUZmQnZ3SjkyUEk?oc=5",
   "url_hash": "3ea678ddbf26dc01ed000cc568769302b25d3312ef94d1a8237aeecb2ebc9a86",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "306c6340f6fb53fb46b71f0197ce528ba3219a89b3b81e11e07a2db17f8c92e7",
+  "content_hash": "5b66f789aa704e9d824f81e20d886910552a450b2e6b2af2261396de7e15d796",
   "first_collector": "googleNews",
   "first_query_key": "pol-en",
   "first_run_id": "2d750854-bb2d-5dec-959e-023735def508",
   "first_seen_at": "2027-01-02T06:33:13.710Z",
   "last_seen_at": "2027-01-02T06:33:13.710Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-02T14:36:49.169Z",
   "created_at": "2027-01-02T06:33:13.710Z",
-  "updated_at": "2027-01-02T06:33:13.710Z"
+  "updated_at": "2027-01-02T14:36:49.169Z"
 }

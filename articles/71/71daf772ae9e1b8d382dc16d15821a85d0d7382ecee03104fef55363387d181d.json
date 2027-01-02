@@ -1,7 +1,7 @@
 {
   "id": "24c4c1e8-a5fb-46d2-904d-548870fbebd0",
-  "title": "Cuban economy: the revolution sank it, not the embargo",
-  "title_normalized": "cuban economy the revolution sank it not the embargo",
+  "title": "Study: the 1959 revolution, not the embargo, sank the Cuban economy",
+  "title_normalized": "study the 1959 revolution not the embargo sank the cuban economy",
   "canonical_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQczZBM2l3Q2V6Njd2QTE4SFp4dE93dnByVTBhU2czZU11bW1GUnFtYzVQZjBQaGlqalRWMkE5b3RLRy04cWkwTmliZHgwdkFUa1JNY19WcUtDblJMdnAycnhFREhMSHpOX1BZcUJobWljQWRUeDEzT2RTaUx4UDZ1YWt3?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQczZBM2l3Q2V6Njd2QTE4SFp4dE93dnByVTBhU2czZU11bW1GUnFtYzVQZjBQaGlqalRWMkE5b3RLRy04cWkwTmliZHgwdkFUa1JNY19WcUtDblJMdnAycnhFREhMSHpOX1BZcUJobWljQWRUeDEzT2RTaUx4UDZ1YWt3?oc=5",
   "url_hash": "71daf772ae9e1b8d382dc16d15821a85d0d7382ecee03104fef55363387d181d",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "8f9c1c100703255a8a1d2fd36a889249136f1828cc251b0321b3a4a58ffd521c",
+  "content_hash": "46e16f20a2c755d5aa267de54592dd59fbaf29262e831030397f356eda607c7d",
   "first_collector": "googleNews",
   "first_query_key": "eco-en",
   "first_run_id": "2d750854-bb2d-5dec-959e-023735def508",
   "first_seen_at": "2027-01-02T06:33:13.838Z",
   "last_seen_at": "2027-01-02T06:33:13.838Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-02T14:36:49.223Z",
   "created_at": "2027-01-02T06:33:13.838Z",
-  "updated_at": "2027-01-02T06:33:13.838Z"
+  "updated_at": "2027-01-02T14:36:49.223Z"
 }

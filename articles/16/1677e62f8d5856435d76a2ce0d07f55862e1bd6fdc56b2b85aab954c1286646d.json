@@ -1,7 +1,7 @@
 {
   "id": "b60134a4-cd96-4be5-9d30-a02be9255a61",
-  "title": "Affordability remains a top issue in 2027",
-  "title_normalized": "affordability remains a top issue in 2027",
+  "title": "Affordability remains a top issue for consumer in 2027",
+  "title_normalized": "affordability remains a top issue for consumer in 2027",
   "canonical_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdFlfZ0NRLUYxM0cxaV9nNElsMXVsV0dpOVVLa3hKc0F4Zzh4TzFTWjZvVjZMN09sSm0ycXFXaFdpakNCYmZpSnNsbUVpM0dHaURiRkxrdWs3Sml5eUQ5NVlxWWJaV25EbUJ5Z0VxREN0WVNVUGdkTmdMQWNGZVNyYkpQdHl6dXI1eW9sTXd3?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdFlfZ0NRLUYxM0cxaV9nNElsMXVsV0dpOVVLa3hKc0F4Zzh4TzFTWjZvVjZMN09sSm0ycXFXaFdpakNCYmZpSnNsbUVpM0dHaURiRkxrdWs3Sml5eUQ5NVlxWWJaV25EbUJ5Z0VxREN0WVNVUGdkTmdMQWNGZVNyYkpQdHl6dXI1eW9sTXd3?oc=5",
   "url_hash": "1677e62f8d5856435d76a2ce0d07f55862e1bd6fdc56b2b85aab954c1286646d",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "51e65774d67c6a6db9688a5aca7ccfe77772a80058fee6fd231d1dd80598500f",
+  "content_hash": "fdf8528a042c40a8d6a8bd737892878f63fe56f84f275d9c2b46095c60595e20",
   "first_collector": "googleNews",
   "first_query_key": "eco-en",
   "first_run_id": "2d750854-bb2d-5dec-959e-023735def508",
   "first_seen_at": "2027-01-02T06:33:13.838Z",
   "last_seen_at": "2027-01-02T06:33:13.838Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-02T14:36:49.223Z",
   "created_at": "2027-01-02T06:33:13.838Z",
-  "updated_at": "2027-01-02T06:33:13.838Z"
+  "updated_at": "2027-01-02T14:36:49.223Z"
 }

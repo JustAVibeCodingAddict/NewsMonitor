@@ -1,7 +1,7 @@
 {
   "id": "fd7d01aa-8fea-4165-8f77-4f8c8292f747",
-  "title": "Iran fires missiles after new joint US-Israeli attack",
-  "title_normalized": "iran fires missiles after new joint us israeli attack",
+  "title": "Iran fires missiles in response to new joint US-Israeli attack",
+  "title_normalized": "iran fires missiles in response to new joint us israeli attack",
   "canonical_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5",
   "url_hash": "e3d94f59cea8b2a91112fc0666f12490739d62a37c1242bd36a91a48ff39ff78",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "01812d1f82de15ebda79e52107fcdf6280a0594ab17b2ede7aeb778e4a83edaa",
+  "content_hash": "6b9e9b82da025e8fccd79aa6c3ebf152e87b00d3cce49fcb7723e82a86302edd",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "2d750854-bb2d-5dec-959e-023735def508",
   "first_seen_at": "2027-01-02T06:33:14.080Z",
   "last_seen_at": "2027-01-02T06:33:14.080Z",
   "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-02T14:36:49.319Z",
   "created_at": "2027-01-02T06:33:14.080Z",
-  "updated_at": "2027-01-02T06:33:14.080Z"
+  "updated_at": "2027-01-02T14:36:49.319Z"
 }
