@@ -1,7 +1,7 @@
 {
   "id": "0f6c23fd-58e8-4c12-a1df-a9e03fab4137",
-  "title": "New Year's storm batters California with drenching rains, tornadoes and a blizzard in the mountains",
-  "title_normalized": "new year s storm batters california with drenching rains tornadoes and a blizzard in the mountains",
+  "title": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard",
+  "title_normalized": "new year s storm batters california with flash floods tornadoes and a mountain blizzard",
   "canonical_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5",
   "url_hash": "5f0697375180557ceba768c9f4b1ca5210ba3d289edc21dd07021bf44e43e632",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "bb31686ae627e8c14bb6048a2bd2319503ff1f1df44ce40fd7c93be4702c24ff",
+  "content_hash": "4b7210635560e9088388e7fe016c90fb85165109d0b9ad669a6db3a168619971",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "0425d887-5cc8-54ee-b069-98c3f972ba7c",
   "first_seen_at": "2027-01-01T23:46:51.963Z",
-  "last_seen_at": "2027-01-01T23:46:51.963Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2027-01-02T06:33:14.590Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-02T06:33:14.590Z",
   "created_at": "2027-01-01T23:46:51.963Z",
-  "updated_at": "2027-01-01T23:46:51.963Z"
+  "updated_at": "2027-01-02T06:33:14.590Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "7429d461-a9e1-44d4-8476-6a168679ca2c",
-  "title": "Irã registra explosões após dez meses de guerra, diz jornal e agência",
-  "title_normalized": "ira registra explosoes apos dez meses de guerra diz jornal e agencia",
+  "title": "EUA e Israel lançam rodada de ataques ao Irã após dez meses de guerra",
+  "title_normalized": "eua e israel lancam rodada de ataques ao ira apos dez meses de guerra",
   "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTTJRQVpPeVNScVNySHBUMlJaaDN4RzJvQXItWFRHMjkyWE9qOVctQUNLdVh1UUxEUWlPU0c2bG5mSVNrTkkwN0dPNjhfUlVBR000VUNYTFdYbU9mdVNaMno1OFBfWDhhdXdHc3Nwd1lIcmIzRUQ3dUd6UTlkTTYteVNrenBaZFEtLXJqR3VpSUpYQQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTTJRQVpPeVNScVNySHBUMlJaaDN4RzJvQXItWFRHMjkyWE9qOVctQUNLdVh1UUxEUWlPU0c2bG5mSVNrTkkwN0dPNjhfUlVBR000VUNYTFdYbU9mdVNaMno1OFBfWDhhdXdHc3Nwd1lIcmIzRUQ3dUd6UTlkTTYteVNrenBaZFEtLXJqR3VpSUpYQQ?oc=5",
   "url_hash": "857cebb5fa3cf0f58f90c54094a668bb6847fd7cef598d99e9d1c9749a522af1",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "1cbc54a73c73930d3d2f1f6801047cbdd66f31977cd2e3896fd7b02cc47a5af2",
+  "content_hash": "45335674661a3745e18a85f20aeff77e166e8da95ce943fb2a8061f9354eaa08",
   "first_collector": "googleNews",
   "first_query_key": "con-pt",
   "first_run_id": "0425d887-5cc8-54ee-b069-98c3f972ba7c",
   "first_seen_at": "2027-01-01T23:46:51.739Z",
-  "last_seen_at": "2027-01-01T23:46:51.739Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2027-01-02T06:33:14.080Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-02T06:33:14.080Z",
   "created_at": "2027-01-01T23:46:51.739Z",
-  "updated_at": "2027-01-01T23:46:51.739Z"
+  "updated_at": "2027-01-02T06:33:14.080Z"
 }

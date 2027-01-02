@@ -1,0 +1,24 @@
+{
+  "id": "00f006e4-3d01-40ad-9ba9-ec0d174cd165",
+  "name": "O Eco Jornal Online",
+  "domain": "oecojornal.com.br",
+  "base_url": "https://oecojornal.com.br/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "pos-pt",
+    "run_id": "2d750854-bb2d-5dec-959e-023735def508"
+  },
+  "created_at": "2027-01-02T06:33:13.686Z",
+  "updated_at": "2027-01-02T06:33:13.686Z"
+}

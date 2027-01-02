@@ -1,7 +1,7 @@
 {
   "id": "4ea5f02f-82e7-4ebf-b90f-76984524fb64",
-  "title": "Evacuation warnings issued as severe storm pummels San Diego County",
-  "title_normalized": "evacuation warnings issued as severe storm pummels san diego county",
+  "title": "Winter storm hits its peak as outages, rescues reported in San Diego County",
+  "title_normalized": "winter storm hits its peak as outages rescues reported in san diego county",
   "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUzlDZUxZbUNqell4MndWWWllUFVzcEtCd0Z3Z1JOWUlKaHJWUE1wVUhUbmExcFRLbWtxNnl4Tlh6bzY0b1ZJa3ZzZ2ZuNjNhc3NrZVA2Ri1zendYS2x3bnhUY2pReGNqUG1UTDVkT1NGQXBvNGxwQWZrYjFfa1d4M1EwcDFJU0pzTUROWjF1bThTb0J4RU9vcFREN3cwb1BqOU5xbExjQW9FUQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUzlDZUxZbUNqell4MndWWWllUFVzcEtCd0Z3Z1JOWUlKaHJWUE1wVUhUbmExcFRLbWtxNnl4Tlh6bzY0b1ZJa3ZzZ2ZuNjNhc3NrZVA2Ri1zendYS2x3bnhUY2pReGNqUG1UTDVkT1NGQXBvNGxwQWZrYjFfa1d4M1EwcDFJU0pzTUROWjF1bThTb0J4RU9vcFREN3cwb1BqOU5xbExjQW9FUQ?oc=5",
   "url_hash": "a3f6e4ed369754237efcd9e1eb1f157cb78172462744397bafbd042b4879b107",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "e8faada463a677ddfb306b263fd72b722f62c042baaa7ac7f3bc943c41519240",
+  "content_hash": "6873ade05194ce152c494be2924aec6ae04d3dfbfb86b8755a542e07c5be90f1",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "0425d887-5cc8-54ee-b069-98c3f972ba7c",
   "first_seen_at": "2027-01-01T23:46:51.963Z",
-  "last_seen_at": "2027-01-01T23:46:51.963Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2027-01-02T06:33:14.590Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-02T06:33:14.590Z",
   "created_at": "2027-01-01T23:46:51.963Z",
-  "updated_at": "2027-01-01T23:46:51.963Z"
+  "updated_at": "2027-01-02T06:33:14.590Z"
 }

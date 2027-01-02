@@ -1,7 +1,7 @@
 {
   "id": "64bd6952-508e-4d71-bdea-39f87eb766c4",
-  "title": "Physical AI: Artificial Intelligence Meets the Real World",
-  "title_normalized": "physical ai artificial intelligence meets the real world",
+  "title": "Physical AI in 2027: Bringing Artificial Intelligence into the Real World",
+  "title_normalized": "physical ai in 2027 bringing artificial intelligence into the real world",
   "canonical_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUtGN2FzN1J6OTZMMWxVXzBLRDJMaVAtVXFxaDNjbHBXT0lReWsyVmxwdkI2dHRJcHN1emU5VVJwdmExZElJLWtDZjlUNC1HU2RMLVRaWHB2UzNwN3lDNkxua2R2MHA3aG1NRHBEMmRhdEdSNTJJU045czlBOFotTVJVWlY2N3NyaXRiVTQ1enhhbnNsNlBicUI4TDFaakNQbzBHWWpLVm4xeFpkT0pwdU1ZQ2Z0cG1Va0FRM3lTcl9fdw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUtGN2FzN1J6OTZMMWxVXzBLRDJMaVAtVXFxaDNjbHBXT0lReWsyVmxwdkI2dHRJcHN1emU5VVJwdmExZElJLWtDZjlUNC1HU2RMLVRaWHB2UzNwN3lDNkxua2R2MHA3aG1NRHBEMmRhdEdSNTJJU045czlBOFotTVJVWlY2N3NyaXRiVTQ1enhhbnNsNlBicUI4TDFaakNQbzBHWWpLVm4xeFpkT0pwdU1ZQ2Z0cG1Va0FRM3lTcl9fdw?oc=5",
   "url_hash": "1fd452995a4c577af575b58faf8a2caad173efad0420bddbe15996ac0abcd407",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "7945b17e83c66788f65f6b680ae96b21e45e443519dc2cb5d757382a47084167",
+  "content_hash": "cad5112336bb982b231cea46f0cbdedc83ade39d0bb80aa8d0f43e542d713842",
   "first_collector": "googleNews",
   "first_query_key": "tec-en",
   "first_run_id": "0425d887-5cc8-54ee-b069-98c3f972ba7c",
   "first_seen_at": "2027-01-01T23:46:51.786Z",
-  "last_seen_at": "2027-01-01T23:46:51.786Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2027-01-02T06:33:14.170Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-02T06:33:14.170Z",
   "created_at": "2027-01-01T23:46:51.786Z",
-  "updated_at": "2027-01-01T23:46:51.786Z"
+  "updated_at": "2027-01-02T06:33:14.170Z"
 }

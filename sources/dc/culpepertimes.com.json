@@ -1,0 +1,24 @@
+{
+  "id": "0c34a0d0-0845-4d29-9dca-2dd855d58d71",
+  "name": "www.culpepertimes.com",
+  "domain": "culpepertimes.com",
+  "base_url": "https://culpepertimes.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "sau-en",
+    "run_id": "2d750854-bb2d-5dec-959e-023735def508"
+  },
+  "created_at": "2027-01-02T06:33:13.648Z",
+  "updated_at": "2027-01-02T06:33:13.648Z"
+}

@@ -1,7 +1,7 @@
 {
   "id": "cf215967-98e0-4751-a622-a885c4491226",
-  "title": "Worst of winter storm expected to hit Friday with some roads already flooded",
-  "title_normalized": "worst of winter storm expected to hit friday with some roads already flooded",
+  "title": "Worst of winter storm hits San Diego, with residents facing flooding, evacuation warnings, power outages",
+  "title_normalized": "worst of winter storm hits san diego with residents facing flooding evacuation warnings power outages",
   "canonical_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTkNtUVlyYlRxZnpGU3NkZ0g0OG9oS0xZdkFha2VoLXVpZzZnUGRFQjdfb0w0Rk9hS1dsa29RNklhYmtjUThGRVhVTlpocUcyTHFwSW55NHpXdm45MENBN2xQSXRrQ2tkUk9PYzg1dU0zOWY4MGhaSHA2YzlUQmRINnM1LUZpMm51SXo2T2JmeEdObkk5RUhNd2xUQlY0Zw?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTkNtUVlyYlRxZnpGU3NkZ0g0OG9oS0xZdkFha2VoLXVpZzZnUGRFQjdfb0w0Rk9hS1dsa29RNklhYmtjUThGRVhVTlpocUcyTHFwSW55NHpXdm45MENBN2xQSXRrQ2tkUk9PYzg1dU0zOWY4MGhaSHA2YzlUQmRINnM1LUZpMm51SXo2T2JmeEdObkk5RUhNd2xUQlY0Zw?oc=5",
   "url_hash": "1d73e51cd86414a8eff00900dd97dee70f7f50db5ff7608fe06e3cd995223013",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "fe3da832c34f2209b5b90839b07230ded4de2b948f53f1f0121b69a8452202d5",
+  "content_hash": "0d5ef05a5b600cbf90657ce1e46823c1c0f46a8162bedc308651fbc1a635883d",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "4b49508f-3b2c-5ea1-a69a-090b3da3e8b5",
   "first_seen_at": "2027-01-01T17:31:39.547Z",
-  "last_seen_at": "2027-01-01T17:31:39.547Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2027-01-02T06:33:14.590Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-02T06:33:14.590Z",
   "created_at": "2027-01-01T17:31:39.547Z",
-  "updated_at": "2027-01-01T17:31:39.547Z"
+  "updated_at": "2027-01-02T06:33:14.590Z"
 }

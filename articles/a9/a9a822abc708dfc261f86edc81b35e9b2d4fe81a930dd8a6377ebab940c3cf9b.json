@@ -1,7 +1,7 @@
 {
   "id": "e8b8a37e-3bdf-46d9-8908-2269f0029274",
-  "title": "Tornado hits Altadena in Los Angeles as storm upends New Year celebrations",
-  "title_normalized": "tornado hits altadena in los angeles as storm upends new year celebrations",
+  "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+  "title_normalized": "rose bowl halted for first time ever as tornado and heavy rain slam los angeles",
   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xU3MwNFBNLXZVSU9mMG4tNWNHRm9PV3k4bHFOcHdvb2c5dVM5aUV2Z0RteUpMYks0a3VFVVRwdkp1X1l5SXJUV3loc0hxYS1mUmRKeXM1SThCMms?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xU3MwNFBNLXZVSU9mMG4tNWNHRm9PV3k4bHFOcHdvb2c5dVM5aUV2Z0RteUpMYks0a3VFVVRwdkp1X1l5SXJUV3loc0hxYS1mUmRKeXM1SThCMms?oc=5",
   "url_hash": "a9a822abc708dfc261f86edc81b35e9b2d4fe81a930dd8a6377ebab940c3cf9b",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "GB",
   "excerpt": null,
-  "content_hash": "aa5ceef41f229e583a451e2184d03b614eda1b309501b5f3deab4b6d74937d5d",
+  "content_hash": "2021800e8981ed5ffee19a438945523f73b0f4147e5faeeb935a9b0a88dd1f0d",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "518abef6-f088-5402-96bd-df3d0ffdce81",
   "first_seen_at": "2027-01-01T08:28:43.011Z",
-  "last_seen_at": "2027-01-01T08:28:43.011Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2027-01-02T06:33:14.590Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-02T06:33:14.590Z",
   "created_at": "2027-01-01T08:28:43.011Z",
-  "updated_at": "2027-01-01T08:28:43.011Z"
+  "updated_at": "2027-01-02T06:33:14.590Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "ecfee105-7c26-48f0-8a0b-b4d70fea0a1c",
-  "title": "EUA e Israel lançam ataques contra Irã",
-  "title_normalized": "eua e israel lancam ataques contra ira",
+  "title": "Estados Unidos e Israel retomam guerra e atacam Irã, que retalia",
+  "title_normalized": "estados unidos e israel retomam guerra e atacam ira que retalia",
   "canonical_url": "https://www1.folha.uol.com.br/mundo/2027/01/eua-e-israel-lancam-ataques-contra-ira.shtml",
   "original_url": "https://www1.folha.uol.com.br/mundo/2027/01/eua-e-israel-lancam-ataques-contra-ira.shtml",
   "url_hash": "05c3a80ad2f9204a08dce22b3de848905a63014c2a3f457d38b47a1107e4ac37",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "BR",
   "excerpt": null,
-  "content_hash": "a3152b0f5bd2a6fab48d3b53ea15c16ba5ed32abbf1d95b7bce9d0d3c1ca23d3",
+  "content_hash": "16e8f043cd76914386c554b982d0ca0ed328ef998bcc1a3ed0aca0643b46b37a",
   "first_collector": "rss",
   "first_query_key": null,
   "first_run_id": "0425d887-5cc8-54ee-b069-98c3f972ba7c",
   "first_seen_at": "2027-01-01T23:46:52.165Z",
-  "last_seen_at": "2027-01-01T23:46:52.165Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2027-01-02T06:33:14.998Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-02T06:33:14.998Z",
   "created_at": "2027-01-01T23:46:52.165Z",
-  "updated_at": "2027-01-01T23:46:52.165Z"
+  "updated_at": "2027-01-02T06:33:14.998Z"
 }

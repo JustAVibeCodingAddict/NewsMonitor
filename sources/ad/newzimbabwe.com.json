@@ -1,0 +1,24 @@
+{
+  "id": "ec9f7bdf-c29f-40ff-8921-eb88a250e3dd",
+  "name": "NewZimbabwe.com",
+  "domain": "newzimbabwe.com",
+  "base_url": "https://newzimbabwe.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "dir-en",
+    "run_id": "2d750854-bb2d-5dec-959e-023735def508"
+  },
+  "created_at": "2027-01-02T06:33:13.707Z",
+  "updated_at": "2027-01-02T06:33:13.707Z"
+}

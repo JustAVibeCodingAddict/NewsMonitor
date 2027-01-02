@@ -1,7 +1,7 @@
 {
   "id": "392496b3-50a4-42de-b556-736710393040",
-  "title": "Health officials warn religious exemption could raise disease risk despite 99% vaccine rate",
-  "title_normalized": "health officials warn religious exemption could raise disease risk despite 99 vaccine rate",
+  "title": "Health officials say religious exemption could raise disease risk despite 99% vaccine rate",
+  "title_normalized": "health officials say religious exemption could raise disease risk despite 99 vaccine rate",
   "canonical_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWNDNUdVT0lXLU1TV2l4UXg5MDl1M1BfTWM2WjNCRDQyZUhBbDhfbFI3TVVJYkZuYU5nNUQ2a0Exa19BbkNkb21WejZqNV9JbXlIdzkySEdNQkNacW9JcXFEaWZOVTBwSjExbnNLdzF4LS14YjVBamx1YzUzSTRLWjRQR0VYamg0N0ZuYUFyeF85MExJWmdTb3RQbXBSNkZtVWw5bXp1Q2VBSU13VEdHV1E1a2FndGlwbU9BbA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWNDNUdVT0lXLU1TV2l4UXg5MDl1M1BfTWM2WjNCRDQyZUhBbDhfbFI3TVVJYkZuYU5nNUQ2a0Exa19BbkNkb21WejZqNV9JbXlIdzkySEdNQkNacW9JcXFEaWZOVTBwSjExbnNLdzF4LS14YjVBamx1YzUzSTRLWjRQR0VYamg0N0ZuYUFyeF85MExJWmdTb3RQbXBSNkZtVWw5bXp1Q2VBSU13VEdHV1E1a2FndGlwbU9BbA?oc=5",
   "url_hash": "b4180e678aa87f55b6efa2034c7b3b9bf24ef7ef3c40604bc12b3c04d153f3b1",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": "US",
   "excerpt": null,
-  "content_hash": "1076900308045324d7dd8e801cbc9c1d45a9014bcb256fb0d669fbf46c7a89e7",
+  "content_hash": "5fa934b2d3b5a08984af90c5d3070dc322f81647f51e6ec6c15387251aa7dfb5",
   "first_collector": "googleNews",
   "first_query_key": "sau-en",
   "first_run_id": "0425d887-5cc8-54ee-b069-98c3f972ba7c",
   "first_seen_at": "2027-01-01T23:46:51.868Z",
-  "last_seen_at": "2027-01-01T23:46:51.868Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2027-01-02T06:33:14.382Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-02T06:33:14.382Z",
   "created_at": "2027-01-01T23:46:51.868Z",
-  "updated_at": "2027-01-01T23:46:51.868Z"
+  "updated_at": "2027-01-02T06:33:14.382Z"
 }

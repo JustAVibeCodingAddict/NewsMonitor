@@ -1,7 +1,7 @@
 {
   "id": "f42f5c2b-439a-4a2d-8b86-a7f8e2bd21bb",
-  "title": "Flood advisory active for San Luis Obispo County until Wednesday afternoon",
-  "title_normalized": "flood advisory active for san luis obispo county until wednesday afternoon",
+  "title": "UPDATE: Flood advisory for Southern California Friday evening, says the NWS",
+  "title_normalized": "update flood advisory for southern california friday evening says the nws",
   "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1senVPSmk4eUZmZGxQTGNwNk10MWVSUVpoVXZuTkhvcmlISHhLS0E1TVBFRWFISU1LTWFyOXd6em5JdnRZdnktZFZ1eFFVZlQ5VWcybnlVZXQ5ZFIyU3FCeGFEN2ptdHRxNWR5R0VtNA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1senVPSmk4eUZmZGxQTGNwNk10MWVSUVpoVXZuTkhvcmlISHhLS0E1TVBFRWFISU1LTWFyOXd6em5JdnRZdnktZFZ1eFFVZlQ5VWcybnlVZXQ5ZFIyU3FCeGFEN2ptdHRxNWR5R0VtNA?oc=5",
   "url_hash": "ab0231b1abedbc2b3017244304fe89f6116612f83fe5b119563820c4f72e123e",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "1c7817280db2e0115f457112561e08933b3db051b6508a8816d164f53cfec542",
+  "content_hash": "164cd56457afd70e7a5b2727b877657a4a9e34e306ad54f266c8f6b377d48fc9",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "26c54272-8f96-5ec7-ae06-3106cb03a85d",
   "first_seen_at": "2026-12-30T23:46:00.578Z",
-  "last_seen_at": "2026-12-30T23:46:00.578Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2027-01-02T06:33:14.590Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-02T06:33:14.590Z",
   "created_at": "2026-12-30T23:46:00.578Z",
-  "updated_at": "2026-12-30T23:46:00.578Z"
+  "updated_at": "2027-01-02T06:33:14.590Z"
 }

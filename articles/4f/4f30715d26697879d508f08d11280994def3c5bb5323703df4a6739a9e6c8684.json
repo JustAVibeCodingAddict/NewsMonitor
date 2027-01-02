@@ -1,7 +1,7 @@
 {
   "id": "80c6df81-1bf9-4287-b60b-c32f634476fc",
-  "title": "Lassen-Eastern Plumas-Eastern Sierra counties under a winter storm watch Saturday and Sunday",
-  "title_normalized": "lassen eastern plumas eastern sierra counties under a winter storm watch saturday and sunday",
+  "title": "UPDATE: Winter storm watch issued for Lassen-Eastern Plumas-Eastern Sierra counties",
+  "title_normalized": "update winter storm watch issued for lassen eastern plumas eastern sierra counties",
   "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UeEwzNEJXRmdIUmVCNFZUMFJUVnlmM1lUa2p2VGFIQTdaT0U0ZEFDTHlYM05waFZndGpXbTB0TGFwNkxxWHgzYWhKRm1LQW9SMkxmSVRSb3pYNGowbU9VbllxY3kya005aWpDV1JoRQ?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UeEwzNEJXRmdIUmVCNFZUMFJUVnlmM1lUa2p2VGFIQTdaT0U0ZEFDTHlYM05waFZndGpXbTB0TGFwNkxxWHgzYWhKRm1LQW9SMkxmSVRSb3pYNGowbU9VbllxY3kya005aWpDV1JoRQ?oc=5",
   "url_hash": "4f30715d26697879d508f08d11280994def3c5bb5323703df4a6739a9e6c8684",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "93fececc9aaa63235b007a0ceccbe3d136e7f63f84375ec24c27bcddd9623793",
+  "content_hash": "0a53480733ce8a52d56393cde02ed2c681daec6773af339b97f9beb4b4e71643",
   "first_collector": "googleNews",
   "first_query_key": "des-en",
   "first_run_id": "0425d887-5cc8-54ee-b069-98c3f972ba7c",
   "first_seen_at": "2027-01-01T23:46:51.963Z",
-  "last_seen_at": "2027-01-01T23:46:51.963Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2027-01-02T06:33:14.590Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-02T06:33:14.590Z",
   "created_at": "2027-01-01T23:46:51.963Z",
-  "updated_at": "2027-01-01T23:46:51.963Z"
+  "updated_at": "2027-01-02T06:33:14.590Z"
 }

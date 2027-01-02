@@ -1,7 +1,7 @@
 {
   "id": "9cce40a4-09bb-4c26-b2d5-5bf6211ba190",
-  "title": "Cópia de Monitoramento Meteorológico DC/SC 01/01 13:40",
-  "title_normalized": "copia de monitoramento meteorologico dc sc 01 01 13 40",
+  "title": "Monitoramento Meteorológico DC/SC 01/01 13:40",
+  "title_normalized": "monitoramento meteorologico dc sc 01 01 13 40",
   "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdjZwbldUR0tvelF2bURoekl5Y1hYdTR1Yjhuakw1V001SWVFV1BncDExMEtfUnhYb2laOG9VSldrWUV2X18zS0V5dUJnTF9pa2pGNmE4ajR2YnNKaEUyVFc3am54ZUo2YXNvTDdMbnVvZHVkN1hUUXdXbmlTTmdVU2tMMXNoMUFaZ1ZiUA?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdjZwbldUR0tvelF2bURoekl5Y1hYdTR1Yjhuakw1V001SWVFV1BncDExMEtfUnhYb2laOG9VSldrWUV2X18zS0V5dUJnTF9pa2pGNmE4ajR2YnNKaEUyVFc3am54ZUo2YXNvTDdMbnVvZHVkN1hUUXdXbmlTTmdVU2tMMXNoMUFaZ1ZiUA?oc=5",
   "url_hash": "84e94da546aae5e84c1eb0d3864f483fa07f0be68a3dd6e90422087da281453b",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "928a926d2d341d17df2680873f19a1433015d69843884cde2a7a44811c259d54",
+  "content_hash": "124815290bf5854e4960a943063f7a667ac7f5df8cf1d3ad48878da3e5bc3e78",
   "first_collector": "googleNews",
   "first_query_key": "des-pt",
   "first_run_id": "0425d887-5cc8-54ee-b069-98c3f972ba7c",
   "first_seen_at": "2027-01-01T23:46:51.963Z",
-  "last_seen_at": "2027-01-01T23:46:51.963Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2027-01-02T06:33:14.590Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-02T06:33:14.590Z",
   "created_at": "2027-01-01T23:46:51.963Z",
-  "updated_at": "2027-01-01T23:46:51.963Z"
+  "updated_at": "2027-01-02T06:33:14.590Z"
 }

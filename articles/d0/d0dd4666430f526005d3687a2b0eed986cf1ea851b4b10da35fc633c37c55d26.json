@@ -1,7 +1,7 @@
 {
   "id": "55b599a4-5462-4429-b145-543812b3ced0",
-  "title": "Trump launches new strikes on Iran",
-  "title_normalized": "trump launches new strikes on iran",
+  "title": "US and Israel strike Iran — with days of attacks expected",
+  "title_normalized": "us and israel strike iran with days of attacks expected",
   "canonical_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZk5aNUZ1ZmFtSlBQOVdES3FoMnpIM3lMWnk4ZVJPTGc0VHVwczRaS2xEbURWX29sVFVoT3luN1J1UDJqUGlZdG4tV0tSZDgtazNjUEM1dnZPS04xeEYyVWk0Q2NFcnQzM1hHM293R3djN0FhMzBld1hzWFBucFRJOEZheTNIcE0?oc=5",
   "original_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZk5aNUZ1ZmFtSlBQOVdES3FoMnpIM3lMWnk4ZVJPTGc0VHVwczRaS2xEbURWX29sVFVoT3luN1J1UDJqUGlZdG4tV0tSZDgtazNjUEM1dnZPS04xeEYyVWk0Q2NFcnQzM1hHM293R3djN0FhMzBld1hzWFBucFRJOEZheTNIcE0?oc=5",
   "url_hash": "d0dd4666430f526005d3687a2b0eed986cf1ea851b4b10da35fc633c37c55d26",
@@ -14,15 +14,15 @@
   "language_basis": "metadata",
   "publisher_country": null,
   "excerpt": null,
-  "content_hash": "b41eeb672263eb8b21a94cd17b56e9f41df52685aa3539848c0ec415317cb62b",
+  "content_hash": "a034c7a6be7220ef4e2203f0e1fc43f797a85079418b3793d3b743bffc2b1d75",
   "first_collector": "googleNews",
   "first_query_key": "con-en",
   "first_run_id": "0425d887-5cc8-54ee-b069-98c3f972ba7c",
   "first_seen_at": "2027-01-01T23:46:51.739Z",
-  "last_seen_at": "2027-01-01T23:46:51.739Z",
-  "seen_count": 1,
-  "revision_count": 0,
-  "content_changed_at": null,
+  "last_seen_at": "2027-01-02T06:33:14.080Z",
+  "seen_count": 2,
+  "revision_count": 1,
+  "content_changed_at": "2027-01-02T06:33:14.080Z",
   "created_at": "2027-01-01T23:46:51.739Z",
-  "updated_at": "2027-01-01T23:46:51.739Z"
+  "updated_at": "2027-01-02T06:33:14.080Z"
 }

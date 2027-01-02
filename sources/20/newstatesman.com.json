@@ -1,0 +1,24 @@
+{
+  "id": "7c20d749-a52e-439b-be57-7682c6f30387",
+  "name": "New Statesman",
+  "domain": "newstatesman.com",
+  "base_url": "https://newstatesman.com/",
+  "feed_url": null,
+  "source_type": "other",
+  "source_status": "candidate",
+  "assessment_status": "pending",
+  "country": null,
+  "language": null,
+  "is_primary_source": false,
+  "enabled": true,
+  "consecutive_failures": 0,
+  "last_checked_at": null,
+  "last_successful_fetch_at": null,
+  "metadata": {
+    "discovered_by": "googleNews",
+    "query_key": "tec-en",
+    "run_id": "2d750854-bb2d-5dec-959e-023735def508"
+  },
+  "created_at": "2027-01-02T06:33:13.625Z",
+  "updated_at": "2027-01-02T06:33:13.625Z"
+}
